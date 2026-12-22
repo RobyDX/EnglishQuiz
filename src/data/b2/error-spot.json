@@ -13,16 +13,21 @@
       "prompt": "Tap the word that is wrong.",
       "explanation": "After 'look forward to', use the -ing form.",
       "tokens": [
-        "I",
-        "am",
+        "We",
+        "are",
+        "really",
         "looking",
         "forward",
         "to",
-        "see",
-        "you"
+        "hear",
+        "your",
+        "opinion",
+        "on",
+        "the",
+        "plans"
       ],
-      "wrongIndex": 5,
-      "fix": "seeing"
+      "wrongIndex": 6,
+      "fix": "hearing"
     },
     {
       "id": "b2-es-002",
@@ -33,13 +38,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "'Explain' needs 'to' before the person: she explained the problem to me.",
+      "explanation": "'Explain' needs 'to' before the person: She explained to me what had happened.",
       "tokens": [
         "She",
         "explained",
         "me",
+        "how",
         "the",
-        "problem"
+        "new",
+        "booking",
+        "system",
+        "works"
       ],
       "wrongIndex": 2,
       "fix": "to me"
@@ -704,7 +713,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After a past reporting verb, won't becomes wouldn't: She promised she wouldn't be late.",
+      "explanation": "After a past reporting verb, won't usually becomes wouldn't, especially when the promise is now in the past: She promised she wouldn't be late.",
       "tokens": [
         "Jack",
         "promised",
@@ -712,11 +721,14 @@
         "he",
         "won't",
         "tell",
-        "anyone",
-        "about",
+        "anyone,",
+        "but",
+        "by",
+        "lunchtime",
         "the",
-        "surprise",
-        "party"
+        "whole",
+        "office",
+        "knew"
       ],
       "wrongIndex": 4,
       "fix": "wouldn't"
@@ -781,14 +793,18 @@
       "explanation": "The future passive is will be + past participle: The winner will be announced tomorrow.",
       "tokens": [
         "The",
+        "final",
         "results",
         "will",
-        "announce",
+        "publish",
+        "on",
+        "the",
+        "website",
         "next",
-        "Monday"
+        "Friday"
       ],
-      "wrongIndex": 3,
-      "fix": "be announced"
+      "wrongIndex": 4,
+      "fix": "be published"
     },
     {
       "id": "b2-es-031",
@@ -933,17 +949,21 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "To report general beliefs, use the passive 'It is said that...': It is said that he was rich.",
+      "explanation": "To report what people generally believe, use the passive 'be said to': The house is said to be very old.",
       "tokens": [
-        "It",
-        "says",
-        "that",
-        "the",
+        "The",
+        "old",
         "castle",
-        "is",
-        "haunted"
+        "says",
+        "to",
+        "be",
+        "haunted",
+        "by",
+        "a",
+        "former",
+        "queen"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 3,
       "fix": "is said"
     },
     {
@@ -1176,16 +1196,17 @@
       "prompt": "Tap the word that is wrong.",
       "explanation": "After 'the reason', use why (or that): the reason why he called.",
       "tokens": [
-        "The",
+        "Nobody",
+        "understood",
+        "the",
         "reason",
         "which",
-        "she",
-        "left",
-        "was",
-        "never",
-        "explained"
+        "he",
+        "resigned",
+        "so",
+        "suddenly"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 4,
       "fix": "why"
     },
     {
@@ -1225,15 +1246,17 @@
       "prompt": "Tap the word that is wrong.",
       "explanation": "To refer to a whole clause, use which, not what: She was late, which annoyed me.",
       "tokens": [
-        "He",
-        "failed",
-        "the",
-        "exam,",
+        "The",
+        "train",
+        "was",
+        "cancelled",
+        "again,",
         "what",
-        "surprised",
-        "everyone"
+        "made",
+        "everyone",
+        "furious"
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 5,
       "fix": "which"
     },
     {
@@ -1320,13 +1343,15 @@
       "prompt": "Tap the word that is wrong.",
       "explanation": "For people, use who or that: the only one who knows.",
       "tokens": [
-        "She",
-        "is",
+        "You",
+        "are",
         "the",
         "only",
         "person",
         "which",
-        "understands",
+        "really",
+        "listens",
+        "to",
         "me"
       ],
       "wrongIndex": 5,
@@ -1371,8 +1396,11 @@
         "I",
         "have",
         "more",
-        "free",
-        "time"
+        "time",
+        "to",
+        "read",
+        "for",
+        "pleasure"
       ],
       "wrongIndex": 3,
       "fix": "had"
@@ -1534,10 +1562,14 @@
         "rather",
         "you",
         "don't",
-        "smoke",
+        "park",
+        "your",
+        "car",
         "in",
-        "the",
-        "house"
+        "front",
+        "of",
+        "our",
+        "gate"
       ],
       "wrongIndex": 3,
       "fix": "didn't"
@@ -1551,15 +1583,19 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "To wish for a change we can't control, use if only + would (or the past simple, stopped): If only the bus would come.",
+      "explanation": "To wish for a change in someone else's annoying behaviour, use if only + would: If only the bus would come.",
       "tokens": [
         "If",
         "only",
-        "it",
+        "the",
+        "neighbours'",
+        "dog",
         "stops",
-        "raining"
+        "barking",
+        "at",
+        "night"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 5,
       "fix": "would stop"
     },
     {
@@ -2022,18 +2058,19 @@
       "prompt": "Tap the word that is wrong.",
       "explanation": "'Turn down' means refuse: She turned down the invitation.",
       "tokens": [
-        "He",
+        "She",
         "turned",
         "up",
         "the",
-        "job",
-        "offer",
-        "because",
+        "invitation",
+        "to",
         "the",
-        "salary",
+        "wedding",
+        "because",
+        "she",
         "was",
         "too",
-        "low"
+        "busy"
       ],
       "wrongIndex": 2,
       "fix": "down"
@@ -2118,11 +2155,13 @@
         "you",
         "look",
         "up",
-        "my",
-        "cat",
+        "our",
+        "plants",
         "while",
-        "I'm",
-        "away"
+        "we",
+        "are",
+        "on",
+        "holiday"
       ],
       "wrongIndex": 3,
       "fix": "after"
@@ -2211,14 +2250,15 @@
       "explanation": "Use although before a full clause; despite is followed by a noun or -ing form: Although it was cold, we swam.",
       "tokens": [
         "Despite",
-        "it",
+        "the",
+        "shop",
         "was",
-        "raining,",
-        "we",
-        "went",
-        "for",
-        "a",
-        "walk"
+        "closed,",
+        "the",
+        "owner",
+        "let",
+        "us",
+        "in"
       ],
       "wrongIndex": 0,
       "fix": "Although"
@@ -2357,13 +2397,13 @@
       "tokens": [
         "Neither",
         "the",
-        "manager",
+        "hotel",
         "or",
-        "his",
-        "assistant",
-        "knew",
         "the",
-        "answer"
+        "restaurant",
+        "accepted",
+        "credit",
+        "cards"
       ],
       "wrongIndex": 3,
       "fix": "nor"
@@ -2673,12 +2713,14 @@
         "no",
         "point",
         "in",
-        "argue",
-        "with",
-        "him"
+        "wait",
+        "for",
+        "him",
+        "any",
+        "longer"
       ],
       "wrongIndex": 4,
-      "fix": "arguing"
+      "fix": "waiting"
     },
     {
       "id": "b2-es-111",
@@ -2741,12 +2783,14 @@
         "Would",
         "you",
         "mind",
-        "open",
+        "close",
         "the",
-        "window"
+        "door",
+        "behind",
+        "you"
       ],
       "wrongIndex": 3,
-      "fix": "opening"
+      "fix": "closing"
     },
     {
       "id": "b2-es-114",
@@ -3107,22 +3151,24 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "For an action finished before a future time, use the future perfect: By June I will have left.",
+      "explanation": "For an action finished before a future time, use the future perfect (will have + past participle): By June I will have left.",
       "tokens": [
         "By",
         "the",
-        "end",
-        "of",
+        "time",
         "the",
-        "year,",
-        "they",
+        "season",
+        "starts,",
+        "the",
+        "builders",
         "will",
+        "already",
         "complete",
         "the",
         "new",
         "stadium"
       ],
-      "wrongIndex": 8,
+      "wrongIndex": 10,
       "fix": "have completed"
     },
     {
@@ -3263,11 +3309,11 @@
         "Will",
         "you",
         "being",
-        "using",
-        "the",
-        "car",
+        "working",
+        "from",
+        "home",
         "this",
-        "evening"
+        "Friday"
       ],
       "wrongIndex": 2,
       "fix": "be"
@@ -3363,10 +3409,11 @@
         "home,",
         "I",
         "will",
+        "already",
         "cook",
         "dinner"
       ],
-      "wrongIndex": 8,
+      "wrongIndex": 9,
       "fix": "have cooked"
     },
     {
@@ -3573,17 +3620,19 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "-ing adjectives describe the thing; -ed adjectives describe how people feel: The lesson was boring, so I was bored.",
+      "explanation": "-ing adjectives describe the thing; -ed adjectives describe how people feel: The lecture was boring, so we were bored.",
       "tokens": [
         "The",
-        "film",
+        "lecture",
         "was",
         "so",
         "bored",
         "that",
-        "I",
-        "fell",
-        "asleep"
+        "half",
+        "the",
+        "students",
+        "left",
+        "early"
       ],
       "wrongIndex": 4,
       "fix": "boring"
@@ -3671,19 +3720,24 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Sensitive\" means easily affected by feelings.",
+      "explanation": "Sensitive means easily upset or affected; sensible means practical and reasonable: She is sensitive about her weight.",
       "tokens": [
-        "The",
+        "He",
+        "is",
+        "very",
         "sensible",
-        "boy",
-        "cried",
-        "when",
-        "he",
-        "lost",
-        "his",
-        "toy"
+        "to",
+        "criticism,",
+        "so",
+        "be",
+        "careful",
+        "how",
+        "you",
+        "phrase",
+        "your",
+        "comments"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 3,
       "fix": "sensitive"
     },
     {
@@ -3695,18 +3749,26 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"If I were you\" is the standard form.",
+      "explanation": "A mixed conditional uses had + past participle in the if-clause and would + verb for a present result: If I had studied medicine, I would be a doctor now.",
       "tokens": [
         "If",
         "I",
-        "was",
-        "you,",
+        "had",
+        "taken",
+        "the",
+        "job",
+        "in",
+        "Paris,",
         "I",
-        "would",
-        "apologise"
+        "will",
+        "be",
+        "living",
+        "in",
+        "France",
+        "now"
       ],
-      "wrongIndex": 2,
-      "fix": "were"
+      "wrongIndex": 9,
+      "fix": "would"
     },
     {
       "id": "b2-es-153",
@@ -3717,20 +3779,19 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Reported speech shifts \"will\" to \"would\".",
+      "explanation": "For a situation from the past until now, use the present perfect, especially with 'how long': How long have you known her?",
       "tokens": [
-        "He",
-        "said",
-        "he",
-        "will",
-        "come",
-        "to",
-        "the",
-        "party",
-        "tomorrow"
+        "How",
+        "long",
+        "do",
+        "you",
+        "know",
+        "your",
+        "best",
+        "friend"
       ],
-      "wrongIndex": 3,
-      "fix": "would"
+      "wrongIndex": 2,
+      "fix": "have"
     },
     {
       "id": "b2-es-154",
@@ -3741,16 +3802,22 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Call off\" means to cancel.",
+      "explanation": "'Lay off' means stop employing someone because there isn't enough work: The company laid off 200 staff.",
       "tokens": [
-        "They",
-        "have",
-        "called",
+        "The",
+        "factory",
+        "had",
+        "to",
+        "lay",
+        "up",
+        "fifty",
+        "workers",
+        "because",
         "of",
-        "the",
-        "match"
+        "falling",
+        "sales"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 5,
       "fix": "off"
     },
     {
@@ -3762,18 +3829,21 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Call off\" means to cancel.",
+      "explanation": "'Put up with' means accept something unpleasant without complaining: I can't put up with this noise.",
       "tokens": [
-        "We",
-        "have",
+        "I",
+        "can't",
+        "put",
+        "up",
         "to",
-        "call",
-        "of",
-        "the",
-        "match"
+        "his",
+        "rude",
+        "comments",
+        "any",
+        "longer"
       ],
-      "wrongIndex": 3,
-      "fix": "off"
+      "wrongIndex": 4,
+      "fix": "with"
     },
     {
       "id": "b2-es-156",
@@ -3784,19 +3854,23 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The past perfect shows an earlier action.",
+      "explanation": "After 'This is the first time', use the present perfect: It's the first time I've flown.",
       "tokens": [
-        "By",
+        "This",
+        "is",
         "the",
+        "first",
         "time",
-        "we",
-        "arrived,",
-        "they",
-        "already",
-        "left"
+        "I",
+        "eat",
+        "sushi,",
+        "and",
+        "I",
+        "love",
+        "it"
       ],
       "wrongIndex": 6,
-      "fix": "had"
+      "fix": "have eaten"
     },
     {
       "id": "b2-es-157",
@@ -3807,18 +3881,20 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Complain about\" is the standard collocation.",
+      "explanation": "We complain about a problem (and to a person): She complained to the manager about the food.",
       "tokens": [
-        "She",
+        "Several",
+        "guests",
         "complained",
         "for",
         "the",
         "noise",
-        "to",
+        "coming",
+        "from",
         "the",
-        "manager"
+        "bar"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "about"
     },
     {
@@ -3830,16 +3906,22 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Turn down\" means to refuse.",
+      "explanation": "'Cut down on' (or 'cut back on') means reduce the amount of something: I'm trying to cut down on coffee.",
       "tokens": [
-        "He",
-        "turned",
-        "off",
-        "the",
-        "job",
-        "offer"
+        "The",
+        "doctor",
+        "told",
+        "him",
+        "to",
+        "cut",
+        "up",
+        "on",
+        "salt",
+        "and",
+        "fatty",
+        "food"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 6,
       "fix": "down"
     },
     {
@@ -3851,18 +3933,21 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"People\" is already plural.",
+      "explanation": "Abstract nouns used in a general sense take no article: Honesty matters. Love is important.",
       "tokens": [
         "The",
-        "peoples",
-        "of",
-        "this",
-        "country",
-        "are",
-        "friendly"
+        "honesty",
+        "is",
+        "the",
+        "most",
+        "important",
+        "quality",
+        "in",
+        "a",
+        "friend"
       ],
-      "wrongIndex": 1,
-      "fix": "people"
+      "wrongIndex": 0,
+      "fix": "delete \"The\""
     },
     {
       "id": "b2-es-160",
@@ -3873,21 +3958,27 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Would\" is not used in the if-clause.",
+      "explanation": "When the condition is in the past and the result is in the present, use the past perfect in the if-clause: If I hadn't missed the bus, I would be there now.",
       "tokens": [
         "If",
-        "I",
+        "he",
+        "didn't",
+        "break",
+        "his",
+        "leg",
+        "last",
+        "month,",
+        "he",
         "would",
-        "have",
-        "more",
-        "time,",
-        "I",
-        "would",
-        "learn",
-        "Chinese"
+        "be",
+        "playing",
+        "in",
+        "the",
+        "final",
+        "today"
       ],
       "wrongIndex": 2,
-      "fix": "had"
+      "fix": "hadn't"
     },
     {
       "id": "b2-es-161",
@@ -3898,20 +3989,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Excited\" describes the person.",
+      "explanation": "-ed adjectives describe how people feel; -ing adjectives describe what causes the feeling: The results were disappointing, so I was disappointed.",
       "tokens": [
-        "He",
+        "I",
         "was",
-        "exciting",
-        "about",
-        "the",
-        "news",
-        "of",
-        "his",
-        "promotion"
+        "really",
+        "disappointing",
+        "with",
+        "my",
+        "exam",
+        "results"
       ],
-      "wrongIndex": 2,
-      "fix": "excited"
+      "wrongIndex": 3,
+      "fix": "disappointed"
     },
     {
       "id": "b2-es-162",
@@ -3922,16 +4012,20 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The subject receives the action.",
+      "explanation": "'Operate on' someone keeps its preposition in the passive: He was operated on last week.",
       "tokens": [
-        "English",
-        "speaks",
-        "in",
-        "many",
-        "countries"
+        "The",
+        "patient",
+        "was",
+        "operated",
+        "yesterday",
+        "and",
+        "is",
+        "now",
+        "recovering"
       ],
-      "wrongIndex": 1,
-      "fix": "is spoken"
+      "wrongIndex": 3,
+      "fix": "operated on"
     },
     {
       "id": "b2-es-163",
@@ -3942,16 +4036,18 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Married to\" is the fixed collocation.",
+      "explanation": "We say 'married to' someone: He has been married to Anna for years.",
       "tokens": [
-        "She",
+        "My",
+        "cousin",
         "is",
         "married",
         "with",
         "a",
-        "teacher"
+        "famous",
+        "chef"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 4,
       "fix": "to"
     },
     {
@@ -3963,18 +4059,23 @@
         "travel-places-leisure"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Since\" calls for the present perfect.",
+      "explanation": "A journey is one trip from one place to another; 'travel' is the general activity: The journey was long. I love travel.",
       "tokens": [
-        "They",
-        "stayed",
-        "in",
-        "a",
-        "hotel",
-        "since",
-        "Monday"
+        "The",
+        "travel",
+        "from",
+        "London",
+        "to",
+        "Edinburgh",
+        "takes",
+        "about",
+        "four",
+        "hours",
+        "by",
+        "train"
       ],
       "wrongIndex": 1,
-      "fix": "have stayed"
+      "fix": "journey"
     },
     {
       "id": "b2-es-165",
@@ -3985,19 +4086,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With instruments we normally say \"play the\".",
+      "explanation": "Sports and games take no article after 'play': He plays football.",
       "tokens": [
-        "He",
+        "She",
         "plays",
-        "a",
-        "guitar",
-        "in",
-        "a",
-        "rock",
-        "band"
+        "the",
+        "tennis",
+        "every",
+        "Saturday"
       ],
       "wrongIndex": 2,
-      "fix": "the"
+      "fix": "delete \"the\""
     },
     {
       "id": "b2-es-166",
@@ -4008,20 +4107,20 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Tired of\" is followed by -ing.",
+      "explanation": "'Remember to do' is about a duty you must not forget; 'remember doing' is about a past memory: Remember to call your mum.",
       "tokens": [
-        "I'm",
-        "tired",
-        "to",
-        "wait",
-        "for",
+        "Remember",
+        "locking",
         "the",
-        "bus",
-        "every",
-        "morning"
+        "door",
+        "when",
+        "you",
+        "leave",
+        "the",
+        "office"
       ],
-      "wrongIndex": 2,
-      "fix": "of"
+      "wrongIndex": 1,
+      "fix": "to lock"
     },
     {
       "id": "b2-es-167",
@@ -4032,17 +4131,21 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A reflexive pronoun is needed.",
+      "explanation": "'Help yourself (to something)' means take what you want; the object is reflexive: Help yourself to some cake.",
       "tokens": [
-        "She",
-        "cut",
-        "her",
-        "with",
+        "Please",
+        "help",
+        "you",
+        "to",
+        "anything",
+        "you",
+        "like",
+        "from",
         "the",
-        "knife"
+        "fridge"
       ],
       "wrongIndex": 2,
-      "fix": "herself"
+      "fix": "yourself"
     },
     {
       "id": "b2-es-168",
@@ -4053,17 +4156,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Near\" is not followed by \"to\" as a preposition.",
+      "explanation": "In compound adjectives before a noun, the number + noun is singular: a two-hour film, a five-year-old boy.",
       "tokens": [
-        "They",
-        "live",
-        "near",
+        "It's",
+        "a",
+        "ten-minutes",
+        "walk",
+        "from",
+        "the",
+        "station",
         "to",
         "the",
-        "station"
+        "hotel"
       ],
       "wrongIndex": 2,
-      "fix": "delete \"to\""
+      "fix": "ten-minute"
     },
     {
       "id": "b2-es-169",
@@ -4074,23 +4181,26 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The story is in the past.",
+      "explanation": "For past habits, use 'used to' + base form: I used to play football every day.",
       "tokens": [
         "When",
         "I",
         "was",
-        "young,",
+        "a",
+        "child,",
         "I",
-        "am",
-        "going",
+        "use",
         "to",
-        "the",
-        "sea",
+        "spend",
         "every",
-        "summer"
+        "summer",
+        "at",
+        "my",
+        "grandparents'",
+        "farm"
       ],
-      "wrongIndex": 5,
-      "fix": "went"
+      "wrongIndex": 6,
+      "fix": "used"
     },
     {
       "id": "b2-es-170",
@@ -4101,17 +4211,21 @@
         "society-health-environment"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"The number of\" takes a singular verb.",
+      "explanation": "'The number of' takes a singular verb because the subject is 'number': The number of cars is rising.",
       "tokens": [
         "The",
         "number",
         "of",
-        "unemployed",
         "people",
+        "who",
+        "live",
+        "alone",
         "are",
-        "growing"
+        "growing",
+        "every",
+        "year"
       ],
-      "wrongIndex": 5,
+      "wrongIndex": 7,
       "fix": "is"
     },
     {
@@ -4123,15 +4237,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"looks\" we use an adjective.",
+      "explanation": "After linking verbs like smell, taste and seem, use an adjective, not an adverb: This soup tastes delicious.",
       "tokens": [
-        "She",
-        "looks",
-        "happily",
-        "today"
+        "The",
+        "milk",
+        "smells",
+        "strangely;",
+        "I",
+        "think",
+        "it's",
+        "gone",
+        "off"
       ],
-      "wrongIndex": 2,
-      "fix": "happy"
+      "wrongIndex": 3,
+      "fix": "strange"
     },
     {
       "id": "b2-es-172",
@@ -4142,18 +4261,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Look forward to\" is followed by -ing.",
+      "explanation": "'Deny' is followed by the -ing form: He denied taking the money.",
       "tokens": [
-        "He",
-        "is",
-        "looking",
-        "forward",
-        "to",
-        "meet",
-        "you"
+        "The",
+        "suspect",
+        "denied",
+        "break",
+        "into",
+        "the",
+        "house"
       ],
-      "wrongIndex": 4,
-      "fix": "meeting"
+      "wrongIndex": 3,
+      "fix": "breaking"
     },
     {
       "id": "b2-es-173",
@@ -4164,14 +4283,21 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Lay\" means to put something down.",
+      "explanation": "'Lay' (laid, laid) takes an object and means put down; 'lie' (lay, lain) has no object: He laid the baby in the cot.",
       "tokens": [
         "She",
         "lay",
+        "her",
+        "coat",
+        "on",
         "the",
-        "table",
-        "before",
-        "dinner"
+        "bed",
+        "and",
+        "went",
+        "to",
+        "greet",
+        "the",
+        "guests"
       ],
       "wrongIndex": 1,
       "fix": "laid"
@@ -4185,16 +4311,22 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Succeed in\" is followed by -ing.",
+      "explanation": "'Succeed' is followed by in + -ing: He succeeded in passing the exam.",
       "tokens": [
-        "He",
+        "She",
+        "finally",
         "succeeded",
         "to",
-        "finishing",
-        "the",
-        "marathon"
+        "persuading",
+        "her",
+        "parents",
+        "to",
+        "let",
+        "her",
+        "travel",
+        "alone"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "in"
     },
     {
@@ -4206,16 +4338,22 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "An adverb is needed to modify \"plays\".",
+      "explanation": "'Late' is both the adjective and the adverb; 'lately' means recently: The train arrived late. I haven't slept well lately.",
       "tokens": [
         "He",
-        "plays",
+        "arrived",
+        "lately",
+        "for",
         "the",
-        "guitar",
-        "good"
+        "interview",
+        "and",
+        "didn't",
+        "get",
+        "the",
+        "job"
       ],
-      "wrongIndex": 4,
-      "fix": "well"
+      "wrongIndex": 2,
+      "fix": "late"
     },
     {
       "id": "b2-es-176",
@@ -4226,16 +4364,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The correct reflexive form is \"themselves\".",
+      "explanation": "The reflexive form of 'they' is 'themselves'; 'theirselves' does not exist in standard English: They did it themselves.",
       "tokens": [
         "The",
         "students",
-        "theirselves",
         "organised",
         "the",
-        "party"
+        "whole",
+        "event",
+        "theirselves"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 6,
       "fix": "themselves"
     },
     {
@@ -4247,18 +4386,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"looks\" we use an adjective.",
+      "explanation": "In 'the more..., the...' sentences, both parts use comparatives: The sooner, the better.",
       "tokens": [
-        "She",
-        "looks",
-        "tiredly",
-        "after",
+        "The",
+        "more",
+        "you",
+        "practise,",
         "the",
-        "long",
-        "journey"
+        "best",
+        "you",
+        "become"
       ],
-      "wrongIndex": 2,
-      "fix": "tired"
+      "wrongIndex": 5,
+      "fix": "better"
     },
     {
       "id": "b2-es-178",
@@ -4269,19 +4409,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"looked\" we use an adjective.",
+      "explanation": "Use 'older than' in comparisons; 'elder' is only used before a noun: my elder sister, She is older than me.",
       "tokens": [
-        "She",
-        "looked",
-        "happily",
-        "when",
-        "she",
-        "opened",
-        "the",
-        "present"
+        "My",
+        "brother",
+        "is",
+        "two",
+        "years",
+        "elder",
+        "than",
+        "me"
       ],
-      "wrongIndex": 2,
-      "fix": "happy"
+      "wrongIndex": 5,
+      "fix": "older"
     },
     {
       "id": "b2-es-179",
@@ -4292,16 +4432,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Put off\" means to postpone.",
+      "explanation": "'Put off' means postpone: We put off the trip until spring.",
       "tokens": [
-        "The",
-        "meeting",
-        "was",
+        "They",
+        "have",
         "put",
-        "on",
+        "up",
+        "the",
+        "meeting",
         "until",
         "next",
-        "week"
+        "Thursday"
       ],
       "wrongIndex": 3,
       "fix": "off"
@@ -4315,16 +4456,22 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Ought\" is followed by \"to\".",
+      "explanation": "'Must' has no past form; use 'had to' for past obligation: I had to work late last night.",
       "tokens": [
-        "We",
-        "ought",
-        "go",
-        "home",
-        "early"
+        "I",
+        "must",
+        "get",
+        "up",
+        "early",
+        "yesterday",
+        "to",
+        "catch",
+        "the",
+        "first",
+        "train"
       ],
       "wrongIndex": 1,
-      "fix": "ought to"
+      "fix": "had to"
     },
     {
       "id": "b2-es-181",
@@ -4335,18 +4482,18 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Arrive at\" is used with smaller places.",
+      "explanation": "Use 'arrive in' for cities and countries and 'arrive at' for buildings or places; never 'arrive to': We arrived in Paris at noon.",
       "tokens": [
         "We",
         "arrived",
         "to",
-        "the",
-        "airport",
+        "Rome",
+        "late",
         "at",
-        "six"
+        "night"
       ],
       "wrongIndex": 2,
-      "fix": "at"
+      "fix": "in"
     },
     {
       "id": "b2-es-182",
@@ -4357,19 +4504,22 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Set off\" means to begin a journey.",
+      "explanation": "'Find out' means discover a piece of information: I need to find out when the train leaves.",
       "tokens": [
-        "They",
-        "set",
-        "on",
-        "early",
-        "to",
-        "avoid",
+        "Can",
+        "you",
+        "find",
+        "up",
+        "what",
+        "time",
         "the",
-        "traffic"
+        "museum",
+        "opens",
+        "on",
+        "Sundays"
       ],
-      "wrongIndex": 2,
-      "fix": "off"
+      "wrongIndex": 3,
+      "fix": "out"
     },
     {
       "id": "b2-es-183",
@@ -4380,17 +4530,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "An adverb is needed to modify \"drove\".",
+      "explanation": "Comparisons with 'as' need 'as' in both places: not as good as, just as fast as.",
       "tokens": [
-        "He",
-        "drove",
-        "slow",
-        "around",
+        "This",
+        "sofa",
+        "is",
+        "not",
+        "as",
+        "comfortable",
+        "than",
         "the",
-        "corner"
+        "old",
+        "one"
       ],
-      "wrongIndex": 2,
-      "fix": "slowly"
+      "wrongIndex": 6,
+      "fix": "as"
     },
     {
       "id": "b2-es-184",
@@ -4401,15 +4555,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Good at\" is the fixed collocation.",
+      "explanation": "We say 'good at' a subject or activity: He's good at maths.",
       "tokens": [
-        "He",
-        "is",
+        "Lucy",
+        "has",
+        "always",
+        "been",
         "good",
         "in",
-        "mathematics"
+        "languages"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 5,
       "fix": "at"
     },
     {
@@ -4421,15 +4577,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"University\" begins with a consonant sound.",
+      "explanation": "Use 'a' before a consonant sound, even if the word starts with a vowel letter: a European city, a university.",
       "tokens": [
-        "She",
-        "is",
+        "He",
+        "works",
+        "as",
         "an",
-        "university",
-        "student"
+        "European",
+        "sales",
+        "manager"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "a"
     },
     {
@@ -4441,18 +4599,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"has been\" we use an adjective.",
+      "explanation": "After 'go' meaning happen, use the adverb 'well': The party went well.",
       "tokens": [
-        "The",
-        "weather",
-        "has",
-        "been",
-        "badly",
-        "all",
-        "week"
+        "Everything",
+        "went",
+        "good",
+        "at",
+        "the",
+        "interview,",
+        "so",
+        "I'm",
+        "hopeful"
       ],
-      "wrongIndex": 4,
-      "fix": "bad"
+      "wrongIndex": 2,
+      "fix": "well"
     },
     {
       "id": "b2-es-187",
@@ -4463,18 +4623,21 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Who\" refers to people.",
+      "explanation": "After 'both of', 'some of', 'all of' in a relative clause, use whom for people: I met three students, all of whom were Spanish.",
       "tokens": [
-        "She",
-        "is",
-        "the",
-        "woman",
-        "which",
-        "helped",
-        "me"
+        "I",
+        "have",
+        "two",
+        "brothers,",
+        "both",
+        "of",
+        "who",
+        "live",
+        "in",
+        "Canada"
       ],
-      "wrongIndex": 4,
-      "fix": "who"
+      "wrongIndex": 6,
+      "fix": "whom"
     },
     {
       "id": "b2-es-188",
@@ -4485,15 +4648,21 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Might\" is followed by \"have\" + participle.",
+      "explanation": "'Would' is used for repeated past actions, not past states; use 'used to' for states: I used to live in Leeds.",
       "tokens": [
-        "They",
-        "might",
-        "arrived",
-        "late"
+        "When",
+        "I",
+        "was",
+        "a",
+        "child,",
+        "I",
+        "would",
+        "have",
+        "long",
+        "hair"
       ],
-      "wrongIndex": 1,
-      "fix": "might have"
+      "wrongIndex": 6,
+      "fix": "used to"
     },
     {
       "id": "b2-es-189",
@@ -4504,21 +4673,21 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Time clauses use the present simple for the future.",
+      "explanation": "After a superlative about the present, use the present perfect with ever: It's the best film I have ever seen.",
       "tokens": [
+        "This",
+        "is",
+        "the",
+        "most",
+        "beautiful",
+        "beach",
         "I",
-        "will",
-        "call",
-        "you",
-        "as",
-        "soon",
-        "as",
-        "I",
-        "will",
-        "arrive"
+        "had",
+        "ever",
+        "seen"
       ],
-      "wrongIndex": 1,
-      "fix": "arrive"
+      "wrongIndex": 7,
+      "fix": "have"
     },
     {
       "id": "b2-es-190",
@@ -4529,18 +4698,20 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The past form of \"can\" is \"could\".",
+      "explanation": "'Can' has no future form after 'will'; use 'will be able to': I'll be able to help you tomorrow.",
       "tokens": [
-        "She",
+        "Will",
+        "you",
         "can",
-        "swim",
-        "when",
-        "she",
-        "was",
-        "five"
+        "finish",
+        "the",
+        "report",
+        "before",
+        "the",
+        "weekend"
       ],
-      "wrongIndex": 1,
-      "fix": "could"
+      "wrongIndex": 2,
+      "fix": "be able to"
     },
     {
       "id": "b2-es-191",
@@ -4551,17 +4722,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Suggest\" is followed by -ing.",
+      "explanation": "'Seem' is followed by the to-infinitive: She seems to be happy.",
       "tokens": [
-        "She",
-        "suggested",
-        "go",
-        "to",
-        "the",
-        "museum"
+        "He",
+        "seems",
+        "being",
+        "very",
+        "tired",
+        "today"
       ],
       "wrongIndex": 2,
-      "fix": "going"
+      "fix": "to be"
     },
     {
       "id": "b2-es-192",
@@ -4572,19 +4743,19 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Ought\" needs \"to\" before \"have\".",
+      "explanation": "For a future possibility, use might, may or could; 'must' expresses certainty or obligation: It might snow tonight.",
       "tokens": [
-        "You",
-        "ought",
-        "have",
-        "called",
-        "him;",
-        "he",
-        "was",
-        "worried"
+        "Take",
+        "an",
+        "umbrella",
+        "because",
+        "it",
+        "must",
+        "rain",
+        "later"
       ],
-      "wrongIndex": 1,
-      "fix": "ought to"
+      "wrongIndex": 5,
+      "fix": "might"
     },
     {
       "id": "b2-es-193",
@@ -4595,19 +4766,22 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Tell\" takes a personal object.",
+      "explanation": "Principal is an adjective meaning main; principle is a noun meaning a basic rule or belief: the principal cause.",
       "tokens": [
-        "They",
-        "said",
-        "me",
-        "that",
+        "The",
+        "principle",
+        "reason",
+        "for",
         "the",
-        "shop",
+        "delay",
         "was",
-        "closed"
+        "a",
+        "shortage",
+        "of",
+        "staff"
       ],
       "wrongIndex": 1,
-      "fix": "told"
+      "fix": "principal"
     },
     {
       "id": "b2-es-194",
@@ -4618,19 +4792,22 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Know\" is a stative verb and is not used in continuous forms.",
+      "explanation": "For something completed before a past moment, use the past perfect: By 2010 he had moved twice.",
       "tokens": [
-        "I",
-        "am",
-        "knowing",
+        "By",
         "the",
-        "answer",
-        "to",
-        "that",
-        "question"
+        "time",
+        "she",
+        "was",
+        "thirty,",
+        "she",
+        "has",
+        "written",
+        "four",
+        "novels"
       ],
-      "wrongIndex": 1,
-      "fix": "know"
+      "wrongIndex": 7,
+      "fix": "had"
     },
     {
       "id": "b2-es-195",
@@ -4641,19 +4818,22 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Knowledge of\" is the standard collocation.",
+      "explanation": "We say 'an increase in' something: There was a rise in prices.",
       "tokens": [
-        "She",
+        "There",
         "has",
+        "been",
         "a",
-        "good",
-        "knowledge",
-        "in",
-        "French",
-        "literature"
+        "sharp",
+        "increase",
+        "of",
+        "the",
+        "number",
+        "of",
+        "tourists"
       ],
-      "wrongIndex": 5,
-      "fix": "of"
+      "wrongIndex": 6,
+      "fix": "in"
     },
     {
       "id": "b2-es-196",
@@ -4664,20 +4844,18 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"People\" is plural and countable.",
+      "explanation": "'Each' and 'every' are followed by a singular noun: Each student gets a book.",
       "tokens": [
-        "There",
-        "were",
-        "much",
-        "people",
-        "at",
-        "the",
-        "concert",
-        "last",
-        "night"
+        "Each",
+        "students",
+        "must",
+        "bring",
+        "their",
+        "own",
+        "laptop"
       ],
-      "wrongIndex": 2,
-      "fix": "many"
+      "wrongIndex": 1,
+      "fix": "student"
     },
     {
       "id": "b2-es-197",
@@ -4688,20 +4866,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A superlative is needed.",
+      "explanation": "After 'the' with a group or a whole period, use the superlative: the worst day, the best film.",
       "tokens": [
-        "This",
-        "is",
+        "It",
+        "was",
         "the",
-        "more",
-        "dangerous",
-        "road",
-        "in",
-        "the",
-        "region"
+        "worse",
+        "day",
+        "of",
+        "my",
+        "life"
       ],
       "wrongIndex": 3,
-      "fix": "most"
+      "fix": "worst"
     },
     {
       "id": "b2-es-198",
@@ -4712,18 +4889,20 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Advice\" is uncountable and does not take \"an\".",
+      "explanation": "'Advice' is uncountable, so use 'some advice' or 'a piece of advice', not 'an advice': She gave me some advice.",
       "tokens": [
-        "She",
+        "My",
+        "tutor",
         "gave",
         "me",
         "an",
+        "excellent",
         "advice",
-        "about",
-        "my",
-        "career"
+        "on",
+        "writing",
+        "essays"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 4,
       "fix": "some"
     },
     {
@@ -4735,18 +4914,18 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Homework\" is uncountable, so it takes \"much\" rather than \"many\".",
+      "explanation": "Use 'fewer' with plural countable nouns and 'less' with uncountable nouns: fewer cars, less traffic.",
       "tokens": [
         "I",
         "have",
-        "many",
-        "homework",
-        "to",
-        "do",
-        "tonight"
+        "less",
+        "friends",
+        "than",
+        "my",
+        "sister"
       ],
       "wrongIndex": 2,
-      "fix": "much"
+      "fix": "fewer"
     },
     {
       "id": "b2-es-200",
@@ -4757,18 +4936,19 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Information\" is uncountable.",
+      "explanation": "To mean 'the majority of', use 'most' without 'the': Most people like music. Most of my friends agree.",
       "tokens": [
-        "I",
-        "need",
-        "a",
-        "information",
-        "about",
-        "train",
-        "times"
+        "The",
+        "most",
+        "of",
+        "my",
+        "colleagues",
+        "cycle",
+        "to",
+        "work"
       ],
-      "wrongIndex": 2,
-      "fix": "some"
+      "wrongIndex": 0,
+      "fix": "delete \"The\""
     },
     {
       "id": "b2-es-201",
@@ -4779,17 +4959,20 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A duration up to now needs the present perfect.",
+      "explanation": "With 'since' for a situation that continues now, use the present perfect: I have worked here since 2019.",
       "tokens": [
-        "They",
-        "are",
-        "married",
-        "for",
-        "ten",
-        "years"
+        "I",
+        "live",
+        "in",
+        "this",
+        "flat",
+        "since",
+        "I",
+        "started",
+        "university"
       ],
       "wrongIndex": 1,
-      "fix": "have been"
+      "fix": "have lived"
     },
     {
       "id": "b2-es-202",
@@ -4800,18 +4983,24 @@
         "work-education-technology"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Look forward to\" is followed by -ing.",
+      "explanation": "You take (or sit) an exam; you pass it if you are successful: I'm taking my driving test tomorrow and hope to pass.",
       "tokens": [
         "I",
-        "look",
-        "forward",
+        "have",
         "to",
-        "work",
-        "with",
-        "you"
+        "pass",
+        "an",
+        "exam",
+        "tomorrow,",
+        "so",
+        "I",
+        "can't",
+        "go",
+        "out",
+        "tonight"
       ],
       "wrongIndex": 3,
-      "fix": "working"
+      "fix": "take"
     },
     {
       "id": "b2-es-203",
@@ -4822,20 +5011,25 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Unless\" already has a negative meaning.",
+      "explanation": "After 'provided that' about the future, use the present simple: You can go provided that you call me.",
       "tokens": [
-        "Unless",
-        "you",
-        "don't",
-        "hurry,",
+        "You",
+        "can",
+        "borrow",
+        "the",
+        "camera",
+        "provided",
+        "that",
         "you",
         "will",
-        "miss",
-        "the",
-        "train"
+        "bring",
+        "it",
+        "back",
+        "by",
+        "Sunday"
       ],
-      "wrongIndex": 2,
-      "fix": "hurry"
+      "wrongIndex": 8,
+      "fix": "delete \"will\""
     },
     {
       "id": "b2-es-204",
@@ -4846,17 +5040,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Interested\" describes how a person feels.",
+      "explanation": "'Live' (rhyming with 'five') describes a performance in front of an audience; 'alive' means not dead: a live concert.",
       "tokens": [
-        "She",
-        "is",
-        "interesting",
-        "in",
-        "learning",
-        "Chinese"
+        "Is",
+        "the",
+        "band",
+        "playing",
+        "alive",
+        "tonight"
       ],
-      "wrongIndex": 2,
-      "fix": "interested"
+      "wrongIndex": 4,
+      "fix": "live"
     },
     {
       "id": "b2-es-205",
@@ -4867,17 +5061,19 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"For\" is used with a length of time.",
+      "explanation": "We say 'the reason for' something: What was the reason for his visit?",
       "tokens": [
-        "We",
-        "have",
-        "lived",
-        "here",
-        "since",
-        "ten",
-        "years"
+        "The",
+        "reason",
+        "of",
+        "the",
+        "delay",
+        "was",
+        "a",
+        "technical",
+        "fault"
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 2,
       "fix": "for"
     },
     {
@@ -4889,19 +5085,21 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Whom\" or \"who\" refers to people.",
+      "explanation": "'What' is not a relative pronoun after a noun; use that or which: the book that I bought.",
       "tokens": [
-        "The",
-        "man",
-        "which",
+        "Did",
+        "you",
+        "see",
+        "the",
+        "email",
+        "what",
         "I",
-        "met",
-        "is",
-        "a",
-        "lawyer"
+        "sent",
+        "you",
+        "yesterday"
       ],
-      "wrongIndex": 2,
-      "fix": "whom"
+      "wrongIndex": 5,
+      "fix": "that"
     },
     {
       "id": "b2-es-207",
@@ -4912,13 +5110,19 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Apologise for\" is the fixed collocation.",
+      "explanation": "We apologise for something (and to someone): He apologised for being late.",
       "tokens": [
-        "He",
+        "She",
         "apologised",
         "of",
-        "being",
-        "late"
+        "the",
+        "long",
+        "wait",
+        "and",
+        "offered",
+        "us",
+        "free",
+        "drinks"
       ],
       "wrongIndex": 2,
       "fix": "for"
@@ -4932,16 +5136,23 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Take up\" means to start a hobby.",
+      "explanation": "'Take up' means start a new hobby or activity: He took up golf last year.",
       "tokens": [
-        "She",
+        "After",
+        "she",
+        "retired,",
+        "she",
         "took",
-        "after",
+        "on",
         "painting",
-        "last",
-        "year"
+        "and",
+        "joined",
+        "a",
+        "local",
+        "art",
+        "class"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 5,
       "fix": "up"
     },
     {
@@ -4953,18 +5164,21 @@
         "society-health-environment"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Information\" is uncountable.",
+      "explanation": "A doctor prescribes medicine: The doctor prescribed painkillers.",
       "tokens": [
-        "A",
-        "lot",
-        "of",
-        "informations",
-        "is",
-        "available",
-        "online"
+        "The",
+        "doctor",
+        "wrote",
+        "me",
+        "some",
+        "antibiotics",
+        "for",
+        "my",
+        "chest",
+        "infection"
       ],
-      "wrongIndex": 3,
-      "fix": "information"
+      "wrongIndex": 2,
+      "fix": "prescribed"
     },
     {
       "id": "b2-es-210",
@@ -4975,18 +5189,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A comparative adjective is needed.",
+      "explanation": "Long adjectives form the comparative with 'more': more expensive, more comfortable.",
       "tokens": [
-        "The",
-        "test",
-        "was",
-        "easily",
+        "This",
+        "new",
+        "chair",
+        "is",
+        "comfortabler",
         "than",
-        "I",
-        "expected"
+        "my",
+        "old",
+        "one"
       ],
-      "wrongIndex": 3,
-      "fix": "easier"
+      "wrongIndex": 4,
+      "fix": "more comfortable"
     },
     {
       "id": "b2-es-211",
@@ -4997,18 +5213,19 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Be used to\" is followed by -ing.",
+      "explanation": "We say 'demand for' a product: There is high demand for nurses.",
       "tokens": [
-        "I'm",
-        "not",
-        "used",
-        "with",
-        "getting",
-        "up",
-        "early"
+        "There",
+        "is",
+        "a",
+        "growing",
+        "demand",
+        "of",
+        "electric",
+        "cars"
       ],
-      "wrongIndex": 3,
-      "fix": "to"
+      "wrongIndex": 5,
+      "fix": "for"
     },
     {
       "id": "b2-es-212",
@@ -5019,18 +5236,25 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "You borrow from someone.",
+      "explanation": "Advice is the noun and advise is the verb: She advised me to rest, and her advice was good.",
       "tokens": [
-        "She",
-        "lend",
+        "My",
+        "tutor",
+        "gave",
+        "me",
         "some",
-        "money",
-        "from",
-        "her",
-        "brother"
+        "really",
+        "useful",
+        "advise",
+        "on",
+        "how",
+        "to",
+        "structure",
+        "my",
+        "essay"
       ],
-      "wrongIndex": 1,
-      "fix": "borrowed"
+      "wrongIndex": 7,
+      "fix": "advice"
     },
     {
       "id": "b2-es-213",
@@ -5041,17 +5265,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Be used to\" is followed by -ing.",
+      "explanation": "'Be worth' is followed by the -ing form: The film is worth seeing.",
       "tokens": [
-        "I'm",
-        "used",
-        "to",
-        "get",
-        "up",
-        "early"
+        "This",
+        "old",
+        "printer",
+        "isn't",
+        "worth",
+        "repair"
       ],
-      "wrongIndex": 2,
-      "fix": "getting"
+      "wrongIndex": 5,
+      "fix": "repairing"
     },
     {
       "id": "b2-es-214",
@@ -5062,21 +5286,21 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Can't have\" is the negative deduction.",
+      "explanation": "The expression is 'had better' ('d better), not 'should better': You'd better hurry.",
       "tokens": [
-        "They",
-        "mustn't",
-        "have",
-        "known",
-        "about",
-        "the",
-        "change;",
-        "nobody",
-        "told",
-        "them"
+        "You",
+        "should",
+        "better",
+        "phone",
+        "her",
+        "before",
+        "it",
+        "gets",
+        "too",
+        "late"
       ],
       "wrongIndex": 1,
-      "fix": "can't"
+      "fix": "had"
     },
     {
       "id": "b2-es-215",
@@ -5087,15 +5311,20 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Refuse\" is followed by an infinitive.",
+      "explanation": "'Can't help' (meaning can't stop yourself) is followed by the -ing form: I couldn't help smiling.",
       "tokens": [
-        "He",
-        "refused",
-        "helping",
-        "us"
+        "I",
+        "can't",
+        "help",
+        "laugh",
+        "when",
+        "he",
+        "tells",
+        "that",
+        "story"
       ],
-      "wrongIndex": 2,
-      "fix": "to help"
+      "wrongIndex": 3,
+      "fix": "laughing"
     },
     {
       "id": "b2-es-216",
@@ -5106,20 +5335,26 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Economical\" means careful with money.",
+      "explanation": "Economical means saving money or fuel; economic means connected with the economy: an economical heater, economic growth.",
       "tokens": [
-        "She",
-        "is",
-        "economic",
-        "with",
-        "her",
-        "money",
-        "and",
-        "never",
-        "wastes",
-        "it"
+        "Buying",
+        "a",
+        "smaller",
+        "car",
+        "turned",
+        "out",
+        "to",
+        "be",
+        "very",
+        "economic,",
+        "as",
+        "it",
+        "uses",
+        "so",
+        "little",
+        "fuel"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 9,
       "fix": "economical"
     },
     {
@@ -5131,17 +5366,22 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Depend on\" is the fixed collocation.",
+      "explanation": "We say 'depend on': It depends on the price.",
       "tokens": [
-        "She",
+        "Whether",
+        "the",
+        "festival",
+        "goes",
+        "ahead",
         "depends",
         "of",
-        "her",
-        "parents",
-        "for",
-        "money"
+        "the",
+        "number",
+        "of",
+        "tickets",
+        "sold"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 6,
       "fix": "on"
     },
     {
@@ -5153,18 +5393,20 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Shoes\" is plural.",
+      "explanation": "We say 'go to work' with no article: She goes to work at eight.",
       "tokens": [
-        "I",
-        "want",
+        "He",
+        "goes",
         "to",
-        "buy",
-        "a",
-        "new",
-        "shoes"
+        "the",
+        "work",
+        "by",
+        "train",
+        "every",
+        "day"
       ],
-      "wrongIndex": 4,
-      "fix": "some"
+      "wrongIndex": 3,
+      "fix": "delete \"the\""
     },
     {
       "id": "b2-es-219",
@@ -5175,19 +5417,21 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Time clauses use the present simple for the future.",
+      "explanation": "Use the present continuous for something happening at this moment: Look, the kettle is boiling.",
       "tokens": [
-        "When",
-        "I",
-        "will",
-        "get",
-        "home,",
-        "I'll",
-        "call",
-        "you"
+        "The",
+        "water",
+        "boils,",
+        "so",
+        "you",
+        "can",
+        "add",
+        "the",
+        "pasta",
+        "now"
       ],
       "wrongIndex": 2,
-      "fix": "get"
+      "fix": "is boiling"
     },
     {
       "id": "b2-es-220",
@@ -5198,20 +5442,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Advice\" is uncountable.",
+      "explanation": "'Both of' is followed by a plural noun or pronoun: Both of my parents work.",
       "tokens": [
-        "She",
-        "asked",
-        "me",
-        "for",
-        "an",
-        "advice",
-        "about",
-        "her",
-        "studies"
+        "Both",
+        "of",
+        "my",
+        "sister",
+        "are",
+        "teachers"
       ],
-      "wrongIndex": 4,
-      "fix": "some"
+      "wrongIndex": 3,
+      "fix": "sisters"
     },
     {
       "id": "b2-es-221",
@@ -5222,19 +5463,22 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "Use 'whose' to show possession, for people and things: a car whose engine is new.",
       "tokens": [
-        "The",
-        "house",
-        "who",
-        "roof",
-        "was",
-        "damaged",
-        "has",
-        "been",
-        "repaired"
+        "We",
+        "stayed",
+        "in",
+        "a",
+        "hotel",
+        "which",
+        "windows",
+        "looked",
+        "out",
+        "over",
+        "the",
+        "lake"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 5,
       "fix": "whose"
     },
     {
@@ -5246,18 +5490,27 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Unless\" already has a negative meaning.",
+      "explanation": "For an unreal past situation, use 'If it hadn't been for' + noun: If it hadn't been for the map, we would have got lost.",
       "tokens": [
-        "Unless",
-        "you",
-        "won't",
-        "hurry,",
-        "you'll",
-        "be",
-        "late"
+        "If",
+        "it",
+        "wasn't",
+        "for",
+        "your",
+        "help",
+        "last",
+        "week,",
+        "I",
+        "wouldn't",
+        "have",
+        "finished",
+        "the",
+        "project",
+        "on",
+        "time"
       ],
       "wrongIndex": 2,
-      "fix": "hurry"
+      "fix": "hadn't been"
     },
     {
       "id": "b2-es-223",
@@ -5268,16 +5521,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"is\" we use an adjective.",
+      "explanation": "Use an adverb to describe how someone does something: He speaks clearly. She sings beautifully.",
       "tokens": [
-        "The",
-        "weather",
-        "is",
-        "badly",
-        "today"
+        "After",
+        "a",
+        "year",
+        "in",
+        "Berlin,",
+        "she",
+        "speaks",
+        "German",
+        "very",
+        "fluent"
       ],
-      "wrongIndex": 3,
-      "fix": "bad"
+      "wrongIndex": 9,
+      "fix": "fluently"
     },
     {
       "id": "b2-es-224",
@@ -5288,18 +5546,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "'Its' is the possessive; 'it's' means 'it is' or 'it has': The dog wagged its tail.",
       "tokens": [
         "The",
-        "students",
-        "who",
-        "books",
-        "were",
-        "lost",
-        "complained"
+        "company",
+        "has",
+        "changed",
+        "it's",
+        "logo",
+        "again"
       ],
-      "wrongIndex": 2,
-      "fix": "whose"
+      "wrongIndex": 4,
+      "fix": "its"
     },
     {
       "id": "b2-es-225",
@@ -5310,9 +5568,13 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Decide\" is followed by an infinitive.",
+      "explanation": "'Decide' is followed by the to-infinitive: We decided to stay.",
       "tokens": [
-        "They",
+        "After",
+        "a",
+        "long",
+        "discussion,",
+        "they",
         "decided",
         "moving",
         "to",
@@ -5320,7 +5582,7 @@
         "bigger",
         "flat"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 6,
       "fix": "to move"
     },
     {
@@ -5332,19 +5594,20 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Look forward to\" is followed by -ing.",
+      "explanation": "'Keep' meaning continue or repeat is followed by the -ing form: He keeps interrupting me.",
       "tokens": [
         "She",
+        "keeps",
+        "forget",
+        "my",
+        "name,",
+        "which",
         "is",
-        "looking",
-        "forward",
-        "to",
-        "go",
-        "on",
-        "holiday"
+        "quite",
+        "embarrassing"
       ],
-      "wrongIndex": 4,
-      "fix": "going"
+      "wrongIndex": 2,
+      "fix": "forgetting"
     },
     {
       "id": "b2-es-227",
@@ -5355,19 +5618,21 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Would rather\" is followed by the base form for both verbs.",
+      "explanation": "'Would rather... than' is followed by the base form in both parts: I'd rather walk than take the bus.",
       "tokens": [
         "I",
         "would",
         "rather",
         "stay",
+        "at",
         "home",
         "than",
         "to",
         "go",
-        "out"
+        "out",
+        "tonight"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 7,
       "fix": "delete \"to\""
     },
     {
@@ -5379,19 +5644,23 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Since\" with an ongoing situation needs the present perfect.",
+      "explanation": "For an action that continued up to a moment in the past, use the past perfect continuous: We had been talking for ages when she arrived.",
       "tokens": [
         "I",
-        "am",
-        "living",
-        "in",
-        "this",
-        "city",
-        "since",
-        "2015"
+        "have",
+        "been]",
+        "waiting",
+        "for",
+        "two",
+        "hours",
+        "when",
+        "he",
+        "finally",
+        "showed",
+        "up"
       ],
       "wrongIndex": 1,
-      "fix": "have been"
+      "fix": "had been"
     },
     {
       "id": "b2-es-229",
@@ -5402,23 +5671,22 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After a preposition \"whom\" is used.",
+      "explanation": "After a preposition like 'between', use an object pronoun: between you and me, for him and her.",
       "tokens": [
-        "I'd",
-        "like",
-        "to",
-        "talk",
-        "to",
-        "the",
-        "man",
-        "to",
-        "who",
+        "Between",
+        "you",
+        "and",
+        "I,",
         "I",
-        "spoke",
-        "yesterday"
+        "don't",
+        "think",
+        "he'll",
+        "get",
+        "the",
+        "job"
       ],
-      "wrongIndex": 8,
-      "fix": "whom"
+      "wrongIndex": 3,
+      "fix": "me"
     },
     {
       "id": "b2-es-230",
@@ -5429,19 +5697,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A negative verb needs \"anyone\".",
+      "explanation": "At the start of a negative sentence, use 'nobody' with a positive verb, not 'anybody... not': Nobody called.",
       "tokens": [
-        "She",
-        "doesn't",
-        "know",
-        "no",
-        "one",
-        "at",
-        "the",
-        "party"
+        "Anybody",
+        "didn't",
+        "call",
+        "while",
+        "I",
+        "was",
+        "out"
       ],
-      "wrongIndex": 3,
-      "fix": "anyone"
+      "wrongIndex": 0,
+      "fix": "Nobody"
     },
     {
       "id": "b2-es-231",
@@ -5452,18 +5719,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Which\" refers to things.",
+      "explanation": "'Everybody', 'everyone' and 'somebody' take a singular verb: Everyone is here.",
       "tokens": [
-        "The",
-        "book",
-        "who",
-        "I",
-        "bought",
-        "is",
-        "excellent"
+        "Everybody",
+        "in",
+        "the",
+        "office",
+        "were",
+        "invited",
+        "to",
+        "the",
+        "party"
       ],
-      "wrongIndex": 2,
-      "fix": "which"
+      "wrongIndex": 4,
+      "fix": "was"
     },
     {
       "id": "b2-es-232",
@@ -5474,20 +5743,21 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Whom\" is the object form.",
+      "explanation": "Use a possessive pronoun (yours, mine, hers) when no noun follows: This pen is mine.",
       "tokens": [
-        "The",
-        "boy",
-        "whose",
+        "Are",
+        "these",
+        "keys",
+        "your?",
         "I",
-        "met",
-        "yesterday",
-        "is",
-        "a",
-        "footballer"
+        "found",
+        "them",
+        "on",
+        "my",
+        "desk"
       ],
-      "wrongIndex": 2,
-      "fix": "whom"
+      "wrongIndex": 3,
+      "fix": "yours"
     },
     {
       "id": "b2-es-233",
@@ -5498,18 +5768,22 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Kind of you\" is the standard form.",
+      "explanation": "We say 'It's kind of you to...': It was nice of her to call.",
       "tokens": [
-        "It's",
-        "very",
+        "It",
+        "was",
+        "really",
         "kind",
         "from",
         "you",
         "to",
-        "help",
-        "me"
+        "drive",
+        "me",
+        "to",
+        "the",
+        "airport"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 4,
       "fix": "of"
     },
     {
@@ -5521,18 +5795,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Short adjectives take -er.",
+      "explanation": "'By far' and 'in the class' show a superlative: by far the best, the tallest in the team.",
       "tokens": [
         "He",
         "is",
-        "more",
-        "tall",
-        "than",
-        "his",
-        "brother"
+        "by",
+        "far",
+        "the",
+        "cleverer",
+        "student",
+        "in",
+        "the",
+        "class"
       ],
-      "wrongIndex": 2,
-      "fix": "taller"
+      "wrongIndex": 5,
+      "fix": "cleverest"
     },
     {
       "id": "b2-es-235",
@@ -5543,14 +5820,19 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Afraid of\" is the fixed collocation.",
+      "explanation": "We say 'aware of' something: I wasn't aware of the problem.",
       "tokens": [
-        "He",
-        "is",
-        "afraid",
-        "from",
+        "Were",
+        "you",
+        "aware",
+        "about",
         "the",
-        "dark"
+        "risks",
+        "before",
+        "you",
+        "signed",
+        "the",
+        "contract"
       ],
       "wrongIndex": 3,
       "fix": "of"
@@ -5564,17 +5846,21 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Friends\" is countable.",
+      "explanation": "'A number of' (meaning several) takes a plural verb: A number of people were injured.",
       "tokens": [
-        "I",
-        "have",
-        "much",
-        "friends",
-        "in",
-        "London"
+        "A",
+        "number",
+        "of",
+        "students",
+        "was",
+        "absent",
+        "because",
+        "of",
+        "the",
+        "flu"
       ],
-      "wrongIndex": 2,
-      "fix": "many"
+      "wrongIndex": 4,
+      "fix": "were"
     },
     {
       "id": "b2-es-237",
@@ -5585,19 +5871,20 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"a piece of advice\" with an uncountable noun.",
+      "explanation": "Effect is usually the noun (a result) and affect is the verb: The news had an effect on her; it affected her.",
       "tokens": [
-        "She",
-        "gave",
-        "me",
+        "The",
+        "changes",
+        "had",
         "a",
-        "advice",
-        "about",
-        "my",
-        "career"
+        "huge",
+        "affect",
+        "on",
+        "staff",
+        "morale"
       ],
-      "wrongIndex": 4,
-      "fix": "piece"
+      "wrongIndex": 5,
+      "fix": "effect"
     },
     {
       "id": "b2-es-238",
@@ -5608,16 +5895,19 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A negative verb needs \"anybody\".",
+      "explanation": "With a negative verb, use 'anything', not 'nothing': I didn't buy anything.",
       "tokens": [
         "I",
-        "haven't",
-        "seen",
-        "nobody",
-        "today"
+        "looked",
+        "everywhere,",
+        "but",
+        "I",
+        "couldn't",
+        "find",
+        "nothing"
       ],
-      "wrongIndex": 3,
-      "fix": "anybody"
+      "wrongIndex": 7,
+      "fix": "anything"
     },
     {
       "id": "b2-es-239",
@@ -5628,20 +5918,22 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"If I were you\" is the standard form.",
+      "explanation": "'In case' about the future is followed by the present simple: Take a coat in case it gets cold.",
       "tokens": [
-        "If",
-        "I",
-        "am",
-        "you,",
-        "I",
-        "would",
-        "take",
+        "Take",
+        "some",
+        "sandwiches",
+        "in",
+        "case",
+        "you",
+        "got",
+        "hungry",
+        "on",
         "the",
-        "job"
+        "way"
       ],
-      "wrongIndex": 2,
-      "fix": "were"
+      "wrongIndex": 6,
+      "fix": "get"
     },
     {
       "id": "b2-es-240",
@@ -5652,20 +5944,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A superlative is needed.",
+      "explanation": "To modify an adjective, use an adverb: really cheap, incredibly expensive.",
       "tokens": [
-        "This",
+        "Everything",
         "is",
-        "the",
-        "more",
-        "beautiful",
-        "place",
-        "I",
-        "have",
-        "visited"
+        "incredible",
+        "expensive",
+        "in",
+        "this",
+        "city"
       ],
-      "wrongIndex": 3,
-      "fix": "most"
+      "wrongIndex": 2,
+      "fix": "incredibly"
     },
     {
       "id": "b2-es-241",
@@ -5676,16 +5966,19 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The sentence is in the past.",
+      "explanation": "For an action in progress in the past, the passive is was/were being + past participle: The road was being repaired.",
       "tokens": [
         "The",
-        "house",
+        "bridge",
         "is",
         "being",
-        "built",
+        "repaired",
         "when",
         "we",
-        "visited"
+        "drove",
+        "past",
+        "last",
+        "week"
       ],
       "wrongIndex": 2,
       "fix": "was"
@@ -5699,19 +5992,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A superlative is needed.",
+      "explanation": "The opposite of 'the most' is 'the least': the least expensive option.",
       "tokens": [
-        "This",
-        "is",
+        "He's",
         "the",
-        "more",
-        "expensive",
-        "restaurant",
-        "in",
-        "town"
+        "less",
+        "experienced",
+        "member",
+        "of",
+        "the",
+        "team"
       ],
-      "wrongIndex": 3,
-      "fix": "most"
+      "wrongIndex": 2,
+      "fix": "least"
     },
     {
       "id": "b2-es-243",
@@ -5722,19 +6015,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Any\" is used in negatives.",
+      "explanation": "'Neither' already has a negative meaning, so the verb is positive: Neither of us knows the answer.",
       "tokens": [
-        "He",
-        "didn't",
-        "have",
-        "some",
-        "problems",
-        "with",
-        "the",
-        "exam"
+        "Neither",
+        "of",
+        "my",
+        "parents",
+        "can't",
+        "swim"
       ],
-      "wrongIndex": 3,
-      "fix": "any"
+      "wrongIndex": 4,
+      "fix": "can"
     },
     {
       "id": "b2-es-244",
@@ -5745,21 +6036,24 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "You \"miss\" a bus and \"lose\" things.",
+      "explanation": "Prove is the verb; proof is the noun: Can you prove it? We need proof.",
       "tokens": [
+        "I'm",
+        "sure",
         "I",
-        "lost",
+        "can",
+        "proof",
+        "that",
+        "I'm",
         "the",
-        "bus,",
-        "so",
-        "I",
-        "had",
-        "to",
-        "walk",
-        "home"
+        "right",
+        "person",
+        "for",
+        "the",
+        "job"
       ],
-      "wrongIndex": 1,
-      "fix": "missed"
+      "wrongIndex": 4,
+      "fix": "prove"
     },
     {
       "id": "b2-es-245",
@@ -5770,11 +6064,13 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Come into force\" is the fixed expression.",
+      "explanation": "The fixed expression is 'come into force', meaning start to apply: The law came into force in 2020.",
       "tokens": [
         "The",
         "new",
-        "law",
+        "rules",
+        "on",
+        "smoking",
         "will",
         "come",
         "to",
@@ -5782,7 +6078,7 @@
         "next",
         "month"
       ],
-      "wrongIndex": 5,
+      "wrongIndex": 7,
       "fix": "into"
     },
     {
@@ -5794,7 +6090,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"didn't\" use \"use to\".",
+      "explanation": "After 'didn't', use the base form 'use to': I didn't use to drink coffee.",
       "tokens": [
         "She",
         "didn't",
@@ -5802,10 +6098,15 @@
         "to",
         "like",
         "spicy",
-        "food"
+        "food,",
+        "but",
+        "now",
+        "she",
+        "loves",
+        "it"
       ],
-      "wrongIndex": 1,
-      "fix": "didn't use"
+      "wrongIndex": 2,
+      "fix": "use"
     },
     {
       "id": "b2-es-247",
@@ -5816,18 +6117,21 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The context requires a negative deduction.",
+      "explanation": "For a negative deduction about the past, use can't have + past participle: She can't have seen me.",
       "tokens": [
         "He",
         "can",
         "have",
         "finished",
+        "the",
+        "report",
         "already;",
         "he",
         "only",
         "started",
-        "at",
-        "ten"
+        "an",
+        "hour",
+        "ago"
       ],
       "wrongIndex": 1,
       "fix": "can't"
@@ -5841,19 +6145,20 @@
         "society-health-environment"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Pollution\" is uncountable.",
+      "explanation": "We say 'suffer from' an illness: She suffers from migraines.",
       "tokens": [
-        "Pollution",
-        "are",
-        "a",
-        "serious",
-        "problem",
+        "Millions",
+        "of",
+        "people",
+        "suffer",
+        "of",
+        "hay",
+        "fever",
         "in",
-        "big",
-        "cities"
+        "spring"
       ],
-      "wrongIndex": 1,
-      "fix": "is"
+      "wrongIndex": 4,
+      "fix": "from"
     },
     {
       "id": "b2-es-249",
@@ -5864,15 +6169,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"smells\" we use an adjective.",
+      "explanation": "'Friendly' is an adjective and has no adverb form, so use 'in a friendly way': He smiled at me in a friendly way.",
       "tokens": [
-        "The",
-        "soup",
-        "smells",
-        "deliciously"
+        "She",
+        "spoke",
+        "to",
+        "me",
+        "friendly",
+        "when",
+        "I",
+        "arrived"
       ],
-      "wrongIndex": 3,
-      "fix": "delicious"
+      "wrongIndex": 4,
+      "fix": "in a friendly way"
     },
     {
       "id": "b2-es-250",
@@ -5883,18 +6192,21 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Music\" in general takes no article.",
+      "explanation": "Single mountains take no article: Mont Blanc, Mount Fuji. (Mountain ranges do: the Alps.)",
       "tokens": [
-        "I",
-        "like",
+        "The",
+        "Mount",
+        "Everest",
+        "is",
         "the",
-        "classical",
-        "music,",
-        "especially",
-        "Mozart"
+        "highest",
+        "mountain",
+        "in",
+        "the",
+        "world"
       ],
-      "wrongIndex": 2,
-      "fix": "delete \"the\""
+      "wrongIndex": 0,
+      "fix": "delete \"The\""
     },
     {
       "id": "b2-es-251",
@@ -5905,15 +6217,15 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Every\" cannot be followed by \"of\".",
+      "explanation": "'Every' cannot be followed by 'of'; use 'each of' or 'every one of': Each of the rooms has a balcony.",
       "tokens": [
         "Every",
         "of",
         "the",
-        "students",
-        "passed",
-        "the",
-        "test"
+        "employees",
+        "received",
+        "a",
+        "bonus"
       ],
       "wrongIndex": 0,
       "fix": "Each"
@@ -5927,18 +6239,20 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Last week\" calls for the past simple.",
+      "explanation": "To look back from a point in the future, use the future perfect: In May I will have lived here for ten years.",
       "tokens": [
-        "We",
-        "have",
-        "seen",
-        "that",
-        "film",
-        "last",
-        "week"
+        "Next",
+        "year",
+        "my",
+        "parents",
+        "are",
+        "married",
+        "for",
+        "thirty",
+        "years"
       ],
-      "wrongIndex": 1,
-      "fix": "saw"
+      "wrongIndex": 4,
+      "fix": "will have been"
     },
     {
       "id": "b2-es-253",
@@ -5949,7 +6263,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Much\" can intensify a comparative.",
+      "explanation": "Use 'much', 'far' or 'a lot' to make a comparative stronger, not 'very': much better, far cheaper.",
       "tokens": [
         "The",
         "film",
@@ -5973,20 +6287,21 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Who\" refers to people.",
+      "explanation": "The pattern is 'a friend of + possessive pronoun': a cousin of hers, a colleague of mine.",
       "tokens": [
-        "The",
-        "man",
-        "which",
-        "lives",
-        "next",
-        "door",
+        "A",
+        "friend",
+        "of",
+        "me",
         "is",
-        "a",
-        "doctor"
+        "coming",
+        "to",
+        "stay",
+        "next",
+        "week"
       ],
-      "wrongIndex": 2,
-      "fix": "who"
+      "wrongIndex": 3,
+      "fix": "mine"
     },
     {
       "id": "b2-es-255",
@@ -5997,16 +6312,14 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Dates take \"on\".",
+      "explanation": "Use 'on' with days and parts of specific days: on Friday, on Sunday evening.",
       "tokens": [
-        "I",
-        "was",
-        "born",
-        "at",
-        "the",
-        "5th",
-        "of",
-        "May"
+        "The",
+        "conference",
+        "starts",
+        "in",
+        "Monday",
+        "morning"
       ],
       "wrongIndex": 3,
       "fix": "on"
@@ -6020,18 +6333,21 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"For\" is used with a length of time.",
+      "explanation": "'By' means no later than; 'until' means continuing up to a time: Send it by Monday. I'll wait until six.",
       "tokens": [
-        "He's",
-        "been",
-        "working",
-        "here",
-        "since",
-        "six",
-        "months"
+        "Please",
+        "make",
+        "sure",
+        "you",
+        "hand",
+        "in",
+        "your",
+        "essay",
+        "until",
+        "Friday"
       ],
-      "wrongIndex": 4,
-      "fix": "for"
+      "wrongIndex": 8,
+      "fix": "by"
     },
     {
       "id": "b2-es-257",
@@ -6042,18 +6358,22 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The present continuous passive.",
+      "explanation": "The present continuous passive is am/is/are being + past participle: The house is being painted.",
       "tokens": [
         "The",
-        "cake",
-        "is",
-        "eating",
-        "by",
+        "new",
+        "students",
+        "are",
+        "been",
+        "shown",
+        "around",
         "the",
-        "children"
+        "campus",
+        "right",
+        "now"
       ],
-      "wrongIndex": 2,
-      "fix": "being eaten"
+      "wrongIndex": 4,
+      "fix": "being"
     },
     {
       "id": "b2-es-258",
@@ -6064,7 +6384,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"felt\" as a linking verb we use an adjective.",
+      "explanation": "After 'feel' as a linking verb, use an adjective: I feel tired. He feels sick.",
       "tokens": [
         "She",
         "felt",
@@ -6086,18 +6406,19 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Raise\" is the transitive verb.",
+      "explanation": "'Rise' (rose, risen) has no object; 'raise' needs an object: Prices rose. They raised prices.",
       "tokens": [
         "The",
-        "company",
-        "rised",
-        "its",
-        "prices",
-        "last",
-        "month"
+        "temperature",
+        "raised",
+        "to",
+        "35",
+        "degrees",
+        "yesterday",
+        "afternoon"
       ],
       "wrongIndex": 2,
-      "fix": "raised"
+      "fix": "rose"
     },
     {
       "id": "b2-es-260",
@@ -6108,18 +6429,21 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Be used to\" is followed by -ing.",
+      "explanation": "'Would like' is followed by the to-infinitive: I'd like to see that film.",
       "tokens": [
-        "He",
-        "is",
-        "used",
+        "I'd",
+        "like",
+        "going",
         "to",
-        "work",
-        "long",
-        "hours"
+        "the",
+        "concert",
+        "with",
+        "you",
+        "on",
+        "Saturday"
       ],
-      "wrongIndex": 3,
-      "fix": "working"
+      "wrongIndex": 2,
+      "fix": "to go"
     },
     {
       "id": "b2-es-261",
@@ -6130,19 +6454,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A comparative cannot take both \"more\" and \"-er\".",
+      "explanation": "Don't use 'more' with an -er comparative: easier, not more easier.",
       "tokens": [
         "The",
-        "test",
+        "second",
+        "exam",
         "was",
         "more",
         "easier",
         "than",
-        "I",
-        "thought"
+        "the",
+        "first",
+        "one"
       ],
-      "wrongIndex": 3,
-      "fix": "easier"
+      "wrongIndex": 4,
+      "fix": "delete \"more\""
     },
     {
       "id": "b2-es-262",
@@ -6153,18 +6479,17 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Must not\" is followed by the base form without \"to\".",
+      "explanation": "Modal verbs like must are followed by the base form without 'to': You must not park here.",
       "tokens": [
-        "You",
+        "Visitors",
         "must",
         "not",
         "to",
-        "smoke",
-        "in",
+        "feed",
         "the",
-        "hospital"
+        "animals"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 3,
       "fix": "delete \"to\""
     },
     {
@@ -6176,17 +6501,19 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A reflexive pronoun is needed.",
+      "explanation": "Use 'each other' when two people do something to one another; a reflexive pronoun means the action returns to the subject: They hugged each other.",
       "tokens": [
-        "They",
-        "blamed",
-        "them",
-        "for",
-        "the",
-        "accident"
+        "Tom",
+        "and",
+        "Anna",
+        "have",
+        "known",
+        "themselves",
+        "since",
+        "school"
       ],
-      "wrongIndex": 2,
-      "fix": "themselves"
+      "wrongIndex": 5,
+      "fix": "each other"
     },
     {
       "id": "b2-es-264",
@@ -6197,17 +6524,23 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Since\" with an ongoing situation needs the present perfect.",
+      "explanation": "Use the present continuous for a temporary activity happening around now: I'm working on a big project at the moment.",
       "tokens": [
-        "They",
-        "are",
-        "living",
-        "here",
-        "since",
-        "2015"
+        "I",
+        "can't",
+        "come",
+        "out",
+        "tonight",
+        "because",
+        "I",
+        "study",
+        "for",
+        "an",
+        "exam",
+        "tomorrow"
       ],
-      "wrongIndex": 1,
-      "fix": "have been"
+      "wrongIndex": 7,
+      "fix": "am studying"
     },
     {
       "id": "b2-es-265",
@@ -6218,19 +6551,21 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Should\" is followed by the base form.",
+      "explanation": "For a past obligation, use 'had to': I had to wear a tie at school.",
       "tokens": [
-        "You",
-        "should",
+        "We",
+        "have",
         "to",
-        "see",
+        "wear",
         "a",
-        "doctor",
-        "about",
-        "that"
+        "uniform",
+        "at",
+        "my",
+        "old",
+        "school"
       ],
       "wrongIndex": 1,
-      "fix": "delete \"to\""
+      "fix": "had"
     },
     {
       "id": "b2-es-266",
@@ -6241,19 +6576,20 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The phrasal verb is \"put up with\".",
+      "explanation": "'Get over' means recover from an illness or a shock: He never got over the loss.",
       "tokens": [
-        "I",
-        "can't",
-        "put",
-        "with",
-        "this",
-        "noise",
-        "any",
-        "longer"
+        "It",
+        "took",
+        "her",
+        "months",
+        "to",
+        "get",
+        "off",
+        "the",
+        "flu"
       ],
-      "wrongIndex": 2,
-      "fix": "up"
+      "wrongIndex": 6,
+      "fix": "over"
     },
     {
       "id": "b2-es-267",
@@ -6264,19 +6600,18 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A plural noun cannot take \"a\"; \"the children\" refers to specific children.",
+      "explanation": "Academic subjects take no article: He studies law.",
       "tokens": [
-        "A",
-        "children",
-        "in",
+        "She",
+        "is",
+        "studying",
         "the",
-        "park",
-        "were",
-        "playing",
-        "football"
+        "medicine",
+        "at",
+        "university"
       ],
-      "wrongIndex": 0,
-      "fix": "The"
+      "wrongIndex": 3,
+      "fix": "delete \"the\""
     },
     {
       "id": "b2-es-268",
@@ -6287,19 +6622,21 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The if-clause uses the present simple.",
+      "explanation": "In a first conditional, the if-clause uses the present simple even for the future: If it rains tomorrow, we'll stay in.",
       "tokens": [
-        "If",
-        "it",
-        "will",
-        "rain,",
-        "we'll",
-        "stay",
-        "at",
-        "home"
+        "We'll",
+        "postpone",
+        "the",
+        "picnic",
+        "if",
+        "the",
+        "weather",
+        "turned",
+        "bad",
+        "tomorrow"
       ],
-      "wrongIndex": 2,
-      "fix": "rains"
+      "wrongIndex": 7,
+      "fix": "turns"
     },
     {
       "id": "b2-es-269",
@@ -6310,17 +6647,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Enjoy oneself\" needs a reflexive pronoun.",
+      "explanation": "'Enjoy' needs an object, so use a reflexive pronoun when you mean have a good time: We really enjoyed ourselves.",
       "tokens": [
-        "They",
-        "enjoyed",
-        "them",
+        "Did",
+        "you",
+        "enjoy",
+        "you",
         "at",
         "the",
-        "festival"
+        "party",
+        "last",
+        "night"
       ],
-      "wrongIndex": 2,
-      "fix": "themselves"
+      "wrongIndex": 3,
+      "fix": "yourself"
     },
     {
       "id": "b2-es-270",
@@ -6331,18 +6671,20 @@
         "work-education-technology"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Responsible for\" is the fixed collocation.",
+      "explanation": "We say 'do' or 'take' a course: She did a course in photography.",
       "tokens": [
         "He",
-        "is",
-        "responsible",
-        "of",
-        "the",
-        "whole",
-        "department"
+        "made",
+        "a",
+        "course",
+        "in",
+        "web",
+        "design",
+        "last",
+        "year"
       ],
-      "wrongIndex": 3,
-      "fix": "for"
+      "wrongIndex": 1,
+      "fix": "did"
     },
     {
       "id": "b2-es-271",
@@ -6353,17 +6695,19 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Experience\" is uncountable here.",
+      "explanation": "'Luggage' is uncountable, so use 'much', not 'many': How much luggage do you have?",
       "tokens": [
-        "She",
-        "has",
+        "How",
         "many",
-        "experience",
-        "of",
-        "working",
-        "abroad"
+        "luggage",
+        "are",
+        "you",
+        "taking",
+        "on",
+        "the",
+        "trip"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 1,
       "fix": "much"
     },
     {
@@ -6375,16 +6719,19 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Interested in\" is the fixed collocation.",
+      "explanation": "We say 'keen on' + noun or -ing: He's keen on cooking.",
       "tokens": [
-        "I'm",
-        "interested",
-        "on",
+        "She",
+        "is",
+        "very",
+        "keen",
+        "in",
         "learning",
-        "Italian"
+        "to",
+        "sail"
       ],
-      "wrongIndex": 2,
-      "fix": "in"
+      "wrongIndex": 4,
+      "fix": "on"
     },
     {
       "id": "b2-es-273",
@@ -6395,18 +6742,19 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A passive needs \"be\".",
+      "explanation": "After 'need', use -ing (or 'to be' + past participle) with a passive meaning: The car needs washing.",
       "tokens": [
-        "A",
-        "new",
-        "bridge",
-        "will",
-        "built",
-        "next",
-        "year"
+        "The",
+        "windows",
+        "really",
+        "need",
+        "cleaned",
+        "after",
+        "the",
+        "storm"
       ],
-      "wrongIndex": 3,
-      "fix": "will be"
+      "wrongIndex": 4,
+      "fix": "cleaning"
     },
     {
       "id": "b2-es-274",
@@ -6417,19 +6765,22 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"An hour ago\" calls for the past simple.",
+      "explanation": "Use the present continuous for a temporary situation today, not the present simple: I usually drive, but today I'm walking.",
       "tokens": [
-        "He",
-        "has",
-        "left",
+        "Today",
+        "I",
+        "cycle",
+        "to",
+        "work",
+        "because",
         "the",
-        "office",
-        "an",
-        "hour",
-        "ago"
+        "buses",
+        "are",
+        "on",
+        "strike"
       ],
-      "wrongIndex": 1,
-      "fix": "left"
+      "wrongIndex": 2,
+      "fix": "am cycling"
     },
     {
       "id": "b2-es-275",
@@ -6440,20 +6791,24 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Advice\" is uncountable.",
+      "explanation": "Loose is an adjective meaning not tight; lose is a verb: These shoes are loose. Don't lose your keys.",
       "tokens": [
-        "He",
-        "gave",
-        "me",
-        "some",
-        "good",
-        "advices",
-        "about",
-        "my",
-        "career"
+        "These",
+        "jeans",
+        "are",
+        "too",
+        "lose",
+        "for",
+        "me,",
+        "so",
+        "I",
+        "need",
+        "a",
+        "smaller",
+        "size"
       ],
-      "wrongIndex": 5,
-      "fix": "advice"
+      "wrongIndex": 4,
+      "fix": "loose"
     },
     {
       "id": "b2-es-276",
@@ -6464,19 +6819,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Do not combine \"most\" with \"-est\".",
+      "explanation": "We say 'the same as': Her car is the same as mine.",
       "tokens": [
-        "It's",
+        "My",
+        "new",
+        "bag",
+        "is",
         "the",
-        "most",
-        "easiest",
-        "exercise",
-        "in",
-        "the",
-        "book"
+        "same",
+        "like",
+        "yours"
       ],
-      "wrongIndex": 2,
-      "fix": "easiest"
+      "wrongIndex": 6,
+      "fix": "as"
     },
     {
       "id": "b2-es-277",
@@ -6487,17 +6842,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The correct reflexive form is \"themselves\".",
+      "explanation": "After 'of', use an object pronoun: neither of them, both of us.",
       "tokens": [
-        "They",
-        "congratulated",
-        "theirselves",
-        "on",
-        "their",
-        "success"
+        "Neither",
+        "of",
+        "they",
+        "was",
+        "at",
+        "home",
+        "when",
+        "I",
+        "called"
       ],
       "wrongIndex": 2,
-      "fix": "themselves"
+      "fix": "them"
     },
     {
       "id": "b2-es-278",
@@ -6508,20 +6866,23 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The present continuous shows an action in progress.",
+      "explanation": "For experiences before a past moment, use the past perfect: By the age of ten, she had visited twenty countries.",
       "tokens": [
-        "At",
+        "By",
         "the",
-        "moment",
+        "time",
         "I",
-        "work",
-        "on",
-        "a",
-        "new",
-        "project"
+        "finished",
+        "university,",
+        "I",
+        "lived",
+        "in",
+        "four",
+        "different",
+        "cities"
       ],
-      "wrongIndex": 4,
-      "fix": "am working"
+      "wrongIndex": 7,
+      "fix": "had lived"
     },
     {
       "id": "b2-es-279",
@@ -6532,17 +6893,22 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Last night\" calls for the past simple passive.",
+      "explanation": "'Make someone do' becomes 'be made to do' in the passive: She was made to apologise.",
       "tokens": [
-        "My",
-        "car",
-        "has",
-        "stolen",
-        "last",
-        "night"
+        "We",
+        "were",
+        "made",
+        "wait",
+        "for",
+        "over",
+        "an",
+        "hour",
+        "at",
+        "the",
+        "border"
       ],
-      "wrongIndex": 2,
-      "fix": "was"
+      "wrongIndex": 3,
+      "fix": "to wait"
     },
     {
       "id": "b2-es-280",
@@ -6553,16 +6919,19 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Needn't have\" means the worry was unnecessary.",
+      "explanation": "'Needn't have' + past participle means you did something that was not necessary: You needn't have waited.",
       "tokens": [
-        "You",
-        "shouldn't",
+        "I",
+        "mustn't",
         "have",
-        "worried;",
-        "everything",
-        "turned",
-        "out",
-        "fine"
+        "bought",
+        "so",
+        "much",
+        "food;",
+        "only",
+        "three",
+        "people",
+        "came"
       ],
       "wrongIndex": 1,
       "fix": "needn't"
@@ -6576,16 +6945,20 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Married to\" is the fixed collocation.",
+      "explanation": "We say 'similar to': Your phone is similar to mine.",
       "tokens": [
-        "She",
+        "This",
+        "jacket",
         "is",
-        "married",
+        "very",
+        "similar",
         "with",
-        "a",
-        "pilot"
+        "the",
+        "one",
+        "I",
+        "lost"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 5,
       "fix": "to"
     },
     {
@@ -6597,19 +6970,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A comparative cannot take both \"more\" and \"-er\".",
+      "explanation": "To modify an adjective, use an adverb: surprisingly good, extremely hot.",
       "tokens": [
         "The",
-        "film",
+        "hotel",
         "was",
-        "more",
-        "better",
-        "than",
-        "the",
-        "book"
+        "surprising",
+        "cheap",
+        "for",
+        "such",
+        "a",
+        "nice",
+        "place"
       ],
       "wrongIndex": 3,
-      "fix": "better"
+      "fix": "surprisingly"
     },
     {
       "id": "b2-es-283",
@@ -6620,19 +6995,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Who\" is the subject of \"passed\".",
+      "explanation": "To join the two clauses with a comma, use a relative pronoun: I bought two shirts, neither of which fits.",
       "tokens": [
-        "The",
-        "students",
-        "whom",
-        "passed",
-        "the",
-        "exam",
-        "were",
-        "delighted"
+        "He",
+        "gave",
+        "me",
+        "two",
+        "pens,",
+        "neither",
+        "of",
+        "them",
+        "worked"
       ],
-      "wrongIndex": 2,
-      "fix": "who"
+      "wrongIndex": 7,
+      "fix": "which"
     },
     {
       "id": "b2-es-284",
@@ -6643,16 +7019,20 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Afraid of\" is the fixed collocation.",
+      "explanation": "We say 'on foot' but 'by bus', 'by car': We went there on foot.",
       "tokens": [
-        "She",
-        "is",
-        "afraid",
-        "from",
-        "flying"
+        "The",
+        "bus",
+        "was",
+        "full,",
+        "so",
+        "we",
+        "went",
+        "by",
+        "foot"
       ],
-      "wrongIndex": 3,
-      "fix": "of"
+      "wrongIndex": 7,
+      "fix": "on"
     },
     {
       "id": "b2-es-285",
@@ -6663,19 +7043,24 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The if-clause uses the present simple.",
+      "explanation": "For a period before another past event, use the past perfect: She had worked there for years before she left.",
       "tokens": [
-        "If",
-        "I",
-        "will",
-        "see",
-        "him,",
-        "I'll",
-        "tell",
-        "him"
+        "He",
+        "has",
+        "lived",
+        "in",
+        "Rome",
+        "for",
+        "five",
+        "years",
+        "before",
+        "he",
+        "moved",
+        "to",
+        "London"
       ],
-      "wrongIndex": 2,
-      "fix": "see"
+      "wrongIndex": 1,
+      "fix": "had"
     },
     {
       "id": "b2-es-286",
@@ -6686,19 +7071,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"What\" is not a relative pronoun here.",
+      "explanation": "In a relative clause, don't repeat the object with a pronoun: the film I told you about (not about it).",
       "tokens": [
         "This",
         "is",
         "the",
-        "girl",
-        "what",
-        "won",
-        "the",
-        "race"
+        "book",
+        "you",
+        "told",
+        "me",
+        "about",
+        "it"
       ],
-      "wrongIndex": 4,
-      "fix": "who"
+      "wrongIndex": 8,
+      "fix": "delete \"it\""
     },
     {
       "id": "b2-es-287",
@@ -6709,16 +7095,18 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Proud of\" is the fixed collocation.",
+      "explanation": "We say 'proud of': I'm proud of you.",
       "tokens": [
-        "They",
+        "Her",
+        "parents",
         "are",
+        "very",
         "proud",
         "about",
-        "their",
-        "son"
+        "her",
+        "achievements"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 5,
       "fix": "of"
     },
     {
@@ -6730,18 +7118,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Have not\" forms the negative perfect.",
+      "explanation": "'Glasses', 'trousers' and 'scissors' are plural, so use 'them': Where are my scissors? I can't find them.",
       "tokens": [
-        "I",
-        "have",
-        "no",
+        "I've",
+        "lost",
+        "my",
+        "glasses.",
+        "Have",
+        "you",
         "seen",
-        "any",
-        "of",
-        "them"
+        "it",
+        "anywhere"
       ],
-      "wrongIndex": 2,
-      "fix": "not"
+      "wrongIndex": 7,
+      "fix": "them"
     },
     {
       "id": "b2-es-289",
@@ -6752,19 +7142,23 @@
         "work-education-technology"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The sentence is in the past.",
+      "explanation": "You teach other people; you learn something yourself: She taught me to swim, so I learned quickly.",
       "tokens": [
-        "She",
-        "apply",
-        "for",
+        "Last",
+        "year",
+        "I",
+        "learned",
         "a",
-        "new",
-        "job",
-        "last",
-        "week"
+        "group",
+        "of",
+        "adults",
+        "how",
+        "to",
+        "use",
+        "spreadsheets"
       ],
-      "wrongIndex": 1,
-      "fix": "applied"
+      "wrongIndex": 3,
+      "fix": "taught"
     },
     {
       "id": "b2-es-290",
@@ -6775,19 +7169,21 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Put off\" means to postpone.",
+      "explanation": "'Insist' is followed by on + -ing: He insisted on driving me home.",
       "tokens": [
-        "The",
-        "meeting",
-        "was",
-        "put",
-        "of",
-        "until",
-        "next",
-        "week"
+        "He",
+        "insisted",
+        "to",
+        "carrying",
+        "my",
+        "heavy",
+        "suitcase",
+        "up",
+        "the",
+        "stairs"
       ],
-      "wrongIndex": 4,
-      "fix": "off"
+      "wrongIndex": 2,
+      "fix": "on"
     },
     {
       "id": "b2-es-291",
@@ -6798,15 +7194,16 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Congratulate on\" is the standard collocation.",
+      "explanation": "We congratulate someone on something: We congratulated him on his new job.",
       "tokens": [
         "They",
         "congratulated",
         "her",
         "for",
-        "winning",
-        "the",
-        "prize"
+        "passing",
+        "her",
+        "driving",
+        "test"
       ],
       "wrongIndex": 3,
       "fix": "on"
@@ -6820,18 +7217,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Whom\" is the object form.",
+      "explanation": "Clauses that add extra information between or after commas use 'which', not 'that': My car, which is old, still works.",
       "tokens": [
-        "The",
-        "people",
-        "whose",
         "I",
-        "met",
-        "were",
-        "friendly"
+        "bought",
+        "a",
+        "new",
+        "laptop,",
+        "that",
+        "was",
+        "very",
+        "expensive"
       ],
-      "wrongIndex": 2,
-      "fix": "whom"
+      "wrongIndex": 5,
+      "fix": "which"
     },
     {
       "id": "b2-es-293",
@@ -6842,19 +7241,20 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A superlative needs \"the\".",
+      "explanation": "Meals in general take no article: We have dinner at eight. Lunch is ready.",
       "tokens": [
-        "He",
-        "is",
-        "a",
-        "tallest",
-        "boy",
-        "in",
+        "We",
+        "usually",
+        "have",
         "the",
-        "class"
+        "lunch",
+        "at",
+        "about",
+        "one",
+        "o'clock"
       ],
-      "wrongIndex": 2,
-      "fix": "the"
+      "wrongIndex": 3,
+      "fix": "delete \"the\""
     },
     {
       "id": "b2-es-294",
@@ -6865,18 +7265,24 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Know\" is stative and needs the present perfect.",
+      "explanation": "With 'since' and a result that is true now, use the present perfect: Since she joined, sales have grown.",
       "tokens": [
-        "We",
-        "were",
-        "knowing",
-        "each",
-        "other",
-        "since",
-        "childhood"
+        "Since",
+        "the",
+        "new",
+        "manager",
+        "arrived,",
+        "the",
+        "atmosphere",
+        "in",
+        "the",
+        "office",
+        "improved",
+        "a",
+        "lot"
       ],
-      "wrongIndex": 1,
-      "fix": "have known"
+      "wrongIndex": 10,
+      "fix": "has improved"
     },
     {
       "id": "b2-es-295",
@@ -6887,18 +7293,21 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Books\" is countable.",
+      "explanation": "Use 'little' with uncountable nouns and 'few' with plural countable nouns: little time, few people.",
       "tokens": [
-        "He",
-        "has",
-        "much",
-        "books",
-        "on",
-        "his",
-        "shelves"
+        "I've",
+        "got",
+        "few",
+        "money",
+        "left,",
+        "so",
+        "I",
+        "can't",
+        "come",
+        "shopping"
       ],
       "wrongIndex": 2,
-      "fix": "many"
+      "fix": "little"
     },
     {
       "id": "b2-es-296",
@@ -6909,20 +7318,22 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "'Whose' shows possession and needs a noun after it; for a person as the object, use who or whom: the man who I spoke to.",
       "tokens": [
         "The",
-        "man",
-        "who",
-        "car",
-        "was",
-        "stolen",
-        "called",
+        "neighbour",
+        "whose",
+        "I",
+        "borrowed",
         "the",
-        "police"
+        "ladder",
+        "from",
+        "has",
+        "moved",
+        "away"
       ],
       "wrongIndex": 2,
-      "fix": "whose"
+      "fix": "who"
     },
     {
       "id": "b2-es-297",
@@ -6933,15 +7344,15 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Grateful for\" is the fixed collocation.",
+      "explanation": "We are grateful for something (and to someone): I'm grateful for your help.",
       "tokens": [
         "We",
         "are",
-        "very",
+        "extremely",
         "grateful",
         "of",
         "your",
-        "help"
+        "support"
       ],
       "wrongIndex": 4,
       "fix": "for"
@@ -6955,19 +7366,20 @@
         "society-health-environment"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"People\" is already plural.",
+      "explanation": "A patient has an operation; a surgeon performs it: He had an operation on his back.",
       "tokens": [
-        "The",
-        "peoples",
-        "in",
-        "this",
-        "town",
-        "are",
-        "very",
-        "friendly"
+        "She",
+        "made",
+        "an",
+        "operation",
+        "on",
+        "her",
+        "knee",
+        "last",
+        "month"
       ],
       "wrongIndex": 1,
-      "fix": "people"
+      "fix": "had"
     },
     {
       "id": "b2-es-299",
@@ -6978,17 +7390,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "An adverb is needed to modify \"sings\".",
+      "explanation": "Use an adverb to describe how an action is done: She answered quickly and correctly.",
       "tokens": [
-        "She",
-        "sings",
-        "beautiful",
-        "in",
+        "He",
+        "answered",
+        "all",
         "the",
-        "choir"
+        "questions",
+        "correct"
       ],
-      "wrongIndex": 2,
-      "fix": "beautifully"
+      "wrongIndex": 5,
+      "fix": "correctly"
     },
     {
       "id": "b2-es-300",
@@ -6999,15 +7411,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Hard\" is also the adverb of manner.",
+      "explanation": "'Hard' is also the adverb of manner; 'hardly' means almost not: She works hard. I can hardly hear you.",
       "tokens": [
         "He",
         "worked",
         "hardly",
         "to",
         "pass",
-        "the",
-        "exam"
+        "his",
+        "exams"
       ],
       "wrongIndex": 2,
       "fix": "hard"
@@ -7021,15 +7433,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Fall in love\" is the fixed expression.",
+      "explanation": "The fixed expression is 'fall in love (with)': She fell in love with Rome.",
       "tokens": [
         "They",
         "fell",
         "on",
         "love",
-        "at",
-        "first",
-        "sight"
+        "during",
+        "a",
+        "holiday",
+        "in",
+        "Greece"
       ],
       "wrongIndex": 2,
       "fix": "in"
@@ -7043,18 +7457,21 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Agree\" is a verb, not an adjective.",
+      "explanation": "Except means apart from; accept is a verb meaning agree to take: Everyone except Tom accepted the offer.",
       "tokens": [
-        "I",
-        "am",
-        "agree",
-        "with",
-        "everything",
-        "you",
-        "said"
+        "Everyone",
+        "came",
+        "to",
+        "the",
+        "meeting",
+        "accept",
+        "Paul,",
+        "who",
+        "was",
+        "ill"
       ],
-      "wrongIndex": 2,
-      "fix": "agree"
+      "wrongIndex": 5,
+      "fix": "except"
     },
     {
       "id": "b2-es-303",
@@ -7065,16 +7482,15 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Both\" is not followed by \"the my\".",
+      "explanation": "Languages take no article: He speaks Spanish and German.",
       "tokens": [
-        "Both",
+        "She",
+        "speaks",
         "the",
-        "my",
-        "sisters",
-        "are",
-        "doctors"
+        "French",
+        "fluently"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 2,
       "fix": "delete \"the\""
     },
     {
@@ -7086,17 +7502,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Excited\" describes how people feel.",
+      "explanation": "-ed adjectives describe how people feel; -ing adjectives describe the thing that causes the feeling: a frightening storm, frightened children.",
       "tokens": [
-        "They",
+        "The",
+        "children",
         "were",
-        "exciting",
-        "about",
+        "very",
+        "frightening",
+        "by",
         "the",
-        "trip"
+        "thunderstorm"
       ],
-      "wrongIndex": 2,
-      "fix": "excited"
+      "wrongIndex": 4,
+      "fix": "frightened"
     },
     {
       "id": "b2-es-305",
@@ -7107,17 +7525,19 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Look forward to\" is the fixed collocation.",
+      "explanation": "We say 'responsible for' + noun or -ing: She is responsible for training new staff.",
       "tokens": [
-        "I'm",
-        "looking",
-        "forward",
-        "for",
-        "seeing",
-        "you"
+        "Who",
+        "is",
+        "responsible",
+        "of",
+        "booking",
+        "the",
+        "meeting",
+        "rooms"
       ],
       "wrongIndex": 3,
-      "fix": "to"
+      "fix": "for"
     },
     {
       "id": "b2-es-306",
@@ -7128,18 +7548,20 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Tell\" takes a personal object.",
+      "explanation": "Besides means in addition to; beside means next to: Besides English, she speaks French. She sat beside me.",
       "tokens": [
-        "She",
-        "said",
-        "him",
-        "that",
-        "she",
-        "was",
-        "leaving"
+        "Beside",
+        "the",
+        "salary,",
+        "the",
+        "job",
+        "offers",
+        "great",
+        "training",
+        "opportunities"
       ],
-      "wrongIndex": 1,
-      "fix": "told"
+      "wrongIndex": 0,
+      "fix": "Besides"
     },
     {
       "id": "b2-es-307",
@@ -7150,18 +7572,19 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Arrive at\" is used with smaller places.",
+      "explanation": "In passive sentences, 'by' introduces the person who does the action: The film was directed by her.",
       "tokens": [
-        "We",
-        "arrived",
-        "to",
-        "the",
-        "hotel",
-        "at",
-        "midnight"
+        "This",
+        "book",
+        "was",
+        "written",
+        "from",
+        "a",
+        "young",
+        "journalist"
       ],
-      "wrongIndex": 2,
-      "fix": "at"
+      "wrongIndex": 4,
+      "fix": "by"
     },
     {
       "id": "b2-es-308",
@@ -7172,15 +7595,20 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Interested in\" is the fixed collocation.",
+      "explanation": "We say 'interested in': She's interested in history.",
       "tokens": [
-        "He",
-        "is",
+        "My",
+        "son",
+        "has",
+        "always",
+        "been",
         "interested",
         "at",
-        "photography"
+        "how",
+        "machines",
+        "work"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 6,
       "fix": "in"
     },
     {
@@ -7192,18 +7620,23 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Take off\" is the phrasal verb.",
+      "explanation": "'Look into' means investigate: The manager promised to look into my complaint.",
       "tokens": [
         "The",
-        "plane",
-        "took",
-        "of",
-        "an",
-        "hour",
-        "late"
+        "council",
+        "has",
+        "promised",
+        "to",
+        "look",
+        "on",
+        "the",
+        "complaints",
+        "about",
+        "the",
+        "noise"
       ],
-      "wrongIndex": 2,
-      "fix": "off"
+      "wrongIndex": 6,
+      "fix": "into"
     },
     {
       "id": "b2-es-310",
@@ -7214,15 +7647,22 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"smelled\" we use an adjective.",
+      "explanation": "To describe the state of a door or window, use the past participle: The shop is closed. The window is open.",
       "tokens": [
-        "The",
-        "meal",
-        "smelled",
-        "wonderfully"
+        "Make",
+        "sure",
+        "the",
+        "door",
+        "is",
+        "close",
+        "before",
+        "you",
+        "leave",
+        "the",
+        "house"
       ],
-      "wrongIndex": 3,
-      "fix": "wonderful"
+      "wrongIndex": 5,
+      "fix": "closed"
     },
     {
       "id": "b2-es-311",
@@ -7233,17 +7673,22 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "You \"borrow\" from a bank.",
+      "explanation": "Stationery means paper, pens and similar items; stationary means not moving: a stationary car.",
       "tokens": [
-        "She",
-        "lend",
-        "money",
-        "from",
+        "The",
+        "stationary",
+        "shop",
+        "on",
         "the",
-        "bank"
+        "corner",
+        "sells",
+        "pens,",
+        "envelopes",
+        "and",
+        "notebooks"
       ],
       "wrongIndex": 1,
-      "fix": "borrowed"
+      "fix": "stationery"
     },
     {
       "id": "b2-es-312",
@@ -7254,19 +7699,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Bored\" describes how a person feels.",
+      "explanation": "'Look at' describes an action, so it needs an adverb: She looked at him sadly. (But: She looked angry.)",
       "tokens": [
-        "I",
-        "was",
-        "very",
-        "boring",
-        "during",
+        "She",
+        "looked",
+        "at",
+        "me",
+        "angry",
+        "and",
+        "left",
         "the",
-        "long",
-        "lecture"
+        "room"
       ],
-      "wrongIndex": 3,
-      "fix": "bored"
+      "wrongIndex": 4,
+      "fix": "angrily"
     },
     {
       "id": "b2-es-313",
@@ -7277,19 +7723,26 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The third conditional needs the past perfect.",
+      "explanation": "The third conditional needs the past perfect in the if-clause, so 'have' becomes 'had had': If I had had time, I would have called.",
       "tokens": [
         "If",
-        "she",
-        "studied",
-        "harder,",
-        "she",
+        "I",
+        "had",
+        "more",
+        "money",
+        "when",
+        "I",
+        "was",
+        "a",
+        "student,",
+        "I",
         "would",
         "have",
-        "passed"
+        "travelled",
+        "more"
       ],
       "wrongIndex": 2,
-      "fix": "had studied"
+      "fix": "had had"
     },
     {
       "id": "b2-es-314",
@@ -7300,18 +7753,22 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "You \"borrow\" from a library.",
+      "explanation": "'Lie' (lying) means be in a flat position and has no object; 'lay' (laying) means put something down: She is lying on the sofa.",
       "tokens": [
-        "She",
-        "lend",
+        "He",
+        "has",
+        "been",
+        "laying",
+        "in",
+        "bed",
+        "all",
+        "morning",
+        "with",
         "a",
-        "book",
-        "from",
-        "the",
-        "library"
+        "headache"
       ],
-      "wrongIndex": 1,
-      "fix": "borrowed"
+      "wrongIndex": 3,
+      "fix": "lying"
     },
     {
       "id": "b2-es-315",
@@ -7322,19 +7779,19 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Yesterday\" calls for the past simple.",
+      "explanation": "When 'think' means consider, it can be continuous: I'm thinking of moving abroad. (But: I think you're right.)",
       "tokens": [
-        "I",
-        "have",
-        "seen",
-        "him",
-        "yesterday",
-        "at",
+        "At",
         "the",
-        "station"
+        "moment",
+        "I",
+        "think",
+        "about",
+        "changing",
+        "jobs"
       ],
-      "wrongIndex": 1,
-      "fix": "saw"
+      "wrongIndex": 4,
+      "fix": "am thinking"
     },
     {
       "id": "b2-es-316",
@@ -7345,17 +7802,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "An adverb is needed to modify \"drives\".",
+      "explanation": "Use 'nearby' before a noun to mean close to here; 'near' is normally a preposition: a nearby shop, near the station.",
       "tokens": [
-        "He",
-        "drives",
-        "dangerous",
-        "when",
-        "it",
-        "rains"
+        "They",
+        "live",
+        "in",
+        "a",
+        "near",
+        "village"
       ],
-      "wrongIndex": 2,
-      "fix": "dangerously"
+      "wrongIndex": 4,
+      "fix": "nearby"
     },
     {
       "id": "b2-es-317",
@@ -7366,16 +7823,19 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Give up\" means to stop.",
+      "explanation": "'Pick someone up' means collect them in a vehicle: Can you pick me up after work?",
       "tokens": [
-        "He",
-        "gave",
+        "I'll",
+        "pick",
+        "you",
         "out",
-        "smoking",
-        "last",
-        "month"
+        "at",
+        "the",
+        "station",
+        "at",
+        "six"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "up"
     },
     {
@@ -7387,19 +7847,16 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Information\" is uncountable.",
+      "explanation": "'News' is uncountable and takes a singular verb: The news is good.",
       "tokens": [
-        "He",
-        "gave",
-        "me",
-        "a",
-        "lot",
-        "of",
-        "useful",
-        "informations"
+        "The",
+        "news",
+        "were",
+        "very",
+        "encouraging"
       ],
-      "wrongIndex": 3,
-      "fix": "information"
+      "wrongIndex": 2,
+      "fix": "was"
     },
     {
       "id": "b2-es-319",
@@ -7410,17 +7867,25 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Tell\" takes a personal object.",
+      "explanation": "You remember something yourself; something or someone reminds you of it: I remembered her name. The photo reminded me of home.",
       "tokens": [
-        "He",
-        "said",
-        "me",
+        "As",
+        "we",
+        "drove",
+        "past,",
+        "she",
+        "suddenly",
+        "reminded",
         "the",
-        "news",
-        "yesterday"
+        "house",
+        "where",
+        "she",
+        "had",
+        "grown",
+        "up"
       ],
-      "wrongIndex": 1,
-      "fix": "told"
+      "wrongIndex": 6,
+      "fix": "remembered"
     },
     {
       "id": "b2-es-320",
@@ -7431,21 +7896,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A job title after \"be\" takes \"a\" when it is not specific.",
+      "explanation": "'Weather' is uncountable, so it cannot take 'a': What lovely weather!",
       "tokens": [
-        "I",
-        "want",
-        "to",
-        "be",
-        "the",
-        "doctor",
-        "when",
-        "I",
-        "grow",
-        "up"
+        "What",
+        "a",
+        "lovely",
+        "weather",
+        "we're",
+        "having"
       ],
-      "wrongIndex": 4,
-      "fix": "a"
+      "wrongIndex": 1,
+      "fix": "delete \"a\""
     },
     {
       "id": "b2-es-321",
@@ -7456,21 +7917,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"The whole day\" is the standard structure.",
+      "explanation": "Use 'most' + noun for people or things in general, and 'most of the/my' + noun for a specific group: Most people agree. Most of my friends agree.",
       "tokens": [
-        "We",
-        "spent",
-        "a",
-        "whole",
+        "Most",
         "of",
-        "the",
-        "day",
-        "at",
-        "the",
-        "beach"
+        "people",
+        "prefer",
+        "summer",
+        "holidays"
       ],
-      "wrongIndex": 2,
-      "fix": "the"
+      "wrongIndex": 1,
+      "fix": "delete \"of\""
     },
     {
       "id": "b2-es-322",
@@ -7481,19 +7938,20 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Look forward to\" is followed by -ing.",
+      "explanation": "We say 'experience in' a field: He has experience in marketing.",
       "tokens": [
-        "We",
-        "are",
-        "looking",
-        "forward",
-        "for",
-        "seeing",
-        "you",
-        "soon"
+        "She",
+        "has",
+        "a",
+        "lot",
+        "of",
+        "experience",
+        "on",
+        "customer",
+        "service"
       ],
-      "wrongIndex": 4,
-      "fix": "to"
+      "wrongIndex": 6,
+      "fix": "in"
     },
     {
       "id": "b2-es-323",
@@ -7504,19 +7962,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Wait for\" is the fixed collocation.",
+      "explanation": "We say someone is 'charged with' a crime: She was charged with theft.",
       "tokens": [
-        "They",
-        "waited",
-        "to",
-        "the",
-        "bus",
+        "He",
+        "was",
+        "charged",
         "for",
-        "an",
-        "hour"
+        "dangerous",
+        "driving"
       ],
-      "wrongIndex": 2,
-      "fix": "for"
+      "wrongIndex": 3,
+      "fix": "with"
     },
     {
       "id": "b2-es-324",
@@ -7527,18 +7983,24 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "You \"miss\" a train.",
+      "explanation": "Quite (adverb) means fairly or completely; quiet (adjective) means not noisy: It's quite cold today.",
       "tokens": [
-        "I",
-        "lost",
-        "the",
-        "train",
-        "and",
-        "arrived",
-        "late"
+        "The",
+        "city",
+        "centre",
+        "is",
+        "quiet",
+        "different",
+        "from",
+        "how",
+        "it",
+        "looked",
+        "ten",
+        "years",
+        "ago"
       ],
-      "wrongIndex": 1,
-      "fix": "missed"
+      "wrongIndex": 4,
+      "fix": "quite"
     },
     {
       "id": "b2-es-325",
@@ -7549,15 +8011,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "An adverb is needed to modify \"plays\".",
+      "explanation": "'Well' is the adverb of 'good': She plays the piano well.",
       "tokens": [
-        "He",
-        "plays",
-        "the",
-        "piano",
+        "After",
+        "two",
+        "years",
+        "in",
+        "Spain,",
+        "he",
+        "speaks",
+        "Spanish",
+        "really",
         "good"
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 9,
       "fix": "well"
     },
     {
@@ -7569,19 +8036,22 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Information\" is uncountable.",
+      "explanation": "Use 'such a' + adjective + singular noun, and 'so' + adjective alone: such a nice day, so nice.",
       "tokens": [
-        "Can",
-        "you",
-        "give",
-        "me",
-        "a",
-        "information",
-        "about",
-        "trains"
+        "It",
+        "was",
+        "so",
+        "nice",
+        "day",
+        "that",
+        "we",
+        "went",
+        "to",
+        "the",
+        "beach"
       ],
-      "wrongIndex": 4,
-      "fix": "some"
+      "wrongIndex": 2,
+      "fix": "such a"
     },
     {
       "id": "b2-es-327",
@@ -7592,19 +8062,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"is\" we use an adjective.",
+      "explanation": "To modify an adjective, use the adverb 'really', not 'real': really good, really tired.",
       "tokens": [
         "The",
-        "weather",
-        "is",
-        "badly",
-        "today;",
-        "it",
-        "is",
-        "raining"
+        "museum",
+        "was",
+        "real",
+        "interesting,",
+        "so",
+        "we",
+        "stayed",
+        "all",
+        "afternoon"
       ],
       "wrongIndex": 3,
-      "fix": "bad"
+      "fix": "really"
     },
     {
       "id": "b2-es-328",
@@ -7615,18 +8087,20 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Look forward to\" is followed by -ing.",
+      "explanation": "In the active, 'make someone do' takes the base form without 'to': She made me wait.",
       "tokens": [
-        "I",
-        "look",
-        "forward",
+        "The",
+        "teacher",
+        "made",
+        "us",
         "to",
-        "hear",
-        "from",
-        "you"
+        "rewrite",
+        "the",
+        "whole",
+        "essay"
       ],
-      "wrongIndex": 3,
-      "fix": "hearing"
+      "wrongIndex": 4,
+      "fix": "delete \"to\""
     },
     {
       "id": "b2-es-329",
@@ -7637,17 +8111,18 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Any\" is used in negative sentences.",
+      "explanation": "'Hardly' is already negative, so use 'any', not 'no': There's hardly any time left.",
       "tokens": [
-        "I",
-        "don't",
-        "have",
-        "some",
-        "money",
-        "on",
-        "me"
+        "There's",
+        "hardly",
+        "no",
+        "milk",
+        "left",
+        "in",
+        "the",
+        "fridge"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 2,
       "fix": "any"
     },
     {
@@ -7659,18 +8134,19 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Run out of\" means to have none left.",
+      "explanation": "'Get on (well) with' means have a good relationship with: I get on well with my neighbours.",
       "tokens": [
-        "We",
-        "ran",
-        "of",
-        "petrol",
-        "on",
-        "the",
-        "way"
+        "She",
+        "gets",
+        "up",
+        "well",
+        "with",
+        "all",
+        "her",
+        "colleagues"
       ],
       "wrongIndex": 2,
-      "fix": "out"
+      "fix": "on"
     },
     {
       "id": "b2-es-331",
@@ -7681,20 +8157,19 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Reported speech shifts \"will\" to \"would\".",
+      "explanation": "Use the present continuous for an action happening now: Look, it's starting to snow.",
       "tokens": [
-        "She",
-        "said",
-        "she",
-        "will",
-        "call",
-        "me",
-        "the",
-        "next",
-        "day"
+        "Look!",
+        "Someone",
+        "tries",
+        "to",
+        "break",
+        "into",
+        "your",
+        "car"
       ],
-      "wrongIndex": 3,
-      "fix": "would"
+      "wrongIndex": 2,
+      "fix": "is trying"
     },
     {
       "id": "b2-es-332",
@@ -7705,18 +8180,21 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Proud of\" is the fixed collocation.",
+      "explanation": "We say 'famous for': Italy is famous for its food.",
       "tokens": [
-        "She",
+        "The",
+        "town",
         "is",
-        "proud",
+        "famous",
         "about",
-        "her",
-        "son's",
-        "success"
+        "its",
+        "collection",
+        "of",
+        "Roman",
+        "coins"
       ],
-      "wrongIndex": 3,
-      "fix": "of"
+      "wrongIndex": 4,
+      "fix": "for"
     },
     {
       "id": "b2-es-333",
@@ -7727,18 +8205,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"felt\" as a linking verb we use an adjective.",
+      "explanation": "Use 'so' + adjective and 'such (a)' + adjective + noun: so exciting, such an exciting match.",
       "tokens": [
-        "I",
-        "felt",
-        "badly",
-        "about",
-        "forgetting",
-        "her",
-        "birthday"
+        "The",
+        "match",
+        "was",
+        "such",
+        "exciting",
+        "that",
+        "nobody",
+        "wanted",
+        "to",
+        "leave"
       ],
-      "wrongIndex": 2,
-      "fix": "bad"
+      "wrongIndex": 3,
+      "fix": "so"
     },
     {
       "id": "b2-es-334",
@@ -7749,18 +8230,20 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Discuss\" takes a direct object.",
+      "explanation": "'Discuss' takes a direct object with no preposition: We discussed the problem.",
       "tokens": [
         "We",
-        "discussed",
+        "spent",
+        "the",
+        "whole",
+        "evening",
+        "discussing",
         "about",
         "the",
-        "plan",
-        "for",
-        "an",
-        "hour"
+        "wedding",
+        "plans"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 6,
       "fix": "delete \"about\""
     },
     {
@@ -7772,17 +8255,19 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Proud of\" is the fixed collocation.",
+      "explanation": "We say 'prefer A to B': She prefers walking to driving.",
       "tokens": [
-        "They",
-        "are",
-        "proud",
-        "from",
-        "their",
-        "achievements"
+        "I",
+        "prefer",
+        "tea",
+        "than",
+        "coffee",
+        "in",
+        "the",
+        "morning"
       ],
       "wrongIndex": 3,
-      "fix": "of"
+      "fix": "to"
     },
     {
       "id": "b2-es-336",
@@ -7793,20 +8278,25 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "You \"miss\" a train.",
+      "explanation": "Open is the adjective for the state; opened is the past of the verb: The shop is open now. She opened the door.",
       "tokens": [
-        "I",
-        "lost",
-        "my",
-        "train",
-        "and",
-        "was",
-        "late",
-        "for",
-        "work"
+        "The",
+        "museum",
+        "is",
+        "opened",
+        "from",
+        "9",
+        "a.m.",
+        "to",
+        "5",
+        "p.m.",
+        "every",
+        "day",
+        "except",
+        "Monday"
       ],
-      "wrongIndex": 1,
-      "fix": "missed"
+      "wrongIndex": 3,
+      "fix": "open"
     },
     {
       "id": "b2-es-337",
@@ -7817,20 +8307,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A superlative is needed.",
+      "explanation": "To make a superlative stronger, use 'by far': She is by far the fastest runner.",
       "tokens": [
-        "It",
-        "was",
+        "This",
+        "is",
+        "by",
+        "much",
         "the",
-        "more",
-        "interesting",
-        "film",
-        "I",
-        "have",
-        "seen"
+        "best",
+        "restaurant",
+        "in",
+        "town"
       ],
       "wrongIndex": 3,
-      "fix": "most"
+      "fix": "far"
     },
     {
       "id": "b2-es-338",
@@ -7841,20 +8331,21 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A past perfect is needed for an earlier action.",
+      "explanation": "'So far' describes a period up to now, so it takes the present perfect: So far this week, I have spent too much.",
       "tokens": [
-        "By",
-        "the",
-        "time",
-        "we",
-        "arrived,",
-        "the",
-        "film",
-        "already",
-        "started"
+        "So",
+        "far",
+        "this",
+        "year,",
+        "prices",
+        "rose",
+        "by",
+        "almost",
+        "ten",
+        "percent"
       ],
-      "wrongIndex": 7,
-      "fix": "had"
+      "wrongIndex": 5,
+      "fix": "have risen"
     },
     {
       "id": "b2-es-339",
@@ -7865,20 +8356,20 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Milk\" is uncountable.",
+      "explanation": "Use 'a few' with plural countable nouns: a few people, a little water.",
       "tokens": [
-        "There",
-        "is",
+        "Only",
         "a",
-        "few",
-        "milk",
-        "left",
-        "in",
+        "little",
+        "students",
+        "turned",
+        "up",
+        "to",
         "the",
-        "fridge"
+        "lecture"
       ],
       "wrongIndex": 2,
-      "fix": "little"
+      "fix": "few"
     },
     {
       "id": "b2-es-340",
@@ -7889,17 +8380,24 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A wish about the present needs a past form.",
+      "explanation": "In a third conditional, the if-clause takes the past perfect: I would have helped if I had known.",
       "tokens": [
         "I",
-        "wish",
+        "would",
+        "have",
+        "called",
+        "you",
+        "if",
         "I",
-        "can",
-        "speak",
-        "Spanish"
+        "have",
+        "known",
+        "you",
+        "were",
+        "in",
+        "town"
       ],
-      "wrongIndex": 3,
-      "fix": "could"
+      "wrongIndex": 7,
+      "fix": "had"
     },
     {
       "id": "b2-es-341",
@@ -7910,17 +8408,20 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Interested in\" is the fixed collocation.",
+      "explanation": "We say 'on holiday': We'll be on holiday in August.",
       "tokens": [
-        "He",
-        "is",
-        "interested",
-        "on",
-        "modern",
-        "art"
+        "Most",
+        "of",
+        "my",
+        "friends",
+        "are",
+        "at",
+        "holiday",
+        "this",
+        "week"
       ],
-      "wrongIndex": 3,
-      "fix": "in"
+      "wrongIndex": 5,
+      "fix": "on"
     },
     {
       "id": "b2-es-342",
@@ -7931,19 +8432,19 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Money\" is uncountable.",
+      "explanation": "Use 'no' before a noun and 'none' on its own: I have no money. I have none.",
       "tokens": [
-        "I",
-        "have",
-        "a",
-        "few",
+        "I'm",
+        "afraid",
+        "I've",
+        "got",
+        "none",
         "money",
-        "in",
-        "my",
-        "wallet"
+        "with",
+        "me"
       ],
-      "wrongIndex": 2,
-      "fix": "little"
+      "wrongIndex": 4,
+      "fix": "no"
     },
     {
       "id": "b2-es-343",
@@ -7954,18 +8455,23 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Since\" calls for the present perfect.",
+      "explanation": "For a situation up to a moment in the past, use the past perfect: I hadn't seen him for years when we met again.",
       "tokens": [
         "I",
-        "didn't",
-        "see",
+        "haven't",
+        "seen",
         "her",
-        "since",
-        "last",
-        "Christmas"
+        "for",
+        "ages",
+        "when",
+        "I",
+        "bumped",
+        "into",
+        "her",
+        "yesterday"
       ],
       "wrongIndex": 1,
-      "fix": "haven't"
+      "fix": "hadn't"
     },
     {
       "id": "b2-es-344",
@@ -7976,13 +8482,14 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"For\" is used with a length of time.",
+      "explanation": "Use 'for' with a period of time and 'since' with a starting point: for ten years, since 2015.",
       "tokens": [
         "I've",
-        "lived",
-        "here",
+        "known",
+        "Sarah",
         "since",
-        "ten",
+        "over",
+        "twenty",
         "years"
       ],
       "wrongIndex": 3,
@@ -7997,16 +8504,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Boring\" describes the film.",
+      "explanation": "Comparatives (-er, more) are followed by 'than': He's older than me.",
       "tokens": [
-        "The",
-        "film",
-        "was",
-        "very",
-        "bored"
+        "She",
+        "is",
+        "a",
+        "lot",
+        "taller",
+        "as",
+        "her",
+        "mother"
       ],
-      "wrongIndex": 4,
-      "fix": "boring"
+      "wrongIndex": 5,
+      "fix": "than"
     },
     {
       "id": "b2-es-346",
@@ -8017,17 +8527,22 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A past date calls for the past tense.",
+      "explanation": "'At the moment' needs the present continuous passive: The patient is being examined now.",
       "tokens": [
         "The",
-        "house",
-        "is",
-        "built",
-        "in",
-        "1920"
+        "suspect",
+        "was",
+        "being",
+        "questioned",
+        "by",
+        "the",
+        "police",
+        "at",
+        "the",
+        "moment"
       ],
       "wrongIndex": 2,
-      "fix": "was"
+      "fix": "is"
     },
     {
       "id": "b2-es-347",
@@ -8038,17 +8553,19 @@
         "everyday-life"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Luggage\" is uncountable.",
+      "explanation": "We say 'do the washing-up' and 'do housework': I'll do the cleaning.",
       "tokens": [
-        "I",
-        "have",
-        "many",
-        "luggage",
-        "to",
-        "carry"
+        "Can",
+        "you",
+        "make",
+        "the",
+        "washing-up",
+        "tonight?",
+        "I'm",
+        "exhausted"
       ],
       "wrongIndex": 2,
-      "fix": "much"
+      "fix": "do"
     },
     {
       "id": "b2-es-348",
@@ -8059,17 +8576,18 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Accused of\" is the fixed collocation.",
+      "explanation": "We say 'accuse someone of' + noun or -ing: He was accused of lying.",
       "tokens": [
-        "He",
+        "The",
+        "former",
+        "mayor",
         "was",
         "accused",
         "for",
-        "fraud",
-        "and",
-        "arrested"
+        "taking",
+        "bribes"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 5,
       "fix": "of"
     },
     {
@@ -8081,18 +8599,18 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Every\" cannot be followed by \"of the\".",
+      "explanation": "'Whole' comes after the article: the whole class, the whole day.",
       "tokens": [
-        "Every",
-        "of",
+        "Whole",
         "the",
-        "students",
-        "passed",
-        "the",
-        "exam"
+        "class",
+        "laughed",
+        "at",
+        "his",
+        "joke"
       ],
       "wrongIndex": 0,
-      "fix": "Each"
+      "fix": "The whole"
     },
     {
       "id": "b2-es-350",
@@ -8103,20 +8621,22 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Very\" cannot modify a comparative.",
+      "explanation": "Use 'absolutely' with extreme adjectives (amazing, terrible) and 'really' or 'very' with normal ones: absolutely amazing, really good.",
       "tokens": [
-        "He",
-        "plays",
+        "The",
+        "concert",
+        "was",
+        "absolutely",
+        "good,",
+        "so",
+        "we",
+        "bought",
         "the",
-        "piano",
-        "very",
-        "better",
-        "than",
-        "his",
-        "brother"
+        "band's",
+        "album"
       ],
-      "wrongIndex": 4,
-      "fix": "much"
+      "wrongIndex": 3,
+      "fix": "really"
     },
     {
       "id": "b2-es-351",
@@ -8127,18 +8647,19 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The passive of \"tell\" is followed by an infinitive.",
+      "explanation": "The passive is be + past participle: Phones are not allowed in the exam room.",
       "tokens": [
-        "The",
-        "students",
-        "were",
-        "told",
-        "bring",
-        "their",
-        "books"
+        "Smoking",
+        "is",
+        "not",
+        "allow",
+        "anywhere",
+        "in",
+        "the",
+        "building"
       ],
-      "wrongIndex": 4,
-      "fix": "to bring"
+      "wrongIndex": 3,
+      "fix": "allowed"
     },
     {
       "id": "b2-es-352",
@@ -8149,19 +8670,22 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Who\" refers to people.",
+      "explanation": "In positive sentences, use 'something', not 'anything': There's something in my eye.",
       "tokens": [
-        "The",
-        "woman",
-        "which",
-        "lives",
-        "upstairs",
-        "is",
-        "a",
-        "teacher"
+        "There's",
+        "anything",
+        "wrong",
+        "with",
+        "my",
+        "phone",
+        "because",
+        "it",
+        "won't",
+        "turn",
+        "on"
       ],
-      "wrongIndex": 2,
-      "fix": "who"
+      "wrongIndex": 1,
+      "fix": "something"
     },
     {
       "id": "b2-es-353",
@@ -8172,17 +8696,22 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"might\" use \"have\".",
+      "explanation": "'Be able' is followed by the to-infinitive: She was able to fix it.",
       "tokens": [
         "He",
-        "might",
-        "has",
-        "missed",
+        "was",
+        "able",
+        "swim",
+        "across",
         "the",
-        "train"
+        "lake",
+        "when",
+        "he",
+        "was",
+        "young"
       ],
-      "wrongIndex": 1,
-      "fix": "have"
+      "wrongIndex": 3,
+      "fix": "to swim"
     },
     {
       "id": "b2-es-354",
@@ -8193,18 +8722,15 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A passive needs \"be\".",
+      "explanation": "'Be born' is a passive form, so questions use was/were: Where were you born?",
       "tokens": [
-        "The",
-        "letter",
-        "sent",
-        "yesterday",
-        "by",
-        "the",
-        "manager"
+        "Where",
+        "did",
+        "you",
+        "born"
       ],
-      "wrongIndex": 2,
-      "fix": "was sent"
+      "wrongIndex": 1,
+      "fix": "were"
     },
     {
       "id": "b2-es-355",
@@ -8215,17 +8741,21 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Good at\" is followed by -ing.",
+      "explanation": "Use 'between' for a difference involving two things: the difference between A and B.",
       "tokens": [
-        "He",
+        "There",
         "is",
-        "good",
-        "in",
-        "playing",
-        "chess"
+        "a",
+        "big",
+        "difference",
+        "among",
+        "British",
+        "and",
+        "American",
+        "spelling"
       ],
-      "wrongIndex": 3,
-      "fix": "at"
+      "wrongIndex": 5,
+      "fix": "between"
     },
     {
       "id": "b2-es-356",
@@ -8236,18 +8766,20 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Tell\" takes a personal object.",
+      "explanation": "The get-passive is get + past participle: He got injured playing football.",
       "tokens": [
-        "He",
-        "said",
-        "me",
+        "Be",
+        "careful",
+        "with",
         "that",
-        "he",
-        "was",
-        "ill"
+        "knife,",
+        "or",
+        "you'll",
+        "get",
+        "hurting"
       ],
-      "wrongIndex": 1,
-      "fix": "told"
+      "wrongIndex": 8,
+      "fix": "hurt"
     },
     {
       "id": "b2-es-357",
@@ -8258,18 +8790,21 @@
         "travel-places-leisure"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A passive needs a participle.",
+      "explanation": "We say 'fasten your seat belt': Please fasten your seat belts.",
       "tokens": [
-        "The",
-        "flight",
-        "was",
-        "delaying",
-        "for",
-        "three",
-        "hours"
+        "Please",
+        "close",
+        "your",
+        "seat",
+        "belt",
+        "before",
+        "the",
+        "plane",
+        "takes",
+        "off"
       ],
-      "wrongIndex": 3,
-      "fix": "delayed"
+      "wrongIndex": 1,
+      "fix": "fasten"
     },
     {
       "id": "b2-es-358",
@@ -8280,17 +8815,21 @@
         "conditionals-wishes"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"I'd rather\" + person use a past form.",
+      "explanation": "In formal conditionals, 'Should you...' means 'If you...': Should you have any questions, please ask.",
       "tokens": [
-        "I'd",
-        "rather",
+        "Would",
         "you",
-        "don't",
-        "smoke",
-        "here"
+        "need",
+        "any",
+        "help,",
+        "just",
+        "give",
+        "me",
+        "a",
+        "call"
       ],
-      "wrongIndex": 3,
-      "fix": "didn't"
+      "wrongIndex": 0,
+      "fix": "Should"
     },
     {
       "id": "b2-es-359",
@@ -8301,17 +8840,20 @@
         "work-education-technology"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Since\" calls for the present perfect.",
+      "explanation": "A career is the jobs someone does over their working life; a carrier is a company or vehicle that carries things: a career in law.",
       "tokens": [
-        "He",
-        "is",
-        "working",
-        "here",
-        "since",
-        "2010"
+        "She",
+        "has",
+        "had",
+        "a",
+        "very",
+        "successful",
+        "carrier",
+        "in",
+        "marketing"
       ],
-      "wrongIndex": 1,
-      "fix": "has been"
+      "wrongIndex": 6,
+      "fix": "career"
     },
     {
       "id": "b2-es-360",
@@ -8322,18 +8864,19 @@
         "everyday-life"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Fewer\" is used with countable nouns.",
+      "explanation": "We 'make' food, meals and things we create: She made dinner for us.",
       "tokens": [
-        "We",
-        "have",
-        "less",
-        "books",
-        "than",
-        "the",
-        "library"
+        "I",
+        "did",
+        "a",
+        "chocolate",
+        "cake",
+        "for",
+        "her",
+        "birthday"
       ],
-      "wrongIndex": 2,
-      "fix": "fewer"
+      "wrongIndex": 1,
+      "fix": "made"
     },
     {
       "id": "b2-es-361",
@@ -8344,17 +8887,19 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Must not\" is followed by a base form.",
+      "explanation": "'Must' has no past form or question with 'did'; use 'have to': Did you have to work yesterday?",
       "tokens": [
-        "You",
-        "mustn't",
-        "to",
-        "be",
-        "late",
-        "again"
+        "Did",
+        "you",
+        "must",
+        "wear",
+        "a",
+        "uniform",
+        "at",
+        "school"
       ],
-      "wrongIndex": 1,
-      "fix": "must not be"
+      "wrongIndex": 2,
+      "fix": "have to"
     },
     {
       "id": "b2-es-362",
@@ -8365,19 +8910,22 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Raise\" takes an object.",
+      "explanation": "Effective from a date means starting to apply then: The new prices are effective from May.",
       "tokens": [
-        "He",
-        "rose",
-        "his",
-        "voice",
-        "when",
-        "he",
-        "got",
-        "angry"
+        "The",
+        "new",
+        "rules",
+        "will",
+        "be",
+        "affective",
+        "from",
+        "the",
+        "first",
+        "of",
+        "March"
       ],
-      "wrongIndex": 1,
-      "fix": "raised"
+      "wrongIndex": 5,
+      "fix": "effective"
     },
     {
       "id": "b2-es-363",
@@ -8388,18 +8936,18 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Advice\" is uncountable.",
+      "explanation": "'News' is uncountable, so it cannot take 'a': I have some good news.",
       "tokens": [
         "I",
-        "need",
-        "an",
-        "advice",
-        "about",
-        "my",
-        "studies"
+        "have",
+        "a",
+        "good",
+        "news",
+        "for",
+        "you"
       ],
       "wrongIndex": 2,
-      "fix": "some"
+      "fix": "delete \"a\""
     },
     {
       "id": "b2-es-364",
@@ -8410,19 +8958,19 @@
         "society-health-environment"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"The number of\" takes a singular verb.",
+      "explanation": "We say 'do exercise' or 'take exercise', not 'make': You should do more exercise.",
       "tokens": [
         "The",
-        "number",
-        "of",
-        "cars",
-        "have",
-        "increased",
-        "this",
-        "year"
+        "doctor",
+        "told",
+        "me",
+        "to",
+        "make",
+        "more",
+        "exercise"
       ],
-      "wrongIndex": 4,
-      "fix": "has"
+      "wrongIndex": 5,
+      "fix": "do"
     },
     {
       "id": "b2-es-365",
@@ -8433,18 +8981,20 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Villages and towns take \"in\".",
+      "explanation": "Use 'in' with villages, towns and cities: She lives in a village near York.",
       "tokens": [
-        "We",
+        "My",
+        "grandparents",
         "live",
         "at",
         "a",
         "small",
         "village",
-        "near",
-        "Oxford"
+        "in",
+        "the",
+        "mountains"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "in"
     },
     {
@@ -8456,19 +9006,20 @@
         "society-health-environment"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"The number of\" takes a singular verb.",
+      "explanation": "The expression is 'take part in': She took part in the race.",
       "tokens": [
-        "The",
-        "number",
+        "Thousands",
         "of",
-        "cars",
-        "are",
-        "increasing",
-        "every",
-        "year"
+        "volunteers",
+        "made",
+        "part",
+        "in",
+        "the",
+        "beach",
+        "clean-up"
       ],
-      "wrongIndex": 4,
-      "fix": "is"
+      "wrongIndex": 3,
+      "fix": "took"
     },
     {
       "id": "b2-es-367",
@@ -8479,20 +9030,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Who\" is the subject of \"won\".",
+      "explanation": "Before a noun, use the possessive adjective 'her'; 'hers' is used alone: her brother, The bag is hers.",
       "tokens": [
-        "The",
-        "girl",
-        "whom",
-        "won",
+        "She",
+        "introduced",
+        "me",
+        "to",
+        "hers",
+        "brother",
+        "at",
         "the",
-        "race",
-        "is",
-        "my",
-        "cousin"
+        "wedding"
       ],
-      "wrongIndex": 2,
-      "fix": "who"
+      "wrongIndex": 4,
+      "fix": "her"
     },
     {
       "id": "b2-es-368",
@@ -8503,17 +9054,20 @@
         "passive-reported-speech"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A passive needs \"be\".",
+      "explanation": "'Be allowed' is followed by the to-infinitive: You are not allowed to park here.",
       "tokens": [
-        "The",
-        "report",
-        "must",
-        "finish",
-        "by",
-        "Friday"
+        "Visitors",
+        "are",
+        "not",
+        "allowed",
+        "taking",
+        "photographs",
+        "inside",
+        "the",
+        "museum"
       ],
-      "wrongIndex": 2,
-      "fix": "must be"
+      "wrongIndex": 4,
+      "fix": "to take"
     },
     {
       "id": "b2-es-369",
@@ -8524,17 +9078,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Instruments take \"the\" after \"play\".",
+      "explanation": "With 'by' + transport, use no article: by bus, by train, by car.",
       "tokens": [
-        "She",
-        "plays",
-        "violin",
-        "in",
-        "an",
-        "orchestra"
+        "We",
+        "went",
+        "there",
+        "by",
+        "the",
+        "car"
       ],
-      "wrongIndex": 2,
-      "fix": "the"
+      "wrongIndex": 4,
+      "fix": "delete \"the\""
     },
     {
       "id": "b2-es-370",
@@ -8545,18 +9099,20 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "You \"lend\" to others and \"borrow\" from them.",
+      "explanation": "A policy is a plan of action agreed by a government or company; politics is the activity of government: the company's travel policy.",
       "tokens": [
-        "I",
-        "need",
-        "to",
-        "borrow",
-        "you",
-        "some",
-        "money"
+        "The",
+        "government's",
+        "politic",
+        "on",
+        "immigration",
+        "has",
+        "changed",
+        "several",
+        "times"
       ],
-      "wrongIndex": 3,
-      "fix": "lend"
+      "wrongIndex": 2,
+      "fix": "policy"
     },
     {
       "id": "b2-es-371",
@@ -8567,17 +9123,19 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Interesting\" starts with a vowel sound.",
+      "explanation": "Use 'an' before a vowel sound; the 'h' in 'honest' is silent: an hour, an honest man.",
       "tokens": [
-        "We",
-        "saw",
+        "She's",
         "a",
-        "interesting",
-        "film",
-        "last",
-        "night"
+        "honest",
+        "person",
+        "who",
+        "always",
+        "tells",
+        "the",
+        "truth"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 1,
       "fix": "an"
     },
     {
@@ -8589,20 +9147,21 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Time\" is uncountable, so \"a little\" is needed.",
+      "explanation": "Plural nouns used in a general sense take no article: Dogs are loyal. Children need sleep.",
       "tokens": [
-        "We",
-        "have",
-        "a",
-        "few",
-        "time",
-        "before",
+        "Scientists",
+        "say",
+        "that",
         "the",
-        "train",
-        "leaves"
+        "children",
+        "need",
+        "more",
+        "sleep",
+        "than",
+        "adults"
       ],
-      "wrongIndex": 2,
-      "fix": "little"
+      "wrongIndex": 3,
+      "fix": "delete \"the\""
     },
     {
       "id": "b2-es-373",
@@ -8613,19 +9172,21 @@
         "travel-places-leisure"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"They\" takes \"have\".",
+      "explanation": "We say 'a view of' something: a room with a view of the mountains.",
       "tokens": [
-        "They",
-        "has",
-        "booked",
-        "a",
+        "Our",
+        "hotel",
         "room",
-        "for",
-        "two",
-        "nights"
+        "had",
+        "a",
+        "beautiful",
+        "view",
+        "on",
+        "the",
+        "sea"
       ],
-      "wrongIndex": 1,
-      "fix": "have"
+      "wrongIndex": 7,
+      "fix": "of"
     },
     {
       "id": "b2-es-374",
@@ -8636,16 +9197,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Decide\" is followed by an infinitive.",
+      "explanation": "After a preposition like 'of', use the -ing form: I'm thinking of moving.",
       "tokens": [
-        "They",
-        "decided",
-        "staying",
-        "at",
-        "home"
+        "She's",
+        "thinking",
+        "of",
+        "change",
+        "jobs",
+        "next",
+        "year"
       ],
-      "wrongIndex": 2,
-      "fix": "to stay"
+      "wrongIndex": 3,
+      "fix": "changing"
     },
     {
       "id": "b2-es-375",
@@ -8656,21 +9219,20 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Would\" is not used in the if-clause.",
+      "explanation": "For a repeated activity from the recent past until now, use the present perfect continuous: Recently I've been sleeping badly.",
       "tokens": [
-        "If",
+        "Recently",
         "I",
-        "would",
-        "know",
-        "the",
-        "answer,",
-        "I",
-        "would",
-        "tell",
-        "you"
+        "am",
+        "reading",
+        "a",
+        "lot",
+        "of",
+        "science",
+        "fiction"
       ],
       "wrongIndex": 2,
-      "fix": "knew"
+      "fix": "have been"
     }
   ]
 }

@@ -11,11 +11,13 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "Use 'who' or 'that' for people in a relative clause.",
+      "explanation": "Use 'who' or 'that' for people when the relative pronoun is the subject of the clause: the volunteers who helped us.",
       "wrongReasons": {
-        "which": "'which' is used for things, not people."
+        "which": "'which' is used for things, not for people like 'everyone'.",
+        "whom": "'whom' is an object form, but here the pronoun is the subject of 'helped'.",
+        "what": "'what' means 'the thing that' and can't follow 'everyone'."
       },
-      "text": "The man ___ lives next door is a doctor.",
+      "text": "I'd like to thank everyone ___ helped to organise this event.",
       "answers": [
         [
           "who",
@@ -32,11 +34,12 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "'Look forward to' is followed by the -ing form because 'to' is a preposition.",
+      "explanation": "In 'be committed to', 'to' is a preposition, so it is followed by a noun or the -ing form: She is committed to helping others.",
       "wrongReasons": {
-        "for": "The correct phrase is 'look forward to'."
+        "for": "'committed for' is not used; the adjective 'committed' takes the preposition 'to'.",
+        "in": "'committed in' is wrong; we say 'committed to (doing) something'."
       },
-      "text": "I'm looking forward ___ seeing you.",
+      "text": "The company is committed ___ reducing its plastic waste by half.",
       "answers": [
         [
           "to"
@@ -1251,7 +1254,7 @@
       "prompt": "Complete the sentence.",
       "explanation": "Clauses with extra information (with commas) use 'who' for people, never 'that': My aunt, who lives in Leeds, is a nurse.",
       "wrongReasons": {
-        "that": "'that' can't be used in extra-information clauses (between commas) between commas.",
+        "that": "'that' can't be used in extra-information clauses (between commas).",
         "which": "'which' is for things, not people."
       },
       "text": "My grandfather, ___ is 90, still goes swimming every day.",
@@ -1732,7 +1735,9 @@
         [
           "went",
           "got",
-          "headed"
+          "headed",
+          "left",
+          "were going"
         ]
       ]
     },
@@ -1919,15 +1924,15 @@
       "prompt": "Complete the sentence.",
       "explanation": "'Would rather + base form' expresses your own preference: I'd rather walk than drive.",
       "wrongReasons": {
-        "staying": "After 'would rather' use the base form 'stay', not the -ing form.",
-        "to stay": "'would rather' is followed by the base form without 'to'."
+        "having": "After 'would rather' use the base form 'have', not the -ing form.",
+        "to have": "'would rather' is followed by the base form without 'to'.",
+        "had": "'had' is used only when 'would rather' has a different subject (I'd rather you stayed); for your own preference use the base form."
       },
-      "text": "I'd rather ___ at home tonight than go to the party.",
+      "text": "I'd rather ___ a quiet night in than go clubbing with the others.",
       "answers": [
         [
-          "stay",
-          "be",
-          "remain"
+          "have",
+          "spend"
         ]
       ]
     },
@@ -2040,7 +2045,8 @@
         [
           "should",
           "could",
-          "might"
+          "might",
+          "ought to"
         ]
       ]
     },
@@ -2238,13 +2244,13 @@
       "explanation": "'Had to' expresses past obligation ('must' has no past form): I had to get up early.",
       "wrongReasons": {
         "must": "'must' has no past form and is never followed by 'to'; use 'had to'.",
-        "have": "The situation is in the past, so use 'had to', not 'have to'."
+        "have": "The job is in the past, so use 'had to', not 'have to'.",
+        "used": "'used to wear' is a past habit, but the point here is obligation (a rule at work), shown by 'had to'."
       },
-      "text": "I ___ to wear a uniform at my old school, but now I can wear what I like.",
+      "text": "I ___ to wear a tie at my last job, but now I can dress how I like.",
       "answers": [
         [
-          "had",
-          "used"
+          "had"
         ]
       ]
     },
@@ -2815,12 +2821,12 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "'As long as' or 'provided' introduces a condition. Example: You can stay as long as you're quiet.",
+      "explanation": "'As long as', 'provided (that)' and 'on condition that' introduce a condition: You can stay as long as you're quiet.",
       "wrongReasons": {
         "unless": "'Unless' means 'if not', so the meaning would be the opposite.",
         "in case": "'In case' is about preparing for a possible event, not a condition."
       },
-      "text": "I'll lend you my car ___ you promise to drive carefully.",
+      "text": "Employees can work from home on Fridays ___ they finish their weekly tasks on time.",
       "answers": [
         [
           "as long as",
@@ -2889,13 +2895,14 @@
       "prompt": "Complete the sentence.",
       "explanation": "'Unless' means 'if not'. Example: We'll be late unless we hurry.",
       "wrongReasons": {
-        "if": "'If' would give the opposite meaning: studying more would make you fail.",
-        "until": "'Until' is about time; it does not express this condition naturally here."
+        "if": "'If' gives the opposite meaning: studying more would make you fail.",
+        "without": "'without' is followed by a noun or -ing form ('without studying'), not by a clause with a subject."
       },
       "text": "You won't pass the exam ___ you start studying more seriously.",
       "answers": [
         [
-          "unless"
+          "unless",
+          "until"
         ]
       ]
     },
@@ -2962,7 +2969,8 @@
           "whereas",
           "while",
           "whilst",
-          "but"
+          "but",
+          "yet"
         ]
       ]
     },
@@ -3059,7 +3067,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "'But' or 'yet' joins two contrasting ideas. Example: It was expensive, but we bought it.",
+      "explanation": "'But' or 'yet' joins two contrasting ideas ('and ... still' also shows the surprise): It was expensive, but we bought it.",
       "wrongReasons": {
         "so": "'So' shows a result, but going to work is a surprising contrast.",
         "despite": "'Despite' cannot be followed by a full clause like 'she still went'."
@@ -3068,7 +3076,8 @@
       "answers": [
         [
           "but",
-          "yet"
+          "yet",
+          "and"
         ]
       ]
     },
@@ -3165,15 +3174,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "'Admit' + -ing (or 'having' + past participle). Example: She admitted taking the money.",
+      "explanation": "'Deny' is followed by the -ing form (or 'having' + past participle for an earlier action): He denied stealing the money.",
       "wrongReasons": {
-        "to have": "'Admit' is followed by the -ing form, not 'to' + infinitive.",
-        "to": "'Admit to' needs an -ing form after it, so 'to broken' is wrong."
+        "to be": "'deny' is not followed by 'to' + infinitive; use 'denied being'.",
+        "be": "After 'deny' the verb must be in the -ing form, not the base form.",
+        "was": "'denied was' is not grammatical; use 'denied being' or 'denied that he was'."
       },
-      "text": "He admitted ___ broken the window and offered to pay for it.",
+      "text": "The suspect denied ___ anywhere near the bank on the night of the robbery.",
       "answers": [
         [
-          "having"
+          "being",
+          "having been"
         ]
       ]
     },
@@ -3274,15 +3285,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "'Remember to' + infinitive means do not forget a future task. Example: Remember to buy some bread.",
+      "explanation": "'Remember + -ing' is a memory of something you did in the past; 'remember to do' is about a task you must not forget: I remember posting the letter.",
       "wrongReasons": {
-        "for": "'Remember for' is not followed by a verb; use 'remember to' + infinitive.",
-        "of": "'Remember of' is not correct English."
+        "to lock": "'remember to lock' is about a task you must not forget; for a memory of a past action use 'remember locking'.",
+        "lock": "After 'remember' the verb needs the -ing form or 'to'; the base form 'lock' is not possible.",
+        "locked": "'remember locked' is not grammatical; use 'remember locking'."
       },
-      "text": "Remember ___ lock the back door when you leave the house.",
+      "text": "I definitely remember ___ the back door before we left, so someone else must have opened it.",
       "answers": [
         [
-          "to"
+          "locking",
+          "shutting",
+          "closing"
         ]
       ]
     },
@@ -3379,17 +3393,16 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "'Would rather' + bare infinitive expresses preference. Example: I'd rather walk than take the bus.",
+      "explanation": "'Would rather + another subject' is followed by the past simple, even when we talk about now or the future: I'd rather you came tomorrow.",
       "wrongReasons": {
-        "to stay": "'Would rather' is followed by the infinitive without 'to'.",
-        "staying": "'Would rather' does not take the -ing form."
+        "wait": "When 'would rather' has a different subject ('I'), the verb goes into the past simple: 'I waited'.",
+        "waiting": "'would rather I waiting' is not grammatical; use the past simple 'waited'.",
+        "will wait": "'will' is not used after 'would rather + subject'; use the past simple."
       },
-      "text": "Would you rather ___ at home tonight or go out for dinner?",
+      "text": "Would you rather I ___ for you at the station, or will you take a taxi?",
       "answers": [
         [
-          "stay",
-          "eat",
-          "be"
+          "waited"
         ]
       ]
     },
@@ -3402,15 +3415,15 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "'Warn someone not to' + infinitive. Example: They warned him not to swim there.",
+      "explanation": "'Object to' is followed by a noun or the -ing form because 'to' is a preposition: I object to waiting so long.",
       "wrongReasons": {
-        "don't": "'Warn' + object + 'not to' is correct; 'don't to' is not English.",
-        "no": "'No to' is wrong; the negative infinitive uses 'not'."
+        "for": "'object for' is not used; the verb takes 'to': 'object to paying'.",
+        "against": "'against' goes with 'protest' or 'be against', but the verb 'object' takes 'to'."
       },
-      "text": "The teacher warned us ___ to be late for the exam again.",
+      "text": "Many residents object ___ paying more for a bus service that keeps getting worse.",
       "answers": [
         [
-          "not"
+          "to"
         ]
       ]
     },
@@ -4022,7 +4035,8 @@
       "text": "The film ___ started by the time we get to the cinema, so let's hurry.",
       "answers": [
         [
-          "will have"
+          "will have",
+          "'ll have"
         ]
       ]
     },
@@ -4652,18 +4666,19 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Well-respected\" is a compound adjective.",
-      "text": "Our teacher is a ___ woman, so everybody listens when she speaks.",
+      "prompt": "Complete the sentence with a compound adjective made from the words in brackets.",
+      "explanation": "Many compound adjectives are 'well' + past participle, with a hyphen before a noun: a well-known writer, a well-paid job.",
+      "text": "Our teacher is a ___ (well / respect) woman, so everybody listens when she speaks.",
       "answers": [
         [
-          "well-respected"
+          "well-respected",
+          "well respected"
         ]
       ],
       "wrongReasons": {
-        "well respect": "Compound adjectives need a participle.",
-        "respecting well": "The order is incorrect.",
-        "respect well": "\"respect well\" does not work here, because the order is incorrect."
+        "well-respecting": "The '-ing' form would mean she respects other people; here other people respect her, so use the past participle 'respected'.",
+        "respected well": "In compound adjectives 'well' comes first: 'well-respected'.",
+        "well-respect": "A compound adjective like this needs the past participle 'respected', not the base form."
       }
     },
     {
@@ -4675,11 +4690,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Who\" is the subject of \"robbed\".",
+      "explanation": "'Who' (or 'that') is the subject of 'robbed'; 'they believe' just adds an opinion: the man who (they believe) robbed the bank.",
       "text": "The police have arrested the man ___ they believe robbed the bank.",
       "answers": [
         [
-          "who"
+          "who",
+          "that"
         ]
       ],
       "wrongReasons": {
@@ -4697,17 +4713,17 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"In\" is used with villages and towns.",
-      "text": "We live ___ a small village in the north of Spain.",
+      "explanation": "'On board' means on a ship, plane or train: All passengers must be on board ten minutes before departure.",
+      "text": "Most of the passengers were still ___ board when the ship caught fire.",
       "answers": [
         [
-          "in"
+          "on"
         ]
       ],
       "wrongReasons": {
-        "at": "\"At a village\" is not used for residence.",
-        "on": "\"On a village\" is not used.",
-        "by": "\"By a village\" means near it."
+        "in": "'in board' is not used; the fixed phrase is 'on board'.",
+        "at": "'at board' is not English; we say 'on board'.",
+        "aboard": "'aboard' already means 'on board', so 'aboard board' repeats the idea."
       }
     },
     {
@@ -4719,17 +4735,19 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Whom\" is the object relative pronoun for people.",
+      "explanation": "When the relative pronoun is the object, use 'who', 'that' or formal 'whom' (or leave it out): the girl (who) I met at the party.",
       "text": "The girl ___ I met at the party is a doctor.",
       "answers": [
         [
-          "whom"
+          "who",
+          "whom",
+          "that"
         ]
       ],
       "wrongReasons": {
-        "whose": "\"Whose\" shows possession.",
-        "which": "\"Which\" refers to things.",
-        "what": "\"What\" cannot follow a noun."
+        "whose": "'whose' shows possession and needs a noun after it.",
+        "which": "'which' refers to things, not people.",
+        "what": "'what' means 'the thing that' and can't follow a noun like 'the girl'."
       }
     },
     {
@@ -4741,7 +4759,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Others\" means some other people in general.",
+      "explanation": "'Others' (without a noun) means 'other people': Some students walk to school; others take the bus.",
       "text": "Some people like skiing; ___ prefer to stay at home in winter.",
       "answers": [
         [
@@ -4763,17 +4781,18 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"p\".",
-      "explanation": "\"Meeting point\" is the fixed expression.",
+      "explanation": "A 'meeting point' (or 'meeting place') is where a group agrees to meet: Let's use the main entrance as our meeting point.",
       "text": "The excursion starts at nine, so please be at the meeting ___ ten minutes early.",
       "answers": [
         [
-          "point"
+          "point",
+          "place"
         ]
       ],
       "wrongReasons": {
-        "place": "\"Meeting place\" is also possible but \"meeting point\" is the fixed expression.",
-        "spot": "\"Spot\" is less formal.",
-        "position": "\"Position\" is a location."
+        "position": "'meeting position' is not used; say 'meeting point'.",
+        "post": "A 'post' is a pole or a job, so 'meeting post' doesn't make sense.",
+        "spot": "'spot' doesn't start with 'p', and 'meeting point' is the usual expression."
       }
     },
     {
@@ -4785,17 +4804,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Very little\" means almost none.",
-      "text": "There's ___ little milk left, so I'll go to the shop.",
+      "explanation": "Use 'less' with uncountable nouns and 'fewer' with plural countable nouns: less salt, fewer sweets.",
+      "text": "I'm trying to eat ___ sugar and more vegetables.",
       "answers": [
         [
-          "very"
+          "less"
         ]
       ],
       "wrongReasons": {
-        "a": "\"A little\" would be positive.",
-        "so": "\"So little\" needs a result clause.",
-        "much": "\"Much little\" is not grammatical."
+        "fewer": "'fewer' is for plural countable nouns (fewer sweets); 'sugar' is uncountable.",
+        "lesser": "'lesser' is a formal adjective (a lesser problem), not a word for quantity.",
+        "little": "'eat little sugar' is possible, but it doesn't compare with 'more vegetables'; use 'less'."
       }
     },
     {
@@ -4807,7 +4826,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "Plural mountain ranges take \"the\".",
+      "explanation": "Plural names of mountain ranges, islands and countries take 'the': the Alps, the Andes, the Canary Islands.",
       "text": "___ Alps attract millions of skiers every winter.",
       "answers": [
         [
@@ -4829,17 +4848,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"All the bags\" refers to every bag together.",
-      "text": "We can take ___ the bags in one trip if you help me.",
+      "explanation": "'Every other day' (or 'every second day') means one day yes, one day no: I go swimming every other day.",
+      "text": "We have Spanish lessons every ___ day: on Mondays, Wednesdays and Fridays.",
       "answers": [
         [
-          "all"
+          "other",
+          "second"
         ]
       ],
       "wrongReasons": {
-        "every": "\"Every\" is used with singular nouns.",
-        "each": "\"Each\" is used with singular nouns.",
-        "whole": "\"Whole\" is used after the article."
+        "each": "'every each' is not English; the phrase is 'every other day'.",
+        "another": "'every another day' is wrong; use 'every other day'.",
+        "two": "'every two day' needs a plural noun ('every two days'); with 'day' say 'every other day'."
       }
     },
     {
@@ -4851,7 +4871,7 @@
         "society-health-environment"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"f\".",
-      "explanation": "\"Suffer from\" is the standard collocation.",
+      "explanation": "We 'suffer from' an illness or problem: My grandmother suffers from back pain.",
       "text": "Increasing numbers of people are suffering ___ stress-related illnesses.",
       "answers": [
         [
@@ -4872,18 +4892,18 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Charm\" is the noun.",
-      "text": "The ___ of the town is its beautiful old harbour.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "After 'the main' we need a noun; the noun from 'attract' is 'attraction': The castle is the town's biggest tourist attraction.",
+      "text": "The main ___ (attract) of the town is its beautiful old harbour.",
       "answers": [
         [
-          "charm"
+          "attraction"
         ]
       ],
       "wrongReasons": {
-        "charming": "\"Charming\" is an adjective.",
-        "charmed": "\"Charmed\" is a participle.",
-        "charmingly": "\"Charmingly\" is an adverb."
+        "attractive": "'attractive' is an adjective; after 'the main' you need a noun.",
+        "attracting": "'attracting' is a verb form; the noun is 'attraction'.",
+        "attractiveness": "'attractiveness' means how pretty something is; a place people visit is an 'attraction'."
       }
     },
     {
@@ -4895,7 +4915,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"At the moment\" means now.",
+      "explanation": "'At the moment' means now: She's busy at the moment. 'In the moment' means fully focused on the present, which is a different idea.",
       "text": "The shop is closed ___ the moment, but it will reopen at two.",
       "answers": [
         [
@@ -4917,17 +4937,17 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Look forward to\" is the fixed phrase.",
-      "text": "The children are looking forward ___ the holidays.",
+      "explanation": "You apply 'for' a job, a visa or a loan, and 'to' a company or university: She applied for a job at the bank.",
+      "text": "I'd like to apply ___ the position of sales assistant advertised on your website.",
       "answers": [
         [
-          "to"
+          "for"
         ]
       ],
       "wrongReasons": {
-        "for": "\"Look forward for\" is not correct.",
-        "at": "\"Look forward at\" is not correct.",
-        "on": "\"Look forward on\" is not correct."
+        "to": "You apply 'to' a company or organisation, but 'for' the job itself.",
+        "at": "'apply at' is used informally for a place, not before 'the position'.",
+        "on": "'apply on' is not used with a job; say 'apply for'."
       }
     },
     {
@@ -4938,18 +4958,18 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Embarrassing\" describes the behaviour.",
-      "text": "He apologised for his ___ behaviour at the party.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "Adjectives ending in '-ing' describe the thing that causes a feeling; '-ed' adjectives describe how a person feels: an embarrassing mistake, an embarrassed student.",
+      "text": "He apologised for his ___ (embarrass) behaviour at the party.",
       "answers": [
         [
           "embarrassing"
         ]
       ],
       "wrongReasons": {
-        "embarrassed": "\"Embarrassed\" describes how a person feels.",
-        "embarrass": "\"Embarrass\" is a verb.",
-        "embarrassment": "\"Embarrassment\" is a noun."
+        "embarrassed": "'embarrassed' describes how a person feels; his behaviour caused the feeling, so use 'embarrassing'.",
+        "embarrass": "'embarrass' is a verb; before a noun you need an adjective.",
+        "embarrassment": "'embarrassment' is a noun; to describe 'behaviour' you need an adjective."
       }
     },
     {
@@ -4961,17 +4981,18 @@
         "everyday-life"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"e\".",
-      "explanation": "\"Express gratitude\" is a standard collocation.",
+      "explanation": "We 'express' (or formally 'extend') our gratitude, thanks or sympathy: I want to express my thanks to the whole team.",
       "text": "I'd like to ___ my gratitude to everyone who helped us.",
       "answers": [
         [
-          "express"
+          "express",
+          "extend"
         ]
       ],
       "wrongReasons": {
-        "pronounce": "\"Pronounce\" is about sounds.",
-        "tell": "\"Tell\" needs an object person.",
-        "say": "\"Say\" is not used with \"gratitude\" in this way."
+        "explain": "'explain' means make something clear; feelings like gratitude are 'expressed'.",
+        "exchange": "'exchange' means give and receive; it doesn't collocate with 'my gratitude'.",
+        "say": "'say my gratitude' is not natural; we 'express' gratitude."
       }
     },
     {
@@ -4983,17 +5004,17 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"At the moment\" means now.",
-      "text": "I'm afraid I can't give you an answer ___ the moment.",
+      "explanation": "'Free of charge' means without paying: Delivery is free of charge for orders over 50 euros.",
+      "text": "The museum is open to the public free ___ charge on Sundays.",
       "answers": [
         [
-          "at"
+          "of"
         ]
       ],
       "wrongReasons": {
-        "in": "\"In the moment\" has another meaning.",
-        "on": "\"On the moment\" is not standard.",
-        "by": "\"By the moment\" is not standard."
+        "from": "'free from' means without something unpleasant (free from pain); for cost say 'free of charge'.",
+        "for": "'free for charge' is not English; the phrase is 'free of charge'.",
+        "in": "'free in charge' is not a phrase; use 'free of charge'."
       }
     },
     {
@@ -5005,17 +5026,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"A\" introduces a singular countable noun.",
-      "text": "I've got ___ terrible headache this morning.",
+      "explanation": "Exclamations with a singular countable noun use 'What a/an': What a surprise! What an awful day!",
+      "text": "What ___ awful day! Everything has gone wrong since breakfast.",
       "answers": [
         [
-          "a"
+          "an"
         ]
       ],
       "wrongReasons": {
-        "the": "\"The\" would refer to a known headache.",
-        "an": "\"Terrible\" starts with a consonant sound.",
-        "–": "A singular noun needs an article."
+        "a": "'awful' begins with a vowel sound, so use 'an', not 'a'.",
+        "the": "'What the awful day' is not an exclamation; use 'What a/an'.",
+        "such": "'What such' is wrong; say 'What an awful day!' or 'Such an awful day!'."
       }
     },
     {
@@ -5027,11 +5048,13 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Most of the students\" means the majority.",
+      "explanation": "'Most of the + plural noun' means the majority: Most of my friends live nearby.",
       "text": "___ of the students passed the exam; there was only one failure.",
       "answers": [
         [
-          "Most"
+          "Most",
+          "Nearly all",
+          "Almost all"
         ]
       ],
       "wrongReasons": {
@@ -5049,17 +5072,19 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"In the road\" shows position within the road.",
-      "text": "The car was parked ___ the road, blocking the traffic.",
+      "explanation": "We say 'in the middle of' a road, room or street: There was a cat sitting in the middle of the road.",
+      "text": "The car was parked in the ___ of the road, blocking the traffic.",
       "answers": [
         [
-          "in"
+          "middle",
+          "centre",
+          "center"
         ]
       ],
       "wrongReasons": {
-        "on": "\"On the road\" can also be correct but \"in\" is the standard for vehicles.",
-        "at": "\"At the road\" is not correct.",
-        "by": "\"By the road\" would mean next to it."
+        "side": "Cars parked at the side of the road don't block traffic, and we say 'at/by the side', not 'in the side'.",
+        "half": "'in the half of the road' is not English; use 'in the middle of'.",
+        "between": "'between' is a preposition and can't follow 'the'."
       }
     },
     {
@@ -5071,7 +5096,7 @@
         "society-health-environment"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"b\".",
-      "explanation": "\"Below\" means at a lower level.",
+      "explanation": "'Below' means at a lower level than an amount or standard: Temperatures fell below zero last night.",
       "text": "The report revealed that many workers are paid ___ the minimum wage.",
       "answers": [
         [
@@ -5093,7 +5118,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Insist on\" is followed by a noun or a gerund.",
+      "explanation": "'Insist on' is followed by a noun or the -ing form: She insisted on paying the bill.",
       "text": "He insisted ___ paying for the meal, even though we all objected.",
       "answers": [
         [
@@ -5115,7 +5140,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"s\".",
-      "explanation": "\"Stay\" means to remain as a visitor.",
+      "explanation": "'Stay' means remain somewhere as a visitor for a time: We stayed in Rome for a week.",
       "text": "You'll need a visa if you are planning to ___ more than three months.",
       "answers": [
         [
@@ -5136,9 +5161,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Disappointed\" describes how she felt.",
-      "text": "She was ___ to find that the shop was closed.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "Use '-ed' adjectives for how a person feels and '-ing' adjectives for the cause: I was disappointed; the result was disappointing.",
+      "text": "She was ___ (disappoint) to find that the shop was closed.",
       "answers": [
         [
           "disappointed"
@@ -5159,17 +5184,18 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Fill in\" means to complete.",
+      "explanation": "'Fill in' (or 'fill out') a form means complete it with information: Please fill in this form and sign it.",
       "text": "Please fill ___ the form in capital letters.",
       "answers": [
         [
-          "in"
+          "in",
+          "out"
         ]
       ],
       "wrongReasons": {
-        "on": "\"Fill on\" is not a phrasal verb.",
-        "at": "\"Fill at\" is not a phrasal verb.",
-        "with": "\"Fill with\" means to put something inside."
+        "on": "'fill on' is not a phrasal verb; use 'fill in' or 'fill out'.",
+        "at": "'fill at' is not a phrasal verb.",
+        "with": "'fill with' means put something inside, e.g. fill a glass with water."
       }
     },
     {
@@ -5181,17 +5207,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Far more\" intensifies a comparative.",
-      "text": "The task was ___ difficult than we had thought.",
+      "explanation": "'Far', 'much' or 'a lot' can make a comparative stronger: It took far more time than we thought.",
+      "text": "The task took far ___ time than we had expected, so we missed the deadline.",
       "answers": [
         [
-          "far more"
+          "more"
         ]
       ],
       "wrongReasons": {
-        "far much": "\"Far\" and \"much\" cannot be combined.",
-        "very more": "\"Very\" cannot modify a comparative.",
-        "too more": "\"Too\" cannot modify a comparative."
+        "much": "'far much time than' is wrong; the comparative of 'much' is 'more'.",
+        "longer": "'longer' is the comparative of 'long'; before the noun 'time' use 'more'.",
+        "most": "'most' is a superlative and can't be used with 'than'."
       }
     },
     {
@@ -5203,7 +5229,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "Plural country names such as the Netherlands take \"the\".",
+      "explanation": "Country names that are plural or contain a word like 'Kingdom' or 'States' take 'the': the Netherlands, the UK, the USA.",
       "text": "___ Netherlands is famous for its bicycles, tulips and canals.",
       "answers": [
         [
@@ -5225,17 +5251,17 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"On time\" means punctually.",
-      "text": "The train arrived ___ time, so we had a chance to have coffee before the meeting.",
+      "explanation": "'On time' means at the planned time; 'in time' means early enough: The bus arrived on time.",
+      "text": "Our train left exactly ___ time, at 8.15, just as the timetable said.",
       "answers": [
         [
           "on"
         ]
       ],
       "wrongReasons": {
-        "in": "\"In time\" means early enough, not exactly punctual.",
-        "at": "\"At time\" is not a correct expression.",
-        "by": "\"By time\" is not a correct expression."
+        "in": "'in time' means early enough for something; 'exactly at the planned time' is 'on time'.",
+        "at": "'at time' is not a correct expression.",
+        "by": "'by time' is not a correct expression."
       }
     },
     {
@@ -5247,7 +5273,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Didn't like either of them\" refers to two things.",
+      "explanation": "Use 'either' in negative sentences when there are two things: I didn't like either of the two films.",
       "text": "She gave me two options, but I didn't like ___ of them.",
       "answers": [
         [
@@ -5255,9 +5281,9 @@
         ]
       ],
       "wrongReasons": {
-        "any": "\"Any\" can be used, but \"either\" is the correct word for exactly two options.",
-        "neither": "\"Neither\" is already negative, so \"didn't like neither\" is a double negative.",
-        "none": "\"None\" is used for more than two and is already negative."
+        "any": "'any' is used for three or more; for exactly two options use 'either'.",
+        "neither": "'neither' is already negative, so 'didn't like neither' is a double negative.",
+        "none": "'none' is already negative and is used for more than two."
       }
     },
     {
@@ -5268,9 +5294,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Conscientious\" means careful and hard-working.",
-      "text": "He is a ___ student who always hands in his work on time.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "'Conscientious' is the adjective from 'conscience' and means careful and hard-working: a conscientious worker.",
+      "text": "He is a ___ (conscience) student who always hands in his work on time.",
       "answers": [
         [
           "conscientious"
@@ -5291,7 +5317,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Suitable for\" introduces the person or purpose.",
+      "explanation": "We say 'suitable for' a person or purpose: These shoes aren't suitable for hiking.",
       "text": "This film is not suitable ___ young children because of the violence.",
       "answers": [
         [
@@ -5299,9 +5325,9 @@
         ]
       ],
       "wrongReasons": {
-        "to": "\"Suitable to\" is possible but less common.",
-        "with": "\"Suitable with\" is not correct.",
-        "at": "\"Suitable at\" is not correct."
+        "to": "'suitable to' is rare and formal; with people use 'suitable for'.",
+        "with": "'suitable with' is not a correct collocation.",
+        "at": "'suitable at' is not a correct collocation."
       }
     },
     {
@@ -5313,7 +5339,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Of which\" is used for things.",
+      "explanation": "For things, 'of which' can follow a noun to show possession, in formal style: a car, the engine of which is broken (= whose engine is broken).",
       "text": "We bought a house, the garden of ___ is enormous.",
       "answers": [
         [
@@ -5335,11 +5361,13 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"When\" can follow a time noun.",
+      "explanation": "After nouns of time like 'year' or 'day', use 'when' (or 'that' / 'in which'): 2010 was the year when we got married.",
       "text": "That was the year ___ we moved to Canada.",
       "answers": [
         [
-          "when"
+          "when",
+          "that",
+          "in which"
         ]
       ],
       "wrongReasons": {
@@ -5357,11 +5385,12 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"c\".",
-      "explanation": "\"Check in\" luggage means to register it.",
+      "explanation": "At an airport you 'check in' your luggage, which means hand it over to be put on the plane: You can check in your bags two hours before the flight.",
       "text": "Passengers must ___ their luggage at the check-in desk.",
       "answers": [
         [
-          "check in"
+          "check in",
+          "check"
         ]
       ],
       "wrongReasons": {
@@ -5379,7 +5408,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"In charge of\" means responsible for.",
+      "explanation": "'In charge of' means responsible for: Who is in charge of the marketing team?",
       "text": "He is ___ charge of the whole department.",
       "answers": [
         [
@@ -5401,17 +5430,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Not nearly as ... as\" makes a strong negative comparison.",
+      "explanation": "'Not nearly as (or so) ... as' makes a strong negative comparison: The film was not nearly as good as the book.",
       "text": "The new model is not nearly ___ reliable as the old one.",
       "answers": [
         [
-          "as"
+          "as",
+          "so"
         ]
       ],
       "wrongReasons": {
-        "so as": "\"So\" and \"as\" do not combine.",
-        "than": "\"Than\" follows a comparative, not \"nearly\".",
-        "like": "\"Like\" cannot introduce this comparison."
+        "than": "'than' follows a comparative like 'more reliable', not 'nearly ... as'.",
+        "like": "'like' cannot introduce this comparison.",
+        "more": "'more reliable as' mixes two structures; use 'as reliable as'."
       }
     },
     {
@@ -5423,17 +5453,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"No interest\" means not any interest.",
+      "explanation": "'No' + noun means 'not any': I have no time today (= I don't have any time).",
       "text": "I have ___ interest in sport; I never watch it.",
       "answers": [
         [
-          "no"
+          "no",
+          "little"
         ]
       ],
       "wrongReasons": {
-        "not": "\"Not\" cannot modify a noun.",
-        "none": "\"None\" cannot modify a noun.",
-        "any": "\"Any\" is used with a negative verb."
+        "not": "'not' cannot go directly before a noun; use 'no' or 'don't have any'.",
+        "none": "'none' is a pronoun and cannot go before a noun.",
+        "any": "'any' needs a negative verb: 'I don't have any interest'."
       }
     },
     {
@@ -5445,17 +5476,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"A\" introduces a singular countable noun.",
-      "text": "She wore ___ blue dress with white spots.",
+      "explanation": "To give a rate we use 'a/an' or 'per': 60 kilometres an hour, three times a week. 'Hour' starts with a vowel sound, so we say 'an hour'.",
+      "text": "She earns twenty pounds ___ hour as a private tutor.",
       "answers": [
         [
-          "a"
+          "an",
+          "per"
         ]
       ],
       "wrongReasons": {
-        "an": "\"Blue\" starts with a consonant sound.",
-        "the": "The dress has not been mentioned before.",
-        "–": "A singular noun needs an article."
+        "a": "The 'h' in 'hour' is silent, so it begins with a vowel sound: 'an hour'.",
+        "by": "'by hour' is wrong; you could say 'by the hour', but here use 'an' or 'per'.",
+        "the": "'twenty pounds the hour' is not the usual way to give a rate; use 'an hour' or 'per hour'."
       }
     },
     {
@@ -5467,7 +5499,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Fall from ... to ...\" shows the starting and final values.",
+      "explanation": "'From ... to ...' gives the starting and final values of a change: Prices rose from 10 to 12 euros.",
       "text": "Sales fell ___ 2 million to 1.5 million after the product was withdrawn.",
       "answers": [
         [
@@ -5475,9 +5507,9 @@
         ]
       ],
       "wrongReasons": {
-        "by": "\"Fell by 2 million to\" would repeat the pattern differently.",
-        "of": "\"Fell of\" is not correct.",
-        "at": "\"Fell at\" is not correct."
+        "by": "'fell by' gives the size of the change, but here 2 million is the starting figure.",
+        "of": "'fell of' is not correct.",
+        "at": "'fell at' is not correct."
       }
     },
     {
@@ -5489,7 +5521,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Dismissed for\" introduces the reason.",
+      "explanation": "'Dismissed / sacked / punished for' introduces the reason: He was sacked for being late every day.",
       "text": "He was dismissed ___ stealing from the till.",
       "answers": [
         [
@@ -5511,7 +5543,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Which\" is used in a comma-separated clause.",
+      "explanation": "Use 'which' in an extra-information clause (between commas) about a thing; 'that' is not possible there: My bike, which is new, was stolen.",
       "text": "The book, ___ was published last year, has already sold a million copies.",
       "answers": [
         [
@@ -5533,17 +5565,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Both of whom\" is a standard relative structure.",
-      "text": "She has two sisters, both of ___ are doctors.",
+      "explanation": "After 'neither of / both of / some of' use 'which' for things and 'whom' for people: two cars, neither of which works.",
+      "text": "The gallery owns two famous paintings by Monet, neither of ___ is on display at the moment.",
       "answers": [
         [
-          "whom"
+          "which"
         ]
       ],
       "wrongReasons": {
-        "who": "After \"of\" the object form is used.",
-        "which": "\"Which\" refers to things.",
-        "them": "\"Them\" is not a relative pronoun."
+        "whom": "'whom' refers to people, but the paintings are things.",
+        "them": "'them' is not a relative pronoun; 'neither of them' would need a new sentence.",
+        "that": "'that' can never follow a preposition like 'of'."
       }
     },
     {
@@ -5555,7 +5587,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Accustomed to\" is followed by -ing.",
+      "explanation": "'Be accustomed to' (= be used to) is followed by a noun or -ing: He isn't accustomed to working at night.",
       "text": "She is not accustomed ___ being criticised.",
       "answers": [
         [
@@ -5577,11 +5609,12 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "An adverb modifies a verb.",
+      "explanation": "An adverb describes how someone does something: She spoke quietly so as not to wake the baby.",
       "text": "He spoke so ___ that I could not hear a word.",
       "answers": [
         [
-          "quietly"
+          "quietly",
+          "softly"
         ]
       ],
       "wrongReasons": {
@@ -5599,17 +5632,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Most of\" refers to the majority.",
-      "text": "I think ___ of the students in this class are very hard-working.",
+      "explanation": "'A great deal of' + uncountable noun means a lot of: He has a great deal of experience.",
+      "text": "She spends a great ___ of time chatting to friends online.",
       "answers": [
         [
-          "most"
+          "deal"
         ]
       ],
       "wrongReasons": {
-        "almost": "\"Almost\" needs another word after it.",
-        "the most": "\"The most of\" is not standard.",
-        "mostly": "\"Mostly\" is an adverb."
+        "lot": "'a great lot of' is not English; say 'a great deal of' or 'a lot of'.",
+        "number": "'a great number of' is used with plural countable nouns, but 'time' is uncountable.",
+        "many": "'a great many' is used with plural nouns and is not followed by 'of time'."
       }
     },
     {
@@ -5621,17 +5654,19 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Bored with\" is the standard collocation.",
+      "explanation": "We are 'bored with' (or 'bored by', informally 'bored of') something: I'm bored with this game.",
       "text": "The children were bored ___ the long journey.",
       "answers": [
         [
-          "with"
+          "with",
+          "by",
+          "of"
         ]
       ],
       "wrongReasons": {
-        "of": "\"Bored of\" is informal.",
-        "at": "\"Bored at\" is not a correct collocation.",
-        "for": "\"Bored for\" is not a correct collocation."
+        "at": "'bored at' is not a correct collocation.",
+        "for": "'bored for' is not a correct collocation.",
+        "from": "'bored from' is not a correct collocation."
       }
     },
     {
@@ -5643,17 +5678,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"The reason why\" is the standard structure.",
-      "text": "The reason ___ I called you was to say thank you.",
+      "explanation": "'Whose' asks who something belongs to: Whose phone is ringing?",
+      "text": "Do you know ___ coat this is? It's been on the chair all week.",
       "answers": [
         [
-          "why"
+          "whose"
         ]
       ],
       "wrongReasons": {
-        "what": "\"What\" does not follow \"reason\".",
-        "who": "\"Who\" refers to people.",
-        "whom": "\"Whom\" refers to people."
+        "who's": "'who's' means 'who is'; to ask about the owner use 'whose'.",
+        "who": "'who coat' is wrong; to ask about possession use 'whose'.",
+        "which": "'which coat' asks to choose between coats, not about the owner."
       }
     },
     {
@@ -5665,7 +5700,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"c\".",
-      "explanation": "\"Cancel\" is used after \"to\".",
+      "explanation": "'Cancel' means decide that a planned event will not happen: They cancelled the concert because of the storm.",
       "text": "They had to ___ the trip because of the bad weather.",
       "answers": [
         [
@@ -5673,9 +5708,9 @@
         ]
       ],
       "wrongReasons": {
-        "cancer": "\"Cancer\" is an illness.",
-        "cancels": "\"Cancels\" is a third-person form.",
-        "cancelled": "After \"to\" use the base form."
+        "cancelled": "After 'had to' use the base form 'cancel'.",
+        "cancels": "After 'had to' use the base form, not the third-person form.",
+        "call": "'call' needs 'off' to mean cancel: 'call off the trip'."
       }
     },
     {
@@ -5686,8 +5721,8 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Affect\" means to have an influence on.",
+      "prompt": "Complete the sentence. The missing word starts with \"a\".",
+      "explanation": "'Affect' is a verb meaning have an influence on; 'effect' is usually a noun: Stress can affect your sleep.",
       "text": "The new policy will ___ all employees, not just those in the head office.",
       "answers": [
         [
@@ -5708,8 +5743,8 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Far\" intensifies a comparative.",
+      "prompt": "Complete the sentence. The missing word starts with \"f\".",
+      "explanation": "'Far', 'much' or 'a lot' make a comparative stronger: This hotel is far better than the last one.",
       "text": "The hotel was ___ better than we had expected.",
       "answers": [
         [
@@ -5731,7 +5766,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Any\" shows that the choice is unrestricted.",
+      "explanation": "'Any' in positive sentences means it doesn't matter which: Come any day you like.",
       "text": "Take ___ chair you like; they are all free.",
       "answers": [
         [
@@ -5753,7 +5788,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Neither\" refers to two.",
+      "explanation": "'Neither (of)' means not one and not the other of two: Neither of my parents speaks English.",
       "text": "___ of the two answers is correct; they are both wrong.",
       "answers": [
         [
@@ -5775,7 +5810,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Keen on\" means fond of.",
+      "explanation": "'Keen on' + noun or -ing means interested in or fond of: She's keen on photography.",
       "text": "I'm not very keen ___ horror films.",
       "answers": [
         [
@@ -5797,17 +5832,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"The salt\" refers to the salt on the table.",
-      "text": "Could you pass me ___ salt, please?",
+      "explanation": "'The' + singular noun can talk about a whole species or type: The whale is the largest animal on Earth.",
+      "text": "___ tiger is in danger of extinction in many parts of Asia.",
       "answers": [
         [
-          "the"
+          "The"
         ]
       ],
       "wrongReasons": {
-        "a": "\"Salt\" is uncountable.",
-        "an": "\"an\" does not work here, because \"Salt\" is uncountable.",
-        "–": "A specific item on the table needs \"the\"."
+        "a": "'A tiger' means one tiger; to talk about the whole species use 'The tiger'.",
+        "an": "'An' is used before vowel sounds, and 'a tiger' would mean only one tiger anyway.",
+        "some": "'Some tiger' is not grammatical with a singular noun and doesn't mean the species."
       }
     },
     {
@@ -5818,18 +5853,19 @@
       "topics": [
         "articles-determiners"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Most of our holiday\" has no extra article.",
-      "text": "We spent ___ most of our holiday by the pool.",
+      "prompt": "Complete the sentence. The missing word starts with \"m\".",
+      "explanation": "'Most of' / 'much of' + the/our/my + noun means the greater part: We spent most of the day at the beach.",
+      "text": "We spent ___ of our holiday by the pool, so we hardly saw the town.",
       "answers": [
         [
-          "–"
+          "most",
+          "much"
         ]
       ],
       "wrongReasons": {
-        "the": "\"Most of\" is followed directly by a determiner, not \"the most of\".",
-        "a": "\"A most of\" is not correct.",
-        "an": "\"An most of\" is not correct."
+        "the most": "'the most of' is not used here; with 'of' + 'our' say 'most of'.",
+        "mostly": "'mostly' is an adverb and can't be followed by 'of'.",
+        "many": "'many' is for plural countable nouns, but 'holiday' here is one period of time."
       }
     },
     {
@@ -5840,9 +5876,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Better than\" is the comparative of \"well\".",
-      "text": "She plays the violin ___ than any other student in the school.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "'Well' is irregular: its comparative is 'better' and its superlative is 'best': He sings better than me.",
+      "text": "She plays the violin ___ (well) than any other student in the school.",
       "answers": [
         [
           "better"
@@ -5863,7 +5899,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Come from\" shows origin.",
+      "explanation": "'Come from' a family, town or country shows origin: He comes from a family of musicians.",
       "text": "She comes ___ a family of doctors and engineers.",
       "answers": [
         [
@@ -5885,17 +5921,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Any of these\" means a free choice.",
-      "text": "Take ___ of these books; they are all interesting.",
+      "explanation": "'By yourself / by herself' means alone, without help: I built the shed all by myself.",
+      "text": "Nobody offered to help her, so she painted the whole flat all by ___.",
       "answers": [
         [
-          "any"
+          "herself"
         ]
       ],
       "wrongReasons": {
-        "none": "\"None\" would deny the choice.",
-        "no": "\"No\" cannot stand alone.",
-        "every": "\"Every\" cannot be followed by \"of these\"."
+        "her": "After 'by' meaning 'alone' use the reflexive 'herself'.",
+        "hers": "'hers' is a possessive pronoun; 'by hers' doesn't mean alone.",
+        "itself": "'itself' refers to a thing; the subject 'she' needs 'herself'."
       }
     },
     {
@@ -5907,7 +5943,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"A rise of\" introduces the amount.",
+      "explanation": "'A rise / an increase of' + amount gives the size of the change; 'in' + noun says what changed: a rise of 5% in prices.",
       "text": "There has been a rise ___ 5% in unemployment.",
       "answers": [
         [
@@ -5929,11 +5965,12 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"During\" is followed by a noun phrase.",
+      "explanation": "'During' or 'in' + a period says when something happens: The shop is closed during August.",
       "text": "The conference will be held ___ the first week of September.",
       "answers": [
         [
-          "during"
+          "during",
+          "in"
         ]
       ],
       "wrongReasons": {
@@ -5950,9 +5987,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Thoroughly\" is an adverb that strengthens the adjective.",
-      "text": "He was ___ pleased with his exam results and celebrated with his friends.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "An adverb such as 'thoroughly' can make an adjective stronger: I thoroughly enjoyed the film.",
+      "text": "He was ___ (thorough) pleased with his exam results and celebrated with his friends.",
       "answers": [
         [
           "thoroughly"
@@ -5973,17 +6010,20 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"One of them\" selects a single person.",
-      "text": "They have two sons. ___ of them lives abroad.",
+      "explanation": "'Another' means one more of the same kind: Can I have another biscuit?",
+      "text": "I've already had one coffee this morning, but I think I'll have ___.",
       "answers": [
         [
-          "One"
+          "another",
+          "another one",
+          "a second",
+          "a second one"
         ]
       ],
       "wrongReasons": {
-        "Each": "\"Each of them lives abroad\" would mean both.",
-        "Both": "\"Both\" would take a plural verb.",
-        "Every": "\"Every of them\" is not grammatical."
+        "other": "'other' cannot stand alone as a pronoun here; use 'another' (= one more).",
+        "an other": "'another' is written as one word.",
+        "the other": "'the other' means the second of two specific things, not one more."
       }
     },
     {
@@ -5995,17 +6035,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"An\" is used before a vowel sound.",
-      "text": "We saw ___ amazing film last night; you should go and see it.",
+      "explanation": "We choose 'a' or 'an' by sound, not spelling: 'one' begins with a /w/ sound, so we say 'a one-way street'.",
+      "text": "This is ___ one-way street, so you can't turn left here.",
       "answers": [
         [
-          "an"
+          "a"
         ]
       ],
       "wrongReasons": {
-        "a": "\"Amazing\" starts with a vowel sound.",
-        "the": "The film has not been mentioned before.",
-        "–": "A singular noun needs an article."
+        "an": "'one' begins with a /w/ sound (like 'won'), so use 'a', not 'an'.",
+        "the": "The street is mentioned here for the first time to describe it, so use 'a'.",
+        "any": "'any one-way street' changes the meaning; we describe this specific street with 'a'."
       }
     },
     {
@@ -6017,11 +6057,12 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Get on well with\" means to have a good relationship.",
+      "explanation": "'Get on (well) with' or 'get along with' means have a good relationship: I get on well with my boss.",
       "text": "He gets ___ well with his colleagues.",
       "answers": [
         [
-          "on"
+          "on",
+          "along"
         ]
       ],
       "wrongReasons": {
@@ -6039,7 +6080,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"No idea\" means no knowledge.",
+      "explanation": "'Have no idea' means not know at all: I have no idea what time it is.",
       "text": "I'm afraid I have no ___ of where she lives.",
       "answers": [
         [
@@ -6047,9 +6088,9 @@
         ]
       ],
       "wrongReasons": {
-        "ideal": "\"Ideal\" means perfect.",
-        "ideas": "\"No ideas\" is not natural here.",
-        "idle": "\"Idle\" means lazy or not working."
+        "ideal": "'ideal' means perfect; it is not the noun meaning knowledge.",
+        "ideas": "'No ideas' is not used to say you don't know something.",
+        "opinion": "'opinion' is what you think about something, not knowledge of a fact."
       }
     },
     {
@@ -6060,9 +6101,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Overwhelmed\" describes how he felt.",
-      "text": "He was ___ by the beauty of the scenery.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "After 'was' + 'by' we need the past participle to describe how someone felt: She was overwhelmed by the support.",
+      "text": "He was ___ (overwhelm) by the beauty of the scenery.",
       "answers": [
         [
           "overwhelmed"
@@ -6083,11 +6124,12 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Impressed by/with\" introduces the cause.",
+      "explanation": "We are 'impressed by' or 'impressed with' something: I was impressed by his English.",
       "text": "We were all impressed ___ the quality of her work.",
       "answers": [
         [
-          "by"
+          "by",
+          "with"
         ]
       ],
       "wrongReasons": {
@@ -6105,7 +6147,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"The + adjective\" refers to a whole group of people.",
+      "explanation": "'The + adjective' refers to a whole group of people: the rich, the poor, the elderly.",
       "text": "___ rich should pay more taxes, according to the new proposal.",
       "answers": [
         [
@@ -6127,17 +6169,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"A\" introduces a singular countable noun.",
-      "text": "It was ___ hot day, so we went to the beach.",
+      "explanation": "'University' begins with a /j/ sound (like 'you'), so it takes 'a': a university, a useful tool.",
+      "text": "My cousin works as ___ university lecturer in Leeds.",
       "answers": [
         [
           "a"
         ]
       ],
       "wrongReasons": {
-        "an": "\"Hot\" starts with a consonant sound.",
-        "the": "A specific day has not been mentioned.",
-        "–": "A singular noun needs an article."
+        "an": "'university' starts with a /j/ sound, not a vowel sound, so use 'a'.",
+        "the": "With 'works as', a job is introduced with 'a', not 'the'.",
+        "one": "'works as one university lecturer' is unnatural; use 'a'."
       }
     },
     {
@@ -6149,7 +6191,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Which\" refers to the whole clause.",
+      "explanation": "', which' can refer back to a whole idea in the previous clause: He offered to help, which was kind of him.",
       "text": "They gave us a free ticket, ___ was very generous.",
       "answers": [
         [
@@ -6171,17 +6213,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Herself\" is the reflexive pronoun.",
-      "text": "She looked at ___ in the mirror and smiled.",
+      "explanation": "'Help yourself (to something)' means take what you want: Help yourselves to drinks!",
+      "text": "Please help ___ to coffee and biscuits while you wait.",
       "answers": [
         [
-          "herself"
+          "yourself",
+          "yourselves"
         ]
       ],
       "wrongReasons": {
-        "her": "\"Her\" refers to another person.",
-        "hers": "\"Hers\" is a possessive pronoun.",
-        "she": "\"She\" is a subject pronoun."
+        "you": "'help you' would mean someone else helps you; 'help yourself' means take what you want.",
+        "your": "'your' needs a noun after it and is not reflexive.",
+        "yourselfs": "The plural of 'yourself' is 'yourselves'."
       }
     },
     {
@@ -6193,11 +6236,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Enough\" follows the adjective.",
+      "explanation": "'Enough' comes after an adjective: The bag isn't big enough for my laptop.",
       "text": "The room isn't ___ for all of us to sit down comfortably.",
       "answers": [
         [
-          "big enough"
+          "big enough",
+          "large enough",
+          "spacious enough"
         ]
       ],
       "wrongReasons": {
@@ -6215,17 +6260,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"A pair of shoes\" is the standard expression.",
-      "text": "I need to buy ___ new shoes for the wedding.",
+      "explanation": "Things made of two matching parts come in a 'pair': a pair of shoes, a pair of glasses.",
+      "text": "I need to buy a new ___ of shoes for the wedding.",
       "answers": [
         [
-          "a pair of"
+          "pair"
         ]
       ],
       "wrongReasons": {
-        "a couple": "\"A couple\" needs \"of\".",
-        "a bit of": "\"A bit of\" is for uncountable nouns.",
-        "a piece of": "\"A piece of\" is for uncountable nouns."
+        "couple": "'a couple of' means about two separate things; matching shoes come in a 'pair'.",
+        "set": "'a set' is a group of things used together, like a set of keys, not two shoes.",
+        "piece": "'a piece of' is used with uncountable nouns like 'advice'."
       }
     },
     {
@@ -6236,9 +6281,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Considerably\" intensifies a comparative.",
-      "text": "Our new office is ___ larger than the old one.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "'Considerably' (= a lot) is an adverb that makes a comparative stronger: Prices are considerably higher this year.",
+      "text": "Our new office is ___ (consider) larger than the old one.",
       "answers": [
         [
           "considerably"
@@ -6259,7 +6304,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"There are\" introduces the existence of something.",
+      "explanation": "'There is / there are' says that something exists: There are too many tourists in summer.",
       "text": "I think ___ are too many cars in the city centre.",
       "answers": [
         [
@@ -6281,7 +6326,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Any\" is used in negatives.",
+      "explanation": "'Any' is used after negative verbs: I don't want any noise while I'm working.",
       "text": "I can't stand ___ noise; I need complete silence.",
       "answers": [
         [
@@ -6303,7 +6348,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Wait for\" introduces what is expected.",
+      "explanation": "We 'wait for' something we expect to happen: We're waiting for the bus.",
       "text": "He has been waiting ___ the results for three weeks.",
       "answers": [
         [
@@ -6311,9 +6356,9 @@
         ]
       ],
       "wrongReasons": {
-        "to": "\"Wait to\" is followed by an infinitive.",
-        "at": "\"Wait at\" suggests a place.",
-        "on": "\"Wait on\" means to serve someone."
+        "to": "'wait to' is followed by a verb, e.g. 'wait to hear', not a noun.",
+        "at": "'wait at' gives a place, e.g. 'wait at the station'.",
+        "on": "'wait on' usually means serve someone, like a waiter."
       }
     },
     {
@@ -6325,7 +6370,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "'Whose' shows possession and can be used for things as well as people: a house whose windows are broken.",
       "text": "The house ___ roof was damaged in the storm has been repaired.",
       "answers": [
         [
@@ -6347,11 +6392,12 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Depend on\" is the fixed collocation.",
+      "explanation": "'Depend on' (formal 'upon') is a fixed collocation: It depends on the weather.",
       "text": "The decision depends ___ how much money we can raise.",
       "answers": [
         [
-          "on"
+          "on",
+          "upon"
         ]
       ],
       "wrongReasons": {
@@ -6369,17 +6415,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Their\" is the possessive adjective.",
-      "text": "Someone has left ___ umbrella in the hall.",
+      "explanation": "'Their' can refer back to 'anyone', 'someone' or 'everyone': Someone has left their keys here.",
+      "text": "If anyone needs help with ___ homework, they can come and see me after class.",
       "answers": [
         [
-          "their"
+          "their",
+          "his or her"
         ]
       ],
       "wrongReasons": {
-        "there": "\"There\" is a place adverb.",
-        "they're": "\"They're\" means \"they are\".",
-        "theirs": "\"Theirs\" is a possessive pronoun."
+        "there": "'there' is about place (over there), not possession.",
+        "they're": "'they're' means 'they are'.",
+        "theirs": "'theirs' is a possessive pronoun and can't go before a noun."
       }
     },
     {
@@ -6391,17 +6438,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Who\" is the subject relative pronoun for people.",
-      "text": "The woman ___ lives next door is a famous author.",
+      "explanation": "After 'a friend of' use a possessive pronoun: a cousin of hers, a colleague of ours.",
+      "text": "I'd like you to meet a friend of ___ from university.",
       "answers": [
         [
-          "who"
+          "mine"
         ]
       ],
       "wrongReasons": {
-        "which": "\"Which\" is used for things.",
-        "whose": "\"Whose\" shows possession.",
-        "whom": "\"Whom\" is used as an object."
+        "me": "After 'a friend of' you need the possessive pronoun 'mine', not 'me'.",
+        "my": "'my' needs a noun after it; at the end of the phrase use 'mine'.",
+        "myself": "'myself' is reflexive; possession needs 'mine'."
       }
     },
     {
@@ -6413,7 +6460,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Good at\" is followed by a gerund.",
+      "explanation": "'Good at' + noun or -ing describes a skill: He's good at fixing computers.",
       "text": "She is very good ___ persuading people to change their minds.",
       "answers": [
         [
@@ -6435,11 +6482,12 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Until\" shows a situation continuing up to a time.",
+      "explanation": "'Until' (informally 'till') shows that a situation continues up to a time: I'll wait until six.",
       "text": "I'll be at the office ___ six o'clock, so you can call me until then.",
       "answers": [
         [
-          "until"
+          "until",
+          "till"
         ]
       ],
       "wrongReasons": {
@@ -6457,7 +6505,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Go up by\" introduces the amount of change.",
+      "explanation": "'Go up / rise by' + amount gives the size of a change: The price went up by 2 euros.",
       "text": "Prices went up ___ 10% last year.",
       "answers": [
         [
@@ -6479,17 +6527,19 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Concerned about\" introduces the thing that worries people.",
+      "explanation": "People are 'concerned about' (or 'concerned by') a problem: Parents are concerned about online safety.",
       "text": "Many people are concerned ___ the effects of climate change.",
       "answers": [
         [
-          "about"
+          "about",
+          "by",
+          "at"
         ]
       ],
       "wrongReasons": {
-        "at": "\"Concerned at\" is less common.",
-        "of": "\"Concerned of\" is not a correct collocation.",
-        "for": "\"Concerned for\" means worried about someone's safety."
+        "of": "'concerned of' is not a correct collocation.",
+        "for": "'concerned for' means worried about someone's safety, not about effects.",
+        "with": "'concerned with' means 'about' a topic (a book concerned with history), not worried."
       }
     },
     {
@@ -6501,17 +6551,17 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Keen on\" is followed by a noun or gerund.",
-      "text": "She's very keen ___ sailing and goes out every weekend.",
+      "explanation": "'Keen to' + base verb means want to do something; 'keen on' + noun or -ing means like something: I'm keen to learn; I'm keen on tennis.",
+      "text": "She's very keen ___ start her new job as soon as possible.",
       "answers": [
         [
-          "on"
+          "to"
         ]
       ],
       "wrongReasons": {
-        "at": "\"Keen at\" is not a correct collocation.",
-        "to": "\"Keen to\" is followed by a verb.",
-        "for": "\"Keen for\" is not a correct collocation."
+        "on": "'keen on' is followed by a noun or -ing; before the base form 'start' use 'keen to'.",
+        "for": "'keen for' is not followed by a verb like 'start'.",
+        "in": "'keen in' is not a correct collocation."
       }
     },
     {
@@ -6522,8 +6572,8 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Much\" can intensify a comparative.",
+      "prompt": "Complete the sentence. The missing word starts with \"m\".",
+      "explanation": "'Much', 'far' or 'a lot' make a comparative stronger: She drives much more slowly now.",
       "text": "He drives ___ more carefully since the accident.",
       "answers": [
         [
@@ -6545,17 +6595,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Some\" is used with uncountable nouns.",
-      "text": "Could you give me ___ information about the train times?",
+      "explanation": "'News' looks plural but is uncountable, so it takes a singular verb: The news is on at six.",
+      "text": "The news ___ not as bad as we had feared.",
       "answers": [
         [
-          "some"
+          "was",
+          "is"
         ]
       ],
       "wrongReasons": {
-        "an": "\"Information\" is uncountable.",
-        "a few": "\"A few\" is for countable nouns.",
-        "many": "\"Many\" is for countable nouns."
+        "were": "'news' is uncountable and takes a singular verb: 'was', not 'were'.",
+        "are": "'news' is uncountable, so use 'is', not 'are'.",
+        "weren't": "The sentence already has 'not', and 'news' needs a singular verb."
       }
     },
     {
@@ -6567,17 +6618,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Another set\" refers to an additional one.",
-      "text": "I've lost my keys. I'll have to ask the landlord for ___.",
+      "explanation": "'Other' + plural noun means additional or different ones: Some people like tea; other people prefer coffee.",
+      "text": "Some of the guests arrived by train; ___ guests came by car.",
       "answers": [
         [
-          "another set"
+          "other",
+          "the other"
         ]
       ],
       "wrongReasons": {
-        "the other set": "\"The other\" suggests only two sets exist.",
-        "others set": "\"Others\" cannot precede a singular noun.",
-        "other set": "\"Other\" cannot precede a singular noun without a determiner."
+        "others": "'others' is a pronoun and is not used before a noun; say 'other guests'.",
+        "another": "'another' is used with singular nouns, but 'guests' is plural.",
+        "an other": "'another' is one word and goes with singular nouns."
       }
     },
     {
@@ -6589,7 +6641,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"A few\" is used with plural countable nouns.",
+      "explanation": "'A few' + plural noun means a small number: Only a few people came to the meeting.",
       "text": "Only ___ people turned up to the lecture, so it was cancelled.",
       "answers": [
         [
@@ -6611,7 +6663,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Allergic to\" is the standard collocation.",
+      "explanation": "We are 'allergic to' something: I'm allergic to nuts.",
       "text": "She is allergic ___ cats, so she can't visit us.",
       "answers": [
         [
@@ -6633,17 +6685,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"An\" is used before a vowel sound.",
-      "text": "She is studying to be ___ architect.",
+      "explanation": "Abbreviations take 'a' or 'an' according to the first sound: 'MP' starts with /e/ ('em'), so we say 'an MP'.",
+      "text": "He has been ___ MP for a small town in Wales since 2019.",
       "answers": [
         [
           "an"
         ]
       ],
       "wrongReasons": {
-        "a": "\"Architect\" starts with a vowel sound.",
-        "the": "The job is not specific.",
-        "–": "A job title needs an article."
+        "a": "'MP' is pronounced 'em-pee', starting with a vowel sound, so use 'an'.",
+        "the": "'the MP for a small town' would point to the only MP already known; here the job is introduced.",
+        "one": "'one MP' stresses the number; to introduce his job use 'an MP'."
       }
     },
     {
@@ -6655,11 +6707,13 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"That\" is common after \"the only\".",
+      "explanation": "After 'the only', 'that' is very common, but 'who' (or formal 'whom') is also correct for people: She's the only person (that) I trust.",
       "text": "She's the only person ___ I can trust completely.",
       "answers": [
         [
-          "that"
+          "that",
+          "who",
+          "whom"
         ]
       ],
       "wrongReasons": {
@@ -6677,17 +6731,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Which\" refers to the whole preceding clause.",
-      "text": "He gave all his money away, ___ was a very generous thing to do.",
+      "explanation": "', which is why' refers back to the whole previous clause and gives a result: I missed the bus, which is why I was late.",
+      "text": "My phone died halfway through the call, ___ is why I didn't ring you back.",
       "answers": [
         [
           "which"
         ]
       ],
       "wrongReasons": {
-        "what": "\"What\" cannot refer back to a clause.",
-        "that": "\"That\" cannot be used after a comma.",
-        "it": "\"It\" would need a conjunction."
+        "that": "'that' can't be used after a comma to refer to a whole clause.",
+        "what": "'what' can't refer back to a previous clause; use ', which'.",
+        "this": "', this is why' joins two sentences with only a comma; use ', which is why'."
       }
     },
     {
@@ -6699,7 +6753,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Ourselves\" is a reflexive pronoun.",
+      "explanation": "Reflexive pronouns can mean 'without help': We decorated the house ourselves.",
       "text": "We had to cook the dinner ___ because the restaurant was closed.",
       "answers": [
         [
@@ -6721,11 +6775,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "Long adjectives form the superlative with \"most\".",
+      "explanation": "Long adjectives form the superlative with 'the most': the most interesting, the most talkative.",
       "text": "She is the ___ person I have ever met; she never stops talking.",
       "answers": [
         [
-          "most talkative"
+          "most talkative",
+          "chattiest",
+          "most chatty"
         ]
       ],
       "wrongReasons": {
@@ -6743,11 +6799,12 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"More interested ... than\" is a comparative.",
+      "explanation": "'More/less + adjective + than' compares two people or things: She's more interested in art than I am.",
       "text": "Neither of them is ___ interested in politics than I am.",
       "answers": [
         [
-          "more"
+          "more",
+          "less"
         ]
       ],
       "wrongReasons": {
@@ -6765,7 +6822,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Too\" shows an excess.",
+      "explanation": "'Too + adjective (+ to-infinitive)' means more than is acceptable: The box was too heavy to lift.",
       "text": "The shop was ___ crowded to move around in.",
       "answers": [
         [
@@ -6787,7 +6844,7 @@
         "work-education-technology"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"a\".",
-      "explanation": "\"Address a problem\" means to deal with it.",
+      "explanation": "'Address a problem' (formal) means start to deal with it: The government must address the housing shortage.",
       "text": "We need to ___ the problem before it becomes more serious.",
       "answers": [
         [
@@ -6808,18 +6865,18 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Shocked\" describes how she felt.",
-      "text": "She was ___ by the news that her friend had been arrested.",
+      "prompt": "Complete the sentence. The missing word starts with \"l\".",
+      "explanation": "'Lose' (verb) means no longer have something; 'loose' (adjective) means not tight: Don't lose your keys. These jeans are loose.",
+      "text": "If you ___ your passport while you are abroad, contact the nearest embassy immediately.",
       "answers": [
         [
-          "shocked"
+          "lose"
         ]
       ],
       "wrongReasons": {
-        "shocking": "\"Shocking\" describes the cause.",
-        "shock": "\"Shock\" is a verb or noun.",
-        "shocks": "\"Shocks\" is a verb form."
+        "loose": "'loose' is an adjective meaning not tight; the verb is 'lose'.",
+        "lost": "In a first conditional the if-clause uses the present simple: 'If you lose'.",
+        "loss": "'loss' is a noun; after 'you' you need the verb 'lose'."
       }
     },
     {
@@ -6831,11 +6888,14 @@
         "work-education-technology"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"p\".",
-      "explanation": "After \"to\" the verb is in the base form.",
+      "explanation": "We 'prepare' (or 'produce') a report, meaning write it: She prepared a report for the board.",
       "text": "The new employee was asked to ___ a report on the company's sales.",
       "answers": [
         [
-          "prepare"
+          "prepare",
+          "produce",
+          "present",
+          "provide"
         ]
       ],
       "wrongReasons": {
@@ -6852,18 +6912,18 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Complete the sentence. The missing word starts with \"m\".",
-      "explanation": "\"Met\" is the past simple.",
-      "text": "We ___ each other at university and have been friends since.",
+      "prompt": "Complete the sentence. The missing word starts with \"h\".",
+      "explanation": "'Be/get held up' means be delayed: Our flight was held up by fog.",
+      "text": "Sorry I'm late; I got ___ up in traffic on the motorway.",
       "answers": [
         [
-          "met"
+          "held"
         ]
       ],
       "wrongReasons": {
-        "meet": "The sentence is in the past.",
-        "have met": "A finished time calls for the past simple.",
-        "were meeting": "The continuous does not fit."
+        "hold": "After 'got' you need the past participle 'held'.",
+        "hung": "'hung up' means ended a phone call, not delayed.",
+        "hit": "'hit up' doesn't mean delayed; use 'held up'."
       }
     },
     {
@@ -6875,7 +6935,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Come into effect\" is the fixed expression.",
+      "explanation": "A law or rule 'comes into effect' when it starts to apply: The new rules come into effect on Monday.",
       "text": "The new law will come ___ effect next January.",
       "answers": [
         [
@@ -6897,7 +6957,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"An\" is used before a vowel sound.",
+      "explanation": "Use 'an' before a vowel sound and 'a' before a consonant sound: an engineer, a doctor.",
       "text": "She has been working as ___ engineer for a multinational company since 2015.",
       "answers": [
         [
@@ -6918,18 +6978,18 @@
       "topics": [
         "travel-places-leisure"
       ],
-      "prompt": "Complete the sentence. The missing word starts with \"s\".",
-      "explanation": "\"Stayed\" is the past simple.",
-      "text": "We ___ in a small village in the south of France for two weeks.",
+      "prompt": "Complete the sentence. The missing word starts with \"v\".",
+      "explanation": "A 'view' is what you can see from a place: We have a lovely view of the mountains from our balcony.",
+      "text": "Our hotel room had a stunning ___ of the sea.",
       "answers": [
         [
-          "stayed"
+          "view"
         ]
       ],
       "wrongReasons": {
-        "stay": "The sentence is in the past.",
-        "staying": "An auxiliary is missing.",
-        "stays": "\"stays\" does not work here, because the sentence is in the past."
+        "vision": "'vision' is the ability to see or an idea for the future, not what you see from a window.",
+        "sight": "'sight' is the ability to see or something you see once; from a room you have a 'view'.",
+        "visit": "'visit' means going to see a place, not what you can see from a room."
       }
     },
     {
@@ -6941,7 +7001,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Some\" combines with a plural noun.",
+      "explanation": "'Some' is used with plural nouns in positive sentences: I'd like to make some new friends.",
       "text": "I'd like to meet ___ other people who share my interest in photography.",
       "answers": [
         [
@@ -6963,7 +7023,7 @@
         "work-education-technology"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"r\".",
-      "explanation": "\"Recruits\" are new employees.",
+      "explanation": "'Recruits' are people who have just joined an organisation: The army trains its new recruits for twelve weeks.",
       "text": "The bank offers training to all new ___.",
       "answers": [
         [
@@ -6985,7 +7045,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Which\" is used for a limited choice.",
+      "explanation": "'Which (of)' is used to choose from a limited number: Which of these two bags do you prefer?",
       "text": "I'm not sure ___ of the two coats I prefer.",
       "answers": [
         [
@@ -7007,7 +7067,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Dressed in\" introduces clothing.",
+      "explanation": "'Dressed in' + colour or clothes: She was dressed in a red coat.",
       "text": "She was dressed ___ black from head to foot.",
       "answers": [
         [
@@ -7029,7 +7089,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Out of the question\" means impossible.",
+      "explanation": "'Out of the question' means impossible or not allowed: A pay rise is out of the question this year.",
       "text": "I'm afraid your request is ___ question. We simply don't have the budget.",
       "answers": [
         [
@@ -7051,11 +7111,13 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Whom\" is the object relative pronoun.",
+      "explanation": "When the relative pronoun is the object, use 'who', 'that' or formal 'whom' (or leave it out): the woman (who) you spoke to.",
       "text": "The woman ___ you spoke to is my boss.",
       "answers": [
         [
-          "whom"
+          "whom",
+          "who",
+          "that"
         ]
       ],
       "wrongReasons": {
@@ -7073,11 +7135,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Each other\" is a reciprocal pronoun.",
+      "explanation": "'Each other' or 'one another' shows that two or more people do the same thing to the other(s): They looked at each other.",
       "text": "We looked at ___ in surprise when we heard the news.",
       "answers": [
         [
-          "each other"
+          "each other",
+          "one another"
         ]
       ],
       "wrongReasons": {
@@ -7095,17 +7158,16 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "We omit the article when the place is used for its main purpose.",
-      "text": "The children walk to ___ school every morning, even when it rains.",
+      "explanation": "With 'school', 'hospital', 'prison' and 'church' we use no article for their normal purpose (go to school = study), but 'the' when we visit the building for another reason: Dad went to the school for a meeting.",
+      "text": "My mother went to ___ school to talk to my teacher about my marks.",
       "answers": [
         [
-          "–"
+          "the"
         ]
       ],
       "wrongReasons": {
-        "the": "\"The school\" would refer to a building rather than the activity of studying.",
-        "a": "\"A school\" would mean any building.",
-        "an": "\"An\" is only used before vowel sounds."
+        "a": "'a school' means any school; she went to the specific school where her child studies.",
+        "an": "'an' is used before vowel sounds, and 'school' needs 'the' here anyway."
       }
     },
     {
@@ -7117,15 +7179,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"His\" agrees with a male singular reference.",
+      "explanation": "After 'neither of' + plural noun, a following pronoun can be singular ('his/her') or, informally, 'their': Neither of the boys has done his homework.",
       "text": "Neither of my brothers has finished ___ homework yet.",
       "answers": [
         [
-          "his"
+          "his",
+          "their"
         ]
       ],
       "wrongReasons": {
-        "their": "\"Their\" is possible informally, but \"his\" is more precise here.",
         "its": "\"Its\" refers to things.",
         "him": "\"Him\" is an object pronoun."
       }
@@ -7139,7 +7201,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Hardly anything\" means almost nothing.",
+      "explanation": "'Hardly anything' means almost nothing; 'hardly' is already negative: There was hardly anyone there.",
       "text": "There was hardly ___ left in the fridge, so we ordered a pizza.",
       "answers": [
         [
@@ -7161,11 +7223,12 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"b\".",
-      "explanation": "\"Bumpy\" describes a rough flight.",
+      "explanation": "A 'bumpy' flight or road is rough and shakes you: The road to the village was very bumpy.",
       "text": "The flight was so ___ that I could hardly sleep.",
       "answers": [
         [
-          "bumpy"
+          "bumpy",
+          "bad"
         ]
       ],
       "wrongReasons": {
@@ -7183,7 +7246,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"None\" is used for three or more.",
+      "explanation": "'None of' is used for three or more; 'neither of' for exactly two: None of my three brothers can swim.",
       "text": "I've tried three of these keys, but ___ of them fits the lock.",
       "answers": [
         [
@@ -7205,17 +7268,16 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"A\" introduces a singular countable noun.",
-      "text": "I need to buy ___ new pair of shoes before the wedding.",
+      "explanation": "Names of rivers, seas and oceans take 'the': the Nile, the Mediterranean, the Pacific.",
+      "text": "___ Thames flows through the centre of London.",
       "answers": [
         [
-          "a"
+          "The"
         ]
       ],
       "wrongReasons": {
-        "the": "A specific pair has not been mentioned.",
-        "an": "\"New\" starts with a consonant sound.",
-        "–": "A singular noun needs an article."
+        "a": "'A Thames' is wrong; the name of a river takes 'the'.",
+        "an": "'An' is used before vowel sounds, and river names take 'the'."
       }
     },
     {
@@ -7227,7 +7289,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Divided into\" shows the parts that result.",
+      "explanation": "'Divide into' shows the parts that result: The class was divided into four groups.",
       "text": "The book is divided ___ ten chapters, each with an exercise.",
       "answers": [
         [
@@ -7235,9 +7297,9 @@
         ]
       ],
       "wrongReasons": {
-        "in": "\"Divided in\" is possible but \"into\" is the standard form with a result.",
-        "to": "\"Divided to\" is not correct.",
-        "by": "\"Divided by\" is used in arithmetic."
+        "in": "'divided in' is used for halves ('divided in two'), but for a number of parts use 'divided into'.",
+        "to": "'divided to' is not correct.",
+        "by": "'divided by' is used in maths (10 divided by 2)."
       }
     },
     {
@@ -7249,7 +7311,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Succeed in\" is followed by a gerund.",
+      "explanation": "'Succeed in' is followed by the -ing form: She succeeded in passing all her exams.",
       "text": "The company has succeeded ___ opening three new branches this year.",
       "answers": [
         [
@@ -7270,18 +7332,18 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Careful\" is an adjective that describes a driver who pays attention.",
-      "text": "He is a very ___ driver and has never had an accident.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "'Careful' is the adjective from 'care' and describes someone who pays attention: Be careful on the ice.",
+      "text": "He is a very ___ (care) driver and has never had an accident.",
       "answers": [
         [
           "careful"
         ]
       ],
       "wrongReasons": {
-        "care": "\"Care\" is a noun or verb.",
-        "carefully": "\"Carefully\" is an adverb.",
-        "careless": "\"Careless\" means not paying attention."
+        "careless": "'careless' means not paying attention, which doesn't match 'never had an accident'.",
+        "carefully": "'carefully' is an adverb; before the noun 'driver' you need an adjective.",
+        "caring": "'caring' means kind to others, not attentive when driving."
       }
     },
     {
@@ -7293,17 +7355,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Only a few\" means a small number.",
-      "text": "___ few of my friends know about my plans.",
+      "explanation": "'Few' + plural noun means not many (a negative idea): Very few students failed the test.",
+      "text": "Very ___ people know about my plans, so please keep them secret.",
       "answers": [
         [
-          "Only a"
+          "few"
         ]
       ],
       "wrongReasons": {
-        "Only": "\"Only few\" is possible but changes the meaning to almost none.",
-        "A only": "The word order is wrong.",
-        "Few only": "\"Few only\" does not work here, because the word order is wrong."
+        "little": "'little' is used with uncountable nouns; 'people' is plural countable.",
+        "a few": "'very a few' is not English; use 'very few'.",
+        "much": "'much' is used with uncountable nouns."
       }
     },
     {
@@ -7315,7 +7377,7 @@
         "work-education-technology"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"r\".",
-      "explanation": "\"Of\" is followed by a gerund.",
+      "explanation": "After a preposition like 'of' we use the -ing form: a policy of rewarding good work.",
       "text": "The company has a policy of ___ staff who perform well.",
       "answers": [
         [
@@ -7337,7 +7399,7 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Difference between\" compares two things.",
+      "explanation": "'Difference between A and B' compares two things: What's the difference between these two phones?",
       "text": "There is a big difference ___ living in a city and living in a village.",
       "answers": [
         [
@@ -7358,18 +7420,18 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Complete the sentence. The missing word starts with \"c\".",
-      "explanation": "\"Cry over spilt milk\" means to regret what is done.",
-      "text": "It's no use ___ over spilt milk; what's done is done.",
+      "prompt": "Complete the sentence. The missing word starts with \"i\".",
+      "explanation": "'Inherit' means receive money or property from someone who has died: He inherited his father's house.",
+      "text": "She ___ a lot of money from her grandmother last year.",
       "answers": [
         [
-          "crying"
+          "inherited"
         ]
       ],
       "wrongReasons": {
-        "weeping": "\"Weeping over spilt milk\" is not the idiom.",
-        "shouting": "\"Shouting over spilt milk\" is not the idiom.",
-        "sighing": "\"Sighing over spilt milk\" is not the idiom."
+        "inheritance": "'inheritance' is a noun; the sentence needs a past tense verb.",
+        "inherit": "The action was 'last year', so use the past simple 'inherited'.",
+        "heired": "'heired' is not a word; 'heir' is a noun for the person who inherits."
       }
     },
     {
@@ -7381,17 +7443,18 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"s\".",
-      "explanation": "\"Set off for\" means to begin a journey.",
+      "explanation": "'Set off / set out (for)' means start a journey: We set off for the coast at dawn.",
       "text": "He packed his bags and ___ for the airport.",
       "answers": [
         [
-          "set off"
+          "set off",
+          "set out"
         ]
       ],
       "wrongReasons": {
-        "set in": "\"Set in\" does not fit.",
-        "set out": "\"Set out\" is followed by \"to\".",
-        "set about": "\"Set about\" is followed by a gerund."
+        "set in": "'set in' is used when bad weather or a problem starts and continues.",
+        "set up": "'set up' means establish or prepare something.",
+        "set about": "'set about' means start doing a task and is followed by -ing."
       }
     },
     {
@@ -7425,17 +7488,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Both of my parents\" is the correct structure.",
-      "text": "Both ___ my parents work in the same hospital.",
+      "explanation": "Before an object pronoun, 'both' needs 'of': both of them, both of us. Before a noun 'of' is optional: both (of) my parents.",
+      "text": "Both ___ them work in the same hospital as nurses.",
       "answers": [
         [
           "of"
         ]
       ],
       "wrongReasons": {
-        "–": "\"Both\" before a possessive needs \"of\" or a determiner.",
-        "for": "\"Both for\" is not a correct pattern.",
-        "with": "\"Both with\" is not a correct pattern."
+        "for": "'both for them' is not a pattern; use 'both of them'.",
+        "with": "'both with them' changes the meaning; the pattern is 'both of them'.",
+        "from": "'both from them' is not correct; say 'both of them'."
       }
     },
     {
@@ -7469,17 +7532,21 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "A \"link\" is a connection.",
+      "explanation": "A 'link' or 'connection' between two things means one is related to the other: There's a clear link between diet and health.",
       "text": "There is a strong ___ between smoking and heart disease.",
       "answers": [
         [
-          "link"
+          "link",
+          "connection",
+          "correlation",
+          "relationship",
+          "association"
         ]
       ],
       "wrongReasons": {
-        "linking": "\"Linking\" is a participle.",
-        "linked": "\"Linked\" is a participle.",
-        "lank": "\"Lank\" means long and limp."
+        "linking": "'linking' is an -ing form; after 'a strong' you need a noun.",
+        "linked": "'linked' is an adjective or participle, not a noun.",
+        "connect": "'connect' is a verb; the noun is 'connection'."
       }
     },
     {
@@ -7513,17 +7580,19 @@
         "society-health-environment"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"c\".",
-      "explanation": "\"Causes\" are reasons that make something happen.",
+      "explanation": "'The causes of' something are the reasons it happens: Experts disagree about the causes of the crisis.",
       "text": "The film raises important questions about the ___ of poverty.",
       "answers": [
         [
-          "causes"
+          "causes",
+          "cause",
+          "consequences"
         ]
       ],
       "wrongReasons": {
-        "cause": "The plural is needed after \"the\" and before \"of poverty\".",
-        "caused": "\"Caused\" is a participle.",
-        "causing": "\"Causing\" is a participle."
+        "caused": "'caused' is a verb form; after 'the' you need a noun.",
+        "causing": "'causing' is a verb form; the noun is 'cause(s)'.",
+        "cases": "'cases' are examples or instances, not the reasons behind poverty."
       }
     },
     {
@@ -7557,11 +7626,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Who\" is the subject.",
+      "explanation": "In a cleft sentence ('It was X who/that...') use 'who' or 'that' for a person: It was my sister who called.",
       "text": "It was the manager ___ decided to close the shop.",
       "answers": [
         [
-          "who"
+          "who",
+          "that"
         ]
       ],
       "wrongReasons": {
@@ -7587,9 +7657,9 @@
         ]
       ],
       "wrongReasons": {
-        "batteries": "\"Running out of batteries\" is less natural for one phone.",
-        "bat": "\"Bat\" is an animal or a piece of sports equipment.",
-        "power": "\"Power\" is also possible, but \"battery\" is the usual word."
+        "batteries": "A phone has one battery, so we say 'running out of battery'.",
+        "bat": "'bat' is an animal or a piece of sports equipment.",
+        "batery": "Check the spelling: 'battery' has a double 't'."
       }
     },
     {
@@ -7623,17 +7693,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"An\" is used before a vowel sound.",
-      "text": "We saw ___ elephant at the zoo yesterday.",
+      "explanation": "Choose 'a' or 'an' by the first sound, not the first letter: 'MP' starts with the sound /em/, so 'an MP', 'an hour'.",
+      "text": "She works as ___ MP for a small constituency in Wales.",
       "answers": [
         [
           "an"
         ]
       ],
       "wrongReasons": {
-        "a": "\"Elephant\" starts with a vowel sound.",
-        "the": "The elephant has not been mentioned before.",
-        "–": "A singular noun needs an article."
+        "a": "'MP' is said /em-pee/, which starts with a vowel sound, so use 'an'.",
+        "the": "We are saying what her job is, so we use the indefinite article.",
+        "–": "A singular job noun after 'works as' needs an article."
       }
     },
     {
@@ -7645,17 +7715,18 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Fed up with\" is the standard collocation.",
+      "explanation": "'Fed up with' (or informally 'fed up of') means bored or annoyed with something: I'm fed up with this weather.",
       "text": "She is fed up ___ doing the same job every day.",
       "answers": [
         [
-          "with"
+          "with",
+          "of"
         ]
       ],
       "wrongReasons": {
-        "of": "\"Fed up of\" is informal and less standard.",
-        "from": "\"Fed up from\" is not correct.",
-        "at": "\"Fed up at\" is not correct."
+        "from": "'fed up from' is not correct; say 'fed up with'.",
+        "at": "'fed up at' is not correct; say 'fed up with'.",
+        "about": "'fed up about' is not the usual phrase; say 'fed up with'."
       }
     },
     {
@@ -7689,17 +7760,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"So much/a lot that\" shows a consequence.",
+      "explanation": "Use 'such' before 'a lot (of)' and 'so' before 'much/many' to show a result: I have such a lot to do that I can't go out.",
       "text": "I have ___ a lot to do this week that I can't go out.",
       "answers": [
         [
-          "so"
+          "such"
         ]
       ],
       "wrongReasons": {
-        "such": "\"Such a lot\" is not used in this pattern.",
-        "very": "\"Very\" cannot be followed by \"that\" here.",
-        "too": "\"Too\" does not fit with \"that\" here."
+        "so": "'so' goes before 'much' or 'many' (so much to do), not before 'a lot'.",
+        "very": "'very' can't be followed by a 'that' clause of result.",
+        "too": "'too' shows excess and isn't followed by a 'that' clause."
       }
     },
     {
@@ -7737,7 +7808,8 @@
       "text": "We were very impressed ___ the quality of the service.",
       "answers": [
         [
-          "by"
+          "by",
+          "with"
         ]
       ],
       "wrongReasons": {
@@ -7798,18 +7870,18 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Considerably\" intensifies a comparative.",
-      "text": "The results were ___ better than we had hoped.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "Use an adverb such as 'considerably', 'much' or 'far' to make a comparative stronger: This hotel is considerably cheaper.",
+      "text": "The results were ___ (consider) better than we had hoped.",
       "answers": [
         [
           "considerably"
         ]
       ],
       "wrongReasons": {
-        "considerable": "An adverb is needed to modify a comparative.",
-        "considering": "\"Considering\" is a participle.",
-        "consideration": "A noun does not fit here."
+        "considerable": "'considerable' is an adjective; to modify a comparative you need the adverb 'considerably'.",
+        "considering": "'considering' is a preposition or verb form, not an adverb of degree.",
+        "consideration": "'consideration' is a noun and can't modify 'better'."
       }
     },
     {
@@ -7821,17 +7893,20 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "A \"gap\" is a space or difference.",
+      "explanation": "A 'gap' (or 'divide') between two groups is a big difference between them: the gap between rich and poor.",
       "text": "The ___ between rich and poor countries is growing.",
       "answers": [
         [
-          "gap"
+          "gap",
+          "difference",
+          "divide",
+          "inequality"
         ]
       ],
       "wrongReasons": {
-        "gape": "\"Gape\" means to stare with an open mouth.",
-        "gasp": "\"Gasp\" means to breathe in suddenly.",
-        "gain": "\"Gain\" means to obtain."
+        "different": "'different' is an adjective; after 'The' you need a noun.",
+        "distance": "'distance' is about physical space between places, not economic difference.",
+        "space": "'space' is physical room, not a difference between groups."
       }
     },
     {
@@ -7887,11 +7962,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"That\" is a relative pronoun for things.",
+      "explanation": "For things, use 'that' or 'which' (or leave it out) as the object of a relative clause: the book (that) I lent you.",
       "text": "This is the film ___ I told you about.",
       "answers": [
         [
-          "that"
+          "that",
+          "which"
         ]
       ],
       "wrongReasons": {
@@ -7917,9 +7993,9 @@
         ]
       ],
       "wrongReasons": {
-        "works": "\"Works\" refers to factories.",
-        "works'": "This is not a correct plural.",
-        "labours": "\"Labours\" refers to hard efforts."
+        "job": "'hundreds of workers' lost many jobs, so use the plural 'jobs'.",
+        "works": "'works' means a factory or building work, not employment.",
+        "journeys": "'journeys' are trips, which doesn't fit losing employment."
       }
     },
     {
@@ -7931,17 +8007,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Too much\" is used with uncountable nouns.",
-      "text": "There is ___ traffic in the city centre at this time of day, so we should take the bus.",
+      "explanation": "'So + much/many + noun + that' shows a result: There was so much noise that I couldn't sleep.",
+      "text": "There's ___ much traffic in the city centre at this time of day that it's quicker to walk.",
       "answers": [
         [
-          "too much"
+          "so"
         ]
       ],
       "wrongReasons": {
-        "too many": "\"Traffic\" is uncountable, so \"many\" is wrong.",
-        "a few": "\"A few\" is used with plural countable nouns.",
-        "several": "\"Several\" is used with plural countable nouns."
+        "too": "'too much' shows excess but isn't followed by a 'that' clause of result.",
+        "such": "'such' goes before a noun phrase ('such a lot of traffic'), not before 'much'.",
+        "very": "'very much' can't be followed by a 'that' clause of result."
       }
     },
     {
@@ -7974,9 +8050,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
       "explanation": "\"Shocked\" describes how a person feels.",
-      "text": "I was ___ by his rude behaviour towards the waiter.",
+      "text": "I was ___ (shock) by his rude behaviour towards the waiter.",
       "answers": [
         [
           "shocked"
@@ -8063,11 +8139,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Who\" is the subject.",
+      "explanation": "Use 'who' or 'that' for people when the pronoun is the subject of the clause: the woman who/that runs the café.",
       "text": "I'd like to talk to the person ___ is in charge.",
       "answers": [
         [
-          "who"
+          "who",
+          "that"
         ]
       ],
       "wrongReasons": {
@@ -8128,18 +8205,18 @@
       "topics": [
         "articles-determiners"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"A couple of\" means about two.",
-      "text": "I'd like to see ___ of the new films this month, but I'm very busy.",
+      "prompt": "Complete the sentence. The missing word starts with \"c\".",
+      "explanation": "'A couple of' means two or a small number: I'll be back in a couple of minutes.",
+      "text": "I'd like to see a ___ of the new films this month, but I'm very busy.",
       "answers": [
         [
-          "a couple"
+          "couple"
         ]
       ],
       "wrongReasons": {
-        "a pair": "\"A pair\" is used for two matching items.",
-        "a few of": "This would need a different word order.",
-        "several": "\"Several\" cannot be followed directly by \"of\" in this structure."
+        "couples": "In 'a couple of', 'couple' stays singular.",
+        "pair": "'a pair of' is for two things used together (a pair of shoes), not for films.",
+        "coupel": "Check the spelling: 'couple'."
       }
     },
     {
@@ -8151,17 +8228,17 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Run short of\" means to have too little left.",
+      "explanation": "'Run short of' (or informally 'short on') means have too little of something left: We're running short of milk.",
       "text": "We ran short ___ petrol, so we had to stop.",
       "answers": [
         [
-          "of"
+          "of",
+          "on"
         ]
       ],
       "wrongReasons": {
-        "for": "\"Short for\" has a different meaning.",
-        "in": "\"Short in\" is not correct.",
-        "on": "\"Short on\" is possible but less common with \"run\"."
+        "for": "'short for' means an abbreviation (Tom is short for Thomas).",
+        "in": "'short in' is not correct; say 'short of'."
       }
     },
     {
@@ -8221,7 +8298,8 @@
       "text": "I don't like this shirt. Could you show me ___ one?",
       "answers": [
         [
-          "another"
+          "another",
+          "a different"
         ]
       ],
       "wrongReasons": {
@@ -8260,18 +8338,18 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Opened\" is the past simple.",
-      "text": "The mayor ___ the new library last Friday.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "After 'The' and before 'of' we need a noun; the noun for the event is 'opening': the opening of the exhibition.",
+      "text": "The ___ (open) of the new library has been delayed until next spring.",
       "answers": [
         [
-          "opened"
+          "opening"
         ]
       ],
       "wrongReasons": {
-        "opening": "A past form is needed.",
-        "open": "\"open\" does not work here, because a past form is needed.",
-        "opens": "\"opens\" does not work here, because a past form is needed."
+        "open": "'open' is a verb or adjective; here you need a noun.",
+        "opened": "'opened' is a verb form; after 'The' you need a noun.",
+        "openness": "'openness' means being honest and frank, not the event of opening a building."
       }
     },
     {
@@ -8327,11 +8405,12 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Both of my keys\" refers to two.",
+      "explanation": "Use 'both of' for two things and 'all of' for more than two: I've lost both of my gloves.",
       "text": "I've lost ___ of my keys; I can't find them anywhere.",
       "answers": [
         [
-          "both"
+          "both",
+          "all"
         ]
       ],
       "wrongReasons": {
@@ -8349,11 +8428,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Could bear\" uses the base form.",
+      "explanation": "After a modal like 'could' use the base form; 'can't bear / can't stand' means find something impossible to accept: I can't stand the noise.",
       "text": "I could hardly ___ the heat in the room, so I opened a window.",
       "answers": [
         [
-          "bear"
+          "bear",
+          "stand",
+          "tolerate",
+          "take",
+          "endure"
         ]
       ],
       "wrongReasons": {
@@ -8371,11 +8454,13 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Disappointed with/at\" introduces what caused disappointment.",
+      "explanation": "We are 'disappointed with/by/at' a result or thing: He was disappointed with his score.",
       "text": "She was disappointed ___ the results of her exam.",
       "answers": [
         [
-          "with"
+          "with",
+          "at",
+          "by"
         ]
       ],
       "wrongReasons": {
@@ -8481,17 +8566,21 @@
         "work-education-technology"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"p\".",
-      "explanation": "A \"programme\" is a planned series of activities.",
+      "explanation": "A 'programme' (US 'program') is a planned series of activities: a training programme for new staff.",
       "text": "The school has introduced a new ___ for pupils who need extra help in maths.",
       "answers": [
         [
-          "programme"
+          "programme",
+          "program",
+          "project",
+          "plan",
+          "policy"
         ]
       ],
       "wrongReasons": {
-        "program": "\"Program\" is mostly used for computers in British English.",
-        "project": "\"Project\" is a piece of work.",
-        "progress": "\"Progress\" is development."
+        "progress": "'progress' means improvement over time, not a plan of activities.",
+        "programm": "Check the spelling: 'programme' (British) or 'program' (American).",
+        "process": "'process' is a series of steps to do something, not a support plan for pupils."
       }
     },
     {
@@ -8617,7 +8706,8 @@
       "text": "The hotel was clean and comfortable, but the staff were not very ___.",
       "answers": [
         [
-          "helpful"
+          "helpful",
+          "hospitable"
         ]
       ],
       "wrongReasons": {
@@ -8657,17 +8747,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Any\" is used in negative sentences.",
-      "text": "I don't think ___ of them knew about the surprise.",
+      "explanation": "'Hardly' is already negative, so it is followed by 'any', not 'no' or 'none': There was hardly any food left.",
+      "text": "Hardly ___ of the guests knew about the surprise party.",
       "answers": [
         [
           "any"
         ]
       ],
       "wrongReasons": {
-        "no": "\"No\" produces a double negative.",
-        "none": "\"None\" produces a double negative.",
-        "some": "\"Some\" is not used here."
+        "none": "'hardly' is already negative, so 'hardly none' makes a double negative.",
+        "some": "After a negative word like 'hardly' we use 'any', not 'some'.",
+        "no": "'hardly no' is a double negative; use 'hardly any'."
       }
     },
     {
@@ -8679,17 +8769,19 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Some\" is used with uncountable nouns in this sense.",
-      "text": "I need ___ advice about which course to choose; can you help?",
+      "explanation": "'Advice' is uncountable, so for one item we say 'a piece of advice' or 'a bit of advice': She gave me a useful piece of advice.",
+      "text": "Let me give you a ___ of advice: always read the contract before you sign it.",
       "answers": [
         [
-          "some"
+          "piece",
+          "bit",
+          "word"
         ]
       ],
       "wrongReasons": {
-        "an": "\"Advice\" is uncountable and cannot take \"an\".",
-        "a": "\"Advice\" is uncountable and cannot take \"a\".",
-        "many": "\"Many\" is used with countable plural nouns."
+        "peace": "'peace' means no war; the word you need is 'piece'.",
+        "part": "'a part of advice' is not used; say 'a piece of advice'.",
+        "advice": "'a advice of advice' repeats the noun; 'advice' is uncountable, so use 'a piece of advice'."
       }
     },
     {
@@ -8701,11 +8793,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Who\" is the subject.",
+      "explanation": "Use 'who' or 'that' as the subject of a relative clause about a person: Is there anyone who/that speaks French?",
       "text": "Is there anyone ___ can help me with this exercise?",
       "answers": [
         [
-          "who"
+          "who",
+          "that"
         ]
       ],
       "wrongReasons": {
@@ -8745,17 +8838,20 @@
         "everyday-life"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"a\".",
-      "explanation": "\"Good at\" is followed by -ing.",
-      "text": "I'm not very good ___ remembering names.",
+      "explanation": "'Adapt / adjust to' something means change so you can deal with a new situation: Children adapt to new schools quickly.",
+      "text": "It took me months to ___ to the cold weather when I moved to Norway.",
       "answers": [
         [
-          "at"
+          "adjust",
+          "adapt",
+          "acclimatise",
+          "acclimatize"
         ]
       ],
       "wrongReasons": {
-        "in": "\"Good in\" is not used with a gerund of skill.",
-        "on": "\"Good on\" is not a standard collocation.",
-        "for": "\"Good for\" means beneficial."
+        "adopt": "'adopt' means take as your own (adopt a child, an idea); 'adapt' means change to fit new conditions.",
+        "adapted": "After 'to' in 'took me months to ...' use the base form: 'to adapt'.",
+        "accustom": "'accustom' needs 'yourself': 'accustom yourself to'; the simple verb here is 'adapt' or 'adjust'."
       }
     },
     {
@@ -8767,17 +8863,17 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Famous for\" introduces the reason for fame.",
-      "text": "He is famous ___ his generous donations to charity.",
+      "explanation": "We praise someone 'for' something they did: The firefighters were praised for their bravery.",
+      "text": "He was praised ___ his generous donations to charity.",
       "answers": [
         [
           "for"
         ]
       ],
       "wrongReasons": {
-        "of": "\"Famous of\" is not a correct collocation.",
-        "with": "\"Famous with\" is not a correct collocation.",
-        "by": "\"Famous by\" is not a correct collocation."
+        "of": "'praised of' is not correct; the reason comes after 'for'.",
+        "about": "'praised about' is not used; say 'praised for'.",
+        "with": "'praised with' is not correct; say 'praised for'."
       }
     },
     {
@@ -8789,11 +8885,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"A lot\" intensifies a comparative.",
+      "explanation": "To make a comparative stronger or weaker use 'much', 'far', 'a lot', 'a bit' or 'slightly', not 'very': The trip was much longer than we thought.",
       "text": "The meeting was ___ longer than we had planned.",
       "answers": [
         [
-          "a lot"
+          "a lot",
+          "much",
+          "far",
+          "even",
+          "slightly",
+          "a bit",
+          "a little",
+          "considerably",
+          "significantly"
         ]
       ],
       "wrongReasons": {
@@ -8837,7 +8941,8 @@
       "text": "They set ___ early in the morning to avoid the traffic.",
       "answers": [
         [
-          "off"
+          "off",
+          "out"
         ]
       ],
       "wrongReasons": {
@@ -8854,18 +8959,18 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Slightly\" modifies a comparative.",
-      "text": "The test was ___ easier than I expected.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "Use the adverb 'slightly' (a little) before a comparative: This one is slightly cheaper.",
+      "text": "The test was ___ (slight) easier than I expected.",
       "answers": [
         [
           "slightly"
         ]
       ],
       "wrongReasons": {
-        "slight": "\"Slight\" is an adjective.",
-        "slightness": "\"Slightness\" is a noun.",
-        "slighter": "A comparative is not needed."
+        "slight": "'slight' is an adjective; before a comparative you need the adverb 'slightly'.",
+        "slighter": "'easier' is already a comparative; you need an adverb, 'slightly'.",
+        "slightness": "'slightness' is a noun and can't modify 'easier'."
       }
     },
     {
@@ -8898,18 +9003,18 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Dishonest\" is the adjective.",
-      "text": "He is such a ___ person that nobody trusts him.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "The prefix 'dis-' makes the opposite of some adjectives: honest → dishonest, agree → disagree.",
+      "text": "He is such a ___ (honest) person that nobody trusts him.",
       "answers": [
         [
           "dishonest"
         ]
       ],
       "wrongReasons": {
-        "dishonesty": "\"Dishonesty\" is a noun.",
-        "dishonestly": "\"Dishonestly\" is an adverb.",
-        "dishonour": "\"Dishonour\" is a noun."
+        "honest": "Nobody trusts him, so you need the opposite meaning: add the prefix 'dis-'.",
+        "unhonest": "The negative prefix for 'honest' is 'dis-', not 'un-'.",
+        "dishonesty": "'dishonesty' is a noun; after 'such a' and before 'person' you need an adjective."
       }
     },
     {
@@ -8925,7 +9030,8 @@
       "text": "This is the village ___ my grandparents were born.",
       "answers": [
         [
-          "where"
+          "where",
+          "in which"
         ]
       ],
       "wrongReasons": {
@@ -8965,17 +9071,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Any\" is used in negative sentences.",
+      "explanation": "'Difficulty' is uncountable here, so in negatives use 'any' or 'much': We didn't have much trouble.",
       "text": "We didn't have ___ difficulty finding the hotel.",
       "answers": [
         [
-          "any"
+          "any",
+          "much"
         ]
       ],
       "wrongReasons": {
-        "a few": "\"Difficulty\" is uncountable.",
-        "many": "\"many\" does not work here, because \"Difficulty\" is uncountable.",
-        "some": "\"Some\" is not used in negatives like this."
+        "a few": "'a few' goes with plural countable nouns, but 'difficulty' is uncountable here.",
+        "many": "'many' goes with plural countable nouns, but 'difficulty' is uncountable here.",
+        "some": "In negative sentences like this we use 'any', not 'some'."
       }
     },
     {
@@ -8987,17 +9094,17 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"On the other side\" is the standard phrase.",
-      "text": "The shop is ___ the other side of the square.",
+      "explanation": "We say 'in the shade' and 'in the sun' for areas of shadow or sunlight: Let's sit in the shade.",
+      "text": "We sat ___ the shade of a big tree to eat our lunch.",
       "answers": [
         [
-          "on"
+          "in"
         ]
       ],
       "wrongReasons": {
-        "in": "\"In the other side\" is not standard.",
-        "at": "\"At the other side\" is not standard.",
-        "by": "\"By the other side\" is not standard."
+        "under": "'under the tree' is fine, but with 'the shade' we say 'in the shade'.",
+        "on": "'on the shade' is not used; say 'in the shade'.",
+        "at": "'at the shade' is not used; say 'in the shade'."
       }
     },
     {
@@ -9031,17 +9138,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"So + adjective + that\" shows a result.",
-      "text": "The performance was ___ good that the audience stood up and cheered.",
+      "explanation": "'Too + adjective + to' shows that something is more than enough; 'too good to miss' is a common phrase: The offer is too good to refuse.",
+      "text": "The performance was ___ good to miss, so we bought tickets straight away.",
       "answers": [
         [
-          "so"
+          "too"
         ]
       ],
       "wrongReasons": {
-        "such": "\"Such\" needs a noun phrase.",
-        "too": "\"Too\" does not take \"that\".",
-        "very": "\"Very\" cannot be followed by \"that\"."
+        "so": "'so good' is followed by a 'that' clause, not by 'to' + verb.",
+        "very": "'very good to miss' makes no sense; 'too good to miss' means you must not miss it.",
+        "enough": "'enough' goes after the adjective ('good enough to'), not before it."
       }
     },
     {
@@ -9079,7 +9186,9 @@
       "text": "A large number of graduates find it hard to find a ___ in their field.",
       "answers": [
         [
-          "position"
+          "position",
+          "post",
+          "placement"
         ]
       ],
       "wrongReasons": {
@@ -9255,7 +9364,10 @@
       "text": "We have only ___ time left, so let's start immediately.",
       "answers": [
         [
-          "a little"
+          "a little",
+          "a bit of",
+          "limited",
+          "a little bit of"
         ]
       ],
       "wrongReasons": {
@@ -9273,17 +9385,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Whatever else\" adds a general idea.",
-      "text": "Whatever ___ happens, we will support you.",
+      "explanation": "'Whatever' (or 'no matter what') means 'it doesn't matter what': Whatever you decide, I'll help you.",
+      "text": "___ happens, we will always support you.",
       "answers": [
         [
-          "else"
+          "Whatever",
+          "No matter what"
         ]
       ],
       "wrongReasons": {
-        "other": "\"Other\" does not combine with \"whatever\" in this way.",
-        "more": "\"More\" does not combine with \"whatever\" in this way.",
-        "another": "\"Another\" does not combine with \"whatever\" in this way."
+        "what": "'What happens' is a question or means 'the thing that'; to say 'it doesn't matter what', use 'Whatever'.",
+        "whichever": "'whichever' chooses from a limited set of options (whichever bus comes first).",
+        "however": "'however' goes with an adjective or adverb (however hard it is) or means 'in whatever way'."
       }
     },
     {
@@ -9299,7 +9412,8 @@
       "text": "I'm afraid we haven't got ___ bread left, so we'll have to buy some.",
       "answers": [
         [
-          "any"
+          "any",
+          "much"
         ]
       ],
       "wrongReasons": {
@@ -9383,11 +9497,15 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Beside\" means next to.",
+      "explanation": "'Right beside / next to / in front of you' means very close to you: She was standing right beside me.",
       "text": "There's no need to shout; I'm standing right ___ you.",
       "answers": [
         [
-          "beside"
+          "beside",
+          "behind",
+          "next to",
+          "in front of",
+          "by"
         ]
       ],
       "wrongReasons": {
@@ -9427,11 +9545,13 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Make out\" means to understand.",
+      "explanation": "'Make out', 'figure out' and 'work out' can all mean understand: I can't figure out how this works.",
       "text": "I can't ___ out what he wants.",
       "answers": [
         [
-          "make"
+          "make",
+          "figure",
+          "work"
         ]
       ],
       "wrongReasons": {
@@ -9453,7 +9573,8 @@
       "text": "It rained ___ during the night, so the roads were flooded.",
       "answers": [
         [
-          "heavily"
+          "heavily",
+          "hard"
         ]
       ],
       "wrongReasons": {
@@ -9493,17 +9614,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"So + adjective + that\" shows a result.",
-      "text": "He's ___ talented that every club wants to sign him.",
+      "explanation": "'Enough' goes after an adjective and is followed by 'to' + verb: She's old enough to drive.",
+      "text": "He's talented ___ to play for any club in the country.",
       "answers": [
         [
-          "so"
+          "enough"
         ]
       ],
       "wrongReasons": {
-        "such": "\"Such\" is followed by a noun phrase, not an adjective alone.",
-        "too": "\"Too\" gives a negative meaning.",
-        "very": "\"Very\" cannot be followed by \"that\" here."
+        "so": "'so talented' is followed by a 'that' clause, not by 'to' + verb.",
+        "too": "'too talented to play' would mean that he can't play, the opposite idea.",
+        "very": "'very' goes before the adjective and can't be followed by 'to' + verb here."
       }
     },
     {
@@ -9581,11 +9702,12 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Some\" is used with plural countable nouns.",
-      "text": "___ people believe that the earth is flat, but they are very few.",
+      "explanation": "Use 'some' or 'a few' with plural countable nouns in positive sentences: Some students prefer to study at night.",
+      "text": "___ people still believe that the earth is flat, although there aren't many of them.",
       "answers": [
         [
-          "Some"
+          "Some",
+          "A few"
         ]
       ],
       "wrongReasons": {
@@ -9607,7 +9729,10 @@
       "text": "Could you give me ___ more time to finish the report, please?",
       "answers": [
         [
-          "a little"
+          "a little",
+          "a bit",
+          "some",
+          "a little bit"
         ]
       ],
       "wrongReasons": {
@@ -9673,7 +9798,8 @@
       "text": "The article provides a lot of information ___ the history of the region.",
       "answers": [
         [
-          "on"
+          "on",
+          "about"
         ]
       ],
       "wrongReasons": {
@@ -9765,9 +9891,9 @@
         ]
       ],
       "wrongReasons": {
-        "shuffle": "\"Shuffle\" means to move feet slowly.",
-        "shuttered": "\"Shuttered\" means closed.",
-        "shatter": "\"Shatter\" means to break."
+        "shuffle": "'shuffle' means walk slowly without lifting your feet, or mix cards.",
+        "shuttles": "A noun used before 'service' stays singular: 'a shuttle service'.",
+        "shutle": "Check the spelling: 'shuttle' has a double 't'."
       }
     },
     {
@@ -9779,17 +9905,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "In British English we say \"in hospital\" for a patient.",
-      "text": "My sister is in ___ hospital because she broke her leg skiing.",
+      "explanation": "In British English a patient is 'in hospital' with no article: He's been in hospital for a week.",
+      "text": "My sister is ___ hospital because she broke her leg skiing.",
       "answers": [
         [
-          "–"
+          "in"
         ]
       ],
       "wrongReasons": {
-        "the": "With \"in hospital\" (British English) the article is dropped because we mean the institution as a patient.",
-        "a": "\"A hospital\" would refer to a building, not to being treated.",
-        "an": "\"An\" cannot precede a consonant sound."
+        "at": "'at hospital' is not used for a patient; say 'in hospital'.",
+        "on": "'on hospital' is not correct; say 'in hospital'.",
+        "into": "'into' shows movement (she went into hospital); 'is' needs 'in'."
       }
     },
     {
@@ -9800,7 +9926,7 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Complete the sentence.",
+      "prompt": "Complete the sentence. The missing word starts with \"s\".",
       "explanation": "\"Be stopped\" is the passive.",
       "text": "He was ___ by the police for speeding.",
       "answers": [
@@ -9845,11 +9971,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Who\" is the subject relative pronoun for people.",
+      "explanation": "Use 'who' or 'that' for people when the pronoun is the subject of the clause: the people who/that work here.",
       "text": "The people ___ live next door are very quiet.",
       "answers": [
         [
-          "who"
+          "who",
+          "that"
         ]
       ],
       "wrongReasons": {
@@ -9888,12 +10015,14 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Improve\" is a verb.",
+      "prompt": "Complete the sentence. The missing word starts with \"i\".",
+      "explanation": "After 'promise to' use the base form of the verb: They promised to improve the roads.",
       "text": "The government has promised to ___ education in the next budget.",
       "answers": [
         [
-          "improve"
+          "improve",
+          "increase",
+          "invest in"
         ]
       ],
       "wrongReasons": {
@@ -9933,17 +10062,18 @@
         "prepositions"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Good at\" is followed by -ing.",
-      "text": "She's very good ___ dealing with difficult customers.",
+      "explanation": "'Experienced in (or at)' + -ing means having done something a lot: He's experienced in managing teams.",
+      "text": "She's very experienced ___ dealing with difficult customers.",
       "answers": [
         [
+          "in",
           "at"
         ]
       ],
       "wrongReasons": {
-        "in": "\"Good in\" is not standard here.",
-        "on": "\"Good on\" is not standard here.",
-        "for": "\"Good for\" means beneficial."
+        "on": "'experienced on' is not correct; say 'experienced in'.",
+        "for": "'experienced for' is not correct; say 'experienced in'.",
+        "of": "'experienced of' is not correct; say 'experienced in'."
       }
     },
     {
@@ -9955,17 +10085,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Neither of us\" means not one of the two.",
-      "text": "___ both of us wanted to go, so we stayed home.",
+      "explanation": "'Neither of' + plural noun/pronoun means 'not one and not the other' of two: Neither of my parents speaks English.",
+      "text": "___ of us wanted to go out in the rain, so we both stayed at home.",
       "answers": [
         [
-          "Neither of us"
+          "Neither"
         ]
       ],
       "wrongReasons": {
-        "Both of us not": "This is not the normal negative structure.",
-        "None of us": "\"None\" is used for more than two.",
-        "No of us": "\"No of us\" is not correct."
+        "none": "'None of' is used for three or more; for two people ('we both') use 'neither'.",
+        "both": "'Both of us wanted to go' is positive, but we stayed at home, so we need a negative word.",
+        "either": "'Either' needs a negative verb ('didn't want'); for a negative subject use 'neither'."
       }
     },
     {
@@ -10000,16 +10130,16 @@
       ],
       "prompt": "Complete the sentence. The missing word starts with \"f\".",
       "explanation": "A \"ferry\" carries passengers across water.",
-      "text": "We had to wait two hours for the next ___ because the last one was full.",
+      "text": "We had to wait two hours at the port for the next ___ to the island because the last one was full.",
       "answers": [
         [
           "ferry"
         ]
       ],
       "wrongReasons": {
-        "fairy": "A \"fairy\" is a magical creature.",
-        "ferret": "A \"ferret\" is an animal.",
-        "ferrous": "\"Ferrous\" means containing iron."
+        "fairy": "A 'fairy' is a magical creature; the boat is a 'ferry'.",
+        "ferries": "After 'the next' we need the singular 'ferry'.",
+        "flight": "A flight goes by plane; from a port to an island you take a ferry."
       }
     },
     {
@@ -10065,17 +10195,17 @@
         "everyday-life"
       ],
       "prompt": "Complete the sentence. The missing word starts with \"d\".",
-      "explanation": "\"Disturb\" means to interrupt.",
-      "text": "I'm sorry, I didn't mean to ___ you. I thought you were someone else.",
+      "explanation": "'Sorry to disturb you' is a polite way to interrupt someone: Sorry to disturb you, but there's a call for you.",
+      "text": "Sorry to ___ you, but could you tell me where the nearest station is?",
       "answers": [
         [
           "disturb"
         ]
       ],
       "wrongReasons": {
-        "distract": "\"Distract\" means to take attention away.",
-        "destroy": "\"Destroy\" means to ruin.",
-        "disappoint": "\"Disappoint\" means to let down."
+        "distract": "'distract' means take attention away from something; the polite phrase is 'Sorry to disturb you'.",
+        "destroy": "'destroy' means ruin completely, which doesn't fit a polite question.",
+        "disappoint": "'disappoint' means make someone sad by not doing what they hoped."
       }
     },
     {
@@ -10109,17 +10239,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Eldest\" is the superlative used for siblings.",
+      "explanation": "'Eldest' (or 'oldest') is the superlative for the oldest of three or more; 'eldest' is used mainly for family members: my eldest sister.",
       "text": "He was the ___ of the three brothers and always the most careful.",
       "answers": [
         [
-          "eldest"
+          "eldest",
+          "oldest"
         ]
       ],
       "wrongReasons": {
         "elder": "\"Elder\" compares two people.",
-        "older": "\"Older\" compares two people.",
-        "oldest": "\"Oldest\" is possible, but \"eldest\" is used for family members."
+        "older": "\"Older\" compares two people."
       }
     },
     {
@@ -10152,9 +10282,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Easily\" is an adverb that strengthens a superlative.",
-      "text": "She is ___ the most talented pianist in the whole competition.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "'Easily' or 'by far' before a superlative means 'without doubt': It's easily the best café in town.",
+      "text": "She is ___ (easy) the most talented pianist in the whole competition.",
       "answers": [
         [
           "easily"
@@ -10241,17 +10371,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"An\" is used before the vowel sound of \"hour\".",
-      "text": "I've been waiting for ___ hour, and he still hasn't turned up.",
+      "explanation": "Choose 'a' or 'an' by sound: the 'h' in 'honour' and 'hour' is silent, so we say 'an honour', 'an hour'.",
+      "text": "It's ___ honour to be invited to speak at this conference.",
       "answers": [
         [
           "an"
         ]
       ],
       "wrongReasons": {
-        "a": "\"Hour\" starts with a vowel sound.",
-        "the": "A specific hour has not been mentioned.",
-        "–": "A singular noun needs an article."
+        "a": "The 'h' in 'honour' is silent, so the word starts with a vowel sound: 'an honour'.",
+        "the": "We are not talking about a particular honour already mentioned, so use 'an'.",
+        "–": "'honour' here needs an article: 'It's an honour'."
       }
     },
     {
@@ -10311,7 +10441,12 @@
       "text": "He plays ___ guitar in a jazz band every Friday night.",
       "answers": [
         [
-          "the"
+          "the",
+          "lead",
+          "bass",
+          "rhythm",
+          "electric",
+          "acoustic"
         ]
       ],
       "wrongReasons": {
@@ -10350,12 +10485,13 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Complete the sentence.",
+      "prompt": "Complete the sentence. The missing word starts with \"a\".",
       "explanation": "An \"approach\" is a way of dealing with something.",
       "text": "His ___ to the problem was to ignore it completely.",
       "answers": [
         [
-          "approach"
+          "approach",
+          "answer"
         ]
       ],
       "wrongReasons": {
@@ -10373,11 +10509,12 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Every + singular noun\" refers to all members of a group.",
+      "explanation": "'Every' or 'each' + singular noun refers to all members of a group, one by one: Each student gets a certificate.",
       "text": "___ student in the class has to hand in an essay by Friday.",
       "answers": [
         [
-          "Every"
+          "Every",
+          "Each"
         ]
       ],
       "wrongReasons": {
@@ -10465,12 +10602,12 @@
       "text": "The one ___ matters most to me is honesty.",
       "answers": [
         [
-          "that"
+          "that",
+          "which"
         ]
       ],
       "wrongReasons": {
         "what": "\"What\" cannot follow \"the one\".",
-        "which": "\"Which\" is less natural after \"the one\".",
         "who": "\"Who\" refers to people."
       }
     },
@@ -10505,17 +10642,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"That\" follows \"everything\".",
+      "explanation": "After 'everything', 'all' and 'nothing', 'that' is the usual relative pronoun ('which' is less common), and it can be left out: Everything (that) she said was true.",
       "text": "Everything ___ he told me turned out to be false.",
       "answers": [
         [
-          "that"
+          "that",
+          "which"
         ]
       ],
       "wrongReasons": {
-        "which": "\"That\" is the usual relative pronoun after \"everything\".",
-        "what": "\"What\" cannot follow \"everything\".",
-        "who": "\"Who\" refers to people."
+        "what": "'what' already means 'the thing that', so it can't follow 'everything'.",
+        "who": "'who' refers to people, not to things."
       }
     },
     {
@@ -10571,17 +10708,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"So + adjective + that\" shows a result.",
-      "text": "She was ___ nervous that she forgot her speech.",
+      "explanation": "'So + adjective + that' introduces a result: He was so tired that he fell asleep at once.",
+      "text": "She was so nervous ___ she forgot half of her speech.",
       "answers": [
         [
-          "so"
+          "that"
         ]
       ],
       "wrongReasons": {
-        "such": "\"Such\" needs a noun phrase.",
-        "too": "\"Too\" does not take \"that\".",
-        "very": "\"Very\" cannot be followed by \"that\"."
+        "than": "'than' is used in comparisons (more nervous than me), not for a result.",
+        "as": "'as' doesn't introduce a result after 'so + adjective'; use 'that'.",
+        "what": "'what' means 'the thing that'; a result clause after 'so' starts with 'that'."
       }
     },
     {
@@ -10592,18 +10729,18 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Cautiously\" describes how she walked.",
-      "text": "She walked ___ along the dark corridor, afraid of waking the baby.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "Use an adverb to describe how someone does something; the adverb from 'caution' is 'cautiously': He drove cautiously on the ice.",
+      "text": "She walked ___ (caution) along the dark corridor, afraid of waking the baby.",
       "answers": [
         [
           "cautiously"
         ]
       ],
       "wrongReasons": {
-        "cautious": "An adverb is needed to modify \"walked\".",
-        "caution": "A noun does not fit here.",
-        "cautiousness": "\"cautiousness\" does not work here, because a noun does not fit here."
+        "cautious": "'cautious' is an adjective; to describe how she walked you need the adverb 'cautiously'.",
+        "caution": "'caution' is a noun and can't describe the verb 'walked'.",
+        "cautiousness": "'cautiousness' is a noun; you need an adverb ending in '-ly'."
       }
     },
     {
@@ -10615,17 +10752,25 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Considerably\" modifies a comparative.",
+      "explanation": "Words like 'much', 'far', 'a lot' and 'considerably' can go before a comparative; 'very' can't: Life is much easier now.",
       "text": "The new road has made the journey ___ shorter than before.",
       "answers": [
         [
-          "considerably"
+          "much",
+          "far",
+          "a lot",
+          "considerably",
+          "significantly",
+          "a bit",
+          "slightly",
+          "a little",
+          "even"
         ]
       ],
       "wrongReasons": {
-        "considerable": "An adverb is needed before a comparative.",
-        "considering": "\"Considering\" is a participle.",
-        "consideration": "\"Consideration\" is a noun."
+        "considerable": "'considerable' is an adjective; before a comparative you need an adverb such as 'considerably' or 'much'.",
+        "very": "'very' can't go before a comparative; say 'much shorter' or 'far shorter'.",
+        "more": "'shorter' is already a comparative, so 'more shorter' is wrong."
       }
     },
     {
@@ -10680,9 +10825,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
       "explanation": "\"Wonderful\" is the adjective.",
-      "text": "He has a ___ sense of humour that keeps everyone laughing.",
+      "text": "He has a ___ (wonder) sense of humour that keeps everyone laughing.",
       "answers": [
         [
           "wonderful"
@@ -10707,7 +10852,8 @@
       "text": "The manager was very ___ about the idea of changing the system.",
       "answers": [
         [
-          "sceptical"
+          "sceptical",
+          "skeptical"
         ]
       ],
       "wrongReasons": {
@@ -10751,7 +10897,8 @@
       "text": "The students were shocked ___ the news of the closure.",
       "answers": [
         [
-          "at"
+          "at",
+          "by"
         ]
       ],
       "wrongReasons": {
@@ -10773,7 +10920,8 @@
       "text": "He spent the ___ afternoon trying to fix the printer without success.",
       "answers": [
         [
-          "whole"
+          "whole",
+          "entire"
         ]
       ],
       "wrongReasons": {
@@ -10791,17 +10939,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "Names of meals take no article when they are used in a general sense.",
-      "text": "After ___ lunch, we went for a long walk along the river.",
+      "explanation": "Meals usually take no article (have lunch), but with an adjective before them we use 'a': We had a quick breakfast.",
+      "text": "After ___ quick lunch, we went for a long walk along the river.",
       "answers": [
         [
-          "–"
+          "a"
         ]
       ],
       "wrongReasons": {
-        "the": "A meal in general is used without an article.",
-        "a": "\"A\" would only be natural with an adjective such as \"a late lunch\".",
-        "an": "\"An\" cannot be used before a consonant sound."
+        "the": "'the quick lunch' would mean a particular lunch already mentioned; for a meal described by an adjective use 'a'.",
+        "an": "'quick' starts with a consonant sound, so use 'a', not 'an'.",
+        "some": "'some quick lunch' is not natural; with a meal and an adjective use 'a'."
       }
     },
     {
@@ -10879,17 +11027,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"So little money that\" shows a consequence.",
-      "text": "She has ___ little money that she can't afford a taxi.",
+      "explanation": "'Little' (without 'a') + uncountable noun means not much, a negative idea; 'a little' means some: There's very little milk left.",
+      "text": "She has very ___ money left, so she can't afford a taxi.",
       "answers": [
         [
-          "so"
+          "little"
         ]
       ],
       "wrongReasons": {
-        "such": "\"Such\" is followed by a noun phrase with an article or adjective.",
-        "too": "\"Too\" is not followed by \"that\" in this way.",
-        "very": "\"Very\" cannot be followed by \"that\"."
+        "few": "'few' goes with plural countable nouns; 'money' is uncountable.",
+        "less": "'very less' is not English; 'less' is a comparative.",
+        "a little": "'a little' means 'some' (a positive idea), which doesn't fit 'can't afford a taxi'; also 'very a little' is impossible."
       }
     },
     {
@@ -10922,18 +11070,19 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Complete the sentence. The missing word starts with \"o\".",
-      "explanation": "\"Make out\" means to see or understand.",
-      "text": "I can't make ___ what this word means. It's too small.",
+      "prompt": "Complete the sentence.",
+      "explanation": "'Cut back on' or 'cut down on' something means use or spend less of it: I'm trying to cut down on coffee.",
+      "text": "Prices have gone up, so we need to cut ___ on things we don't really need.",
       "answers": [
         [
-          "out"
+          "back",
+          "down"
         ]
       ],
       "wrongReasons": {
-        "up": "\"Make up\" means to invent.",
-        "off": "\"Make off\" means to run away.",
-        "over": "\"Make over\" means to transfer."
+        "off": "'cut off' means disconnect or separate, and isn't followed by 'on'.",
+        "out": "'cut out' means stop doing or eating something completely, and isn't followed by 'on'.",
+        "up": "'cut up' means cut into small pieces."
       }
     },
     {
@@ -11033,17 +11182,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"One of the managers\" selects a single person.",
-      "text": "I need to speak to ___ of the managers about the schedule.",
+      "explanation": "'One of' / 'any of' + plural noun picks a single person or thing from a group: Ask any of the staff for help.",
+      "text": "I need to speak to ___ of the managers about the schedule; it doesn't matter which.",
       "answers": [
         [
-          "one"
+          "one",
+          "any"
         ]
       ],
       "wrongReasons": {
-        "a": "\"A of the managers\" is not grammatical.",
-        "the": "\"The of the managers\" is not grammatical.",
-        "an": "\"An of the managers\" is not grammatical."
+        "a": "An article can't be followed by 'of'; say 'one of the managers'.",
+        "every": "'every' can't be followed directly by 'of'; and 'it doesn't matter which' shows you need just one.",
+        "all": "'all of the managers' means the whole group, but 'it doesn't matter which' shows you need just one."
       }
     },
     {
@@ -11055,17 +11205,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"None of\" means not one.",
-      "text": "I have ___ of my old school friends in this city.",
+      "explanation": "'None of' + plural noun means not one of a group (of three or more): None of my friends came to the party.",
+      "text": "I don't know anyone here: ___ of my old school friends live in this city.",
       "answers": [
         [
           "none"
         ]
       ],
       "wrongReasons": {
-        "no": "\"No of\" is not grammatical.",
-        "any": "\"Any\" needs a negative verb.",
-        "neither": "\"Neither\" refers to two."
+        "no": "'no' must be followed by a noun, not by 'of'; say 'none of'.",
+        "any": "'any of' needs a negative verb (don't live); with a positive verb use 'none of'.",
+        "neither": "'neither' is for two people, but 'my old school friends' is a larger group."
       }
     },
     {
@@ -11164,9 +11314,9 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Complete the sentence.",
-      "explanation": "\"Remarkably\" modifies an adjective.",
-      "text": "The company has been ___ successful this year despite the crisis.",
+      "prompt": "Complete the sentence with the correct form of the word in brackets.",
+      "explanation": "Use an adverb ending in '-ly' to make an adjective stronger: remarkably successful, incredibly cheap.",
+      "text": "The company has been ___ (remark) successful this year despite the crisis.",
       "answers": [
         [
           "remarkably"
@@ -11209,17 +11359,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Each of them\" refers to the two individually.",
-      "text": "We have two daughters. ___ of them is learning Chinese.",
+      "explanation": "'Each of' + plural noun/pronoun takes a singular verb and means every one, considered separately: Each of the rooms has a balcony.",
+      "text": "We have two daughters, and ___ of them is learning Chinese, so they practise together.",
       "answers": [
         [
-          "Each"
+          "each"
         ]
       ],
       "wrongReasons": {
-        "All": "\"All\" cannot be used with two.",
-        "Every": "\"Every\" cannot be followed by \"of them\" here.",
-        "Neither": "\"Neither\" is already negative."
+        "all": "'all of them' takes a plural verb ('are'), and with two people we normally say 'both' or 'each'.",
+        "every": "'every' can't be followed directly by 'of them'; say 'each of them' or 'every one of them'.",
+        "both": "'both of them' takes a plural verb: 'both of them are learning'."
       }
     },
     {
@@ -11407,17 +11557,19 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Their\" is used for a general singular reference.",
+      "explanation": "After 'each' or 'every' + person, we often use 'their' (or 'his/her'): Everyone should bring their own lunch.",
       "text": "Each of the guests brought ___ own gift.",
       "answers": [
         [
-          "their"
+          "their",
+          "his",
+          "her"
         ]
       ],
       "wrongReasons": {
-        "his or her own": "\"His or her\" is not followed by \"own\" in this phrase.",
-        "its": "\"Its\" refers to things.",
-        "there": "\"There\" is a place adverb."
+        "there": "'there' is a place word; the possessive is 'their'.",
+        "its": "'its' is used for things and animals, not for guests.",
+        "theirs": "'theirs' is used alone (The gift is theirs); before 'own' + noun use 'their'."
       }
     },
     {
@@ -11583,11 +11735,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"The reason why\" is the usual structure.",
+      "explanation": "After 'the reason' use 'why' or 'that' (or nothing): The reason (why) I called is to say thanks.",
       "text": "The reason ___ she left was never explained.",
       "answers": [
         [
-          "why"
+          "why",
+          "that"
         ]
       ],
       "wrongReasons": {
@@ -11715,17 +11868,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the sentence.",
-      "explanation": "\"Far\" intensifies a comparative.",
-      "text": "The exam was ___ more difficult than last year's.",
+      "explanation": "'Not nearly as ... as' or 'not quite as ... as' tells us how big the difference is: The film wasn't nearly as good as the book.",
+      "text": "This year's exam wasn't ___ as difficult as last year's; I found it much easier.",
       "answers": [
         [
-          "far"
+          "nearly",
+          "quite",
+          "half",
+          "so",
+          "anywhere near"
         ]
       ],
       "wrongReasons": {
-        "very": "\"Very\" cannot modify a comparative.",
-        "too": "\"Too\" does not fit a comparison.",
-        "much of": "\"Much of\" does not fit."
+        "very": "'very' can't go before 'as ... as'; use 'nearly' or 'quite'.",
+        "more": "'more' is used in comparisons with 'than', not with 'as ... as'.",
+        "much": "'much' goes before a comparative (much easier), not before 'as ... as'."
       }
     },
     {

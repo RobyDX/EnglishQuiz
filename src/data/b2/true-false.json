@@ -11,20 +11,24 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says 'save time and money', 'managers often worry' and 'feeling isolated'.",
-      "passage": "Remote working has changed the way many companies operate. Employees say they save time and money because they do not need to travel. However, managers often worry that staff are less productive at home, and some workers report feeling isolated from their colleagues.",
+      "explanation": "The text says users can rent a desk 'by the day', the main benefit is 'the company of other people', several spaces 'rely on support from local councils', and they 'rarely make much profit'.",
+      "passage": "In the past, people who worked from home usually sat alone at the kitchen table. Now a growing number of small towns have opened coworking spaces, where freelancers and remote employees can rent a desk by the day or by the month. Users say the main benefit is not the fast internet or the free coffee but the company of other people, which helps them feel less isolated. Many also find it easier to separate work from family life when they leave the house each morning. Owners admit that the spaces rarely make much profit, and several rely on support from local councils, which hope the centres will stop young professionals from moving to big cities.",
       "statements": [
         {
-          "text": "Employees say remote working saves them time.",
+          "text": "Users of coworking spaces can pay for a desk for a single day.",
           "answer": true
         },
         {
-          "text": "All managers believe staff work better at home.",
+          "text": "According to users, fast internet is the main advantage of coworking spaces.",
           "answer": false
         },
         {
-          "text": "Some workers feel isolated.",
+          "text": "Some coworking spaces receive support from local councils.",
           "answer": true
+        },
+        {
+          "text": "Most coworking spaces in small towns make a large profit.",
+          "answer": false
         }
       ]
     },
@@ -37,15 +41,23 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says 'almost empty twenty years ago' and 'a group of young artists moved in'.",
-      "passage": "The village of Alden was almost empty twenty years ago. Then a group of young artists moved in and opened small galleries. Today the village attracts thousands of visitors every summer, although local residents complain about the noise and the high prices.",
+      "explanation": "The text says the village was 'almost empty' and now 'attracts thousands of visitors', the artists were 'attracted by the cheap houses', the school 'reopened five years ago', and residents' children 'can no longer afford to live there'.",
+      "passage": "The village of Alden was almost empty twenty years ago. Most young people had left to find work in the city, and the school had closed. Then a group of young artists, attracted by the cheap houses, moved in and opened small galleries and workshops. Word spread quickly, and today the village attracts thousands of visitors every summer. New cafés and a bakery have opened, and the school reopened five years ago. However, not everyone is pleased. Some long-time residents complain about the noise and the traffic, and they say that house prices have risen so much that their own children can no longer afford to live there.",
       "statements": [
         {
-          "text": "Alden is less popular than it was twenty years ago.",
+          "text": "Alden is less popular with visitors than it was twenty years ago.",
           "answer": false
         },
         {
-          "text": "Artists played a part in the change.",
+          "text": "Cheap housing was one reason why the artists chose Alden.",
+          "answer": true
+        },
+        {
+          "text": "The village school is still closed today.",
+          "answer": false
+        },
+        {
+          "text": "Some residents say their children cannot afford a home in the village.",
           "answer": true
         }
       ]
@@ -67,7 +79,7 @@
           "answer": true
         },
         {
-          "text": "The bakery lost money during Maria's first year.",
+          "text": "By the end of Maria's first year, the shop had fewer customers than before.",
           "answer": false
         },
         {
@@ -86,7 +98,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "everyday-life"
+        "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says 'lives under the sea ice', 'depend on the cod for most of their diet', 'three winters' and 'limit fishing'.",
@@ -266,7 +278,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "society-health-environment"
+        "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says she worked 'part-time at the hospital' while studying, friends 'thought she was taking a big risk', she 'earned much less' at first, and nursing 'taught her how to listen'.",
@@ -375,7 +387,7 @@
           "answer": false
         },
         {
-          "text": "A campsite has been provided before this year.",
+          "text": "The organisers had already provided a campsite in previous years.",
           "answer": false
         }
       ]
@@ -487,7 +499,7 @@
           "answer": true
         },
         {
-          "text": "Studies show that coffee production will certainly double by 2050.",
+          "text": "Studies suggest that the land suitable for growing coffee could increase by 2050.",
           "answer": false
         },
         {
@@ -1136,7 +1148,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "society-health-environment"
+        "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says people can study 'for free', apps 'are good for learning vocabulary', they 'rarely give learners enough chance to speak', and combining them with other activities gives 'much faster progress'.",
@@ -1226,7 +1238,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "society-health-environment"
+        "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says there are 'not enough' maths and science teachers, some governments are 'paying off student loans', people train 'while working in a school', and the main reasons are 'heavy workloads and a lack of respect, rather than pay'.",
@@ -1316,7 +1328,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "society-health-environment"
+        "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says Webb took 'almost twenty-two hours', 'only a small proportion have succeeded', currents mean swimmers 'cover much more', and wetsuits are not allowed for official crossings.",
@@ -1376,7 +1388,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "everyday-life"
+        "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says she made them 'as a hobby', she got 'over five hundred orders in a single week' after the video, managing money and staff 'has been the hardest part', and she 'has turned down offers'.",
@@ -1529,7 +1541,7 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says he accepted 'without thinking twice', most of his day was 'spent in meetings', his boss 'suggested a compromise' of three days and two days, and the company 'has since introduced the same option'.",
+      "explanation": "The text says he accepted 'without thinking twice', his day was spent in meetings and 'writing reports', his boss 'suggested a compromise' of three days and two days, and the company 'has since introduced the same option'.",
       "passage": "Jake had worked as a software developer for eight years when he was offered a promotion to team manager. The salary was much higher, so he accepted without thinking twice. Within a few months, however, he realised he missed writing code. Most of his day was now spent in meetings, writing reports and dealing with problems between team members. He spoke to his boss, who suggested a compromise: Jake would spend three days a week managing the team and two days working on technical projects. The arrangement has worked well, and Jake says he feels much happier. His company has since introduced the same option for other managers, recognising that not everyone who is good at their job wants to stop doing it.",
       "statements": [
         {
@@ -1537,7 +1549,7 @@
           "answer": false
         },
         {
-          "text": "As a manager, Jake spent most of his time in meetings.",
+          "text": "Jake's job as a manager included writing reports.",
           "answer": true
         },
         {
@@ -1556,7 +1568,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "everyday-life"
+        "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says the reef 'can even be seen from space', corals 'can recover' if temperatures return to normal, bleaching happens when corals are 'stressed by heat', and reducing emissions 'is the most important step'.",
@@ -1736,7 +1748,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "work-education-technology"
+        "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says Naismith was 'a Canadian teacher', he wanted a game to play 'indoors', someone had to 'climb a ladder to get the ball out', and players 'had to pass it from where they stood'.",
@@ -1781,8 +1793,8 @@
           "answer": false
         },
         {
-          "text": "Many people in Melbourne sent emails to trees that were not about problems.",
-          "answer": true
+          "text": "Residents used the trees' email addresses only to report problems, as the council intended.",
+          "answer": false
         },
         {
           "text": "Melbourne plans to double its tree cover.",
@@ -1886,7 +1898,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "society-health-environment"
+        "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says there are 'cheap tickets for young people', some performances are 'shown live in cinemas', operas have been staged in 'swimming pools', and most companies 'still depend on government money'.",
@@ -2126,7 +2138,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "society-health-environment"
+        "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says they spent 'only about fifteen minutes at the top', the climb 'would have been impossible without Tenzing', they 'refused to answer', and Hillary built 'schools and hospitals' in Nepal.",
@@ -2276,7 +2288,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "society-health-environment"
+        "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says the job involves 'far more waiting than taking pictures', she waited 'eleven days', she is paid 'only when magazines or companies buy her pictures', and she advises studying 'animal behaviour'.",
@@ -2336,7 +2348,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "everyday-life"
+        "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says historians 'are not sure', the modern Games were 'first held in Athens in 1896', the distance was 'not fixed until 1908', and it was chosen to 'finish in front of the royal family's box'.",
@@ -2456,7 +2468,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "society-health-environment"
+        "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says this comes 'from a desire to be liked', saying yes 'can lead to stress', experts suggest saying 'you need to check your schedule' instead of answering immediately, and people 'respect colleagues who set clear limits'.",
@@ -2999,15 +3011,19 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says balance \"is difficult\" for adults, instructors recommend \"using the feet to push along\", and most adults \"manage to ride within a few hours\".",
-      "passage": "Learning to ride a bicycle as an adult is difficult because balance relies on instincts that are harder to adjust. Instructors recommend starting without pedals, using the feet to push along while sitting on the saddle, so the learner can feel balance without the fear of falling. Once the rider can glide for several metres, pedals are added. Most adults manage to ride within a few hours, and many say the freedom is worth the embarrassment of starting late.",
+      "explanation": "The text says the pedals \"are added\" only once the rider can glide, learners use \"the feet to push along\", both feet should \"touch the ground\", and most adults ride \"within a few hours\".",
+      "passage": "Learning to ride a bicycle as an adult can be difficult, partly because adults are more afraid of falling than children and tend to hold their bodies stiffly. Instructors recommend starting without pedals, using the feet to push along while sitting on the saddle, so that the learner can feel balance without the fear of falling. The saddle should be low enough for both feet to touch the ground. Once the rider can glide for several metres, the pedals are added. Most adults manage to ride within a few hours, and many say the freedom is worth the embarrassment of starting late.",
       "statements": [
         {
-          "text": "Adults find balance easier to learn than children.",
+          "text": "Instructors advise adult beginners to start with the pedals on the bike.",
           "answer": false
         },
         {
-          "text": "Learners may begin by pushing with their feet.",
+          "text": "Learners may begin by pushing along with their feet.",
+          "answer": true
+        },
+        {
+          "text": "The saddle should be low enough for both feet to reach the ground.",
           "answer": true
         },
         {
@@ -3208,7 +3224,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says \"hikers... carry paper maps\", pilots \"check printed charts\", and a paper map gives \"a better overview of an area than a small screen\".",
-      "passage": "Online maps have made paper maps almost obsolete for ordinary travellers, but professional users still depend on them. Hikers in remote areas carry paper maps because phones can run out of battery or lose their signal. Pilots check printed charts in case of instrument failure. Cartographers say that a paper map also gives a better overview of an area than a small screen: users see the landscape as a whole and can plan a route more easily.",
+      "passage": "Online maps have made paper maps almost obsolete for ordinary travellers, but professional users still depend on them. Hikers in remote areas carry paper maps because phones can run out of battery or lose their signal. Pilots check printed charts in case of instrument failure. Cartographers say that a paper map also gives a better overview of an area than a small screen: users see the landscape as a whole and can plan a route more easily. Sailors, too, are still trained to find their way with paper charts as well as electronic systems.",
       "statements": [
         {
           "text": "Paper maps are still used by hikers.",
@@ -3416,7 +3432,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says \"not salary but the relationship with one's immediate manager\", supported employees \"were more likely to stay\", and companies \"train managers in communication skills\".",
-      "passage": "A well-known study of workplace happiness found that the most important factor was not salary but the relationship with one's immediate manager. Employees who felt that their manager listened to them and recognised their efforts were far more likely to stay in the job, even when offered a higher salary elsewhere. Managers who were remote or critical had the opposite effect. As a result, many companies have started to train managers in communication skills as well as technical ones.",
+      "passage": "A well-known study of workplace happiness found that the most important factor was not salary but the relationship with one's immediate manager. Employees who felt that their manager listened to them and recognised their efforts were far more likely to stay in the job, even when offered a higher salary elsewhere. Managers who were remote or critical had the opposite effect. As a result, many companies have started to train managers in communication skills as well as technical ones. In exit interviews, many people who had resigned mentioned their manager before any other reason.",
       "statements": [
         {
           "text": "Salary was found to be the most important factor.",
@@ -3441,19 +3457,19 @@
         "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says \"chewing gum is banned\", the policy \"began in the 1960s\", and \"residents tend to accept them\".",
-      "passage": "The first thing many visitors notice in Singapore is how clean it is. Chewing gum is banned, and heavy fines are imposed on people who drop litter. The city's public transport is fast and reliable, and a large part of the territory is covered with trees, parks and gardens. The policy of making the city green began in the 1960s with a simple campaign to plant trees along roads. Today, buildings with plants on the walls and roofs are common. Some visitors think the rules are strict, but residents tend to accept them.",
+      "explanation": "The text says night trains \"almost disappeared\" and are now \"making a comeback\", the journey \"saves a night in a hotel\", and tickets \"are often more expensive than flights\".",
+      "passage": "Night trains, which almost disappeared from Europe in the early 2000s, are making a comeback. Several new routes now connect cities such as Vienna, Brussels and Amsterdam, and many trains are fully booked weeks in advance. Passengers say that falling asleep in one country and waking up in another saves a night in a hotel and avoids the stress of airports. The trains also produce far fewer emissions than planes. However, tickets are often more expensive than flights, the carriages on some lines are old, and delays of several hours are not unusual. Operators have promised new sleeping cars within the next few years.",
       "statements": [
         {
-          "text": "Chewing gum is permitted in Singapore.",
+          "text": "Night trains have stayed popular in Europe without a break since the early 2000s.",
           "answer": false
         },
         {
-          "text": "The green policy began in the 1960s.",
+          "text": "Travelling overnight by train can save passengers the cost of a hotel.",
           "answer": true
         },
         {
-          "text": "Residents generally reject the strict rules.",
+          "text": "Night train tickets are usually cheaper than flights.",
           "answer": false
         }
       ]
@@ -3467,20 +3483,20 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says players \"scored higher\", those who played for more than five hours \"slept less\", and the authors recommend \"limits rather than ban\".",
-      "passage": "Video games are often criticised for wasting time, but a recent study of teenagers found some benefits. Players of strategy games scored higher on tests of planning and quick decision-making, while those who played with friends online reported stronger social connections. The researchers are careful to add that these benefits appear only when gaming is moderate. Teenagers who played for more than five hours a day slept less and had lower marks at school. The authors recommend that parents set limits rather than ban games completely, since a total ban often leads to arguments.",
+      "explanation": "The text says pupils \"give simple instructions to small robots\", many teachers \"felt unprepared\", and critics worry that \"time for art and music may suffer\".",
+      "passage": "In several countries, children now learn the basics of computer programming at primary school. Pupils as young as six give simple instructions to small robots, telling them to move forward or turn, while older children build simple games on a computer. Supporters say that coding teaches logical thinking and patience, since programs rarely work the first time. Many teachers, however, had no training in computing and felt unprepared when the subject was introduced. Some schools solved the problem by inviting volunteers from technology companies into the classroom. Critics worry that the timetable is already full and that time for art and music may suffer.",
       "statements": [
         {
-          "text": "The study found no benefits from video games at all.",
-          "answer": false
-        },
-        {
-          "text": "Heavy gaming was linked to less sleep.",
+          "text": "Young pupils learn to give instructions to small robots.",
           "answer": true
         },
         {
-          "text": "The authors advise parents to forbid games completely.",
+          "text": "All teachers felt confident about teaching coding from the start.",
           "answer": false
+        },
+        {
+          "text": "Some critics fear that creative subjects could lose time.",
+          "answer": true
         }
       ]
     },
@@ -3546,7 +3562,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says rates \"have risen\", experts blame \"a combination\" of causes, and doctors prefer \"lasting changes in lifestyle instead of short-term diets\".",
-      "passage": "Obesity rates have risen in many countries over the past fifty years. Experts blame a combination of cheaper processed food, bigger portions and less physical activity. Some governments have responded with taxes on sugary drinks and rules on advertising to children. The measures have had limited success so far, partly because the causes are so numerous. Doctors stress that treatment is more effective when it concentrates on lasting changes in lifestyle instead of short-term diets.",
+      "passage": "Obesity rates have risen in many countries over the past fifty years. Experts blame a combination of cheaper processed food, bigger portions and less physical activity. Some governments have responded with taxes on sugary drinks and rules on advertising to children. The measures have had limited success so far, partly because the causes are so numerous. Doctors stress that treatment is more effective when it concentrates on lasting changes in lifestyle instead of short-term diets. In some countries, schools have also removed sweet drinks from vending machines and added more sport to the timetable.",
       "statements": [
         {
           "text": "Obesity rates have fallen in the past fifty years.",
@@ -3728,7 +3744,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says \"yet studies show that rural areas have their own pressures\", and stress comes from \"noise, poor housing and little green space\".",
-      "passage": "Many people think that city life is always more stressful than country life. Yet studies show that rural areas have their own pressures: isolation, long distances to hospitals and shops, and fewer job opportunities. In cities, on the other hand, access to services is better, and people are surrounded by others. The most stressful places, researchers say, are not specific cities or villages but areas with high levels of noise, poor housing and little green space, wherever they are.",
+      "passage": "Many people think that city life is always more stressful than country life. Yet studies show that rural areas have their own pressures: isolation, long distances to hospitals and shops, and fewer job opportunities. In cities, on the other hand, access to services is better, and people are surrounded by others. The most stressful places, researchers say, are not specific cities or villages but areas with high levels of noise, poor housing and little green space, wherever they are. Commuting also matters: long journeys on crowded transport are a common source of daily tension.",
       "statements": [
         {
           "text": "City life is always more stressful than country life.",
@@ -3858,7 +3874,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says cats \"rotate their bodies\", \"do not always escape injury\", and falls from great heights cause \"fewer injuries than from medium heights\".",
-      "passage": "Rumours say that cats always land on their feet, and scientists have confirmed that they have an impressive ability to turn in mid-air. They use a combination of flexible spines and quick reflexes to rotate their bodies. However, cats do not always escape injury. Vets report that cats falling from great heights suffer fewer injuries than from medium heights, because they have time to relax their bodies. Even so, it would be wrong to assume that a cat can survive any fall.",
+      "passage": "People often say that cats always land on their feet, and scientists have confirmed that they have an impressive ability to turn in mid-air. They use a combination of flexible spines and quick reflexes to rotate their bodies. However, cats do not always escape injury. Vets report that cats falling from great heights suffer fewer injuries than from medium heights, because they have time to relax their bodies. Even so, it would be wrong to assume that a cat can survive any fall.",
       "statements": [
         {
           "text": "Cats can turn their bodies in mid-air.",
@@ -3884,10 +3900,10 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says walkers come \"from every continent\", paths are \"marked with yellow arrows\", and the route \"takes about a month\".",
-      "passage": "The Camino de Santiago attracts walkers from every continent. The most popular route begins in France and takes about a month on foot. Along the way, pilgrims stay in simple hostels, eat in small village restaurants and share stories with strangers. Some walk for religious reasons, but many come to think about a difficult change in their life. The paths are mostly well marked with yellow arrows, though in bad weather the route can become muddy and tiring.",
+      "passage": "The Camino de Santiago attracts walkers from every continent. The most popular route begins in France and takes about a month on foot. Along the way, pilgrims stay in simple hostels, eat in small village restaurants and share stories with strangers. Some walk for religious reasons, but many come to think about a difficult change in their life. The paths are mostly well marked with yellow arrows, though in bad weather the route can become muddy and tiring. Pilgrims carry a small passport, which is stamped at every stop to prove how far they have walked.",
       "statements": [
         {
-          "text": "Pilgrims walk the Camino from only one continent.",
+          "text": "Walkers on the Camino all come from European countries.",
           "answer": false
         },
         {
@@ -3910,7 +3926,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says colleagues rated candidates \"anonymously\", \"some quiet employees were rated highly\", and critics worry ratings \"can be used to settle personal arguments\".",
-      "passage": "An engineering firm recently tested a new method for selecting staff for promotion. Instead of relying on managers' opinions, it asked colleagues to rate each candidate anonymously on teamwork, reliability and creativity. The results were sometimes unexpected: some popular managers received low scores, and some quiet employees were rated highly by their peers. The firm says that the method has made the process fairer, although critics worry that anonymous ratings can be used to settle personal arguments.",
+      "passage": "An engineering firm recently tested a new method for selecting staff for promotion. Instead of relying on managers' opinions, it asked colleagues to rate each candidate anonymously on teamwork, reliability and creativity. The results were sometimes unexpected: some popular managers received low scores, and some quiet employees were rated highly by their peers. The firm says that the method has made the process fairer, although critics worry that anonymous ratings can be used to settle personal arguments. Before the change, many employees had complained that promotions depended on who was friendly with the boss.",
       "statements": [
         {
           "text": "Managers alone decided on promotions under the new method.",
@@ -4273,20 +4289,20 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says \"with no reduction in pay\", \"a drop in staff turnover\", and critics say it would be \"impossible in hospitals or factories\".",
-      "passage": "A small software company recently introduced a four-day working week with no reduction in pay. Managers expected productivity to fall, but after six months the company reported higher profits, fewer sick days and a drop in staff turnover. Employees said they were more focused during the working days because they knew they had a long weekend ahead. Critics argue that the system works only in offices and would be impossible in hospitals or factories, where work has to be done every day.",
+      "explanation": "The text says employees \"took fewer days off than before\", many \"felt guilty about being away\", and the company \"introduced a minimum of twenty-five days\".",
+      "passage": "An online marketing company decided to stop counting holiday days. Staff could take as much time off as they wanted, as long as their work was done. Managers expected people to disappear for weeks, but the opposite happened: in the first year, employees took fewer days off than before. Many said they felt guilty about being away or worried about what their colleagues would think of them. To solve the problem, the company introduced a minimum of twenty-five days of holiday a year, and the directors now set an example by taking long holidays themselves.",
       "statements": [
         {
-          "text": "The company reduced salaries when it introduced the four-day week.",
+          "text": "Under the new policy, employees took much more holiday than before.",
           "answer": false
         },
         {
-          "text": "Fewer employees left the company after the change.",
+          "text": "Some staff felt guilty about taking time off.",
           "answer": true
         },
         {
-          "text": "Critics think the system could easily be used in hospitals.",
-          "answer": false
+          "text": "The company now asks staff to take a minimum number of holiday days.",
+          "answer": true
         }
       ]
     },
@@ -4404,7 +4420,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says staff \"may take home any unsold bread\", extra \"is given to a local shelter\", and \"costs are almost unchanged\".",
-      "passage": "A bakery in Norway has introduced a rule: employees may take home any unsold bread at the end of the day. Before the policy, tonnes of loaves were thrown away every week. Now the staff take bread for their families, and any extra is given to a local shelter. The owner says that the policy has increased loyalty among workers and improved the bakery's reputation. Costs are almost unchanged, since the bread would otherwise have been wasted.",
+      "passage": "A bakery in Norway has introduced a rule: employees may take home any unsold bread at the end of the day. Before the policy, tonnes of loaves were thrown away every week. Now the staff take bread for their families, and any extra is given to a local shelter. The owner says that the policy has increased loyalty among workers and improved the bakery's reputation. Costs are almost unchanged, since the bread would otherwise have been wasted. Several customers have also said that they prefer to buy from a business that does not waste food.",
       "statements": [
         {
           "text": "Employees must pay for unsold bread.",
@@ -4429,19 +4445,19 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says bags \"take hundreds of years to break down\", usage \"has fallen sharply\" after charges, and environmentalists want \"a wider effort to reduce all single-use plastics\".",
-      "passage": "Plastic bags take hundreds of years to break down, and millions end up in the oceans every year. Turtles mistake them for jellyfish and eat them. Since several countries introduced a small charge for bags, usage has fallen sharply: in one nation, by more than eighty per cent in the first year. Environmentalists welcome the change but say that it should be part of a wider effort to reduce all single-use plastics, including packaging and bottles.",
+      "explanation": "The text says the filters are a plastic that \"takes years to break down\", some cities \"fine people who drop cigarette ends\", and volunteers collected them \"in a single weekend\".",
+      "passage": "Cigarette ends are the most common item of litter found on beaches and city streets. Many smokers think they are harmless because they are so small, but the filters are made of a type of plastic that takes years to break down, and they release chemicals into soil and water. Several cities have installed special bins, and some now fine people who drop cigarette ends on the ground. One seaside town ran a campaign in which volunteers collected thousands of them in a single weekend and displayed them in a large glass box on the beach to show the scale of the problem.",
       "statements": [
         {
-          "text": "Plastic bags break down quickly.",
+          "text": "Cigarette filters are made of a material that breaks down quickly.",
           "answer": false
         },
         {
-          "text": "Charges for bags have reduced their use.",
+          "text": "Some cities fine people who drop cigarette ends.",
           "answer": true
         },
         {
-          "text": "Environmentalists think bags are the only problem.",
+          "text": "The volunteers in the seaside town needed a month to collect the cigarette ends.",
           "answer": false
         }
       ]
@@ -4534,14 +4550,14 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says \"comprehension is similar for both\", \"younger readers in particular are choosing audio\", and \"a poor voice can spoil a good book\".",
-      "passage": "Audiobooks have become a significant part of the publishing industry. Listeners say that they can enjoy stories while commuting, cooking or exercising. Some people worry that listening is not \"real\" reading, but researchers have found that comprehension is similar for both. A professional narrator can add emotion and character, though a poor voice can spoil a good book. Publishers report that younger readers in particular are choosing audio, and many now release a recording alongside the printed edition.",
+      "passage": "Audiobooks have become a significant part of the publishing industry. Listeners say that they can enjoy stories while commuting, cooking or exercising. Some people worry that listening is not \"real\" reading, but researchers have found that comprehension is similar for both. A professional narrator can add emotion and character, though a poor voice can spoil a good book. Publishers report that younger readers in particular are choosing audio, and many now release a recording alongside the printed edition. Sales of audiobooks have grown every year for the past decade.",
       "statements": [
         {
           "text": "Researchers found that comprehension is similar for audiobooks and print.",
           "answer": true
         },
         {
-          "text": "Audiobooks are mainly popular among the old.",
+          "text": "Audiobooks are mainly popular among older people.",
           "answer": false
         },
         {
@@ -4664,7 +4680,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says there is \"no guaranteed income\", experts advise \"to save at least six months' salary first\", and governments are \"offering tax benefits\".",
-      "passage": "Self-employed workers now make up a growing proportion of the workforce in many countries. They enjoy independence and flexible hours, but they also face uncertainty: there is no guaranteed income, no paid holiday and no company pension. Some governments are trying to make the system fairer by offering tax benefits and savings plans for the self-employed. Experts advise anyone who is thinking of working for themselves to save at least six months' salary first, to cover difficult periods.",
+      "passage": "Self-employed workers now make up a growing proportion of the workforce in many countries. They enjoy independence and flexible hours, but they also face uncertainty: there is no guaranteed income, no paid holiday and no company pension. Some governments are trying to make the system fairer by offering tax benefits and savings plans for the self-employed. Experts advise anyone who is thinking of working for themselves to save at least six months' salary first, to cover difficult periods. Many also find it hard to take a break, since there is nobody to take over when they are ill.",
       "statements": [
         {
           "text": "Self-employed workers have guaranteed incomes.",
@@ -4689,19 +4705,19 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says allergies \"are becoming more common\", farm children \"are much less likely to suffer from asthma\", and doctors \"warn parents against abandoning basic cleanliness\".",
-      "passage": "Allergies are becoming more common in rich countries, and scientists have several theories. One idea, known as the hygiene hypothesis, suggests that children who grow up in very clean homes have immune systems that are less well trained, so they react to harmless substances such as pollen. Studies of children raised on farms support this view: they are much less likely to suffer from asthma. Doctors, however, warn parents against abandoning basic cleanliness. The hypothesis, they say, is about exposure to a variety of microbes, not about living in dirt.",
+      "explanation": "The text says \"expectation plays a key role\", larger and expensive-looking pills \"tend to have a stronger effect\", and placebos can help \"even when patients are told the truth\".",
+      "passage": "A placebo is a treatment with no active ingredient, such as a sugar pill. Surprisingly, patients who take one often feel better, especially when their symptoms are pain, tiredness or nausea. Researchers believe that expectation plays a key role: when people believe a treatment will work, the brain can release its own natural painkillers. Even the appearance of the pill matters, as larger and more expensive-looking pills tend to have a stronger effect. Some studies have found that placebos can help even when patients are told the truth about them. Doctors stress, however, that placebos cannot cure serious diseases such as infections.",
       "statements": [
         {
-          "text": "Allergies are less common in rich countries than before.",
-          "answer": false
-        },
-        {
-          "text": "Children raised on farms are less likely to have asthma.",
+          "text": "Patients' expectations seem to influence the effect of a placebo.",
           "answer": true
         },
         {
-          "text": "Doctors encourage parents to stop cleaning their homes.",
+          "text": "The appearance of a pill makes no difference to how well a placebo works.",
+          "answer": false
+        },
+        {
+          "text": "Placebos only work when patients do not know what they are taking.",
           "answer": false
         }
       ]
@@ -4741,7 +4757,7 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says traditions \"vary widely\", in Denmark \"a flag is often flown\", and customs include being carried, ear pulling and hitting a container.",
+      "explanation": "The text says traditions \"vary widely\", in Denmark \"a flag is often flown\", and ear pulling happens in other, unnamed countries, not in Denmark.",
       "passage": "Birthday traditions vary widely around the world. In some countries, the birthday person is lifted up and carried around by friends, while in others the child is expected to pull their own ear a number of times equal to their age. In Denmark, a flag is often flown outside the house, and in Mexico, children enjoy hitting a decorated container filled with sweets. Whatever the custom, the shared idea is that the day should be special and that friends and family should gather.",
       "statements": [
         {
@@ -4753,7 +4769,7 @@
           "answer": true
         },
         {
-          "text": "All birthday customs involve food.",
+          "text": "According to the text, children in Denmark pull their own ear on their birthday.",
           "answer": false
         }
       ]
@@ -5028,7 +5044,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says \"around two thirds\" in Germany, \"in other countries\" the figure is low (not everywhere), and experts recommend \"convenient systems and clear information instead of lectures\".",
-      "passage": "Recycling rates differ widely between countries. In Germany, around two thirds of household waste is recycled, thanks to a deposit system for bottles and clear rules for sorting rubbish. In other countries the figure is below ten per cent, mainly because collection systems are poor. Experts say that the difference is not due to attitudes alone: where recycling is easy and rewarded, people take part. They recommend that governments focus on convenient systems and clear information instead of lectures.",
+      "passage": "Recycling rates differ widely between countries. In Germany, around two thirds of household waste is recycled, thanks to a deposit system for bottles and clear rules for sorting rubbish. In other countries the figure is below ten per cent, mainly because collection systems are poor. Experts say that the difference is not due to attitudes alone: where recycling is easy and rewarded, people take part. They recommend that governments focus on convenient systems and clear information instead of lectures. In some countries, shops even give small rewards to customers who return empty cans.",
       "statements": [
         {
           "text": "German households recycle around two thirds of their waste.",
@@ -5213,7 +5229,7 @@
       "passage": "When a small town in northern Sweden introduced a four-day school week, many parents feared that pupils would fall behind. After two years, however, the results surprised everyone. Attendance improved, and teachers reported that children were calmer on the days they were in class. The extra day off was not wasted: many pupils joined local sports clubs or helped in family businesses. The council admits that working parents found the change difficult at first, so it now offers supervised activities at the library. Critics argue that the experiment cannot be copied in larger cities, where families have fewer relatives nearby.",
       "statements": [
         {
-          "text": "Pupils' exam results fell sharply after the change.",
+          "text": "Attendance at the school fell after the change.",
           "answer": false
         },
         {
@@ -5339,19 +5355,19 @@
         "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says it is \"the largest coral system\", \"rising sea temperatures have caused repeated bleaching\", and \"only reducing greenhouse gases will protect the reef\".",
-      "passage": "The Great Barrier Reef, off the coast of Australia, is the largest coral system in the world. It attracts millions of visitors who dive and snorkel above its colourful corals. However, rising sea temperatures have caused repeated bleaching, in which corals lose their colour and may die. Scientists are experimenting with ways to help the reef, from growing heat-resistant coral in laboratories to shading small areas with a thin film of tiny bubbles. They say these efforts can buy time, but only reducing greenhouse gases will protect the reef in the long term.",
+      "explanation": "The text says \"accommodation is free\" apart from the fee and the journey, swappers sometimes look \"after the other family's pets\", and websites encourage members \"to talk by video before agreeing\".",
+      "passage": "House swapping, in which two families exchange homes for a holiday, has grown quickly thanks to websites that match members around the world. The main attraction is the cost: apart from the membership fee and the journey, accommodation is free. Many swappers also enjoy living like locals, shopping in neighbourhood markets and sometimes even looking after the other family's pets. Trust is essential, so most websites publish reviews of previous exchanges and encourage members to talk by video before agreeing. Problems are rare, according to the companies, although some users admit that cleaning the house before the guests arrive takes longer than packing.",
       "statements": [
         {
-          "text": "The Great Barrier Reef is the smallest coral system.",
+          "text": "Swappers have to pay for their accommodation as well as a membership fee.",
           "answer": false
         },
         {
-          "text": "Rising sea temperatures cause coral bleaching.",
+          "text": "Some swappers look after the other family's animals.",
           "answer": true
         },
         {
-          "text": "Scientists believe laboratory methods alone can save the reef.",
+          "text": "Websites advise members not to contact each other before the exchange.",
           "answer": false
         }
       ]
@@ -5444,7 +5460,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says he \"did not work alone\", the team \"tested thousands of materials\", and \"other scientists had produced earlier versions\".",
-      "passage": "The engineer who invented the first practical lightbulb did not work alone. Thomas Edison led a team of researchers who tested thousands of materials before they found a filament that lasted. Historians say that Edison's real talent was organising people and turning ideas into products. He also understood publicity: his demonstrations drew crowds and investors. Although he is often credited as the sole inventor, other scientists had produced earlier versions of electric lamps.",
+      "passage": "The engineer who invented the first practical lightbulb did not work alone. Thomas Edison led a team of researchers who tested thousands of materials before they found a filament that lasted. Historians say that Edison's real talent was organising people and turning ideas into products. He also understood publicity: his demonstrations drew crowds and investors. Although he is often credited as the sole inventor, other scientists had produced earlier versions of electric lamps. He registered more than a thousand patents during his life, although many were small improvements to other people's ideas.",
       "statements": [
         {
           "text": "Edison worked entirely on his own.",
@@ -5469,19 +5485,19 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says \"the opposite happened\", noise \"fell by almost half\", and the council introduced \"a free electric minibus\".",
-      "passage": "Last year, a coastal town in Portugal decided to ban cars from its historic centre between June and September. Shopkeepers were afraid that sales would collapse, but the opposite happened. Pedestrians spent more time in the narrow streets, and cafés put tables outside. Noise levels fell by almost half, and residents reported that they slept better. Not everyone is happy: elderly people with limited mobility say it is now harder to reach their doctors, so the council has introduced a free electric minibus that circles the centre every ten minutes.",
+      "explanation": "The text says fountains \"almost vanished\" in the late twentieth century, one city \"has added sparkling water\", and engineers say modern designs \"stop people's mouths from touching the tap\".",
+      "passage": "Public drinking fountains, once common in European cities, almost vanished in the late twentieth century as bottled water became popular. Now they are returning. One capital has installed dozens of new fountains in parks and stations, and another has added sparkling water to some of its fountains. City officials hope to reduce the number of plastic bottles thrown away each year and to encourage people to carry refillable ones. A few users worry about hygiene, but engineers say that modern designs stop people's mouths from touching the tap, and the water is tested regularly.",
       "statements": [
         {
-          "text": "Shopkeepers' sales fell sharply after the ban.",
+          "text": "Drinking fountains became more common in the late twentieth century.",
           "answer": false
         },
         {
-          "text": "Noise levels dropped noticeably.",
+          "text": "Some fountains now offer sparkling water.",
           "answer": true
         },
         {
-          "text": "The council did nothing to help elderly residents.",
+          "text": "Engineers admit that modern fountains are less hygienic than old ones.",
           "answer": false
         }
       ]
@@ -5547,8 +5563,8 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says \"around half... could disappear\", linguists are \"working with communities to record words\", and schools \"have helped Maori to recover\".",
-      "passage": "Language experts estimate that around half of the world's seven thousand languages could disappear by the end of the century. When the last speakers die, with them goes a unique way of describing the world. Linguists are working with communities to record words, songs and stories. Some communities have gone further and created schools where children are taught in the endangered language. In New Zealand, such schools have helped Maori to recover, and more people now speak it than a generation ago.",
+      "explanation": "The text says \"around half... could disappear\", linguists are \"working with communities to record words\", and schools \"have helped the Maori language to recover\".",
+      "passage": "Language experts estimate that around half of the world's seven thousand languages could disappear by the end of the century. When the last speakers die, with them goes a unique way of describing the world. Linguists are working with communities to record words, songs and stories. Some communities have gone further and created schools where children are taught in the endangered language. In New Zealand, such schools have helped the Maori language to recover, and more people now speak it than a generation ago.",
       "statements": [
         {
           "text": "Half of the world's languages may disappear.",
@@ -5559,7 +5575,7 @@
           "answer": false
         },
         {
-          "text": "Schools have helped Maori to recover.",
+          "text": "Schools have helped the Maori language to recover.",
           "answer": true
         }
       ]
@@ -5730,7 +5746,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says \"fewer than ten per cent of students finish\", group courses \"have much better rates\", and the reason is \"the lack of a teacher\".",
-      "passage": "Online learning platforms offer courses in everything from coding to cooking, and millions of people have enrolled. The courses are often cheap or free, which is a great advantage. However, completion rates are low: fewer than ten per cent of students finish. Researchers think that the lack of a teacher to give encouragement and set deadlines is the main reason. Courses that include group projects or regular live sessions have much better rates, since students feel responsible to others.",
+      "passage": "Online learning platforms offer courses in everything from coding to cooking, and millions of people have enrolled. The courses are often cheap or free, which is a great advantage. However, completion rates are low: fewer than ten per cent of students finish. Researchers think that the lack of a teacher to give encouragement and set deadlines is the main reason. Courses that include group projects or regular live sessions have much better rates, since students feel responsible to others. Employers also tend to value certificates from courses that include assessed work.",
       "statements": [
         {
           "text": "Most online students finish their courses.",
@@ -5782,7 +5798,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says analysts \"study large amounts of information\", explaining results \"is just as important\", and courses \"include presentation skills\".",
-      "passage": "A new type of job has appeared in many companies: the data analyst. These specialists study large amounts of information to help managers understand customers and predict trends. The work requires knowledge of statistics and programming, but employers say that the ability to explain results clearly is just as important. A brilliant analyst who cannot communicate findings in plain language is of little use to a team. Training courses now include presentation skills as well as technical subjects.",
+      "passage": "A new type of job has appeared in many companies: the data analyst. These specialists study large amounts of information to help managers understand customers and predict trends. The work requires knowledge of statistics and programming, but employers say that the ability to explain results clearly is just as important. A brilliant analyst who cannot communicate findings in plain language is of little use to a team. Training courses now include presentation skills as well as technical subjects. Salaries for experienced analysts are high, because demand is greater than supply.",
       "statements": [
         {
           "text": "Data analysts study large amounts of information.",
@@ -5830,7 +5846,7 @@
       "level": "B2",
       "topic": "reading",
       "topics": [
-        "everyday-life"
+        "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says the channels carry water \"from the wet north to the dry south\", some routes \"run along steep drops\", and guides recommend \"starting early\".",
@@ -5990,7 +6006,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says the shells \"were used as beads\", \"some scientists... are cautious\", and \"further excavation is planned\".",
-      "passage": "Archaeologists in a cave in southern Africa have found shells that were used as beads about seventy-five thousand years ago. The beads have small holes and traces of red colouring, suggesting that they were worn as decorations. The discovery shows that early humans were capable of symbolic thought much earlier than previously believed. Some scientists, however, are cautious, pointing out that the shells might have been used for another purpose. Further excavation is planned to search for more evidence.",
+      "passage": "Archaeologists in a cave in southern Africa have found shells that were used as beads about seventy-five thousand years ago. The beads have small holes and traces of red colouring, suggesting that they were worn as decorations. The discovery shows that early humans were capable of symbolic thought much earlier than previously believed. Some scientists, however, are cautious, pointing out that the shells might have been used for another purpose. Further excavation is planned to search for more evidence. The shells came from a beach about twenty kilometres away from the cave.",
       "statements": [
         {
           "text": "The shells were probably used as beads.",
@@ -6146,7 +6162,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says forests \"shrank\", new forests \"do not replace ancient ones\", and trees \"have grown back naturally\" on abandoned farms.",
-      "passage": "Throughout the twentieth century, the world's forests shrank as land was cleared for agriculture. In recent decades, however, the trend has begun to reverse in some regions. In parts of Europe and Asia, farms have been abandoned and trees have grown back naturally. Governments have also launched planting programmes. Environmental scientists welcome the change but warn that new forests do not replace ancient ones, which contain a far greater variety of plants and animals and store more carbon.",
+      "passage": "Throughout the twentieth century, the world's forests shrank as land was cleared for agriculture. In recent decades, however, the trend has begun to reverse in some regions. In parts of Europe and Asia, farms have been abandoned and trees have grown back naturally. Governments have also launched planting programmes. Environmental scientists welcome the change but warn that new forests do not replace ancient ones, which contain a far greater variety of plants and animals and store more carbon. Some planting programmes have also failed because the wrong kinds of trees were planted in dry areas.",
       "statements": [
         {
           "text": "Forests shrank in the twentieth century.",
@@ -6327,19 +6343,19 @@
         "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says overnight visitors \"are exempt\", the money \"will pay for cleaning and maintaining\", and \"residents are divided\".",
-      "passage": "The city of Venice has begun to charge day visitors an entrance fee during busy periods. The authorities say that the money will pay for cleaning and maintaining the fragile historic centre, and that the measure will discourage the large groups who spend only a few hours in the city and contribute little to the local economy. Residents are divided. Some think the fee is a sensible step, while others argue that a city should not be treated like a theme park. Visitors staying overnight in hotels are exempt.",
+      "explanation": "The text says drivers \"must reserve a time slot\", managers say \"wildlife is disturbed less\", and shuttle bus passengers \"usually do not need a reservation\".",
+      "passage": "Some of the most famous national parks have become so crowded in summer that visitors spend more time in traffic than on the trails. To deal with the problem, several parks have introduced a booking system: drivers must reserve a time slot online before they arrive, and only a fixed number of cars may enter each hour. Park managers say that the trails are quieter and that wildlife is disturbed less. However, some travellers complain that the slots are booked within minutes, which is unfair to people who cannot plan months ahead. Visitors who arrive by shuttle bus or on foot usually do not need a reservation.",
       "statements": [
         {
-          "text": "All visitors to Venice must pay the fee.",
+          "text": "Visitors who arrive by car can enter the park at any time they choose.",
           "answer": false
         },
         {
-          "text": "The money is meant to help maintain the historic centre.",
+          "text": "Managers say wildlife is now disturbed less.",
           "answer": true
         },
         {
-          "text": "All residents approve of the fee.",
+          "text": "Visitors arriving by shuttle bus must also book a time slot.",
           "answer": false
         }
       ]
@@ -6431,19 +6447,19 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says libraries \"also offer free internet access\", that some residents have \"no computer at home\", and that \"some readers complain\".",
-      "passage": "Public libraries are changing faster than most people realise. Besides lending books, many now offer free internet access, language classes and workshops on how to apply for jobs. In some districts, the library is the only place where residents without a computer at home can fill in official forms. Librarians say that their role has become more like that of social workers, helping people who feel lost in a world where services are increasingly online. Not everyone welcomes the shift. Some readers complain that the buildings are noisier than before, and they would prefer a quiet space dedicated entirely to books.",
+      "explanation": "The text says the calls are \"not about solving problems\", some volunteers have kept in touch \"for years\", and men \"are under-represented\".",
+      "passage": "Loneliness is a serious problem for many older people, especially those who live alone and rarely leave home. Several charities now run telephone befriending services, in which a trained volunteer calls the same person every week for a chat. The conversations are not about solving problems; they are simply a chance to talk about the news, family or old memories. Many of the people who receive calls say that the weekly conversation is the highlight of their week, and some volunteers have kept in touch with the same person for years. The charities are always looking for more volunteers, especially men, who are under-represented.",
       "statements": [
         {
-          "text": "Libraries only lend books nowadays.",
+          "text": "The volunteers mainly call people to help them solve practical problems.",
           "answer": false
         },
         {
-          "text": "Some people use the library to complete official forms.",
+          "text": "Some volunteers have phoned the same person for several years.",
           "answer": true
         },
         {
-          "text": "All readers are happy with the changes in libraries.",
+          "text": "The charities already have more male volunteers than they need.",
           "answer": false
         }
       ]
@@ -6458,7 +6474,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says companies with \"plants, natural light\" saw satisfaction rise, workers with a view of trees recovered \"more quickly\", and changes \"need not be expensive\".",
-      "passage": "The design of a workplace can influence how people feel. Companies that introduced plants, natural light and comfortable seating reported that employees were more satisfied and took fewer sick days. A study found that workers in rooms with a view of trees recovered from stress more quickly than those facing a wall. The changes need not be expensive. Even small steps, like allowing staff to personalise their desks, can create a greater sense of belonging, according to psychologists.",
+      "passage": "The design of a workplace can influence how people feel. Companies that introduced plants, natural light and comfortable seating reported that employees were more satisfied and took fewer sick days. A study found that workers in rooms with a view of trees recovered from stress more quickly than those facing a wall. The changes need not be expensive. Even small steps, like allowing staff to personalise their desks, can create a greater sense of belonging, according to psychologists. Noise also mattered: staff in quieter areas reported fewer headaches.",
       "statements": [
         {
           "text": "Natural light and plants improved employee satisfaction.",
@@ -6613,19 +6629,19 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says pedestrians \"complain\", the city \"fixed their maximum speed\", and the companies say the problem is \"bad parking, not the vehicles\".",
-      "passage": "Electric scooters, available for rent in many cities, divide public opinion. Users like them because they are cheap and quick for short journeys. Pedestrians, however, complain that scooters are left on pavements, where they block wheelchairs and push chairs. After a number of accidents, one city banned scooters from the old centre and fixed their maximum speed at fifteen kilometres an hour elsewhere. The rental companies argue that the real problem is bad parking, not the vehicles, and they have started offering discounts to users who leave scooters in marked areas.",
+      "explanation": "The text says users can \"switch on lights\", most speakers have \"a button that switches off the microphone\", and \"few owners ever use it\".",
+      "passage": "Smart speakers, which answer questions and play music when you speak to them, are now found in millions of homes. Users like being able to set timers, check the weather or switch on lights without touching a screen. However, privacy experts point out that the devices are always listening for their wake word, and recordings are sometimes sent to the company to improve the software. Most speakers have a button that switches off the microphone, but surveys suggest that few owners ever use it. Experts also advise people to check the privacy settings regularly and to delete old recordings.",
       "statements": [
         {
-          "text": "Pedestrians generally welcome electric scooters.",
-          "answer": false
-        },
-        {
-          "text": "One city has limited the speed of the scooters.",
+          "text": "Smart speakers can be used to switch on lights.",
           "answer": true
         },
         {
-          "text": "Rental companies blame the vehicles themselves for the problems.",
+          "text": "The microphone on most smart speakers cannot be switched off.",
+          "answer": false
+        },
+        {
+          "text": "Surveys show that most owners regularly switch off the microphone.",
           "answer": false
         }
       ]
@@ -6639,19 +6655,19 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says the \"job for life\" has \"largely disappeared\", advisers recommend \"keeping skills up to date\", and some \"find it unsettling\".",
-      "passage": "The idea of a \"job for life\" has largely disappeared. Workers who started their careers in the 1970s often stayed with the same company until retirement, but today people can expect to change employer many times. Some see this as an opportunity to develop new skills; others find it unsettling and worry about security. Careers advisers recommend keeping skills up to date, building a network of contacts and being willing to learn a new field when necessary. Employers, in turn, are discovering that experienced staff who change jobs bring fresh perspectives.",
+      "explanation": "The text says \"young employees teach senior managers\", mentors \"gain confidence\", and some managers find admitting what they do not know \"uncomfortable\".",
+      "passage": "In traditional mentoring, an experienced employee guides a younger colleague. Some companies have now turned the idea around. In \"reverse mentoring\", young employees teach senior managers about new technology, social media and the expectations of their generation. Managers who have taken part say that they learned practical skills and now understand their younger staff better. The young mentors, in turn, gain confidence and a chance to be noticed by people at the top of the company. The scheme only works, however, if managers are willing to admit what they do not know, which some of them find uncomfortable.",
       "statements": [
         {
-          "text": "Most workers today stay with one company for life.",
+          "text": "In reverse mentoring, senior managers teach younger staff.",
           "answer": false
         },
         {
-          "text": "Advisers recommend keeping skills up to date.",
+          "text": "Young mentors can become more confident.",
           "answer": true
         },
         {
-          "text": "All workers feel positive about frequent job changes.",
+          "text": "All managers feel comfortable admitting what they do not know.",
           "answer": false
         }
       ]
@@ -6769,8 +6785,8 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says \"several projects led to new products\", managers' fears were unfounded, and critics argue \"it works only in creative industries\".",
-      "passage": "When a company introduced a policy of allowing employees to spend one afternoon a week on personal projects, managers feared a loss of productivity. In fact, several projects led to new products, and staff said they felt more motivated. The policy has since been copied by other firms. Critics argue that it works only in creative industries, where ideas are the main source of value. In jobs with fixed routines, such as cleaning or manufacturing, it may be impossible to give workers free time.",
+      "explanation": "The text says \"productivity did not fall\", \"several projects led to new products\", and critics argue \"it works only in creative industries\".",
+      "passage": "When a company introduced a policy of allowing employees to spend one afternoon a week on personal projects, managers feared a loss of productivity. In fact, productivity did not fall: several projects led to new products, and staff said they felt more motivated. The policy has since been copied by other firms. Critics argue that it works only in creative industries, where ideas are the main source of value. In jobs with fixed routines, such as cleaning or manufacturing, it may be impossible to give workers free time.",
       "statements": [
         {
           "text": "The policy reduced productivity.",
@@ -6795,11 +6811,11 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says that unpaid work \"favours students whose parents can support them\", the law requires pay \"if they do real work\", and employers \"warn\" about fewer places.",
+      "explanation": "The text says it is \"almost impossible to get a paid job without having worked several unpaid months first\", the law requires pay for interns who \"do real work\", and employers' groups \"warn\" about fewer places.",
       "passage": "Internships are meant to give young people experience, but critics say that many companies use them as a source of free labour. In some industries it is almost impossible to get a paid job without having worked several unpaid months first, which favours students whose parents can support them. A new law in one country now requires employers to pay interns at least the minimum wage if they do real work. Employers' groups warn that fewer internships will be offered, while student unions say that this is a price worth paying for fairness.",
       "statements": [
         {
-          "text": "Internships are always paid in most industries.",
+          "text": "In some industries, people rarely need to work unpaid before getting a paid job.",
           "answer": false
         },
         {
@@ -6821,7 +6837,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says the roofs have \"sedum, a hardy plant that needs little water\", and \"other towns have contacted the council\".",
+      "explanation": "The text says the roofs have \"sedum, a hardy plant that needs little water\" and maintenance happens only \"twice a year\", and \"other towns have contacted the council\".",
       "passage": "A project in a Dutch city has turned the roofs of bus shelters into small gardens planted with sedum, a hardy plant that needs little water. The plants absorb dust from the air, attract bees and help to keep the temperature down in summer. Each shelter costs only a little more to build than a standard one, and maintenance is carried out twice a year by volunteers. The city plans to install two hundred more, and other towns have contacted the council to ask how it was done.",
       "statements": [
         {

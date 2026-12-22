@@ -16,7 +16,8 @@
       "keyword": "WISH",
       "template": "I ___ called you.",
       "solutions": [
-        "wish I had"
+        "wish I had",
+        "wish I'd"
       ]
     },
     {
@@ -28,12 +29,13 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Passive in the past: was/were + past participle.",
-      "original": "They built this bridge in 1990.",
-      "keyword": "BUILT",
-      "template": "This bridge ___ in 1990.",
+      "explanation": "In the passive the doer of the action is introduced with 'by': The noise woke me → I was woken up by the noise.",
+      "original": "The noise from the street woke me up at 5 a.m.",
+      "keyword": "WOKEN",
+      "template": "I ___ the noise from the street at 5 a.m.",
       "solutions": [
-        "was built"
+        "was woken up by",
+        "was woken by"
       ]
     },
     {
@@ -209,7 +211,8 @@
       "keyword": "NOT",
       "template": "If my friend ___ me, I wouldn't have got the job.",
       "solutions": [
-        "had not recommended"
+        "had not recommended",
+        "hadn't recommended"
       ]
     },
     {
@@ -809,11 +812,11 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "A comma + 'which' can refer to a whole clause: She arrived late, which annoyed the teacher.",
-      "original": "He failed his driving test three times, and this surprised everyone.",
+      "original": "He forgot his best friend's birthday, and this upset her a lot.",
       "keyword": "WHICH",
-      "template": "He failed his driving test three times, ___ everyone.",
+      "template": "He forgot his best friend's birthday, ___ her a lot.",
       "solutions": [
-        "which surprised"
+        "which upset"
       ]
     },
     {
@@ -965,9 +968,9 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "Use wish + would for annoying behaviour you want to change: I wish he would stop shouting.",
-      "original": "Please stop interrupting me.",
+      "original": "Please stop leaving your dirty socks on the floor.",
       "keyword": "WISH",
-      "template": "I ___ interrupting me.",
+      "template": "I ___ leaving your dirty socks on the floor.",
       "solutions": [
         "wish you would stop",
         "wish you'd stop"
@@ -1018,9 +1021,9 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "Use wish + past simple for unreal present states; 'were' is common for all persons: I wish I were older.",
-      "original": "I'd really like to be taller.",
+      "original": "I'd really like to be better at maths.",
       "keyword": "WISH",
-      "template": "I ___ taller.",
+      "template": "I ___ better at maths.",
       "solutions": [
         "wish I were",
         "wish I was"
@@ -1126,12 +1129,12 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "Use 'if only' + past perfect for things you regret doing or not doing: If only we had left earlier.",
-      "original": "We regret not booking the tickets earlier.",
+      "original": "We regret not checking the weather forecast before the trip.",
       "keyword": "ONLY",
-      "template": "If ___ the tickets earlier.",
+      "template": "If ___ the weather forecast before the trip.",
       "solutions": [
-        "only we had booked",
-        "only we'd booked"
+        "only we had checked",
+        "only we'd checked"
       ]
     },
     {
@@ -1148,7 +1151,8 @@
       "keyword": "MUST",
       "template": "She ___ about the meeting.",
       "solutions": [
-        "must have forgotten"
+        "must have forgotten",
+        "must've forgotten"
       ]
     },
     {
@@ -1544,9 +1548,9 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "'Pick somebody up' means to collect them by car; a pronoun goes between the verb and 'up': Pick me up at eight.",
-      "original": "Can you collect me from the station at six?",
+      "original": "Can you collect me from the airport after my flight lands?",
       "keyword": "PICK",
-      "template": "Can you ___ from the station at six?",
+      "template": "Can you ___ from the airport after my flight lands?",
       "solutions": [
         "pick me up"
       ]
@@ -1648,10 +1652,10 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "'Unless' means 'if not' and is followed by a positive verb: We won't go unless it stops raining.",
-      "original": "We won't start the meeting until everyone arrives.",
+      "explanation": "'Unless' means 'if ... not' and is followed by a positive verb: We can't leave unless everyone has paid.",
+      "original": "We can only start the meeting if everyone has arrived.",
       "keyword": "UNLESS",
-      "template": "We won't start the meeting ___ arrived.",
+      "template": "We can't start the meeting ___ arrived.",
       "solutions": [
         "unless everyone has",
         "unless everybody has",
@@ -1754,14 +1758,12 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "'Because' introduces the reason for something: He was late because he missed the bus.",
-      "original": "She studied hard, so she passed the exam easily.",
-      "keyword": "BECAUSE",
-      "template": "She passed the exam easily ___ studied hard.",
+      "explanation": "'Thanks to' + noun gives the cause of a good result: Thanks to your help, we finished early.",
+      "original": "She passed the exam easily because she had worked hard all year.",
+      "keyword": "THANKS",
+      "template": "She passed the exam easily ___ hard work all year.",
       "solutions": [
-        "because she had",
-        "because she'd",
-        "because she"
+        "thanks to her"
       ]
     },
     {
@@ -1829,13 +1831,19 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "'Deny' is followed by the -ing form: She denied taking the money.",
-      "original": "'I didn't break the window,' said Tom.",
-      "keyword": "DENIED",
-      "template": "Tom ___ the window.",
+      "explanation": "'Admit' is followed by -ing (or 'to' + -ing, or a that-clause) to report that someone says they did something wrong: She admitted taking the money.",
+      "original": "'Yes, I copied my friend's homework,' said Tom.",
+      "keyword": "ADMITTED",
+      "template": "Tom ___ his friend's homework.",
       "solutions": [
-        "denied breaking",
-        "denied having broken"
+        "admitted copying",
+        "admitted having copied",
+        "admitted to copying",
+        "admitted to having copied",
+        "admitted that he had copied",
+        "admitted he had copied",
+        "admitted that he copied",
+        "admitted he copied"
       ]
     },
     {
@@ -1936,12 +1944,12 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "'Advise' + object + 'to' + infinitive gives a recommendation: He advised me to rest.",
-      "original": "'You should take a break,' she told me.",
-      "keyword": "ADVISED",
-      "template": "She ___ a break.",
+      "explanation": "Report a warning with warn + object + not to + verb: He warned me not to swim there.",
+      "original": "'Don't touch the wires,' the electrician said to us.",
+      "keyword": "WARNED",
+      "template": "The electrician ___ the wires.",
       "solutions": [
-        "advised me to take"
+        "warned us not to touch"
       ]
     },
     {
@@ -1954,11 +1962,11 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "'Would rather' is followed by the infinitive without 'to': I'd rather walk.",
-      "original": "I'd prefer to stay at home tonight.",
+      "original": "I'd prefer to eat at home this evening.",
       "keyword": "RATHER",
-      "template": "I'd ___ at home tonight.",
+      "template": "I'd ___ at home this evening.",
       "solutions": [
-        "rather stay"
+        "rather eat"
       ]
     },
     {
@@ -2024,9 +2032,9 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "Use the past perfect for an action completed before another past action: The film had already started when we arrived.",
-      "original": "I arrived at the station just after the train left.",
+      "original": "The concert finished just before we got to the stadium.",
       "keyword": "ALREADY",
-      "template": "When I arrived at the station, the train ___ left.",
+      "template": "When we got to the stadium, the concert ___ finished.",
       "solutions": [
         "had already"
       ]
@@ -2204,7 +2212,7 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "Use the past perfect with 'for' for a period up to a past moment: We hadn't spoken for months.",
-      "original": "It was years since I had last seen him.",
+      "original": "It had been years since I had last seen him.",
       "keyword": "FOR",
       "template": "I ___ years.",
       "solutions": [
@@ -2258,9 +2266,9 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "Use the present simple for timetabled future events: The bus leaves at nine.",
-      "original": "The train's departure time tomorrow morning is 7.15.",
+      "original": "According to the timetable, the ferry's departure time tomorrow is 9.30.",
       "keyword": "LEAVES",
-      "template": "The train ___ 7.15 tomorrow morning.",
+      "template": "According to the timetable, the ferry ___ 9.30 tomorrow.",
       "solutions": [
         "leaves at"
       ]
@@ -2672,12 +2680,12 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Take after\" means to resemble.",
-      "original": "I resemble my father more than my mother.",
-      "keyword": "AFTER",
-      "template": "I ___ my father more than my mother.",
+      "explanation": "'Look up' means to search for information; a pronoun goes between the verb and 'up': Look it up online.",
+      "original": "If you don't know a word, find it in the dictionary.",
+      "keyword": "LOOK",
+      "template": "If you don't know a word, ___ in the dictionary.",
       "solutions": [
-        "take after"
+        "look it up"
       ]
     },
     {
@@ -2689,9 +2697,9 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"The + adjective\" refers to a group.",
+      "explanation": "'The + adjective' describes a whole group of people and takes a plural verb: The young often rent flats.",
       "original": "Rich people should pay higher taxes.",
-      "keyword": "THE",
+      "keyword": "RICH",
       "template": "___ should pay higher taxes.",
       "solutions": [
         "The rich"
@@ -2706,12 +2714,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Should have\" expresses regret.",
-      "original": "It was a mistake not to listen to her.",
-      "keyword": "SHOULD",
-      "template": "We ___ to her.",
+      "explanation": "'There is no need (for someone) to + verb' means it is not necessary: There's no need to shout.",
+      "original": "You don't need to worry about the money.",
+      "keyword": "NO",
+      "template": "There is ___ about the money.",
       "solutions": [
-        "should have listened"
+        "no need to worry",
+        "no need for you to worry"
       ]
     },
     {
@@ -2723,12 +2732,13 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Causative \"have\".",
-      "original": "I'll ask a mechanic to repair my car.",
-      "keyword": "HAVE",
-      "template": "I ___ repaired.",
+      "explanation": "'Get + past participle' is an informal passive, often used for accidents or problems: She got lost in the city.",
+      "original": "Someone hurt him while he was playing rugby.",
+      "keyword": "GOT",
+      "template": "He ___ while he was playing rugby.",
       "solutions": [
-        "will have my car"
+        "got hurt",
+        "got injured"
       ]
     },
     {
@@ -2740,12 +2750,12 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The passive of \"make\" is followed by \"to\".",
-      "original": "The manager made the staff work late.",
-      "keyword": "MADE",
-      "template": "The staff ___ late.",
+      "explanation": "With verbs like give or send, the person can become the subject of the passive: I was given a present.",
+      "original": "The company gave each employee a bonus.",
+      "keyword": "GIVEN",
+      "template": "Each employee ___ a bonus.",
       "solutions": [
-        "were made to work"
+        "was given"
       ]
     },
     {
@@ -2757,12 +2767,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Needn't have\" + participle means it was unnecessary.",
-      "original": "There was no need for you to wait for us.",
-      "keyword": "NEEDN'T",
-      "template": "You ___ for us.",
+      "explanation": "'Didn't need to + verb' usually means something was not necessary, so it wasn't done: I didn't need to wait, so I went home.",
+      "original": "It wasn't necessary for me to cook, so I didn't.",
+      "keyword": "NEED",
+      "template": "I ___ cook, so I didn't.",
       "solutions": [
-        "needn't have waited"
+        "didn't need to",
+        "did not need to"
       ]
     },
     {
@@ -2774,12 +2785,13 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Whose\" shows possession.",
-      "original": "I met a woman. Her daughter is a famous singer.",
-      "keyword": "WHOSE",
-      "template": "I met a woman ___ a famous singer.",
+      "explanation": "'Whatever' means 'anything that' or 'any ... that': Take whatever you need.",
+      "original": "You can choose any dessert you like.",
+      "keyword": "WHATEVER",
+      "template": "You can choose ___ like.",
       "solutions": [
-        "whose daughter is"
+        "whatever dessert you",
+        "whatever you"
       ]
     },
     {
@@ -2791,12 +2803,12 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Needn't\" means it is not necessary.",
-      "original": "It isn't necessary to bring a gift.",
-      "keyword": "NEED",
-      "template": "You ___ a gift.",
+      "explanation": "'Have to' expresses an obligation that comes from outside, such as a rule or law: We have to wear a helmet at work.",
+      "original": "The law requires drivers to wear a seatbelt.",
+      "keyword": "HAVE",
+      "template": "Drivers ___ a seatbelt by law.",
       "solutions": [
-        "needn't bring"
+        "have to wear"
       ]
     },
     {
@@ -2808,12 +2820,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Whom\" follows a preposition.",
-      "original": "This is the man. I told you about him.",
-      "keyword": "WHOM",
-      "template": "This is the man ___.",
+      "explanation": "'Whoever' means 'the person who' or 'anyone who': Whoever called, I didn't hear the phone.",
+      "original": "The person who finishes first will win a prize.",
+      "keyword": "WHOEVER",
+      "template": "___ first will win a prize.",
       "solutions": [
-        "about whom I told you"
+        "Whoever finishes"
       ]
     },
     {
@@ -2825,8 +2837,8 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"As soon as\" introduces a time clause.",
-      "original": "I'll phone you when I arrive.",
+      "explanation": "After 'as soon as' use the present simple for the future: I'll tell her as soon as she gets home.",
+      "original": "I'll phone you the moment I arrive.",
       "keyword": "SOON",
       "template": "I'll phone you ___ arrive.",
       "solutions": [
@@ -2842,12 +2854,14 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A reflexive pronoun.",
-      "original": "The children dressed without any help.",
-      "keyword": "THEMSELVES",
-      "template": "The children ___.",
+      "explanation": "'By + reflexive pronoun' means alone, without help: I did it by myself.",
+      "original": "She built the website without any help.",
+      "keyword": "HERSELF",
+      "template": "She built the website ___.",
       "solutions": [
-        "dressed themselves"
+        "by herself",
+        "all by herself",
+        "herself"
       ]
     },
     {
@@ -2859,10 +2873,10 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Call off\" means to cancel.",
-      "original": "The match was cancelled because of rain.",
+      "explanation": "'Call off' means to cancel an event: They called off the wedding.",
+      "original": "They cancelled the match because of the rain.",
       "keyword": "OFF",
-      "template": "They ___ the match because of rain.",
+      "template": "They ___ the match because of the rain.",
       "solutions": [
         "called off"
       ]
@@ -2876,12 +2890,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A comparative with \"any other\".",
-      "original": "She is the best dancer in the school.",
-      "keyword": "OTHER",
-      "template": "She dances ___ in the school.",
+      "explanation": "A superlative + present perfect with 'ever' can replace 'never ... such a': This is the best film I have ever seen.",
+      "original": "I've never stayed in such a comfortable hotel.",
+      "keyword": "EVER",
+      "template": "This is the ___ stayed in.",
       "solutions": [
-        "better than any other student"
+        "most comfortable hotel I have ever",
+        "most comfortable hotel I've ever"
       ]
     },
     {
@@ -2893,12 +2908,13 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect continuous with \"for\".",
+      "explanation": "Use the present perfect continuous with 'for' for an activity that started in the past and continues now: I've been waiting for an hour.",
       "original": "She started working here three years ago.",
       "keyword": "BEEN",
       "template": "She ___ three years.",
       "solutions": [
-        "has been working here for"
+        "has been working here for",
+        "'s been working here for"
       ]
     },
     {
@@ -2910,12 +2926,12 @@
         "society-health-environment"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Wish\" + past simple.",
-      "original": "It's a pity that governments don't do more.",
-      "keyword": "WISH",
-      "template": "I ___ more.",
+      "explanation": "'Take part in' means to participate in an activity or event: Over 100 runners took part in the race.",
+      "original": "Thousands of people participated in the climate protest.",
+      "keyword": "PART",
+      "template": "Thousands of people ___ the climate protest.",
       "solutions": [
-        "wish governments did"
+        "took part in"
       ]
     },
     {
@@ -2927,12 +2943,13 @@
         "everyday-life"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Had better\" gives strong advice.",
-      "original": "You should call the doctor.",
-      "keyword": "BETTER",
-      "template": "You ___ the doctor.",
+      "explanation": "We usually 'do' household jobs: do the washing-up, do the ironing, do the shopping.",
+      "original": "Who's going to wash the dishes tonight?",
+      "keyword": "WASHING-UP",
+      "template": "Who's going to ___ tonight?",
       "solutions": [
-        "had better call"
+        "do the washing-up",
+        "do the washing up"
       ]
     },
     {
@@ -2944,12 +2961,14 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Few\" is used with plural countable nouns.",
-      "original": "The number of people at the meeting was small.",
-      "keyword": "FEW",
-      "template": "Very ___ at the meeting.",
+      "explanation": "'A large number of' + plural noun means 'many' and takes a plural verb: A large number of students were absent.",
+      "original": "Lots of people complained about the noise.",
+      "keyword": "NUMBER",
+      "template": "___ people complained about the noise.",
       "solutions": [
-        "few people were"
+        "A large number of",
+        "A great number of",
+        "A huge number of"
       ]
     },
     {
@@ -2961,12 +2980,14 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The past perfect shows an earlier action.",
-      "original": "The meal was finished before we arrived.",
-      "keyword": "HAD",
-      "template": "By the time we arrived, they ___ the meal.",
+      "explanation": "Use the past perfect with 'just' for something that happened very shortly before another past action: The bus had just left when I got there.",
+      "original": "The film started a moment before we arrived.",
+      "keyword": "JUST",
+      "template": "When we arrived, the film ___.",
       "solutions": [
-        "had finished"
+        "had just started",
+        "'d just started",
+        "had just begun"
       ]
     },
     {
@@ -2978,13 +2999,12 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Insist on\" is followed by -ing.",
-      "original": "The manager insisted that we should finish the report.",
-      "keyword": "ON",
-      "template": "The manager insisted ___ the report.",
+      "explanation": "'Apply for' a job, place or visa means to ask for it formally: He applied for a scholarship.",
+      "original": "She sent in an application for the job.",
+      "keyword": "APPLIED",
+      "template": "She ___ the job.",
       "solutions": [
-        "on our finishing",
-        "on us finishing"
+        "applied for"
       ]
     },
     {
@@ -2996,12 +3016,15 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"The rest of\" means the others.",
+      "explanation": "'The rest (of)' means 'the others' or 'what remains': I ate some of the cake and saved the rest.",
       "original": "One of the students was late; the others arrived on time.",
       "keyword": "REST",
-      "template": "The ___ on time.",
+      "template": "One student was late, but the ___ on time.",
       "solutions": [
-        "rest of the students arrived"
+        "rest of the students arrived",
+        "rest of them arrived",
+        "rest arrived",
+        "rest of the class arrived"
       ]
     },
     {
@@ -3013,12 +3036,14 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The passive reporting structure with a perfect infinitive.",
+      "explanation": "For an opinion about a past action use 'is believed + to have + past participle': He is believed to have left the country.",
       "original": "The police believe that the thief entered through the window.",
       "keyword": "BELIEVED",
       "template": "The thief ___ through the window.",
       "solutions": [
-        "is believed to have entered"
+        "is believed to have entered",
+        "is believed to have got in",
+        "is believed to have come in"
       ]
     },
     {
@@ -3030,12 +3055,15 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Mind\" is followed by a gerund.",
-      "original": "Please don't smoke in here.",
-      "keyword": "MIND",
-      "template": "Would you ___ in here?",
+      "explanation": "'Can't stand' means 'hate' and can be followed by an object + -ing or by 'it when' + clause: I can't stand people pushing in.",
+      "original": "I hate it when people talk loudly on their phones on the train.",
+      "keyword": "STAND",
+      "template": "I ___ loudly on their phones on the train.",
       "solutions": [
-        "mind not smoking"
+        "can't stand people talking",
+        "cannot stand people talking",
+        "can't stand it when people talk",
+        "cannot stand it when people talk"
       ]
     },
     {
@@ -3047,12 +3075,14 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Be bound to\" expresses near-certainty.",
-      "original": "They expected the team to win the match.",
-      "keyword": "BOUND",
-      "template": "The team ___ the match.",
+      "explanation": "'Could have + past participle' shows a past possibility that was not used: You could have told me!",
+      "original": "It was possible for you to call me, but you didn't.",
+      "keyword": "COULD",
+      "template": "You ___ me, but you didn't.",
       "solutions": [
-        "was bound to win"
+        "could have called",
+        "could have phoned",
+        "could have rung"
       ]
     },
     {
@@ -3064,12 +3094,13 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect with \"since\".",
+      "explanation": "Use the present perfect with 'since' + a point in time for a situation that continues now: I've lived here since 2015.",
       "original": "He began working at the bank in 2010.",
       "keyword": "WORKED",
       "template": "He ___ 2010.",
       "solutions": [
-        "has worked at the bank since"
+        "has worked at the bank since",
+        "'s worked at the bank since"
       ]
     },
     {
@@ -3081,12 +3112,14 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Deny\" is followed by -ing.",
-      "original": "\"I didn't break the vase,\" said the boy.",
-      "keyword": "DENIED",
-      "template": "The boy ___ the vase.",
+      "explanation": "'Be expected to + verb' reports what people think will happen: The storm is expected to arrive tonight.",
+      "original": "People expect that prices will rise again.",
+      "keyword": "EXPECTED",
+      "template": "Prices ___ again.",
       "solutions": [
-        "denied breaking"
+        "are expected to rise",
+        "are expected to go up",
+        "are expected to increase"
       ]
     },
     {
@@ -3098,12 +3131,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Shouldn't have\" criticises a past action.",
-      "original": "It was a mistake to leave so early.",
+      "explanation": "Use 'shouldn't have + past participle' to criticise or regret a past action: I shouldn't have eaten so much.",
+      "original": "It was a mistake to leave the party so early.",
       "keyword": "SHOULD",
-      "template": "We ___ so early.",
+      "template": "We ___ the party so early.",
       "solutions": [
-        "shouldn't have left"
+        "shouldn't have left",
+        "should not have left"
       ]
     },
     {
@@ -3115,12 +3149,14 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Every\" takes a singular noun.",
+      "explanation": "'Every' + singular noun + singular verb refers to all members of a group: Every child gets a present.",
       "original": "All the students in the class passed.",
       "keyword": "EVERY",
       "template": "___ in the class passed.",
       "solutions": [
-        "Every student"
+        "Every student",
+        "Every single student",
+        "Every one of the students"
       ]
     },
     {
@@ -3132,12 +3168,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Be due to\" expresses a scheduled arrival.",
-      "original": "The train is expected to arrive at nine.",
-      "keyword": "DUE",
-      "template": "The train ___ at nine.",
+      "explanation": "'Would + verb' can describe repeated actions in the past: Every summer we would go to the beach.",
+      "original": "When I was a child, my grandmother often told me stories.",
+      "keyword": "WOULD",
+      "template": "When I was a child, my grandmother ___ me stories.",
       "solutions": [
-        "is due to arrive"
+        "would often tell",
+        "would tell"
       ]
     },
     {
@@ -3149,12 +3186,12 @@
         "everyday-life"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Wish\" + past perfect expresses regret.",
-      "original": "I regret not telling her the truth.",
-      "keyword": "WISH",
-      "template": "I ___ her the truth.",
+      "explanation": "'Get ready' means to prepare yourself, for example by washing and dressing: Hurry up and get ready!",
+      "original": "It takes me ages to prepare to go out in the morning.",
+      "keyword": "READY",
+      "template": "It takes me ages to ___ in the morning.",
       "solutions": [
-        "wish I had told"
+        "get ready"
       ]
     },
     {
@@ -3166,10 +3203,10 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Take up\" means to start.",
-      "original": "She started a new hobby last month.",
-      "keyword": "TAKEN",
-      "template": "She ___ a new hobby last month.",
+      "explanation": "'Take up' means to start a new hobby or activity: He took up golf when he retired.",
+      "original": "She started doing yoga last month as a new hobby.",
+      "keyword": "UP",
+      "template": "She ___ yoga last month.",
       "solutions": [
         "took up"
       ]
@@ -3183,7 +3220,7 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Consider\" is followed by -ing.",
+      "explanation": "'Consider' is followed by the -ing form: She is considering moving abroad.",
       "original": "We are thinking about changing our supplier.",
       "keyword": "CONSIDERING",
       "template": "We are ___ our supplier.",
@@ -3200,12 +3237,13 @@
         "everyday-life"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't have\" is a negative deduction.",
-      "original": "I'm sure he didn't hear the phone.",
-      "keyword": "CAN'T",
-      "template": "He ___ the phone.",
+      "explanation": "'On sale' (or 'in the sale' in British English) means sold at a lower price than usual: These shoes are in the sale.",
+      "original": "This jacket is cheaper than usual this week.",
+      "keyword": "SALE",
+      "template": "This jacket is ___ this week.",
       "solutions": [
-        "can't have heard"
+        "on sale",
+        "in the sale"
       ]
     },
     {
@@ -3217,10 +3255,10 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The passive reporting structure.",
-      "original": "People say that the president is ill.",
+      "explanation": "Use subject + 'is said to + verb' to report what people say about the present: She is said to be very rich.",
+      "original": "People say that the president is seriously ill.",
       "keyword": "SAID",
-      "template": "The president ___ ill.",
+      "template": "The president ___ seriously ill.",
       "solutions": [
         "is said to be"
       ]
@@ -3234,12 +3272,12 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"May have\" expresses possibility.",
-      "original": "Perhaps they have already arrived.",
-      "keyword": "MAY",
-      "template": "They ___ already.",
+      "explanation": "'Might as well' means there is no better option: The bus has gone, so we might as well walk.",
+      "original": "There's nothing better to do, so let's go home.",
+      "keyword": "MIGHT",
+      "template": "We ___ go home.",
       "solutions": [
-        "may have arrived"
+        "might as well"
       ]
     },
     {
@@ -3251,12 +3289,13 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Call off\" means to cancel.",
-      "original": "The meeting was cancelled.",
-      "keyword": "CALLED",
-      "template": "They ___ the meeting.",
+      "explanation": "'Set off' or 'set out' means to start a journey: We set off early to avoid the traffic.",
+      "original": "We started our journey at dawn.",
+      "keyword": "SET",
+      "template": "We ___ at dawn.",
       "solutions": [
-        "called off"
+        "set off",
+        "set out"
       ]
     },
     {
@@ -3268,12 +3307,12 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Must have been\" is a strong deduction.",
-      "original": "I'm certain they were at home yesterday.",
-      "keyword": "BEEN",
-      "template": "They ___ at home yesterday.",
+      "explanation": "Ask 'How long have you been + -ing?' about the duration of an activity up to now: How long have you been living here?",
+      "original": "When did you start learning English?",
+      "keyword": "LONG",
+      "template": "How ___ learning English?",
       "solutions": [
-        "must have been"
+        "long have you been"
       ]
     },
     {
@@ -3285,12 +3324,13 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Forget\" is the opposite of \"remember\".",
-      "original": "I couldn't remember her name.",
-      "keyword": "FORGOT",
-      "template": "I ___ name.",
+      "explanation": "'Remind someone to do something' means help them not to forget; 'remember' is what you do yourself: She reminded me to lock the door.",
+      "original": "'Don't forget to post the letter,' my mum said to me.",
+      "keyword": "REMINDED",
+      "template": "My mum ___ the letter.",
       "solutions": [
-        "forgot her"
+        "reminded me to post",
+        "reminded me to send"
       ]
     },
     {
@@ -3302,12 +3342,14 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"It's high time\" + past expresses that something is overdue.",
-      "original": "It's time we left; it's late.",
-      "keyword": "HIGH",
-      "template": "It's ___ left.",
+      "explanation": "'It's (high/about) time + subject + past simple' says something should happen now: It's time we went home.",
+      "original": "You really should start looking for a job now.",
+      "keyword": "TIME",
+      "template": "It's ___ looking for a job.",
       "solutions": [
-        "high time we"
+        "high time you started",
+        "about time you started",
+        "time you started"
       ]
     },
     {
@@ -3319,12 +3361,15 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The passive reporting structure.",
-      "original": "People say that she is a brilliant lawyer.",
-      "keyword": "SAID",
-      "template": "She ___ a brilliant lawyer.",
+      "explanation": "'It is + reported/said/believed + that' is an impersonal passive: It is said that he is rich.",
+      "original": "The government is reported to be planning new taxes.",
+      "keyword": "IT",
+      "template": "___ the government is planning new taxes.",
       "solutions": [
-        "is said to be"
+        "It is reported that",
+        "It's reported that",
+        "It is reported",
+        "It's reported"
       ]
     },
     {
@@ -3336,12 +3381,13 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Wish\" + past perfect.",
-      "original": "I regret not studying harder at school.",
-      "keyword": "WISH",
-      "template": "I ___ harder at school.",
+      "explanation": "A mixed conditional links a past condition to a present result: if + past perfect, would + verb. If I had studied medicine, I would be a doctor now.",
+      "original": "I didn't take the job in London, so I'm not living there now.",
+      "keyword": "WOULD",
+      "template": "If I had taken the job in London, I ___ there now.",
       "solutions": [
-        "wish I had studied"
+        "would be living",
+        "would live"
       ]
     },
     {
@@ -3353,13 +3399,13 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Suggest\" is followed by a clause or a gerund.",
-      "original": "\"You should take a holiday,\" she said to me.",
-      "keyword": "SUGGESTED",
-      "template": "She ___ a holiday.",
+      "explanation": "'Stop to do' means stop one activity in order to do another; 'stop doing' means you no longer do it: We stopped to have a coffee.",
+      "original": "On the way home we paused because we wanted to buy some bread.",
+      "keyword": "STOPPED",
+      "template": "On the way home we ___ some bread.",
       "solutions": [
-        "suggested that I take",
-        "suggested my taking"
+        "stopped to buy",
+        "stopped to get"
       ]
     },
     {
@@ -3371,12 +3417,12 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A negative command is reported with \"not to\".",
-      "original": "\"Don't open the window,\" he told us.",
-      "keyword": "NOT",
-      "template": "He told us ___ the window.",
+      "explanation": "In the passive, the person who does the action is introduced with 'by': The song was written by her brother.",
+      "original": "A famous architect designed the new library.",
+      "keyword": "DESIGNED",
+      "template": "The new library ___ a famous architect.",
       "solutions": [
-        "not to open"
+        "was designed by"
       ]
     },
     {
@@ -3388,10 +3434,10 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A passive gerund.",
-      "original": "He doesn't like it when people interrupt him.",
+      "explanation": "A passive -ing form (being + past participle) is used after verbs like hate or enjoy: I don't like being told what to do.",
+      "original": "He hates it when people interrupt him.",
       "keyword": "BEING",
-      "template": "He doesn't like ___.",
+      "template": "He hates ___.",
       "solutions": [
         "being interrupted"
       ]
@@ -3405,7 +3451,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Get over\" means to recover.",
+      "explanation": "'Get over' means to recover from an illness or a bad experience: It took her months to get over the shock.",
       "original": "He recovered from the flu very quickly.",
       "keyword": "OVER",
       "template": "He quickly ___ the flu.",
@@ -3422,12 +3468,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The superlative.",
-      "original": "Nobody in the class is taller than Peter.",
-      "keyword": "TALLEST",
-      "template": "Peter ___ in the class.",
+      "explanation": "'Nowhere near as ... as' means 'not nearly as ... as' and stresses a big difference: The sequel was nowhere near as good as the first film.",
+      "original": "My new phone isn't nearly as fast as my old one.",
+      "keyword": "NOWHERE",
+      "template": "My new phone is ___ my old one.",
       "solutions": [
-        "is the tallest"
+        "nowhere near as fast as",
+        "nowhere near so fast as"
       ]
     },
     {
@@ -3439,12 +3486,12 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"No\" is the determiner of the negative.",
-      "original": "I have no money left.",
+      "explanation": "'Any ... left' in negative sentences means that nothing remains: There isn't any bread left.",
+      "original": "We've used up all the milk.",
       "keyword": "LEFT",
-      "template": "There is ___ money.",
+      "template": "There isn't ___.",
       "solutions": [
-        "no"
+        "any milk left"
       ]
     },
     {
@@ -3456,12 +3503,12 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Fail\" is the opposite of \"pass\".",
-      "original": "He didn't pass the driving test.",
-      "keyword": "FAILED",
-      "template": "He ___ the driving test.",
+      "explanation": "You 'borrow' something from someone, but you 'lend' something to someone: Can you lend me £10?",
+      "original": "Can I borrow your charger for a minute?",
+      "keyword": "LEND",
+      "template": "Could you ___ charger for a minute?",
       "solutions": [
-        "failed"
+        "lend me your"
       ]
     },
     {
@@ -3473,13 +3520,12 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Unless\" and \"if\" give the condition.",
-      "original": "Don't touch the wire or you will get a shock.",
+      "explanation": "'Unless' means 'if ... not' and is followed by a positive verb: Don't call me unless it's urgent.",
+      "original": "You will get a shock if you touch that wire.",
       "keyword": "UNLESS",
-      "template": "You will get a shock ___ the wire.",
+      "template": "Don't touch that wire ___ to get a shock.",
       "solutions": [
-        "unless you don't touch",
-        "if you touch"
+        "unless you want"
       ]
     },
     {
@@ -3491,12 +3537,15 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Fail\" is the opposite of \"pass\".",
-      "original": "He didn't pass the exam because he didn't study.",
-      "keyword": "FAILED",
-      "template": "He ___ because he didn't study.",
+      "explanation": "'Raise' needs an object (raise prices); 'rise' has no object (prices rise): They raised the rent last year.",
+      "original": "The company is going to increase prices next month.",
+      "keyword": "RAISE",
+      "template": "The company is going to ___ next month.",
       "solutions": [
-        "failed the exam"
+        "raise prices",
+        "raise its prices",
+        "raise their prices",
+        "raise the prices"
       ]
     },
     {
@@ -3508,12 +3557,15 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Very little\" is used with uncountable nouns.",
-      "original": "I don't have much experience.",
+      "explanation": "'Little' with uncountable nouns means 'not much': We have very little time.",
+      "original": "I don't have much experience of teaching.",
       "keyword": "LITTLE",
-      "template": "I have ___ experience.",
+      "template": "I have ___ teaching.",
       "solutions": [
-        "very little"
+        "very little experience of",
+        "little experience of",
+        "very little experience in",
+        "little experience in"
       ]
     },
     {
@@ -3525,12 +3577,12 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Depend on\" is the fixed collocation.",
-      "original": "We cannot start without your permission.",
-      "keyword": "DEPENDS",
-      "template": "Starting ___ your permission.",
+      "explanation": "'Congratulate someone on' + noun or -ing: They congratulated her on her new job.",
+      "original": "'Well done for passing your exam!' my teacher said to me.",
+      "keyword": "CONGRATULATED",
+      "template": "My teacher ___ my exam.",
       "solutions": [
-        "depends on"
+        "congratulated me on passing"
       ]
     },
     {
@@ -3542,8 +3594,8 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present continuous shifts back.",
-      "original": "She said, \"I'm staying at the Grand Hotel.\"",
+      "explanation": "In reported speech the present continuous usually becomes the past continuous: 'I'm working' → He said he was working.",
+      "original": "She said, 'I'm staying at the Grand Hotel.'",
       "keyword": "WAS",
       "template": "She said she ___ at the Grand Hotel.",
       "solutions": [
@@ -3559,12 +3611,12 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Be allowed to\" expresses permission.",
-      "original": "The rule says that you cannot park here.",
-      "keyword": "ALLOWED",
-      "template": "You ___ here.",
+      "explanation": "'Can' has no future form, so use 'will be able to': I'll be able to help you tomorrow.",
+      "original": "Will it be possible for you to come to the meeting?",
+      "keyword": "ABLE",
+      "template": "Will you ___ to the meeting?",
       "solutions": [
-        "are not allowed to park"
+        "be able to come"
       ]
     },
     {
@@ -3576,8 +3628,8 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Will\" becomes \"would\" in reported speech.",
-      "original": "\"I'll send the report tomorrow,\" said the secretary.",
+      "explanation": "In reported speech 'will' becomes 'would' and 'tomorrow' becomes 'the next day': He said he would call the next day.",
+      "original": "'I'll send the report tomorrow,' said the secretary.",
       "keyword": "WOULD",
       "template": "The secretary said she ___ the report the next day.",
       "solutions": [
@@ -3593,12 +3645,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Apologise for\" is followed by -ing.",
-      "original": "She said she was sorry that she had been rude.",
-      "keyword": "APOLOGISED",
-      "template": "She ___ rude.",
+      "explanation": "'Insist on' + (someone) + -ing, or 'insist that' + clause, shows a strong demand: He insisted on paying for the meal.",
+      "original": "'You must stay for dinner,' my aunt said to us.",
+      "keyword": "INSISTED",
+      "template": "My aunt ___ for dinner.",
       "solutions": [
-        "apologised for being"
+        "insisted on us staying",
+        "insisted on our staying",
+        "insisted that we stay",
+        "insisted that we should stay",
+        "insisted we stay",
+        "insisted we should stay"
       ]
     },
     {
@@ -3610,12 +3667,13 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A relative clause joins the sentences.",
-      "original": "The man lives next door. He is a doctor.",
-      "keyword": "WHO",
-      "template": "The man ___ a doctor.",
+      "explanation": "A relative clause with 'who is + -ing' can be shortened to the -ing form: The girl sitting by the window is my cousin.",
+      "original": "The man who is talking to Sarah is my boss.",
+      "keyword": "TALKING",
+      "template": "The man ___ is my boss.",
       "solutions": [
-        "who lives next door is"
+        "talking to Sarah",
+        "talking with Sarah"
       ]
     },
     {
@@ -3627,12 +3685,13 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Causative \"have\".",
-      "original": "The mechanic will repair our car tomorrow.",
-      "keyword": "HAVE",
-      "template": "We ___ tomorrow.",
+      "explanation": "'Get + person + to + verb' means persuade or ask someone to do something: I got my friend to help me.",
+      "original": "I'll ask my brother to fix my bike.",
+      "keyword": "GET",
+      "template": "I'll ___ my bike.",
       "solutions": [
-        "will have our car repaired"
+        "get my brother to fix",
+        "get my brother to repair"
       ]
     },
     {
@@ -3644,12 +3703,13 @@
         "everyday-life"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The passive reporting structure.",
-      "original": "They say he is a very generous man.",
-      "keyword": "SAID",
-      "template": "He ___ a very generous man.",
+      "explanation": "We say 'make friends', not 'do friends': She made friends with her neighbour.",
+      "original": "My son found it easy to get to know new people at school.",
+      "keyword": "FRIENDS",
+      "template": "My son found it easy to ___ at school.",
       "solutions": [
-        "is said to be"
+        "make friends",
+        "make new friends"
       ]
     },
     {
@@ -3661,12 +3721,12 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect continuous shows duration.",
-      "original": "I started learning the piano five years ago.",
-      "keyword": "BEEN",
-      "template": "I ___ for five years.",
+      "explanation": "'Used to + verb' describes past habits that are no longer true: I used to live in Rome.",
+      "original": "I don't play tennis now, but I did when I was younger.",
+      "keyword": "USED",
+      "template": "I ___ tennis when I was younger.",
       "solutions": [
-        "have been learning the piano"
+        "used to play"
       ]
     },
     {
@@ -3678,12 +3738,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Was able to\" expresses success on a particular occasion.",
-      "original": "I managed to open the door after several attempts.",
+      "explanation": "'Wasn't/weren't able to' expresses failure in one specific situation in the past: He wasn't able to open the jar.",
+      "original": "Despite all our efforts, we didn't succeed in finding the keys.",
       "keyword": "ABLE",
-      "template": "I ___ the door after several attempts.",
+      "template": "Despite all our efforts, we ___ the keys.",
       "solutions": [
-        "was able to open"
+        "were not able to find",
+        "weren't able to find"
       ]
     },
     {
@@ -3695,7 +3756,7 @@
         "everyday-life"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"In spite of\" is followed by a noun phrase.",
+      "explanation": "'In spite of' is followed by a noun or -ing form, not a full clause: In spite of the cold, we swam.",
       "original": "Although it was raining, we went out.",
       "keyword": "SPITE",
       "template": "We went out ___ the rain.",
@@ -3712,12 +3773,13 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Should have\" + participle expresses regret.",
-      "original": "I'm sorry I forgot to call you earlier.",
-      "keyword": "SHOULD",
-      "template": "I ___ you earlier.",
+      "explanation": "Use the present perfect with 'yet' in negatives for something expected that hasn't happened: The bus hasn't come yet.",
+      "original": "The guests are still not here.",
+      "keyword": "ARRIVED",
+      "template": "The guests ___ yet.",
       "solutions": [
-        "should have called"
+        "haven't arrived",
+        "have not arrived"
       ]
     },
     {
@@ -3729,12 +3791,14 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Be awarded\" is the passive.",
-      "original": "She received a prize for winning the race.",
-      "keyword": "AWARDED",
-      "template": "She ___ a prize for winning the race.",
+      "explanation": "We say 'do your best', not 'make your best': 'do' goes with effort and tasks, 'make' with things you create. Just do your best.",
+      "original": "You must try as hard as you can.",
+      "keyword": "BEST",
+      "template": "You must ___.",
       "solutions": [
-        "was awarded"
+        "do your best",
+        "do your very best",
+        "try your best"
       ]
     },
     {
@@ -3746,12 +3810,16 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A gerund can be the object of \"find\".",
-      "original": "I find it difficult to get up early.",
-      "keyword": "HARD",
-      "template": "I find ___ early.",
+      "explanation": "'Be worth' + -ing (or + noun) means it is useful or enjoyable to do: The film is worth watching.",
+      "original": "It's a good idea to visit the castle.",
+      "keyword": "WORTH",
+      "template": "The castle is ___.",
       "solutions": [
-        "getting up"
+        "worth visiting",
+        "worth a visit",
+        "well worth visiting",
+        "well worth a visit",
+        "worth seeing"
       ]
     },
     {
@@ -3763,12 +3831,12 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Such\" is followed by an adjective and a noun.",
-      "original": "The exam was very difficult, so nobody finished.",
-      "keyword": "SUCH",
-      "template": "It was ___ that nobody finished.",
+      "explanation": "'Plenty of' means 'more than enough' and goes with countable and uncountable nouns: There's plenty of food for everyone.",
+      "original": "We've got more than enough time before the train leaves.",
+      "keyword": "PLENTY",
+      "template": "We've got ___ before the train leaves.",
       "solutions": [
-        "such a difficult exam"
+        "plenty of time"
       ]
     },
     {
@@ -3780,12 +3848,13 @@
         "society-health-environment"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The passive reporting structure.",
+      "explanation": "Use subject + 'is believed to + verb' to report a general opinion: The drug is believed to work.",
       "original": "People believe that the new drug will cure the disease.",
       "keyword": "BELIEVED",
       "template": "The new drug ___ the disease.",
       "solutions": [
-        "is believed to cure"
+        "is believed to cure",
+        "is believed to be able to cure"
       ]
     },
     {
@@ -3797,12 +3866,13 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Difficulty\" is followed by -ing.",
-      "original": "I find it hard to get up early.",
-      "keyword": "DIFFICULTY",
-      "template": "I have ___ early.",
+      "explanation": "'Remember + -ing' means you have a memory of a past action; 'remember to' is about a duty: I remember visiting Rome as a child.",
+      "original": "I have a memory of meeting him at a party years ago.",
+      "keyword": "REMEMBER",
+      "template": "I ___ him at a party years ago.",
       "solutions": [
-        "difficulty getting up"
+        "remember meeting",
+        "remember seeing"
       ]
     },
     {
@@ -3814,12 +3884,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Which\" refers to the whole clause.",
-      "original": "He broke his leg and it was painful.",
+      "explanation": "In formal English a preposition can go before 'which': the city in which she lives.",
+      "original": "This is the house. I grew up in it.",
       "keyword": "WHICH",
-      "template": "He broke his leg, ___.",
+      "template": "This is the house ___ up.",
       "solutions": [
-        "which was painful"
+        "in which I grew"
       ]
     },
     {
@@ -3831,12 +3901,13 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Be permitted\" is the passive.",
+      "explanation": "'Be (not) permitted' is a formal passive meaning 'be (not) allowed': Smoking is not permitted here.",
       "original": "We were not allowed to take photographs in the museum.",
       "keyword": "PERMITTED",
       "template": "Photography ___ in the museum.",
       "solutions": [
-        "was not permitted"
+        "was not permitted",
+        "wasn't permitted"
       ]
     },
     {
@@ -3848,12 +3919,13 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Agree with\" takes a person or opinion.",
-      "original": "I disagree with his opinion.",
-      "keyword": "AGREE",
-      "template": "I ___ his opinion.",
+      "explanation": "'Be in favour of' means to support an idea or plan: Are you in favour of the change?",
+      "original": "Most people support the new law.",
+      "keyword": "FAVOUR",
+      "template": "Most people are ___ the new law.",
       "solutions": [
-        "don't agree with"
+        "in favour of",
+        "in favor of"
       ]
     },
     {
@@ -3865,12 +3937,17 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect continuous shows duration.",
-      "original": "They moved to London in 2015 and still live there.",
-      "keyword": "LIVING",
-      "template": "They ___ since 2015.",
+      "explanation": "Use a negative present perfect + 'since' to say when something last happened: I haven't eaten since breakfast.",
+      "original": "The last time I went swimming was in July.",
+      "keyword": "SINCE",
+      "template": "I ___ July.",
       "solutions": [
-        "have been living in London"
+        "haven't been swimming since",
+        "have not been swimming since",
+        "haven't swum since",
+        "have not swum since",
+        "haven't gone swimming since",
+        "have not gone swimming since"
       ]
     },
     {
@@ -3882,12 +3959,13 @@
         "everyday-life"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect continuous shows duration.",
-      "original": "He started learning Spanish three years ago.",
-      "keyword": "BEEN",
-      "template": "He ___ for three years.",
+      "explanation": "'Split the cost (of)' means each person pays part: Let's split the bill.",
+      "original": "My flatmate and I each pay half of the bills.",
+      "keyword": "SPLIT",
+      "template": "My flatmate and I ___ the bills.",
       "solutions": [
-        "has been learning Spanish"
+        "split the cost of",
+        "split"
       ]
     },
     {
@@ -3899,12 +3977,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"So + adverb + that\" shows a result.",
-      "original": "He worked very hard and passed the test easily.",
+      "explanation": "'So + adjective + that' shows a result and can replace 'too ... to': The water was so cold that we couldn't swim.",
+      "original": "The box was too heavy for me to lift.",
       "keyword": "SO",
-      "template": "He worked ___ he passed the test easily.",
+      "template": "The box was ___ couldn't lift it.",
       "solutions": [
-        "so hard that"
+        "so heavy that I",
+        "so heavy I"
       ]
     },
     {
@@ -3916,12 +3995,13 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The past continuous expresses a background expectation.",
+      "explanation": "The past continuous 'was expecting' describes what you thought would happen at that time: I wasn't expecting a call.",
       "original": "I didn't expect to see you here.",
       "keyword": "EXPECTING",
       "template": "I ___ you here.",
       "solutions": [
-        "wasn't expecting to see"
+        "wasn't expecting to see",
+        "was not expecting to see"
       ]
     },
     {
@@ -3933,12 +4013,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"So + adjective + that\".",
-      "original": "It was such a good meal that we asked for the recipe.",
-      "keyword": "SO",
-      "template": "The meal ___ we asked for the recipe.",
+      "explanation": "'As + adjective/adverb + as possible' means to the greatest degree you can: Come as early as possible.",
+      "original": "Please reply to this email as soon as you can.",
+      "keyword": "POSSIBLE",
+      "template": "Please reply to this email ___.",
       "solutions": [
-        "was so good that"
+        "as soon as possible",
+        "as quickly as possible"
       ]
     },
     {
@@ -3950,12 +4031,12 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The second conditional.",
-      "original": "I don't know the answer, so I can't tell you.",
-      "keyword": "IF",
-      "template": "___ the answer, I would tell you.",
+      "explanation": "'If + were to + verb' makes a future possibility sound more hypothetical: If he were to resign, who would replace him?",
+      "original": "If you lost your passport, what would you do?",
+      "keyword": "WERE",
+      "template": "If you ___ your passport, what would you do?",
       "solutions": [
-        "If I knew"
+        "were to lose"
       ]
     },
     {
@@ -3967,12 +4048,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A relative clause joins the sentences.",
-      "original": "The woman is my aunt. She lives next door.",
+      "explanation": "Use commas and 'who' to add extra information about a person: My brother, who lives in Paris, is a chef.",
+      "original": "My aunt lives in Spain. She is a doctor.",
       "keyword": "WHO",
-      "template": "The woman ___ my aunt.",
+      "template": "My aunt, ___ in Spain, is a doctor.",
       "solutions": [
-        "who lives next door is"
+        "who lives"
       ]
     },
     {
@@ -3984,12 +4065,12 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Might have\" expresses a possibility about the past.",
-      "original": "Perhaps they have already left.",
-      "keyword": "MIGHT",
-      "template": "They ___ already.",
+      "explanation": "'Shall I ...?' is used to offer help: Shall I open the window?",
+      "original": "Do you want me to carry your bag?",
+      "keyword": "SHALL",
+      "template": "___ your bag?",
       "solutions": [
-        "might have left"
+        "Shall I carry"
       ]
     },
     {
@@ -4001,12 +4082,15 @@
         "society-health-environment"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Due to\" introduces the cause.",
-      "original": "The factory closed because of pollution.",
-      "keyword": "DUE",
-      "template": "The closure of the factory ___ pollution.",
+      "explanation": "'Make a (big) difference to' means to have an important effect on: Your help made a real difference.",
+      "original": "Small changes in our habits can really help the environment.",
+      "keyword": "DIFFERENCE",
+      "template": "Small changes in our habits can ___ to the environment.",
       "solutions": [
-        "was due to"
+        "make a big difference",
+        "make a real difference",
+        "make a difference",
+        "make a huge difference"
       ]
     },
     {
@@ -4018,10 +4102,10 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't have\" + participle is a negative deduction about the past.",
-      "original": "It's not possible that he told her.",
+      "explanation": "Use 'can't have + past participle' when you are sure something did not happen: She can't have seen me.",
+      "original": "It's impossible that he told her; he didn't know the secret himself.",
       "keyword": "CAN'T",
-      "template": "He ___ her.",
+      "template": "He ___ her; he didn't know the secret himself.",
       "solutions": [
         "can't have told"
       ]
@@ -4035,12 +4119,13 @@
         "society-health-environment"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Too many\" is used with countable nouns.",
+      "explanation": "'Too much' goes with uncountable nouns; 'too many' goes with plural countable nouns: too much noise, too many people.",
       "original": "There is too much traffic in the city centre.",
       "keyword": "MANY",
       "template": "There are ___ in the city centre.",
       "solutions": [
-        "too many cars"
+        "too many cars",
+        "too many vehicles"
       ]
     },
     {
@@ -4052,13 +4137,15 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Needn't\" means it is not necessary.",
-      "original": "It is not necessary for you to wear a tie.",
+      "explanation": "'Needn't' or 'don't need to' + verb means there is no obligation: You don't need to dress formally.",
+      "original": "It is not necessary for you to wear a tie at work.",
       "keyword": "NEED",
-      "template": "You ___ a tie.",
+      "template": "You ___ a tie at work.",
       "solutions": [
         "needn't wear",
-        "don't need to wear"
+        "need not wear",
+        "don't need to wear",
+        "do not need to wear"
       ]
     },
     {
@@ -4070,12 +4157,13 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Would rather\" + past form.",
-      "original": "I don't want you to smoke in here.",
-      "keyword": "RATHER",
-      "template": "I'd ___ in here.",
+      "explanation": "'Supposing (that)' means 'imagine if' and works like 'if' in conditionals: Supposing it rained, what would we do?",
+      "original": "Imagine you won the lottery. What would you buy?",
+      "keyword": "SUPPOSING",
+      "template": "___ the lottery, what would you buy?",
       "solutions": [
-        "rather you didn't smoke"
+        "Supposing you won",
+        "Supposing that you won"
       ]
     },
     {
@@ -4087,13 +4175,14 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Nobody\" is negative.",
-      "original": "I haven't got any friends here.",
-      "keyword": "NOBODY",
-      "template": "I ___ here.",
+      "explanation": "'Nobody else' means 'no other person': I was there, but nobody else came.",
+      "original": "Only Sam knew the answer.",
+      "keyword": "ELSE",
+      "template": "Nobody ___ the answer.",
       "solutions": [
-        "know nobody",
-        "know no one"
+        "else knew",
+        "else apart from Sam knew",
+        "else except Sam knew"
       ]
     },
     {
@@ -4105,12 +4194,12 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Either\" in a negative sentence.",
-      "original": "I like both of these jackets.",
+      "explanation": "'Neither of' + plural noun means 'not one and not the other', so the verb stays positive: I like neither of them.",
+      "original": "Both of these jackets look awful to me.",
       "keyword": "NEITHER",
-      "template": "I ___ these jackets.",
+      "template": "I like ___ these jackets.",
       "solutions": [
-        "don't like either of"
+        "neither of"
       ]
     },
     {
@@ -4122,12 +4211,15 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Take after\" means to resemble.",
-      "original": "She resembles her aunt.",
-      "keyword": "AFTER",
-      "template": "She ___ her aunt.",
+      "explanation": "'Get on (well) with' means to have a friendly relationship: She gets on well with her colleagues.",
+      "original": "I have a good relationship with my neighbours.",
+      "keyword": "GET",
+      "template": "I ___ my neighbours.",
       "solutions": [
-        "takes after"
+        "get on well with",
+        "get on with",
+        "get along with",
+        "get along well with"
       ]
     },
     {
@@ -4139,12 +4231,13 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect continuous shows duration.",
-      "original": "It's two years since she started working here.",
-      "keyword": "BEEN",
-      "template": "She ___ for two years.",
+      "explanation": "'Be promoted' means to be given a higher position at work: She was promoted to manager.",
+      "original": "My boss gave me a better position in the company.",
+      "keyword": "PROMOTED",
+      "template": "I ___ by my boss.",
       "solutions": [
-        "has been working here"
+        "was promoted",
+        "got promoted"
       ]
     },
     {
@@ -4156,12 +4249,13 @@
         "society-health-environment"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Hardly anyone\" means almost nobody.",
-      "original": "Few people recycle their plastic bottles.",
-      "keyword": "HARDLY",
-      "template": "___ recycles their plastic bottles.",
+      "explanation": "'Be in danger of' + -ing means something bad might happen: The building is in danger of falling down.",
+      "original": "Many animal species could disappear soon.",
+      "keyword": "DANGER",
+      "template": "Many animal species are ___ extinct.",
       "solutions": [
-        "Hardly anyone"
+        "in danger of becoming",
+        "in danger of going"
       ]
     },
     {
@@ -4173,12 +4267,12 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Come from\" shows origin.",
-      "original": "She was born into a rich family.",
-      "keyword": "COMES",
-      "template": "She ___ family.",
+      "explanation": "'Miss' means to feel sad because someone is not with you; 'lose' means you no longer have something: I miss my family.",
+      "original": "I feel sad because my old friends are far away.",
+      "keyword": "MISS",
+      "template": "I really ___ friends.",
       "solutions": [
-        "comes from a rich"
+        "miss my old"
       ]
     },
     {
@@ -4190,12 +4284,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"First\" replaces the negative experience.",
+      "explanation": "'My first visit' or 'the first time + present perfect' replaces 'haven't ... before': This is my first trip abroad.",
       "original": "I haven't been to Italy before.",
       "keyword": "FIRST",
       "template": "This is ___ to Italy.",
       "solutions": [
-        "my first visit"
+        "my first visit",
+        "my first trip",
+        "the first time I have been",
+        "the first time I've been"
       ]
     },
     {
@@ -4207,12 +4304,13 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "An active reporting structure.",
-      "original": "He is said to be the best teacher at the school.",
-      "keyword": "SAY",
-      "template": "They ___ the best teacher at the school.",
+      "explanation": "'Be fired' is an informal way of saying 'be dismissed' from a job: He was fired for stealing.",
+      "original": "The company dismissed him for being late every day.",
+      "keyword": "FIRED",
+      "template": "He ___ for being late every day.",
       "solutions": [
-        "say he is"
+        "was fired",
+        "got fired"
       ]
     },
     {
@@ -4224,12 +4322,13 @@
         "society-health-environment"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A comparative with \"expected\".",
-      "original": "Nobody expected the unemployment rate to rise so quickly.",
-      "keyword": "EXPECTED",
-      "template": "The unemployment rate rose ___ than anybody.",
+      "explanation": "The noun 'a rise' matches the verb 'rise' (rose, risen), and an adjective becomes an adverb: a sharp rise → has risen sharply.",
+      "original": "There has been a sharp rise in unemployment.",
+      "keyword": "RISEN",
+      "template": "Unemployment ___ sharply.",
       "solutions": [
-        "more quickly than expected"
+        "has risen",
+        "'s risen"
       ]
     },
     {
@@ -4241,10 +4340,10 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Get used to\" means to become accustomed to.",
-      "original": "I'm not used to this cold climate.",
-      "keyword": "GETTING",
-      "template": "I haven't ___ this cold climate.",
+      "explanation": "'Get used to' + noun or -ing means to become familiar with something over time: I've got used to driving on the left.",
+      "original": "This cold climate still feels strange to me.",
+      "keyword": "GOT",
+      "template": "I still haven't ___ this cold climate.",
       "solutions": [
         "got used to"
       ]
@@ -4258,12 +4357,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Be bound to\" expresses near-certainty.",
-      "original": "It's certain that she will win the prize.",
-      "keyword": "BOUND",
+      "explanation": "'Be certain/sure to + verb' means something will definitely happen: He's certain to pass the exam.",
+      "original": "She will certainly win the prize.",
+      "keyword": "CERTAIN",
       "template": "She ___ the prize.",
       "solutions": [
-        "is bound to win"
+        "is certain to win",
+        "'s certain to win"
       ]
     },
     {
@@ -4275,12 +4375,14 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Either\" refers to one of two.",
-      "original": "I like neither of the two jackets.",
-      "keyword": "EITHER",
-      "template": "I don't like ___ jackets.",
+      "explanation": "'Both (of) + plural noun' refers to two people or things together: Both of my brothers are tall.",
+      "original": "My father and my mother speak Spanish.",
+      "keyword": "BOTH",
+      "template": "___ speak Spanish.",
       "solutions": [
-        "either of the"
+        "Both my parents",
+        "Both of my parents",
+        "My parents both"
       ]
     },
     {
@@ -4292,7 +4394,7 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Intention of\" is followed by -ing.",
+      "explanation": "'Have no intention of' + -ing means you do not plan to do something: I have no intention of leaving.",
       "original": "The company has no plans to open a new branch.",
       "keyword": "INTENTION",
       "template": "The company ___ a new branch.",
@@ -4309,12 +4411,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't have\" is a negative deduction.",
-      "original": "I'm sure she didn't hear the phone.",
-      "keyword": "CAN'T",
-      "template": "She ___ the phone.",
+      "explanation": "Use 'must have been + -ing' for a confident guess about an action in progress in the past: She must have been driving.",
+      "original": "I'm sure he was sleeping when I rang.",
+      "keyword": "MUST",
+      "template": "He ___ when I rang.",
       "solutions": [
-        "can't have heard"
+        "must have been sleeping",
+        "must have been asleep"
       ]
     },
     {
@@ -4326,12 +4429,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A relative clause joins the sentences.",
-      "original": "The girl is my sister. She is standing over there.",
-      "keyword": "WHO",
-      "template": "The girl ___ my sister.",
+      "explanation": "'What' can mean 'the thing that': What I need is a holiday.",
+      "original": "The thing that surprised me was his reaction.",
+      "keyword": "WHAT",
+      "template": "___ his reaction.",
       "solutions": [
-        "who is standing over there is"
+        "What surprised me was"
       ]
     },
     {
@@ -4343,12 +4446,15 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Provided that\" introduces a condition.",
-      "original": "You can borrow my car, but you must return it by six.",
-      "keyword": "PROVIDED",
-      "template": "You can borrow my car ___ it by six.",
+      "explanation": "'Otherwise' means 'if not' and introduces what will happen if the advice is ignored: Hurry up; otherwise we'll be late.",
+      "original": "Make a reservation, or you might not get a table.",
+      "keyword": "OTHERWISE",
+      "template": "Make a reservation; ___ get a table.",
       "solutions": [
-        "provided that you return"
+        "otherwise you might not",
+        "otherwise you may not",
+        "otherwise you won't",
+        "otherwise you will not"
       ]
     },
     {
@@ -4360,12 +4466,15 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Not many\" is the neutral form.",
+      "explanation": "'Not many' + plural noun means 'a small number': There aren't many shops in my village.",
       "original": "I have very few friends in this city.",
-      "keyword": "NOT",
+      "keyword": "MANY",
       "template": "I ___ friends in this city.",
       "solutions": [
-        "don't have many"
+        "don't have many",
+        "do not have many",
+        "haven't got many",
+        "have not got many"
       ]
     },
     {
@@ -4377,12 +4486,14 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Might\" expresses a possibility.",
-      "original": "Maybe I'll go to the party; I'm not sure.",
-      "keyword": "MIGHT",
-      "template": "I ___ to the party.",
+      "explanation": "'May/might/could well + verb' means something is quite likely: Prices may well go up next year.",
+      "original": "It's quite likely that it will rain this afternoon.",
+      "keyword": "WELL",
+      "template": "It ___ this afternoon.",
       "solutions": [
-        "might go"
+        "may well rain",
+        "might well rain",
+        "could well rain"
       ]
     },
     {
@@ -4394,7 +4505,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A reciprocal pronoun.",
+      "explanation": "'Each other' shows that two people do the same thing to one another: They smiled at each other.",
       "original": "Anna looked at Maria, and Maria looked at Anna.",
       "keyword": "OTHER",
       "template": "Anna and Maria ___.",
@@ -4411,12 +4522,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The passive reporting structure expresses what people say.",
-      "original": "They say that he is a millionaire.",
-      "keyword": "SAID",
-      "template": "He ___ a millionaire.",
+      "explanation": "'Ought to' means the same as 'should' for advice: You ought to see a dentist.",
+      "original": "It would be a good idea for you to check the timetable.",
+      "keyword": "OUGHT",
+      "template": "You ___ the timetable.",
       "solutions": [
-        "is said to be"
+        "ought to check",
+        "ought to look at"
       ]
     },
     {
@@ -4428,12 +4540,13 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Be permitted to\" + infinitive.",
-      "original": "Smoking is not allowed in this building.",
-      "keyword": "PERMITTED",
-      "template": "You ___ in this building.",
+      "explanation": "'Try + -ing' means do something as an experiment to see if it helps; 'try to' means make an effort: Try drinking some water.",
+      "original": "Why don't you restart the computer and see if that works?",
+      "keyword": "TRY",
+      "template": "___ the computer and see if that works.",
       "solutions": [
-        "are not permitted to smoke"
+        "Try restarting",
+        "Try rebooting"
       ]
     },
     {
@@ -4445,12 +4558,13 @@
         "society-health-environment"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"May\" expresses a possibility.",
-      "original": "It's possible that the disease will spread.",
+      "explanation": "'May + verb' expresses a possibility in the future: It may snow tonight.",
+      "original": "It's possible that the virus will spread to other countries.",
       "keyword": "MAY",
-      "template": "The disease ___.",
+      "template": "The virus ___ to other countries.",
       "solutions": [
-        "may spread"
+        "may spread",
+        "may well spread"
       ]
     },
     {
@@ -4462,12 +4576,13 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Good at\" is followed by a noun or a gerund.",
-      "original": "He is good at maths.",
-      "keyword": "GOOD",
-      "template": "He ___ maths.",
+      "explanation": "'Capable of' is followed by a noun or -ing form: He is capable of winning.",
+      "original": "She can definitely run the business on her own.",
+      "keyword": "CAPABLE",
+      "template": "She is definitely ___ the business on her own.",
       "solutions": [
-        "is good at"
+        "capable of running",
+        "capable of managing"
       ]
     },
     {
@@ -4479,12 +4594,15 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect with \"for\".",
+      "explanation": "Use a negative present perfect + 'for' to say how long since something last happened: I haven't seen him for ages.",
       "original": "It's a long time since I last saw her.",
       "keyword": "SEEN",
       "template": "I ___ a long time.",
       "solutions": [
-        "haven't seen her for"
+        "haven't seen her for",
+        "have not seen her for",
+        "haven't seen her in",
+        "have not seen her in"
       ]
     },
     {
@@ -4496,12 +4614,13 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"The last time\" takes the past simple.",
+      "explanation": "'The last time + past simple' + 'was' + time ago replaces 'haven't ... for': The last time I saw him was in May.",
       "original": "She hasn't been to the gym for a month.",
       "keyword": "LAST",
       "template": "The ___ a month ago.",
       "solutions": [
-        "last time she went to the gym was"
+        "last time she went to the gym was",
+        "last time she was at the gym was"
       ]
     },
     {
@@ -4513,12 +4632,12 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Aware of\" is the standard collocation.",
-      "original": "They had no knowledge of the plan.",
-      "keyword": "AWARE",
-      "template": "They were not ___ the plan.",
+      "explanation": "'Be familiar with' means to know something well: Are you familiar with this software?",
+      "original": "I don't know this part of town very well.",
+      "keyword": "FAMILIAR",
+      "template": "I'm not very ___ this part of town.",
       "solutions": [
-        "aware of"
+        "familiar with"
       ]
     },
     {
@@ -4530,12 +4649,12 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Might have\" expresses a possibility about the past.",
-      "original": "It is possible that they have already reached an agreement.",
-      "keyword": "MIGHT",
-      "template": "They ___ an agreement.",
+      "explanation": "You 'meet' a deadline when you finish on time and 'miss' it when you are late: We worked all night to meet the deadline.",
+      "original": "We finished the project by the date we had agreed.",
+      "keyword": "DEADLINE",
+      "template": "We ___ for the project.",
       "solutions": [
-        "might have reached"
+        "met the deadline"
       ]
     },
     {
@@ -4547,12 +4666,15 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Apologise for\" is followed by -ing.",
-      "original": "He said sorry for being late.",
-      "keyword": "APOLOGISED",
-      "template": "He ___ late.",
+      "explanation": "'Economical' means saving money or fuel; 'economic' is about the economy: an economical car, an economic crisis.",
+      "original": "This car doesn't use much fuel.",
+      "keyword": "ECONOMICAL",
+      "template": "This car is ___ to run.",
       "solutions": [
-        "apologised for being"
+        "very economical",
+        "really economical",
+        "economical",
+        "quite economical"
       ]
     },
     {
@@ -4564,8 +4686,8 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A request is reported with \"ask + object + to\".",
-      "original": "\"Please sit down,\" the doctor said to me.",
+      "explanation": "Polite requests are reported with ask + object + to + verb: She asked me to wait outside.",
+      "original": "'Please sit down,' the doctor said to me.",
       "keyword": "ASKED",
       "template": "The doctor ___ down.",
       "solutions": [
@@ -4581,12 +4703,15 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Wish\" + could.",
-      "original": "It's a pity you can't stay for dinner.",
-      "keyword": "WISH",
-      "template": "I ___ stay for dinner.",
+      "explanation": "'If it weren't for' + noun means 'without' in the present: If it weren't for my phone, I'd be lost.",
+      "original": "We only manage because my parents help us.",
+      "keyword": "FOR",
+      "template": "If it ___ my parents' help, we wouldn't manage.",
       "solutions": [
-        "wish you could"
+        "weren't for",
+        "wasn't for",
+        "were not for",
+        "was not for"
       ]
     },
     {
@@ -4598,12 +4723,13 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Every\" is followed by a singular noun.",
-      "original": "The students all handed in their homework.",
-      "keyword": "EVERY",
-      "template": "___ handed in their homework.",
+      "explanation": "'None of' + plural noun means 'not one': None of my friends were at home.",
+      "original": "Not one of the students handed in their homework on time.",
+      "keyword": "NONE",
+      "template": "___ handed in their homework on time.",
       "solutions": [
-        "Every student"
+        "None of the students",
+        "None of them"
       ]
     },
     {
@@ -4615,12 +4741,14 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Put up with\" means to tolerate.",
-      "original": "I tolerate his behaviour because he is my brother.",
-      "keyword": "PUT",
-      "template": "I ___ his behaviour because he is my brother.",
+      "explanation": "'Carry on' + -ing (or 'with' + noun) means to continue: Carry on reading.",
+      "original": "Please continue working while I'm out.",
+      "keyword": "CARRY",
+      "template": "Please ___ while I'm out.",
       "solutions": [
-        "put up with"
+        "carry on working",
+        "carry on with your work",
+        "carry on with the work"
       ]
     },
     {
@@ -4632,12 +4760,14 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Very few\" means almost none.",
-      "original": "There are only a few seats left.",
-      "keyword": "VERY",
+      "explanation": "'(Very) few' + plural noun means 'not many': There are very few tickets left.",
+      "original": "Almost all the seats have been sold.",
+      "keyword": "FEW",
       "template": "There are ___ left.",
       "solutions": [
-        "very few seats"
+        "very few seats",
+        "only a few seats",
+        "few seats"
       ]
     },
     {
@@ -4649,12 +4779,17 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Afford\" expresses ability to pay.",
+      "explanation": "'Can't afford' means you do not have enough money for something: We can't afford a new car.",
       "original": "The hotel is too expensive for us.",
       "keyword": "AFFORD",
       "template": "We ___ the hotel.",
       "solutions": [
-        "can't afford"
+        "can't afford",
+        "cannot afford",
+        "can't afford to stay at",
+        "cannot afford to stay at",
+        "can't afford to stay in",
+        "cannot afford to stay in"
       ]
     },
     {
@@ -4666,12 +4801,15 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect with \"for\".",
-      "original": "It is a long time since I saw my cousin.",
-      "keyword": "SEEN",
-      "template": "I ___ my cousin for a long time.",
+      "explanation": "'It's + time + since + past simple' says how long ago something last happened: It's a year since I last saw her.",
+      "original": "I haven't spoken to my cousin for two months.",
+      "keyword": "SINCE",
+      "template": "It's two months ___ to my cousin.",
       "solutions": [
-        "haven't seen"
+        "since I last spoke",
+        "since I spoke",
+        "since I last talked",
+        "since I talked"
       ]
     },
     {
@@ -4683,12 +4821,12 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Due to\" introduces a cause.",
-      "original": "The accident was caused by a driver who fell asleep.",
-      "keyword": "DUE",
-      "template": "The accident was ___ a driver falling asleep.",
+      "explanation": "'Result in' means to cause something; 'result from' means to be caused by something: The fire resulted in damage.",
+      "original": "The heavy rain caused serious flooding.",
+      "keyword": "RESULTED",
+      "template": "The heavy rain ___ serious flooding.",
       "solutions": [
-        "due to"
+        "resulted in"
       ]
     },
     {
@@ -4700,12 +4838,13 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Depend on\".",
-      "original": "We cannot continue without your help.",
-      "keyword": "DEPEND",
-      "template": "Our work ___ your help.",
+      "explanation": "'Depend on' means to need someone or something: Our success depends on you.",
+      "original": "We can't continue the project without your help.",
+      "keyword": "DEPENDS",
+      "template": "The project ___ your help.",
       "solutions": [
-        "depends on"
+        "depends on",
+        "depends upon"
       ]
     },
     {
@@ -4717,12 +4856,12 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Would rather ... than ...\" expresses preference.",
-      "original": "I prefer tea to coffee.",
-      "keyword": "RATHER",
-      "template": "I would ___ coffee.",
+      "explanation": "'Prefer A to B' uses 'to', not 'than': I prefer walking to driving.",
+      "original": "I like tea more than coffee.",
+      "keyword": "PREFER",
+      "template": "I ___ coffee.",
       "solutions": [
-        "rather have tea than"
+        "prefer tea to"
       ]
     },
     {
@@ -4734,12 +4873,13 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Pick up\" means to collect.",
-      "original": "We arranged to meet him at the station.",
-      "keyword": "UP",
-      "template": "We ___ him at the station.",
+      "explanation": "'Fill in' (or 'fill out') a form means to complete it with information: Fill in your name and address.",
+      "original": "Please complete this form.",
+      "keyword": "FILL",
+      "template": "Please ___ this form.",
       "solutions": [
-        "picked him up"
+        "fill in",
+        "fill out"
       ]
     },
     {
@@ -4751,12 +4891,14 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Put up with\" means to tolerate.",
-      "original": "I can't tolerate this noise.",
-      "keyword": "PUT",
-      "template": "I can't ___ this noise.",
+      "explanation": "'Turn up' means to arrive or appear, often unexpectedly: He turned up an hour late.",
+      "original": "Only ten people came to the meeting.",
+      "keyword": "TURNED",
+      "template": "Only ten people ___ the meeting.",
       "solutions": [
-        "put up with"
+        "turned up at",
+        "turned up to",
+        "turned up for"
       ]
     },
     {
@@ -4768,12 +4910,12 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't have\" expresses a negative deduction.",
-      "original": "I'm sure he didn't say that.",
-      "keyword": "CAN'T",
-      "template": "He ___ that.",
+      "explanation": "'Be allowed to' is the passive way to talk about permission: We were allowed to use calculators.",
+      "original": "When I was young, my parents let me stay up late at weekends.",
+      "keyword": "ALLOWED",
+      "template": "When I was young, I ___ up late at weekends.",
       "solutions": [
-        "can't have said"
+        "was allowed to stay"
       ]
     },
     {
@@ -4785,12 +4927,15 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Had better\" gives strong advice.",
-      "original": "I advise you to speak to your teacher.",
+      "explanation": "'Had better + verb' (without 'to') gives strong advice: You'd better hurry.",
+      "original": "I strongly advise you to speak to your teacher about it.",
       "keyword": "BETTER",
-      "template": "You ___ to your teacher.",
+      "template": "You ___ to your teacher about it.",
       "solutions": [
-        "had better speak"
+        "had better speak",
+        "'d better speak",
+        "had better talk",
+        "'d better talk"
       ]
     },
     {
@@ -4802,12 +4947,12 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Unless\" means \"if not\".",
-      "original": "You must hurry or you will miss the train.",
-      "keyword": "UNLESS",
-      "template": "You will miss the train ___.",
+      "explanation": "In the third conditional, 'could have + past participle' shows a past possibility that did not happen: If I had known, I could have helped.",
+      "original": "We didn't have enough money, so we couldn't buy the house.",
+      "keyword": "COULD",
+      "template": "If we had had enough money, we ___ the house.",
       "solutions": [
-        "unless you hurry"
+        "could have bought"
       ]
     },
     {
@@ -4819,7 +4964,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Both of whom\" joins the clauses.",
+      "explanation": "After words like both, some or all, use 'of whom' for people: I have two sisters, both of whom are married.",
       "original": "She has two brothers. They are both doctors.",
       "keyword": "WHOM",
       "template": "She has two brothers, ___ doctors.",
@@ -4836,13 +4981,12 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Tell\" takes a personal object.",
-      "original": "I need information about the course.",
-      "keyword": "ABOUT",
-      "template": "Can you tell ___ the course?",
+      "explanation": "Clothes or colours 'suit' you when they look good on you; they 'fit' you when they are the right size: Red really suits you.",
+      "original": "That colour looks good on you.",
+      "keyword": "SUITS",
+      "template": "That colour really ___.",
       "solutions": [
-        "me something about",
-        "me more about"
+        "suits you"
       ]
     },
     {
@@ -4854,10 +4998,10 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Mind\" is followed by -ing.",
+      "explanation": "'Would you mind + -ing?' makes a polite request: Would you mind closing the door?",
       "original": "Could you open the window, please?",
       "keyword": "MIND",
-      "template": "Would ___ the window?",
+      "template": "Would ___ the window, please?",
       "solutions": [
         "you mind opening"
       ]
@@ -4871,12 +5015,15 @@
         "society-health-environment"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Unless\" means \"if not\".",
-      "original": "Without clean water, people cannot survive.",
-      "keyword": "UNLESS",
-      "template": "People cannot survive ___ clean water.",
+      "explanation": "'Have access to' means to be able to get or use something: All students have access to the library.",
+      "original": "Millions of people cannot get clean water.",
+      "keyword": "ACCESS",
+      "template": "Millions of people ___ clean water.",
       "solutions": [
-        "unless they have"
+        "have no access to",
+        "do not have access to",
+        "don't have access to",
+        "lack access to"
       ]
     },
     {
@@ -4888,12 +5035,13 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Fond of\" means to like.",
+      "explanation": "'Be fond of' means to like something or someone: I'm very fond of my grandmother.",
       "original": "She doesn't like fish and chips.",
       "keyword": "FOND",
       "template": "She ___ fish and chips.",
       "solutions": [
-        "isn't fond of"
+        "isn't fond of",
+        "is not fond of"
       ]
     },
     {
@@ -4905,12 +5053,12 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Regret\" + gerund refers to a past action.",
-      "original": "She was sorry that she had shouted at him.",
-      "keyword": "REGRETTED",
-      "template": "She ___ at him.",
+      "explanation": "'Can't help + -ing' means you cannot stop yourself doing something: I couldn't help smiling.",
+      "original": "Every time I watch that film, I laugh; I'm unable to stop myself.",
+      "keyword": "HELP",
+      "template": "Every time I watch that film, I can't ___.",
       "solutions": [
-        "regretted shouting"
+        "help laughing"
       ]
     },
     {
@@ -4922,12 +5070,16 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Come from\" shows origin.",
-      "original": "She was born in a poor family.",
-      "keyword": "COMES",
-      "template": "She ___ family.",
+      "explanation": "'Sensitive' means easily upset or affected; 'sensible' means practical and reasonable: She is sensitive to criticism.",
+      "original": "He gets upset very easily when people criticise him.",
+      "keyword": "SENSITIVE",
+      "template": "He is ___ criticism.",
       "solutions": [
-        "comes from a poor"
+        "very sensitive to",
+        "really sensitive to",
+        "sensitive to",
+        "extremely sensitive to",
+        "too sensitive to"
       ]
     },
     {
@@ -4939,12 +5091,14 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"So + adjective + that\".",
-      "original": "It was such an interesting book that I read it in one night.",
-      "keyword": "SO",
-      "template": "The book was ___ I read it in one night.",
+      "explanation": "'Twice / three times as + adjective + as' compares amounts: This bag is twice as heavy as that one.",
+      "original": "My brother's flat is half the size of mine.",
+      "keyword": "TWICE",
+      "template": "My flat is ___ my brother's.",
       "solutions": [
-        "so interesting that"
+        "twice as big as",
+        "twice as large as",
+        "twice the size of"
       ]
     },
     {
@@ -4956,12 +5110,12 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The superlative.",
-      "original": "My brother is older than me, and I'm older than my sister.",
-      "keyword": "OLDEST",
-      "template": "My brother ___ the three of us.",
+      "explanation": "'Less + adverb + than' is the opposite of 'more ... than' and can replace 'not as ... as': He speaks less clearly than his teacher.",
+      "original": "Tom doesn't drive as carefully as his sister.",
+      "keyword": "LESS",
+      "template": "Tom drives ___ his sister.",
       "solutions": [
-        "is the oldest of"
+        "less carefully than"
       ]
     },
     {
@@ -4973,12 +5127,13 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Run out of\" means to have none left.",
-      "original": "We have no more sugar.",
-      "keyword": "OUT",
-      "template": "We have ___ sugar.",
+      "explanation": "'Cut down on' means to reduce the amount of something: I need to cut down on coffee.",
+      "original": "I'm trying to eat less sugar.",
+      "keyword": "CUT",
+      "template": "I'm trying to ___ sugar.",
       "solutions": [
-        "run out of"
+        "cut down on",
+        "cut back on"
       ]
     },
     {
@@ -4990,12 +5145,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Than any other\" expresses a superlative.",
-      "original": "He is the tallest boy in the class.",
-      "keyword": "OTHER",
-      "template": "He is taller than ___ in the class.",
+      "explanation": "'By far' before a superlative makes it stronger: She is by far the fastest runner in the team.",
+      "original": "No other player in the club is nearly as good at chess as Emma.",
+      "keyword": "FAR",
+      "template": "Emma is ___ chess player in the club.",
       "solutions": [
-        "any other boy"
+        "by far the best",
+        "far and away the best"
       ]
     },
     {
@@ -5007,12 +5163,13 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The past perfect continuous shows duration before an event.",
-      "original": "They were still waiting when the bus finally arrived.",
+      "explanation": "Use the past perfect continuous with 'for' for an activity that continued up to a past moment: They had been driving for hours when the car broke down.",
+      "original": "We started waiting at six and the bus finally came at seven.",
       "keyword": "BEEN",
-      "template": "They ___ the bus finally arrived.",
+      "template": "We ___ an hour when the bus finally came.",
       "solutions": [
-        "had been waiting when"
+        "had been waiting for",
+        "'d been waiting for"
       ]
     },
     {
@@ -5024,12 +5181,15 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't have\" + participle is a negative deduction.",
-      "original": "I'm positive that he didn't steal the money.",
-      "keyword": "CAN'T",
-      "template": "He ___ the money.",
+      "explanation": "Use 'can't be' when you are sure something is not true now: He can't be hungry; he's just eaten.",
+      "original": "I'm sure she isn't at home; her car isn't there.",
+      "keyword": "BE",
+      "template": "She ___ at home; her car isn't there.",
       "solutions": [
-        "can't have stolen"
+        "can't be",
+        "cannot be",
+        "couldn't be",
+        "could not be"
       ]
     },
     {
@@ -5041,12 +5201,13 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect passive.",
-      "original": "Someone has stolen my bicycle.",
-      "keyword": "BEEN",
-      "template": "My bicycle ___.",
+      "explanation": "Modal passive: modal + be + past participle. The tickets can be bought online.",
+      "original": "You can't use this ticket after midnight.",
+      "keyword": "BE",
+      "template": "This ticket ___ after midnight.",
       "solutions": [
-        "has been stolen"
+        "can't be used",
+        "cannot be used"
       ]
     },
     {
@@ -5058,7 +5219,7 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Prevent someone from\".",
+      "explanation": "'Prevent someone from' + -ing means to stop something happening: The rain prevented us from playing.",
       "original": "The noise made it impossible for me to sleep.",
       "keyword": "PREVENTED",
       "template": "The noise ___ sleeping.",
@@ -5075,12 +5236,16 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Unless\" means \"if not\".",
-      "original": "Unless you work harder, you won't pass the exam.",
-      "keyword": "IF",
-      "template": "You won't pass the exam ___ harder.",
+      "explanation": "'Be off work' or 'take a day off' means not to be at work: She's off work with flu.",
+      "original": "I didn't go to work yesterday because I was ill.",
+      "keyword": "OFF",
+      "template": "I ___ yesterday because I was ill.",
       "solutions": [
-        "if you don't work"
+        "was off work",
+        "had the day off",
+        "took the day off",
+        "had the day off work",
+        "took the day off work"
       ]
     },
     {
@@ -5092,12 +5257,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A relative clause joins the sentences.",
-      "original": "I borrowed the book from Jenny. It was very interesting.",
-      "keyword": "WHICH",
-      "template": "The book ___ interesting.",
+      "explanation": "'Whose' can show possession for things as well as people: a house whose windows were broken.",
+      "original": "I stayed in a hotel. Its rooms overlooked the sea.",
+      "keyword": "WHOSE",
+      "template": "I stayed in a hotel ___ the sea.",
       "solutions": [
-        "which I borrowed from Jenny was"
+        "whose rooms overlooked"
       ]
     },
     {
@@ -5109,12 +5274,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Would rather you\" + past form expresses a preference about someone else.",
-      "original": "I prefer you not to smoke here.",
-      "keyword": "RATHER",
-      "template": "I ___ smoke here.",
+      "explanation": "'May I ...?' is a polite way to ask for permission: May I come in?",
+      "original": "Is it OK if I use your phone?",
+      "keyword": "MAY",
+      "template": "___ your phone?",
       "solutions": [
-        "would rather you didn't"
+        "May I use",
+        "May I borrow"
       ]
     },
     {
@@ -5126,12 +5292,13 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Worried about\".",
-      "original": "His behaviour is a worry for his parents.",
-      "keyword": "ABOUT",
-      "template": "His parents ___ his behaviour.",
+      "explanation": "'Be concerned about' means to be worried about something: Doctors are concerned about the rise in cases.",
+      "original": "His parents worry about his behaviour.",
+      "keyword": "CONCERNED",
+      "template": "His parents are ___ his behaviour.",
       "solutions": [
-        "are worried about"
+        "concerned about",
+        "very concerned about"
       ]
     },
     {
@@ -5143,7 +5310,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Hand in\" means to submit.",
+      "explanation": "'Hand in' means to give work to a teacher or official: Please hand in your homework tomorrow.",
       "original": "The students submitted their essays on Monday.",
       "keyword": "HANDED",
       "template": "The students ___ their essays on Monday.",
@@ -5160,12 +5327,12 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Call off\" means to cancel.",
-      "original": "They decided to cancel the picnic.",
-      "keyword": "CALLED",
-      "template": "They ___ the picnic.",
+      "explanation": "'Bring up' means to raise a child; in the passive: I was brought up by my aunt.",
+      "original": "My grandparents raised me.",
+      "keyword": "BROUGHT",
+      "template": "I ___ my grandparents.",
       "solutions": [
-        "called off"
+        "was brought up by"
       ]
     },
     {
@@ -5177,12 +5344,14 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The third conditional.",
-      "original": "He didn't leave early, so he missed the train.",
-      "keyword": "HAD",
-      "template": "If he ___, he wouldn't have missed the train.",
+      "explanation": "'Without' + noun can replace an 'if ... not' clause: Without a map, we would have got lost.",
+      "original": "If you hadn't given me directions, I would never have found the place.",
+      "keyword": "WITHOUT",
+      "template": "I would never have found the place ___ directions.",
       "solutions": [
-        "had left early"
+        "without your",
+        "without you giving me",
+        "without your giving me"
       ]
     },
     {
@@ -5194,12 +5363,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Should have\" + participle expresses regret.",
-      "original": "I regret that I didn't ask for advice.",
-      "keyword": "SHOULD",
-      "template": "I ___ for advice.",
+      "explanation": "'Be supposed to' means something is expected or arranged, often when it doesn't happen: The bus was supposed to leave at ten.",
+      "original": "The plan was for the train to arrive at six, but it was late.",
+      "keyword": "SUPPOSED",
+      "template": "The train ___ at six, but it was late.",
       "solutions": [
-        "should have asked"
+        "was supposed to arrive",
+        "was supposed to get in"
       ]
     },
     {
@@ -5211,12 +5381,13 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Hardly any\" gives a negative meaning with plural nouns.",
-      "original": "A few people came to the talk.",
-      "keyword": "ANY",
-      "template": "Hardly ___ to the talk.",
+      "explanation": "'Hardly anyone/anybody' means 'almost nobody': Hardly anyone knew the answer.",
+      "original": "Almost nobody came to the talk.",
+      "keyword": "HARDLY",
+      "template": "___ came to the talk.",
       "solutions": [
-        "any people came"
+        "Hardly anybody",
+        "Hardly anyone"
       ]
     },
     {
@@ -5228,12 +5399,15 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The comparative expresses the difference.",
-      "original": "The manager was not as friendly as I had expected.",
-      "keyword": "MORE",
-      "template": "I had expected the manager to be ___.",
+      "explanation": "'Work/do overtime' means to work more hours than usual: Nurses often work overtime.",
+      "original": "I had to work extra hours last week.",
+      "keyword": "OVERTIME",
+      "template": "I had to ___ last week.",
       "solutions": [
-        "more friendly"
+        "work overtime",
+        "do overtime",
+        "do some overtime",
+        "work some overtime"
       ]
     },
     {
@@ -5245,12 +5419,14 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Run out of\" means to have none left.",
-      "original": "We had no more petrol, so we stopped.",
-      "keyword": "RUN",
-      "template": "We ___ petrol, so we stopped.",
+      "explanation": "'Sort out' means to solve a problem or organise something: Can you sort out the tickets?",
+      "original": "Don't worry, we'll solve the problem.",
+      "keyword": "SORT",
+      "template": "Don't worry, we'll ___.",
       "solutions": [
-        "had run out of"
+        "sort out the problem",
+        "sort the problem out",
+        "sort it out"
       ]
     },
     {
@@ -5262,12 +5438,12 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The double comparative.",
-      "original": "The more she practised, the better she played.",
-      "keyword": "BETTER",
-      "template": "She played ___ practised.",
+      "explanation": "'The + comparative ..., the + comparative' shows that two things change together: The more you read, the more you learn.",
+      "original": "As she practised more, she played better.",
+      "keyword": "MORE",
+      "template": "The ___ she played.",
       "solutions": [
-        "better the more she"
+        "more she practised, the better"
       ]
     },
     {
@@ -5279,12 +5455,12 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Neither\" is negative.",
-      "original": "Both of my parents are teachers.",
+      "explanation": "'Neither ... nor' joins two negative ideas, and the verb stays positive: Neither Tom nor Ann was at home.",
+      "original": "My brother doesn't eat meat, and my sister doesn't either.",
       "keyword": "NEITHER",
-      "template": "___ is not a teacher.",
+      "template": "___ eats meat.",
       "solutions": [
-        "Neither of my parents"
+        "Neither my brother nor my sister"
       ]
     },
     {
@@ -5296,7 +5472,7 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Hold someone responsible for\".",
+      "explanation": "'Hold someone responsible for' something means to blame them: They held the driver responsible for the crash.",
       "original": "She blamed her brother for the accident.",
       "keyword": "RESPONSIBLE",
       "template": "She held her brother ___ the accident.",
@@ -5313,13 +5489,15 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Needn't\" means it is not necessary.",
+      "explanation": "'Needn't' or 'don't need to' + verb means something is not necessary: You needn't come if you're busy.",
       "original": "It isn't necessary for you to bring a gift.",
       "keyword": "NEED",
       "template": "You ___ a gift.",
       "solutions": [
         "needn't bring",
-        "don't need to bring"
+        "need not bring",
+        "don't need to bring",
+        "do not need to bring"
       ]
     },
     {
@@ -5331,12 +5509,13 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Must have been\" expresses a strong deduction about the past.",
+      "explanation": "Use 'must have been' for a confident guess about the past: They must have been tired after the journey.",
       "original": "I'm sure she was very disappointed.",
       "keyword": "MUST",
       "template": "She ___ very disappointed.",
       "solutions": [
-        "must have been"
+        "must have been",
+        "must've been"
       ]
     },
     {
@@ -5348,12 +5527,12 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Might have\" expresses a possibility.",
-      "original": "It's possible that she missed the train.",
-      "keyword": "MIGHT",
-      "template": "She ___ the train.",
+      "explanation": "'Could have been' is a guess about who or what something was in the past: It could have been the wind.",
+      "original": "Perhaps the man you saw was my brother.",
+      "keyword": "COULD",
+      "template": "The man you saw ___ my brother.",
       "solutions": [
-        "might have missed"
+        "could have been"
       ]
     },
     {
@@ -5365,12 +5544,14 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"More ... than any other\" expresses a superlative.",
-      "original": "This is the most expensive restaurant in town.",
-      "keyword": "OTHER",
-      "template": "This restaurant is ___ in town.",
+      "explanation": "Comparative + 'than I (had) expected' shows that a result was different from what you thought: The trip was longer than I had expected.",
+      "original": "I didn't expect the exam to be so easy.",
+      "keyword": "EASIER",
+      "template": "The exam was ___ expected.",
       "solutions": [
-        "more expensive than any other"
+        "easier than I had",
+        "easier than I'd",
+        "easier than I"
       ]
     },
     {
@@ -5382,12 +5563,13 @@
         "everyday-life"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Would rather\" + base form.",
+      "explanation": "'Would rather (not)' is followed by the infinitive without 'to': I'd rather not talk about it.",
       "original": "I'd prefer not to go out tonight.",
       "keyword": "RATHER",
       "template": "I ___ out tonight.",
       "solutions": [
-        "would rather not go"
+        "would rather not go",
+        "'d rather not go"
       ]
     },
     {
@@ -5399,12 +5581,12 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Until\" shows a limit.",
-      "original": "We cannot start until you arrive.",
-      "keyword": "UNTIL",
-      "template": "We will wait ___.",
+      "explanation": "'Apart from' can mean 'except': Apart from Sunday, the shop is open every day.",
+      "original": "Everyone came except Tom.",
+      "keyword": "APART",
+      "template": "Everyone came ___ Tom.",
       "solutions": [
-        "until you arrive"
+        "apart from"
       ]
     },
     {
@@ -5416,12 +5598,12 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Wish\" + past perfect expresses regret.",
-      "original": "It's a pity we didn't see the cathedral.",
-      "keyword": "WISH",
-      "template": "I ___ the cathedral.",
+      "explanation": "'Go sightseeing' means to visit famous places as a tourist: We went sightseeing in Rome.",
+      "original": "We visited the famous sights of the city all day.",
+      "keyword": "SIGHTSEEING",
+      "template": "We ___ in the city all day.",
       "solutions": [
-        "wish we had seen"
+        "went sightseeing"
       ]
     },
     {
@@ -5433,13 +5615,14 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Couldn't\" expresses past inability.",
-      "original": "I was unable to attend the meeting.",
-      "keyword": "COULD",
-      "template": "I ___ the meeting.",
+      "explanation": "'Be unable to' is a more formal way of saying 'can't/couldn't': She was unable to answer.",
+      "original": "I couldn't go to the meeting because I was ill.",
+      "keyword": "UNABLE",
+      "template": "I ___ the meeting because I was ill.",
       "solutions": [
-        "couldn't attend",
-        "wasn't able to attend"
+        "was unable to attend",
+        "was unable to go to",
+        "was unable to come to"
       ]
     },
     {
@@ -5451,12 +5634,12 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A fixed expression.",
-      "original": "They were surprised by the news.",
-      "keyword": "SURPRISE",
-      "template": "The news ___ them.",
+      "explanation": "'By mistake' means accidentally, without wanting to: I deleted the file by mistake.",
+      "original": "I accidentally took your umbrella.",
+      "keyword": "MISTAKE",
+      "template": "I took your umbrella ___.",
       "solutions": [
-        "came as a surprise to"
+        "by mistake"
       ]
     },
     {
@@ -5468,12 +5651,12 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Promise\" is followed by an infinitive.",
-      "original": "\"I'll help you tomorrow,\" he said.",
-      "keyword": "PROMISED",
-      "template": "He ___ the next day.",
+      "explanation": "Report a refusal with refuse + to + verb: She refused to answer.",
+      "original": "'I won't sign the contract,' said the actor.",
+      "keyword": "REFUSED",
+      "template": "The actor ___ the contract.",
       "solutions": [
-        "promised to help me"
+        "refused to sign"
       ]
     },
     {
@@ -5485,12 +5668,13 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "Use commas and 'whose' to add extra information about something a person has: My friend, whose dog is ill, can't come.",
       "original": "Mary's car was stolen. She called the police.",
       "keyword": "WHOSE",
-      "template": "Mary, ___ called the police.",
+      "template": "Mary, ___, called the police.",
       "solutions": [
-        "whose car was stolen"
+        "whose car was stolen",
+        "whose car had been stolen"
       ]
     },
     {
@@ -5502,12 +5686,16 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Put off\" means to postpone.",
-      "original": "They postponed the match because of rain.",
-      "keyword": "OFF",
-      "template": "They ___ because of rain.",
+      "explanation": "'Give back' means to return something to its owner: Give me back my pen!",
+      "original": "Can you return my book tomorrow?",
+      "keyword": "GIVE",
+      "template": "Can you ___ tomorrow?",
       "solutions": [
-        "put off the match"
+        "give me back my book",
+        "give my book back",
+        "give me my book back",
+        "give back my book",
+        "give my book back to me"
       ]
     },
     {
@@ -5519,12 +5707,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Which\" refers to the whole clause.",
-      "original": "He didn't help me. That made me angry.",
-      "keyword": "WHICH",
-      "template": "He didn't help me, ___ angry.",
+      "explanation": "A reflexive pronoun can stress that a person did something personally: I painted the room myself.",
+      "original": "The director answered the phone; he didn't ask his assistant to do it.",
+      "keyword": "HIMSELF",
+      "template": "The director answered the phone ___.",
       "solutions": [
-        "which made me"
+        "himself"
       ]
     },
     {
@@ -5536,12 +5724,14 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"As soon as\" introduces a time clause.",
-      "original": "I'm going to cook dinner when I get home.",
-      "keyword": "SOON",
-      "template": "I'll cook dinner ___ home.",
+      "explanation": "'Once' means 'as soon as' or 'after'; for the future use the present simple or present perfect: Once you've read it, give it back.",
+      "original": "After you finish the test, you can leave.",
+      "keyword": "ONCE",
+      "template": "You can leave ___ the test.",
       "solutions": [
-        "as soon as I get"
+        "once you have finished",
+        "once you've finished",
+        "once you finish"
       ]
     },
     {
@@ -5553,12 +5743,15 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Miss\" means to fail to catch.",
-      "original": "The train left before I reached the station.",
-      "keyword": "MISSED",
-      "template": "I ___ I reached the station.",
+      "explanation": "The noun of 'decide' is 'decision', and we 'make' (or 'take') a decision: She made the decision to leave.",
+      "original": "We decided to move abroad.",
+      "keyword": "DECISION",
+      "template": "We ___ to move abroad.",
       "solutions": [
-        "missed the train when"
+        "made the decision",
+        "made a decision",
+        "took the decision",
+        "took a decision"
       ]
     },
     {
@@ -5570,12 +5763,12 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Suggest\" is followed by -ing.",
-      "original": "\"Let's go to the beach,\" said Tom.",
-      "keyword": "SUGGESTED",
-      "template": "Tom ___ to the beach.",
+      "explanation": "'Be keen on' + -ing means to like or want to do something: He isn't keen on swimming.",
+      "original": "I'm not very interested in going camping.",
+      "keyword": "KEEN",
+      "template": "I'm not very ___ camping.",
       "solutions": [
-        "suggested going"
+        "keen on going"
       ]
     },
     {
@@ -5587,12 +5780,15 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Had better\" gives strong advice.",
-      "original": "I advise you to see a lawyer.",
-      "keyword": "HAD",
-      "template": "You ___ a lawyer.",
+      "explanation": "'Must' expresses strong obligation or necessity: You must show your ticket.",
+      "original": "It's essential that you hand in the form by Friday.",
+      "keyword": "MUST",
+      "template": "You ___ the form by Friday.",
       "solutions": [
-        "had better see"
+        "must hand in",
+        "must submit",
+        "must return",
+        "must send in"
       ]
     },
     {
@@ -5604,12 +5800,12 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A repeated comparative.",
-      "original": "The weather is getting worse every day.",
-      "keyword": "WORSE",
-      "template": "The weather ___ every day.",
+      "explanation": "Repeat a comparative with 'and' to show a change that continues: It's getting colder and colder.",
+      "original": "The traffic is becoming heavier all the time.",
+      "keyword": "HEAVIER",
+      "template": "The traffic is getting ___.",
       "solutions": [
-        "gets worse and worse"
+        "heavier and heavier"
       ]
     },
     {
@@ -5621,12 +5817,13 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"The first time\" takes the present perfect.",
+      "explanation": "'This is the first time' is followed by the present perfect: This is the first time I've flown.",
       "original": "We haven't eaten at that restaurant before.",
       "keyword": "FIRST",
       "template": "This is ___ at that restaurant.",
       "solutions": [
-        "the first time we have eaten"
+        "the first time we have eaten",
+        "the first time we've eaten"
       ]
     },
     {
@@ -5638,12 +5835,13 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Hardly any\" means almost none.",
-      "original": "Few students passed the exam.",
-      "keyword": "HARDLY",
-      "template": "___ passed the exam.",
+      "explanation": "'The majority of' means 'most of' and is followed by a plural noun and verb: The majority of voters agreed.",
+      "original": "Most of the people I work with live outside the city.",
+      "keyword": "MAJORITY",
+      "template": "The ___ I work with live outside the city.",
       "solutions": [
-        "Hardly any students"
+        "majority of the people",
+        "majority of people"
       ]
     },
     {
@@ -5655,12 +5853,12 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"No point in\" is followed by -ing.",
-      "original": "It's pointless to argue with him.",
-      "keyword": "POINT",
-      "template": "There ___ with him.",
+      "explanation": "'It's no use + -ing' means that doing something will not help: It's no use crying about it.",
+      "original": "Complaining to the manager is a waste of time.",
+      "keyword": "USE",
+      "template": "It's ___ to the manager.",
       "solutions": [
-        "is no point in arguing"
+        "no use complaining"
       ]
     },
     {
@@ -5672,12 +5870,13 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"If it hadn't been for\" means without.",
-      "original": "Without your help, I wouldn't have passed.",
-      "keyword": "BEEN",
-      "template": "If it ___ your help, I wouldn't have passed.",
+      "explanation": "'If you should + verb' makes a condition sound less likely or more polite: If you should need help, call me.",
+      "original": "If you happen to see Mark, tell him to call me.",
+      "keyword": "SHOULD",
+      "template": "If you ___ Mark, tell him to call me.",
       "solutions": [
-        "hadn't been for"
+        "should see",
+        "should happen to see"
       ]
     },
     {
@@ -5689,12 +5888,13 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Reported questions use statement order.",
-      "original": "\"Where is the station?\" she asked.",
-      "keyword": "WHERE",
-      "template": "She asked ___.",
+      "explanation": "Reported questions use statement word order and move the tense back: 'Where have you been?' → She wanted to know where I had been.",
+      "original": "'How long have you been waiting?' the nurse asked me.",
+      "keyword": "KNOW",
+      "template": "The nurse wanted ___ been waiting.",
       "solutions": [
-        "where the station was"
+        "to know how long I had",
+        "to know how long I'd"
       ]
     },
     {
@@ -5706,12 +5906,13 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The third conditional.",
-      "original": "I didn't study, so I failed the exam.",
-      "keyword": "HAD",
-      "template": "If I ___ the exam.",
+      "explanation": "'If I were you, I would ...' is a common way to give advice: If I were you, I'd apologise.",
+      "original": "I advise you to take the job.",
+      "keyword": "WERE",
+      "template": "If ___ take the job.",
       "solutions": [
-        "had studied, I wouldn't have failed"
+        "I were you, I would",
+        "I were you, I'd"
       ]
     },
     {
@@ -5723,12 +5924,13 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Such\" is followed by a noun phrase.",
+      "explanation": "'Such' + (a/an) + adjective + noun shows a result; use no 'a' with uncountable nouns: such bad weather, such a bad day.",
       "original": "It was so cold that we stayed inside.",
       "keyword": "SUCH",
       "template": "It was ___ that we stayed inside.",
       "solutions": [
-        "such cold weather"
+        "such cold weather",
+        "such a cold day"
       ]
     },
     {
@@ -5740,12 +5942,13 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Get away with\" means to escape with.",
+      "explanation": "'Get away with' something can mean to escape while taking it: The robbers got away with £5,000.",
       "original": "The thieves escaped with the jewels.",
       "keyword": "AWAY",
       "template": "The thieves ___ the jewels.",
       "solutions": [
-        "got away with"
+        "got away with",
+        "ran away with"
       ]
     },
     {
@@ -5757,12 +5960,12 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Too\" shows an excess.",
-      "original": "The house was so expensive that we couldn't buy it.",
-      "keyword": "TOO",
-      "template": "The house was ___ for us to buy.",
+      "explanation": "Use 'a/an' to mean 'each' in expressions of frequency and price: twice a day, £10 an hour.",
+      "original": "I go to the gym three times every week.",
+      "keyword": "A",
+      "template": "I go to the gym ___.",
       "solutions": [
-        "too expensive"
+        "three times a week"
       ]
     },
     {
@@ -5774,12 +5977,13 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Different structure with the same meaning.",
-      "original": "He is afraid of heights.",
-      "keyword": "SUFFERS",
-      "template": "He ___ of heights.",
+      "explanation": "'Suffer from' + an illness or pain: She suffers from headaches.",
+      "original": "He has had back pain for years.",
+      "keyword": "SUFFERED",
+      "template": "He ___ back pain for years.",
       "solutions": [
-        "has a fear"
+        "has suffered from",
+        "'s suffered from"
       ]
     },
     {
@@ -5791,12 +5995,13 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The second conditional.",
-      "original": "I don't have enough money, so I can't buy a car.",
-      "keyword": "IF",
-      "template": "I could buy a car ___ money.",
+      "explanation": "Second conditional for an unreal present: if + past simple, would + verb. If I lived nearer, I would visit more often.",
+      "original": "The only reason I'm not applying is that I don't speak German.",
+      "keyword": "APPLY",
+      "template": "If I spoke German, ___.",
       "solutions": [
-        "if I had enough"
+        "I would apply",
+        "I'd apply"
       ]
     },
     {
@@ -5808,12 +6013,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The comparative expresses the difference.",
-      "original": "The film wasn't as good as I expected.",
-      "keyword": "BETTER",
-      "template": "I expected the film to be ___.",
+      "explanation": "'Not as + adjective + as' can replace 'less + adjective + than': The test was not as difficult as I feared.",
+      "original": "The concert was less enjoyable than we had hoped.",
+      "keyword": "AS",
+      "template": "The concert was not ___ we had hoped.",
       "solutions": [
-        "better than it was"
+        "as enjoyable as",
+        "so enjoyable as"
       ]
     },
     {
@@ -5825,12 +6031,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Whose\" shows possession.",
-      "original": "The man's car was stolen. He phoned the police.",
-      "keyword": "WHOSE",
-      "template": "The man ___ phoned the police.",
+      "explanation": "After words like some, most or all, use 'of which' for things: He has three cars, two of which are new.",
+      "original": "I bought ten apples, and some of them were bad.",
+      "keyword": "WHICH",
+      "template": "I bought ten apples, ___ bad.",
       "solutions": [
-        "whose car was stolen"
+        "some of which were"
       ]
     },
     {
@@ -5842,12 +6048,12 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Interest in\" is the noun form.",
-      "original": "She is not interested in sport.",
-      "keyword": "INTEREST",
-      "template": "She ___ in sport.",
+      "explanation": "'Be proud of' + noun or 'what' clause: I'm proud of my team.",
+      "original": "Her parents were very pleased with what she had achieved.",
+      "keyword": "PROUD",
+      "template": "Her parents were very ___ she had achieved.",
       "solutions": [
-        "has no interest"
+        "proud of what"
       ]
     },
     {
@@ -5859,10 +6065,10 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Too ... to\".",
-      "original": "She isn't tall enough to reach the shelf.",
+      "explanation": "'Too + adjective + to-infinitive' means more than is possible; it can replace 'not + opposite adjective + enough': He's too young to drive.",
+      "original": "She isn't tall enough to reach the top shelf.",
       "keyword": "TOO",
-      "template": "She is ___ the shelf.",
+      "template": "She is ___ the top shelf.",
       "solutions": [
         "too short to reach"
       ]
@@ -5876,10 +6082,10 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Avoid\" is followed by -ing.",
-      "original": "He didn't want to answer the question.",
+      "explanation": "'Avoid' is followed by the -ing form, never 'to': She avoided looking at me.",
+      "original": "He didn't want to answer the question, so he talked about something else.",
       "keyword": "AVOIDED",
-      "template": "He ___ the question.",
+      "template": "He ___ the question by talking about something else.",
       "solutions": [
         "avoided answering"
       ]
@@ -5893,12 +6099,14 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Enjoy\" is followed by -ing.",
-      "original": "Playing tennis is her favourite activity.",
-      "keyword": "ENJOYS",
-      "template": "She ___ tennis.",
+      "explanation": "'Spend + time + -ing' says how long an activity takes: She spent an hour cooking.",
+      "original": "It took me all afternoon to clean the garage.",
+      "keyword": "SPENT",
+      "template": "I ___ the garage.",
       "solutions": [
-        "enjoys playing"
+        "spent all afternoon cleaning",
+        "spent the whole afternoon cleaning",
+        "spent the afternoon cleaning"
       ]
     },
     {
@@ -5910,12 +6118,13 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Wish\" + could.",
+      "explanation": "Use wish + could for an ability or chance someone doesn't have now: I wish you could stay longer.",
       "original": "It's a pity you can't come to the party.",
       "keyword": "WISH",
       "template": "I ___ come to the party.",
       "solutions": [
-        "wish you could"
+        "wish you could",
+        "wish you were able to"
       ]
     },
     {
@@ -5927,12 +6136,12 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Should have\" criticises a past omission.",
-      "original": "It was wrong of you not to apologise.",
-      "keyword": "SHOULD",
-      "template": "You ___ apologised.",
+      "explanation": "'You might have + past participle' can criticise someone for not doing something: You might have said thank you!",
+      "original": "It would have been nice if you had told me you were coming.",
+      "keyword": "MIGHT",
+      "template": "You ___ me you were coming!",
       "solutions": [
-        "should have"
+        "might have told"
       ]
     },
     {
@@ -5944,12 +6153,13 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Yes/no questions are reported with \"if\".",
-      "original": "\"Did you lock the door?\" she asked me.",
-      "keyword": "IF",
-      "template": "She asked me ___ the door.",
+      "explanation": "Report invitations with invite + object + to + noun or verb: He invited us to dinner.",
+      "original": "'Would you like to come to my party?' Jane said to me.",
+      "keyword": "INVITED",
+      "template": "Jane ___ her party.",
       "solutions": [
-        "if I had locked"
+        "invited me to come to",
+        "invited me to"
       ]
     },
     {
@@ -5961,12 +6171,14 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Close to\" shows proximity.",
+      "explanation": "'Close to' means near: We live close to the station.",
       "original": "Their house is a short distance from the sea.",
       "keyword": "CLOSE",
       "template": "Their house is ___ the sea.",
       "solutions": [
-        "close to"
+        "close to",
+        "very close to",
+        "quite close to"
       ]
     },
     {
@@ -5978,12 +6190,14 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Needn't\" means it isn't necessary.",
-      "original": "You don't have to bring a present.",
-      "keyword": "NEED",
-      "template": "You ___ a present.",
+      "explanation": "'Should have + past participle' can show that something expected did not happen: The bus should have come by now.",
+      "original": "I expected the parcel to arrive yesterday, but it didn't.",
+      "keyword": "SHOULD",
+      "template": "The parcel ___ yesterday.",
       "solutions": [
-        "needn't bring"
+        "should have arrived",
+        "should have come",
+        "should have been delivered"
       ]
     },
     {
@@ -5995,7 +6209,7 @@
         "work-education-technology"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Enough\" follows the adjective.",
+      "explanation": "'Enough' goes after an adjective but before a noun: experienced enough, enough experience.",
       "original": "He has the necessary experience for the job.",
       "keyword": "ENOUGH",
       "template": "He is ___ for the job.",
@@ -6012,12 +6226,16 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Might have\" expresses possibility.",
-      "original": "Perhaps he took the wrong train.",
-      "keyword": "MIGHT",
-      "template": "He ___ the wrong train.",
+      "explanation": "'May not have + past participle' means perhaps something did not happen: She may not have heard you.",
+      "original": "Perhaps he didn't get my message.",
+      "keyword": "MAY",
+      "template": "He ___ my message.",
       "solutions": [
-        "might have taken"
+        "may not have got",
+        "may not have received",
+        "may not have gotten",
+        "may not have seen",
+        "may not have read"
       ]
     },
     {
@@ -6029,12 +6247,12 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Look forward to\" is followed by -ing.",
-      "original": "It was a pleasure to meet you.",
-      "keyword": "FORWARD",
-      "template": "I'm looking ___ again.",
+      "explanation": "'On purpose' means deliberately: She didn't do it on purpose; it was an accident.",
+      "original": "I'm sure he broke the glass deliberately.",
+      "keyword": "PURPOSE",
+      "template": "I'm sure he broke the glass ___.",
       "solutions": [
-        "forward to meeting you"
+        "on purpose"
       ]
     },
     {
@@ -6046,12 +6264,12 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"So + adjective + that\".",
-      "original": "It was such a boring film that we left.",
-      "keyword": "SO",
-      "template": "The film ___ we left.",
+      "explanation": "Use 'such (a/an) + adjective + noun + that' to show a result: It was such a hot day that we stayed inside.",
+      "original": "The documentary was so dull that I switched it off after ten minutes.",
+      "keyword": "SUCH",
+      "template": "It was ___ that I switched it off after ten minutes.",
       "solutions": [
-        "was so boring that"
+        "such a dull documentary"
       ]
     },
     {
@@ -6063,12 +6281,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Not much\" is the neutral form.",
-      "original": "There is hardly any difference between the two.",
-      "keyword": "MUCH",
-      "template": "There ___ difference between the two.",
+      "explanation": "Frequency adverbs like 'rarely' go after 'be' but before other verbs: She is rarely ill; she rarely gets ill.",
+      "original": "It's unusual for him to be late.",
+      "keyword": "RARELY",
+      "template": "He ___ late.",
       "solutions": [
-        "isn't much"
+        "is rarely",
+        "'s rarely"
       ]
     },
     {
@@ -6080,12 +6299,15 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Needn't\" + base form.",
-      "original": "It's not necessary to book in advance.",
-      "keyword": "NEEDN'T",
-      "template": "You ___ in advance.",
+      "explanation": "Use 'can't/couldn't have been' when you are sure something was not true in the past: He can't have been at home.",
+      "original": "It's impossible that she was at work yesterday; she was ill in bed.",
+      "keyword": "BEEN",
+      "template": "She ___ at work yesterday; she was ill in bed.",
       "solutions": [
-        "needn't book"
+        "can't have been",
+        "cannot have been",
+        "couldn't have been",
+        "could not have been"
       ]
     },
     {
@@ -6097,12 +6319,13 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Afraid of\".",
-      "original": "He is terrified of spiders.",
-      "keyword": "AFRAID",
-      "template": "He is very ___ spiders.",
+      "explanation": "'In time' means early enough for something; 'on time' means at the planned time: We got there just in time.",
+      "original": "We arrived just before the film started.",
+      "keyword": "TIME",
+      "template": "We arrived ___ for the start of the film.",
       "solutions": [
-        "afraid of"
+        "just in time",
+        "in time"
       ]
     },
     {
@@ -6114,12 +6337,12 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Only\" limits the instrument.",
-      "original": "She plays the piano but not the violin.",
-      "keyword": "ONLY",
-      "template": "___ the piano.",
+      "explanation": "In exclamations use 'What a/an + adjective + singular noun': What a lovely day!",
+      "original": "The view from here is really amazing!",
+      "keyword": "WHAT",
+      "template": "___ from here!",
       "solutions": [
-        "She only plays"
+        "What an amazing view"
       ]
     },
     {
@@ -6131,12 +6354,14 @@
         "society-health-environment"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Hardly anyone\" means almost nobody.",
-      "original": "Few people recycle glass.",
-      "keyword": "ANYONE",
-      "template": "Hardly ___ glass.",
+      "explanation": "'Raise awareness of' means to make more people know about a problem: The event raised awareness of mental health.",
+      "original": "The campaign aims to make people more aware of plastic pollution.",
+      "keyword": "AWARENESS",
+      "template": "The campaign aims to ___ plastic pollution.",
       "solutions": [
-        "anyone recycles"
+        "raise awareness of",
+        "raise awareness about",
+        "increase awareness of"
       ]
     },
     {
@@ -6148,12 +6373,13 @@
         "everyday-life"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The passive of \"let\" uses \"be allowed to\".",
+      "explanation": "The passive of 'let' is 'be allowed to': They let me go → I was allowed to go.",
       "original": "They didn't let us enter the building.",
       "keyword": "ALLOWED",
       "template": "We ___ enter the building.",
       "solutions": [
-        "weren't allowed to"
+        "weren't allowed to",
+        "were not allowed to"
       ]
     },
     {
@@ -6165,7 +6391,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Within walking distance of\".",
+      "explanation": "'Within walking distance of' means close enough to walk to: The station is within walking distance of my flat.",
       "original": "The hotel is a short walk from the beach.",
       "keyword": "WALKING",
       "template": "The hotel is within ___ the beach.",
@@ -6182,12 +6408,12 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Get over\" means to recover from.",
-      "original": "He recovered quickly from the illness.",
-      "keyword": "GOT",
-      "template": "He quickly ___ the illness.",
+      "explanation": "'Come up with' means to think of an idea or plan: We need to come up with a solution.",
+      "original": "She thought of a brilliant idea for the campaign.",
+      "keyword": "CAME",
+      "template": "She ___ a brilliant idea for the campaign.",
       "solutions": [
-        "got over"
+        "came up with"
       ]
     },
     {
@@ -6199,12 +6425,14 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present continuous passive.",
-      "original": "They are repairing the road this week.",
-      "keyword": "BEING",
-      "template": "The road ___ this week.",
+      "explanation": "Past perfect passive: had been + past participle. The tickets had been sold before we got there.",
+      "original": "When we arrived, someone had already cleaned the room.",
+      "keyword": "BEEN",
+      "template": "When we arrived, the room ___.",
       "solutions": [
-        "is being repaired"
+        "had already been cleaned",
+        "had been cleaned already",
+        "had been cleaned"
       ]
     },
     {
@@ -6216,12 +6444,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Not as ... as\".",
-      "original": "The hotel was cheaper than I expected.",
-      "keyword": "EXPENSIVE",
-      "template": "The hotel was ___ I expected.",
+      "explanation": "'Different from' (or 'different to' in British English) compares two things: His plan is very different from mine.",
+      "original": "There's a big difference between my opinion and yours.",
+      "keyword": "DIFFERENT",
+      "template": "My opinion is ___ yours.",
       "solutions": [
-        "not as expensive as"
+        "very different from",
+        "very different to",
+        "quite different from",
+        "quite different to",
+        "completely different from",
+        "completely different to",
+        "totally different from",
+        "totally different to",
+        "really different from"
       ]
     },
     {
@@ -6233,12 +6469,13 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Thank someone for doing\".",
+      "explanation": "'Thank someone for' + noun or -ing: Thank you for coming.",
       "original": "He thanked her because she had helped him.",
       "keyword": "FOR",
       "template": "He thanked her ___ him.",
       "solutions": [
-        "for helping"
+        "for helping",
+        "for having helped"
       ]
     },
     {
@@ -6250,12 +6487,12 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Which\" refers to the whole clause.",
-      "original": "He lost his keys, and that annoyed him.",
-      "keyword": "WHICH",
-      "template": "He lost his keys, ___ him.",
+      "explanation": "Use 'one/ones' to avoid repeating a countable noun: I like the green shirt more than the black one.",
+      "original": "I prefer the red dress to the blue dress.",
+      "keyword": "ONE",
+      "template": "I prefer the red dress to ___.",
       "solutions": [
-        "which annoyed"
+        "the blue one"
       ]
     },
     {
@@ -6267,12 +6504,14 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"The first time\" expresses a first experience.",
-      "original": "I have never eaten sushi before.",
-      "keyword": "FIRST",
-      "template": "This is ___ I have eaten sushi.",
+      "explanation": "'Was/were going to' describes a past plan that did not happen: We were going to walk, but it rained.",
+      "original": "I intended to call you, but I forgot.",
+      "keyword": "GOING",
+      "template": "I ___ you, but I forgot.",
       "solutions": [
-        "the first time"
+        "was going to call",
+        "was going to phone",
+        "was going to ring"
       ]
     },
     {
@@ -6284,12 +6523,14 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present continuous passive.",
-      "original": "They are building a new bridge.",
-      "keyword": "BEING",
-      "template": "A new bridge ___.",
+      "explanation": "Passive infinitive: need/have to/must + be + past participle. The windows need to be cleaned.",
+      "original": "Someone needs to repair the old bridge before winter.",
+      "keyword": "BE",
+      "template": "The old bridge ___ before winter.",
       "solutions": [
-        "is being built"
+        "needs to be repaired",
+        "has to be repaired",
+        "must be repaired"
       ]
     },
     {
@@ -6301,12 +6542,13 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Such a\" is followed by an adjective and a noun.",
-      "original": "The film was so good that we watched it twice.",
-      "keyword": "SUCH",
-      "template": "It was ___ that we watched it twice.",
+      "explanation": "'Not enough' + noun means less than you need: There isn't enough time to finish.",
+      "original": "There are too few chairs for all the guests.",
+      "keyword": "ENOUGH",
+      "template": "There ___ for all the guests.",
       "solutions": [
-        "such a good film"
+        "aren't enough chairs",
+        "are not enough chairs"
       ]
     },
     {
@@ -6318,13 +6560,13 @@
         "travel-places-leisure"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A result clause with \"so\" or \"such\".",
-      "original": "The tour guide spoke so quickly that we couldn't understand him.",
-      "keyword": "SUCH",
-      "template": "The tour guide ___ that we couldn't understand him.",
+      "explanation": "'Check in (at)' means to register when you arrive at a hotel or airport: We checked in two hours before the flight.",
+      "original": "We registered at the hotel reception at 3 p.m.",
+      "keyword": "CHECKED",
+      "template": "We ___ the hotel at 3 p.m.",
       "solutions": [
-        "spoke so quickly",
-        "was such a fast speaker"
+        "checked in at",
+        "checked into"
       ]
     },
     {
@@ -6336,12 +6578,13 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect with \"never\".",
+      "explanation": "Use the present perfect with 'never ... before' for something you are doing for the first time: I've never tried sushi before.",
       "original": "This is my first visit to Scotland.",
       "keyword": "NEVER",
       "template": "I ___ to Scotland before.",
       "solutions": [
-        "have never been"
+        "have never been",
+        "'ve never been"
       ]
     },
     {
@@ -6353,12 +6596,13 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Very little\" is used with uncountable nouns.",
-      "original": "There is hardly any milk left in the fridge.",
-      "keyword": "LITTLE",
-      "template": "There is very ___ left in the fridge.",
+      "explanation": "'Half (of) the' + noun means 50% of a group; 'of' is optional before 'the': Half the class was absent.",
+      "original": "Fifty per cent of the employees work from home.",
+      "keyword": "HALF",
+      "template": "___ employees work from home.",
       "solutions": [
-        "little milk"
+        "Half of the",
+        "Half the"
       ]
     },
     {
@@ -6370,12 +6614,14 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A comparative replaces \"not as ... as\".",
-      "original": "My sister is not as tall as me.",
-      "keyword": "THAN",
-      "template": "I am ___ my sister.",
+      "explanation": "With plural nouns use 'not as many + noun + as' to say there were fewer: There weren't as many cars as yesterday.",
+      "original": "This year there were far fewer tourists than last year.",
+      "keyword": "AS",
+      "template": "This year there were not ___ last year.",
       "solutions": [
-        "taller than"
+        "as many tourists as",
+        "so many tourists as",
+        "nearly as many tourists as"
       ]
     },
     {
@@ -6387,12 +6633,13 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"The whole day\" means all day.",
+      "explanation": "'The whole + singular noun' means all of it: I read the whole book in one evening.",
       "original": "He spent all day repairing the car.",
       "keyword": "WHOLE",
       "template": "He spent ___ repairing the car.",
       "solutions": [
-        "the whole day"
+        "the whole day",
+        "the whole of the day"
       ]
     },
     {
@@ -6404,10 +6651,10 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Offer\" is followed by an infinitive.",
-      "original": "\"I'll help you,\" he said.",
+      "explanation": "'Offer' is followed by 'to' + infinitive when you say you are willing to do something: She offered to drive me home.",
+      "original": "'I'll help you with the boxes,' he said to me.",
       "keyword": "OFFERED",
-      "template": "He ___ me.",
+      "template": "He ___ me with the boxes.",
       "solutions": [
         "offered to help"
       ]
@@ -6421,12 +6668,12 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Interest in\".",
-      "original": "I'm not interested in politics.",
-      "keyword": "INTEREST",
-      "template": "I ___ politics.",
+      "explanation": "'According to' introduces the source of information: According to the news, the road is closed.",
+      "original": "The weather forecast says it will snow tomorrow.",
+      "keyword": "ACCORDING",
+      "template": "___ the weather forecast, it will snow tomorrow.",
       "solutions": [
-        "have no interest in"
+        "According to"
       ]
     },
     {
@@ -6438,12 +6685,13 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Lend\" means to give temporarily.",
-      "original": "He asked me to give him some money for a short time.",
-      "keyword": "LEND",
-      "template": "He asked me to ___ some money.",
+      "explanation": "You 'steal' a thing, but you 'rob' a person or place: Thieves robbed the bank and stole £1,000.",
+      "original": "Someone stole my wallet on the bus.",
+      "keyword": "ROBBED",
+      "template": "I ___ on the bus.",
       "solutions": [
-        "lend him"
+        "was robbed",
+        "got robbed"
       ]
     },
     {
@@ -6455,12 +6703,13 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The future simple passive.",
-      "original": "Someone will deliver the parcel tomorrow.",
+      "explanation": "Future passive: will be + past participle. The results will be announced next week.",
+      "original": "Someone will deliver the parcel before noon tomorrow.",
       "keyword": "BE",
-      "template": "The parcel ___ tomorrow.",
+      "template": "The parcel ___ before noon tomorrow.",
       "solutions": [
-        "will be delivered"
+        "will be delivered",
+        "'ll be delivered"
       ]
     },
     {
@@ -6472,12 +6721,13 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A reflexive pronoun is used.",
-      "original": "I hurt my leg when I was cooking.",
-      "keyword": "MYSELF",
-      "template": "I ___ when I was cooking.",
+      "explanation": "'Enjoy yourself' means to have a good time; 'enjoy' needs an object: We really enjoyed ourselves.",
+      "original": "Did you have a good time at the party?",
+      "keyword": "ENJOY",
+      "template": "Did you ___ at the party?",
       "solutions": [
-        "hurt myself"
+        "enjoy yourself",
+        "enjoy yourselves"
       ]
     },
     {
@@ -6489,12 +6739,12 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Put up with\" means to tolerate.",
-      "original": "I can't tolerate his behaviour.",
-      "keyword": "PUT",
-      "template": "I can't ___ his behaviour.",
+      "explanation": "'Look into' means to investigate or examine: The manager promised to look into the problem.",
+      "original": "The police are investigating the complaint.",
+      "keyword": "LOOKING",
+      "template": "The police are ___ the complaint.",
       "solutions": [
-        "put up with"
+        "looking into"
       ]
     }
   ]
