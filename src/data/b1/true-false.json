@@ -37,7 +37,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: 'cheaper than driving' and 'some people think it is dangerous'.",
+      "explanation": "The text says cycling is 'cheaper than driving', 'some people think it is dangerous' and that this is 'because there are not enough bike lanes'.",
       "passage": "Cycling to work is becoming more popular in big cities. It is cheaper than driving and it is also good for your health. However, some people think it is dangerous because there are not enough bike lanes.",
       "statements": [
         {
@@ -47,6 +47,10 @@
         {
           "text": "Some people worry about safety.",
           "answer": true
+        },
+        {
+          "text": "There are enough bike lanes in big cities.",
+          "answer": false
         }
       ]
     },
@@ -539,7 +543,7 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says 'Tuesday and Thursday evenings', 'You don't need a partner', '£5' each or '£35 for ten classes', and 'Your first class is free'.",
+      "explanation": "The text says 'Tuesday and Thursday evenings' and 'You don't need a partner'. Ten classes cost £35 together but £50 at £5 each, and 'Your first class is free'.",
       "passage": "Do you want to get fit but hate going to the gym? Then try our new dance classes at Sunnyside Sports Centre! Classes are on Tuesday and Thursday evenings from 7 to 8 p.m. You don't need a partner and you don't need any experience, because our teachers will show you all the steps. Each class costs £5, or you can pay £35 for ten classes. Just wear comfortable clothes and bring a bottle of water. Your first class is free, so why not come and try it? For more information, visit our website or ask at reception.",
       "statements": [
         {
@@ -551,7 +555,7 @@
           "answer": false
         },
         {
-          "text": "Ten classes cost less than ten single classes.",
+          "text": "Buying ten classes together is cheaper than paying for each class separately.",
           "answer": true
         },
         {
@@ -1713,7 +1717,7 @@
       "passage": "My best friend Zoe and I met on our first day at primary school, when we were both five. We sat next to each other and she lent me a pencil because I had forgotten mine. Since then, we've been friends for more than twenty years. We went to the same secondary school, but then she went to university in Scotland while I stayed in London. Now she lives in Canada with her husband, so we only see each other once a year. However, we talk on video calls every week, and she still makes me laugh more than anyone else.",
       "statements": [
         {
-          "text": "The writer had forgotten her pencil on the first day.",
+          "text": "The writer had forgotten a pencil on the first day.",
           "answer": true
         },
         {
@@ -2159,8 +2163,8 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says 'He started swimming when he was a young sailor in the navy', 'he walks to the public swimming pool', 'he sometimes swims in the sea' and 'he won a medal'.",
-      "passage": "My neighbour, Mr Brown, is eighty-five and he still goes swimming every morning. He started swimming when he was a young sailor in the navy, more than sixty years ago. Every day at seven o'clock, he walks to the public swimming pool, which is about a kilometre from his house, and swims thirty lengths. In summer, he sometimes swims in the sea instead. He says that swimming keeps his body strong and his mind clear. Last year, he won a medal in a swimming competition for people over eighty. His doctor says he is healthier than many people half his age.",
+      "explanation": "The text says 'He learned to swim when he was a young sailor in the navy', 'he walks to the public swimming pool', 'he sometimes swims in the sea' and 'he won a medal'.",
+      "passage": "My neighbour, Mr Brown, is eighty-five and he still goes swimming every morning. He learned to swim when he was a young sailor in the navy, more than sixty years ago. Every day at seven o'clock, he walks to the public swimming pool, which is about a kilometre from his house, and swims thirty lengths. In summer, he sometimes swims in the sea instead. He says that swimming keeps his body strong and his mind clear. Last year, he won a medal in a swimming competition for people over eighty. His doctor says he is healthier than many people half his age.",
       "statements": [
         {
           "text": "Mr Brown learned to swim in the navy.",
@@ -3103,8 +3107,8 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"does not know anybody\", \"once a month\", \"made it easy to talk to people\".",
-      "passage": "Sam has just moved to a new town and does not know anybody. To make friends, he joined a running club and a book group. At the beginning he felt shy, but the members were friendly. Now he runs with the club twice a week and meets the book group once a month. He says that having a regular activity made it easy to talk to people.",
+      "explanation": "The text says Sam 'did not know anybody there', 'meets the book group once a month' and that a regular activity 'made it easy to talk to people'.",
+      "passage": "Sam moved to a new town last year and did not know anybody there. To make friends, he joined a running club and a book group. At the beginning he felt shy, but the members were friendly. Now he runs with the club twice a week and meets the book group once a month. He says that having a regular activity made it easy to talk to people.",
       "statements": [
         {
           "text": "Sam knew many people in the new town.",
@@ -3155,8 +3159,8 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"For two days we had no water\", \"on the third day\", \"wrapped them\".",
-      "passage": "Because of the cold weather, our pipes froze last winter. For two days we had no water, and we had to melt snow to wash. A plumber finally arrived on the third day and repaired the pipe. He explained that we should have wrapped them with material to protect them from the cold. This year we have already done so, and my father has also bought a spare heater in case of another emergency.",
+      "explanation": "The text says 'For two days we had no water', the plumber came 'on the third day', and 'This year we have already done so' (wrapped the pipes).",
+      "passage": "Because of the cold weather, our pipes froze last winter. For two days we had no water, and we had to melt snow to wash. A plumber finally arrived on the third day and repaired the pipes. He explained that we should have wrapped them with material to protect them from the cold. This year we have already done so, and my father has also bought a spare heater in case of another emergency.",
       "statements": [
         {
           "text": "The family had no water for two days.",
@@ -3167,7 +3171,7 @@
           "answer": false
         },
         {
-          "text": "The family has taken precautions.",
+          "text": "The family has prepared the pipes for this winter.",
           "answer": true
         }
       ]
@@ -3207,11 +3211,11 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"lasts only four hours\", \"double the chance of survival\", \"free for students\".",
-      "passage": "The Red Cross trains volunteers to give first aid. A short course teaches how to help someone who is choking, how to stop bleeding and how to start the heart again with massage. Over the last ten years, more than two million people have attended the course. Doctors say that quick help from a bystander can double the chance of survival. The course lasts only four hours and is free for students.",
+      "explanation": "The text says the course 'lasts only four hours', that quick help 'can double the chance of survival' and that it 'is free for students'.",
+      "passage": "The Red Cross trains volunteers to give first aid. A short course teaches how to help someone who is choking, how to stop bleeding and what to do when someone's heart stops. Over the last ten years, more than two million people have attended the course. Doctors say that quick help from a bystander can double the chance of survival. The course lasts only four hours and is free for students.",
       "statements": [
         {
-          "text": "The first aid course is long.",
+          "text": "The first aid course takes several days.",
           "answer": false
         },
         {
@@ -3233,11 +3237,11 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"arrive ten minutes early\", \"show interest by asking questions\", \"honest about their weaknesses\".",
+      "explanation": "The text says experts advise candidates 'to arrive ten minutes early', that 'it is important to show interest by asking questions' and that employers remember people 'who are honest about their weaknesses'.",
       "passage": "The job interview is often the most stressful part of looking for work. Experts advise candidates to research the company, to practise answers to typical questions and to arrive ten minutes early. During the interview it is important to show interest by asking questions. Many employers say that they remember candidates who are honest about their weaknesses and show that they are willing to learn.",
       "statements": [
         {
-          "text": "Experts recommend arriving late.",
+          "text": "Experts advise candidates to arrive exactly when the interview starts.",
           "answer": false
         },
         {
@@ -3311,7 +3315,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"connects shops with people\", \"at a low price\", \"all major cities\".",
+      "explanation": "The app 'connects shops with people who want to collect the surplus food at a low price' (so it is not free), and the founder wants it 'in all major cities'.",
       "passage": "In some countries, unwanted food is a big problem. Supermarkets throw away tonnes of bread and vegetables that are still good to eat. A young entrepreneur started a mobile app that connects shops with people who want to collect the surplus food at a low price. Within a year, the app had saved the equivalent of fifty thousand meals. The founder hopes to make it available in all major cities by the end of next year.",
       "statements": [
         {
@@ -3319,7 +3323,7 @@
           "answer": true
         },
         {
-          "text": "The food is given away to the shops.",
+          "text": "People can collect the surplus food for free.",
           "answer": false
         },
         {
@@ -3467,7 +3471,7 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"talk to current students\", \"change quickly\", \"problem solving and communication\".",
+      "explanation": "The text says career advisers suggest that young people 'visit open days, talk to current students', and that 'problem solving and communication are often more valuable than a specific degree'.",
       "passage": "Choosing a university course is a big decision. Many students pick subjects that sound impressive but later discover that they do not enjoy them. Career advisers suggest that young people visit open days, talk to current students and think about what they like doing in their free time. They also warn that job markets change quickly, so skills such as problem solving and communication are often more valuable than a specific degree.",
       "statements": [
         {
@@ -3475,7 +3479,7 @@
           "answer": true
         },
         {
-          "text": "Job markets never change.",
+          "text": "Career advisers think open days are a waste of time.",
           "answer": false
         },
         {
@@ -3493,8 +3497,8 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"software company\", \"instead of blaming\", \"lowest turnover\".",
-      "passage": "Mia manages a team of ten people in a software company. She says that the key to good management is listening. She meets each team member once a week to ask about problems and ideas. When someone makes a mistake, she tries to understand what happened instead of blaming. Her team has the lowest turnover in the company, and she has been voted \"manager of the year\" twice.",
+      "explanation": "The text says she works 'in a software company', tries to understand mistakes 'instead of blaming them', and 'Very few people leave her team'.",
+      "passage": "Mia manages a team of ten people in a software company. She says that the key to good management is listening. She meets each team member once a week to ask about problems and ideas. When someone makes a mistake, she tries to understand what happened instead of blaming them. Very few people leave her team, compared with other teams in the company, and she has been voted \"manager of the year\" twice.",
       "statements": [
         {
           "text": "Mia works in a software company.",
@@ -3505,7 +3509,7 @@
           "answer": false
         },
         {
-          "text": "Her team has a low turnover.",
+          "text": "People rarely leave Mia's team.",
           "answer": true
         }
       ]
@@ -3519,7 +3523,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"every Saturday morning\", \"mostly plastic bottles\", \"has promised to give them\".",
+      "explanation": "The text says they meet 'every Saturday morning', the rubbish was 'mostly plastic bottles and old fishing nets', and the mayor 'has promised to give them' a boat (he has not given it yet).",
       "passage": "A group of volunteers meets every Saturday morning to clean the beach near our town. They bring gloves, bags and a small scale to weigh the rubbish. Last month they collected more than two hundred kilos, mostly plastic bottles and old fishing nets. The volunteers are of all ages, from schoolchildren to retired teachers. After the cleaning, they have a picnic together and plan the following week's activities. The mayor has promised to give them a small boat to reach more remote bays.",
       "statements": [
         {
@@ -3527,7 +3531,7 @@
           "answer": false
         },
         {
-          "text": "Most of the rubbish was plastic.",
+          "text": "The volunteers found a lot of plastic bottles.",
           "answer": true
         },
         {
@@ -3545,11 +3549,11 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"a boy of twelve knocked at my door\", \"not even the money\", \"refused it at first\".",
+      "explanation": "The text says 'a boy of twelve knocked at my door' with the wallet, 'Nothing was missing, not even the money', and he 'refused it at first'.",
       "passage": "A week ago, I lost my wallet in the street. I was sure I would never see it again. Two days later, a boy of twelve knocked at my door. He had found the wallet and used the address on my ID card to return it. Nothing was missing, not even the money. I gave him a reward, but he refused it at first and only accepted after I insisted.",
       "statements": [
         {
-          "text": "The writer found the wallet alone.",
+          "text": "A police officer brought the wallet back.",
           "answer": false
         },
         {
@@ -3649,8 +3653,8 @@
         "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"cheaper than staying in a hotel\", \"leaving no rubbish behind\", \"how cold it gets at night\".",
-      "passage": "Camping is cheaper than staying in a hotel and gives you a closer contact with nature. However, it also requires planning. You must choose a flat place for the tent, bring enough water, and check the weather forecast. Experienced campers advise leaving no rubbish behind and avoiding lighting fires in dry areas. Beginners are often surprised by how cold it gets at night, even in summer.",
+      "explanation": "1 False: camping is \"cheaper than staying in a hotel\". 2 True: campers are advised to leave \"no rubbish behind\". 3 True: it gets cold at night, \"even in summer\".",
+      "passage": "Camping is cheaper than staying in a hotel and brings you closer to nature. However, it also requires planning. You must choose a flat place for the tent, bring enough water, and check the weather forecast. Experienced campers advise leaving no rubbish behind and avoiding lighting fires in dry areas. Beginners are often surprised by how cold it gets at night, even in summer.",
       "statements": [
         {
           "text": "Camping is more expensive than hotels.",
@@ -3675,11 +3679,11 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"are sometimes criticised\", \"colours that birds can see\", \"receive a share of the profits\".",
+      "explanation": "1 False: people also say the turbines \"spoil the view and make a noise\". 2 True: new turbines turn more slowly and use colours \"that birds can see\". 3 True: communities accept them \"when they receive a share of the profits\".",
       "passage": "Wind farms produce clean electricity but they are sometimes criticised. Some people say that the tall turbines spoil the view and make a noise. Birds can also be hurt if the turbines are built in the wrong place. Engineers are now designing turbines that turn more slowly and are painted in colours that birds can see more easily. Many communities accept wind farms when they receive a share of the profits.",
       "statements": [
         {
-          "text": "Wind farms never receive criticism.",
+          "text": "The only problem with wind turbines is that they can hurt birds.",
           "answer": false
         },
         {
@@ -3687,8 +3691,8 @@
           "answer": true
         },
         {
-          "text": "Communities cannot benefit from wind farms.",
-          "answer": false
+          "text": "Some communities accept wind farms because they get part of the money.",
+          "answer": true
         }
       ]
     },
@@ -3727,15 +3731,15 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"keeps chickens\", \"share them with neighbours\", \"a fox that sometimes visits at night\".",
-      "passage": "Emily's family keeps chickens in the garden. Every morning the children collect the eggs and give them fresh water. In the summer the family has more eggs than they can eat, so they share them with neighbours. Emily says the chickens are friendly and that each one has a name. The only problem is a fox that sometimes visits at night, so the father has built a stronger fence.",
+      "explanation": "1 True: the family \"keeps chickens in the garden\". 2 False: they do not sell the eggs; they \"share them with neighbours\". 3 True: a fox \"sometimes visits at night\", so the father built a stronger fence.",
+      "passage": "Emily's family keeps chickens in the garden. Every morning the children collect the eggs and give the chickens fresh water. In the summer the family has more eggs than they can eat, so they share them with neighbours. Emily says the chickens are friendly and that each one has a name. The only problem is a fox that sometimes visits at night, so the father has built a stronger fence.",
       "statements": [
         {
           "text": "The family keeps chickens.",
           "answer": true
         },
         {
-          "text": "They sell eggs in a shop.",
+          "text": "The family sells its extra eggs to the neighbours.",
           "answer": false
         },
         {
@@ -3753,11 +3757,11 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"walk or cycle to work\", \"receive a tax reduction\", \"increased by fifteen per cent\".",
+      "explanation": "1 False: the advertisements are \"on buses\". 2 True: these companies \"receive a tax reduction\". 3 False: the number has \"increased by fifteen per cent\", not doubled.",
       "passage": "The government has launched a campaign to encourage people to walk or cycle to work. Advertisements on buses show smiling workers arriving at the office on their bikes. Companies that offer showers and safe places to park bicycles receive a tax reduction. After one year, the number of people cycling to work has increased by fifteen per cent. Experts say that this is good for the environment and also reduces illness among workers.",
       "statements": [
         {
-          "text": "The campaign wants people to use cars more.",
+          "text": "The advertisements for the campaign appear on trains.",
           "answer": false
         },
         {
@@ -3765,7 +3769,7 @@
           "answer": true
         },
         {
-          "text": "The number of cyclists decreased.",
+          "text": "The number of people cycling to work has doubled.",
           "answer": false
         }
       ]
@@ -3779,11 +3783,11 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"not always easy\", \"colleagues were friendly\", \"thinking of applying for permanent residence\".",
+      "explanation": "1 False: \"the winters were harsh\". 2 True: \"colleagues were friendly\". 3 True: he \"is thinking of applying for permanent residence\".",
       "passage": "Working abroad can be a great experience, but it is not always easy. Adrian moved to Canada for a job in engineering. He found that colleagues were friendly, but the winters were harsh and he missed his family. Learning the local way of doing business took time, and he made several mistakes in the beginning. After two years, he feels at home and is thinking of applying for permanent residence.",
       "statements": [
         {
-          "text": "Adrian found everything simple.",
+          "text": "Adrian found the Canadian winters easy.",
           "answer": false
         },
         {
@@ -3805,7 +3809,7 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"for ten years\", \"they forget about the evenings and weekends\", \"thinking about taking a year off to travel\".",
+      "explanation": "1 True: \"for ten years\". 2 False: people forget \"the evenings and weekends\" spent working. 3 False: the writer is only \"thinking about\" a year off and would miss the pupils too much.",
       "passage": "I have been working as a primary school teacher for ten years. People often say I am lucky because I have long holidays, but they forget about the evenings and weekends I spend preparing lessons and marking homework. The best part of the job is seeing a child suddenly understand something. The worst part is the paperwork. I am thinking about taking a year off to travel, but I know I would miss my pupils too much.",
       "statements": [
         {
@@ -3817,8 +3821,8 @@
           "answer": false
         },
         {
-          "text": "The writer wants to take a year to travel.",
-          "answer": true
+          "text": "The writer has decided to stop teaching for a year.",
+          "answer": false
         }
       ]
     },
@@ -3831,11 +3835,11 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"translate texts, write simple reports\", \"Some experts fear ... while others believe\", \"keep learning new skills\".",
+      "explanation": "1 True: programs \"help doctors to read scans\". 2 False: \"Some experts fear ... while others believe\" new jobs will appear. 3 True: everyone agrees people must \"keep learning new skills\".",
       "passage": "Artificial intelligence is changing many jobs. Programs can already translate texts, write simple reports and help doctors to read scans. Some experts fear that millions of workers will lose their jobs, while others believe that new kinds of work will appear, as happened during earlier industrial revolutions. Everyone agrees that people will have to keep learning new skills throughout their careers.",
       "statements": [
         {
-          "text": "AI can already perform some tasks.",
+          "text": "AI programs can already help doctors to read scans.",
           "answer": true
         },
         {
@@ -3909,7 +3913,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"most of them get less than seven\", \"stay up late to use their phones\", \"turning off all screens an hour before bedtime\".",
+      "explanation": "1 False: they need nine hours, but most \"get less than seven\". 2 True: they need about nine hours but get less than seven. 3 False: doctors advise \"turning off all screens an hour before bedtime\".",
       "passage": "Many young people today say that they feel stressed. Research shows that a lack of sleep is one of the main causes. Teenagers need about nine hours of sleep a night, but most of them get less than seven because they stay up late to use their phones. Doctors advise turning off all screens an hour before bedtime and doing something relaxing, such as reading or listening to quiet music. Students who follow this advice often report that they concentrate better at school.",
       "statements": [
         {
@@ -3917,7 +3921,7 @@
           "answer": false
         },
         {
-          "text": "Screens can make it harder to sleep.",
+          "text": "Most teenagers sleep less than they need.",
           "answer": true
         },
         {
@@ -3935,16 +3939,16 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"essential tools in many jobs\", \"reduce concentration\", \"only at fixed times\".",
+      "explanation": "1 True: they are \"essential tools in many jobs\". 2 False: experts say to turn off only alerts \"that are not urgent\". 3 True: check messages \"only at fixed times\".",
       "passage": "Smartphones have become essential tools in many jobs. Delivery drivers use them to find addresses, doctors check patient information, and farmers receive weather alerts. However, constant notifications can reduce concentration. Productivity experts recommend turning off alerts that are not urgent and checking messages only at fixed times. Workers who do so report that they finish tasks faster and feel less stressed.",
       "statements": [
         {
-          "text": "Smartphones are used only for entertainment.",
-          "answer": false
+          "text": "Smartphones are useful tools in many jobs.",
+          "answer": true
         },
         {
-          "text": "Notifications can reduce concentration.",
-          "answer": true
+          "text": "Experts recommend turning off all notifications.",
+          "answer": false
         },
         {
           "text": "Experts suggest checking messages at fixed times.",
@@ -4429,7 +4433,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"snacks, toys and a change of clothes\", \"play areas\", \"copy their parents' mood\".",
+      "explanation": "1 True: pack \"snacks, toys and a change of clothes\". 2 False: \"Many airports\", not all, have play areas. 3 True: \"children often copy their parents' mood\".",
       "passage": "Travelling with young children requires careful planning. Parents advise packing snacks, toys and a change of clothes in the hand luggage. It also helps to choose flights at the time when the children normally sleep. Many airports now have play areas to keep children busy during long waits. A calm, patient attitude is essential, because children often copy their parents' mood.",
       "statements": [
         {
@@ -4437,7 +4441,7 @@
           "answer": true
         },
         {
-          "text": "Airports never have play areas.",
+          "text": "All airports now have play areas for children.",
           "answer": false
         },
         {
@@ -4585,7 +4589,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"adding fifteen minutes of exercise to every lesson\", \"calmer\", \"test results had improved\".",
+      "explanation": "1 True: \"fifteen minutes of exercise to every lesson\". 2 False: teachers noticed pupils \"were calmer\". 3 True: \"their test results had improved\".",
       "passage": "Many experts believe that the number of obese children is rising because they spend too much time sitting down. They watch television, play computer games and travel everywhere by car. A school in Leeds decided to change this by adding fifteen minutes of exercise to every lesson. Pupils jump, stretch and run on the spot between tasks. After one term, teachers noticed that pupils were calmer and that their test results had improved.",
       "statements": [
         {
@@ -4593,7 +4597,7 @@
           "answer": true
         },
         {
-          "text": "Pupils felt more tired after the change.",
+          "text": "After the change, pupils became more restless in class.",
           "answer": false
         },
         {
@@ -4663,7 +4667,7 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"practical skills\", \"half of their time working in companies\", \"open two more next year\".",
+      "explanation": "1 True: \"plumbing, electrical work and cooking\". 2 False: they spend \"half of their time working in companies\". 3 True: the government plans \"to open two more next year\".",
       "passage": "A new vocational school has opened in our region. Students learn practical skills such as plumbing, electrical work and cooking, and spend half of their time working in companies. Employers say that graduates are well prepared and find jobs quickly. The school has a waiting list, and the government plans to open two more next year. Parents who once wanted their children to go to university are now looking at this option too.",
       "statements": [
         {
@@ -4671,7 +4675,7 @@
           "answer": true
         },
         {
-          "text": "Students never work in companies.",
+          "text": "Students spend all their time in the classroom.",
           "answer": false
         },
         {
@@ -4689,7 +4693,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"reduce the risk of heart disease\", \"do not need special equipment\", \"walking meetings\".",
+      "explanation": "1 True: it can \"reduce the risk of heart disease\". 2 False: employees \"discuss ideas outdoors\". 3 True: \"Some companies even organise walking meetings\".",
       "passage": "Doctors say that a daily walk of thirty minutes can reduce the risk of heart disease. It does not cost anything, and you do not need special equipment. Many people find it easier to walk if they have a friend or a dog. Some companies even organise walking meetings where employees discuss ideas outdoors. Participants say that they feel more creative and less tired than in a normal meeting in the office.",
       "statements": [
         {
@@ -4697,7 +4701,7 @@
           "answer": true
         },
         {
-          "text": "You need expensive equipment to walk.",
+          "text": "At walking meetings, employees discuss ideas in the office.",
           "answer": false
         },
         {
@@ -4767,7 +4771,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"cheap and convenient\", \"can cause health problems\", \"an occasional burger is not a problem\".",
+      "explanation": "1 False: fast food is \"cheap and convenient\". 2 True: eating it too often \"can cause health problems\". 3 False: \"an occasional burger is not a problem\" with a balanced diet.",
       "passage": "Fast food is cheap and convenient, but doctors warn that eating it too often can cause health problems. Burgers, chips and sugary drinks contain a lot of fat and salt, and very few vitamins. A study of two thousand teenagers found that those who ate fast food more than three times a week were more likely to be overweight. However, experts say that an occasional burger is not a problem if the rest of your diet is balanced.",
       "statements": [
         {
@@ -4779,7 +4783,7 @@
           "answer": true
         },
         {
-          "text": "Experts say you must never eat a burger.",
+          "text": "Experts say that even an occasional burger is bad for you.",
           "answer": false
         }
       ]
@@ -4794,7 +4798,7 @@
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
       "explanation": "The text says: \"mild climate\", \"irrigation channels\", \"steep and winding\".",
-      "passage": "The island of Madeira is known as the \"garden of the Atlantic\" because of its flowers and mild climate. It is popular with walkers, who follow old irrigation channels through forests and mountains. The capital, Funchal, has a lively market where you can taste tropical fruit. Although the island is small, the roads are steep and winding, so driving can be tiring. Many visitors prefer to rent a guide with a car.",
+      "passage": "The island of Madeira is known as the \"garden of the Atlantic\" because of its flowers and mild climate. It is popular with walkers, who follow old irrigation channels through forests and mountains. The capital, Funchal, has a lively market where you can taste tropical fruit. Although the island is small, the roads are steep and winding, so driving can be tiring. Many visitors prefer to hire a guide with a car.",
       "statements": [
         {
           "text": "Madeira has a cold climate.",
@@ -4845,7 +4849,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"banned cigarettes in all public parks\", \"Parents welcomed the decision\", \"Similar rules already exist\".",
+      "explanation": "1 False: cigarettes are \"banned ... in all public parks\". 2 True: \"Parents welcomed the decision\". 3 False: \"Similar rules already exist in several other cities\".",
       "passage": "The mayor of a small Italian town has banned cigarettes in all public parks. Anyone caught smoking must pay a fine of fifty euros. Parents welcomed the decision because children often find cigarette ends on the ground. Smokers say that the ban is too strict, but the mayor argues that parks should be healthy places for everyone. Similar rules already exist in several other cities in Europe.",
       "statements": [
         {
@@ -4857,7 +4861,7 @@
           "answer": true
         },
         {
-          "text": "Similar rules are completely new in Europe.",
+          "text": "This town is the first in Europe to ban smoking in parks.",
           "answer": false
         }
       ]
@@ -4871,7 +4875,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"one of the most visited cities\", \"Rising sea levels cause floods\", \"others say that it will not solve\".",
+      "explanation": "1 False: it is \"one of the most visited cities in the world\". 2 True: \"floods ... damage historic buildings\". 3 False: the fee is only \"in the busiest periods\".",
       "passage": "Venice is one of the most visited cities in the world, but it is also in danger. The number of tourists is so high that residents sometimes find it hard to walk through the narrow streets. Rising sea levels cause floods, which damage historic buildings. The city has introduced a small entrance fee for day visitors in the busiest periods. Some people believe that this is a good idea, while others say that it will not solve the main problem.",
       "statements": [
         {
@@ -4883,7 +4887,7 @@
           "answer": true
         },
         {
-          "text": "Everyone thinks the fee is a perfect solution.",
+          "text": "Day visitors have to pay the fee at all times of the year.",
           "answer": false
         }
       ]
@@ -4923,7 +4927,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"Even people who do not smoke can be harmed\", \"many countries have banned\", \"never too late to stop\".",
+      "explanation": "1 False: \"Even people who do not smoke can be harmed\". 2 True: since the ban, \"heart attacks have become less frequent\". 3 False: \"it is never too late to stop\".",
       "passage": "Smoking is one of the main causes of lung disease. Even people who do not smoke can be harmed by breathing the smoke of others. This is why many countries have banned smoking in restaurants and offices. Since the ban started in Ireland, studies have shown that heart attacks have become less frequent. Doctors encourage smokers to try nicotine patches or join support groups, and they say that it is never too late to stop.",
       "statements": [
         {
@@ -4931,7 +4935,7 @@
           "answer": false
         },
         {
-          "text": "Smoking bans are in force in some countries.",
+          "text": "Heart attacks became less frequent in Ireland after the ban.",
           "answer": true
         },
         {
@@ -5053,7 +5057,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"cause stress and sleeping problems\", \"horns are not allowed\", \"shown on a public map\".",
+      "explanation": "1 True: noise \"can cause stress and sleeping problems\". 2 False: quiet zones are \"around hospitals and schools\". 3 True: results \"are shown on a public map\".",
       "passage": "There is growing concern about noise pollution in cities. Constant traffic, building work and loud music can cause stress and sleeping problems. Some cities have introduced \"quiet zones\" around hospitals and schools, where horns are not allowed. In Paris, sensors now measure the noise in different districts, and the results are shown on a public map. Residents say they feel their opinions are finally being taken seriously.",
       "statements": [
         {
@@ -5061,7 +5065,7 @@
           "answer": true
         },
         {
-          "text": "Quiet zones allow all kinds of horns.",
+          "text": "Quiet zones have been created around shopping centres.",
           "answer": false
         },
         {
@@ -5235,7 +5239,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"live longer\", \"as harmful to health as smoking\", \"prescribe activities\".",
+      "explanation": "1 True: people with regular contact \"live longer on average\". 2 True: loneliness \"can be as harmful to health as smoking\". 3 False: patients say they \"need fewer medicines\".",
       "passage": "A study found that people who have regular contact with friends and family live longer on average. Loneliness, on the other hand, can be as harmful to health as smoking. Doctors in some towns now prescribe activities such as gardening or choir singing for patients who feel isolated. The patients meet new people, and many of them report that they feel happier and need fewer medicines.",
       "statements": [
         {
@@ -5243,12 +5247,12 @@
           "answer": true
         },
         {
-          "text": "Loneliness is harmless.",
-          "answer": false
+          "text": "Loneliness can be as bad for health as smoking.",
+          "answer": true
         },
         {
-          "text": "Doctors in some towns recommend group activities.",
-          "answer": true
+          "text": "Patients who join the activities need more medicines than before.",
+          "answer": false
         }
       ]
     },
@@ -5287,19 +5291,19 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"arrives two hours early\", \"finished many books\", \"goes for a walk through the terminal\".",
+      "explanation": "1 False: she \"arrives two hours early\". 2 True: she \"finds a quiet corner and reads\". 3 True: if you accept the delay, \"travelling is much less stressful\".",
       "passage": "Few people enjoy waiting at the airport, but my friend Lucy has found a way to make the time useful. She arrives two hours early, finds a quiet corner and reads. She says she has finished many books in airports. If she has a long wait between flights, she often goes for a walk through the terminal or writes postcards. Lucy believes that if you accept the delay and use the time well, travelling is much less stressful.",
       "statements": [
         {
-          "text": "Lucy hates airports.",
+          "text": "Lucy usually arrives at the airport at the last minute.",
           "answer": false
         },
         {
-          "text": "She arrives early on purpose.",
+          "text": "She uses waiting time for reading.",
           "answer": true
         },
         {
-          "text": "She uses waiting time for reading and walking.",
+          "text": "Lucy thinks that accepting delays makes travelling less stressful.",
           "answer": true
         }
       ]
@@ -5807,7 +5811,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"depend on donations\", \"donate their time or skills\", \"extremely valuable\".",
+      "explanation": "1 True: charities \"depend on donations\". 2 False: people also \"donate their time or skills\". 3 False: skilled volunteers \"often become lifelong supporters\".",
       "passage": "Charities often depend on donations from individuals. Instead of giving money, some people now donate their time or skills. A lawyer may offer free advice to people who cannot afford it, and a graphic designer can create posters for a local charity. Organisations say that such skilled volunteers are extremely valuable and that they often become lifelong supporters.",
       "statements": [
         {
@@ -5815,12 +5819,12 @@
           "answer": true
         },
         {
-          "text": "Only money is useful to charities.",
+          "text": "Charities only find money useful.",
           "answer": false
         },
         {
-          "text": "Skilled volunteers help charities.",
-          "answer": true
+          "text": "Skilled volunteers rarely support a charity for long.",
+          "answer": false
         }
       ]
     },
@@ -5885,15 +5889,15 @@
         "work-education-technology"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"an online bank\", \"answering questions from customers\", \"finishes the day exhausted\".",
+      "explanation": "1 False: she answers questions \"by phone and email\". 2 True: some are angry \"because they have lost their cards\". 3 False: she \"sometimes finishes the day exhausted\".",
       "passage": "Sarah works as a customer service adviser for an online bank. She starts at eight and spends the day answering questions from customers by phone and email. Some people are polite, but others are angry because they have lost their cards or cannot access their accounts. Sarah says that the secret is to stay calm and to listen carefully. She enjoys the feeling of solving a problem, although she sometimes finishes the day exhausted. After work she goes to the gym to clear her head.",
       "statements": [
         {
-          "text": "Sarah works in a school.",
+          "text": "Sarah answers customers only by email.",
           "answer": false
         },
         {
-          "text": "She helps customers with problems.",
+          "text": "Some customers are angry about lost cards.",
           "answer": true
         },
         {
@@ -5963,8 +5967,8 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"never uses a recipe book\", \"watching her own mother\", \"start to write down her recipes\".",
-      "passage": "My grandmother never uses a recipe book. She learned to cook when she was a young girl by watching her own mother, and she remembers every dish by heart. On Sundays the whole family goes to her house, and she prepares a huge lunch with at least four courses. She says that the secret is to use fresh ingredients and to cook slowly. My cousins and I have started to write down her recipes before she forgets to teach us the little tricks she uses.",
+      "explanation": "1 False: she \"never uses a recipe book\". 2 True: she learned \"by watching her own mother\". 3 True: the grandchildren \"have started to write down her recipes\".",
+      "passage": "My grandmother never uses a recipe book. She learned to cook when she was a young girl by watching her own mother, and she remembers every dish by heart. On Sundays the whole family goes to her house, and she prepares a huge lunch with at least four courses. She says that the secret is to use fresh ingredients and to cook slowly. My cousins and I have started to write down her recipes so that the little tricks she uses are never forgotten.",
       "statements": [
         {
           "text": "The grandmother uses a recipe book.",
@@ -5989,16 +5993,16 @@
         "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"largest coral reef\", \"rising sea temperatures\", \"avoid touching the reef\".",
+      "explanation": "1 True: rising temperatures \"have caused large areas of coral to turn white and die\". 2 False: fishing is limited only \"in some zones\". 3 True: visitors learn \"how to avoid touching the reef\".",
       "passage": "The Great Barrier Reef in Australia is the largest coral reef in the world. It is home to thousands of species of fish, turtles and sharks. Sadly, rising sea temperatures have caused large areas of coral to turn white and die. Scientists are working on methods to help the coral recover, and the government has limited fishing in some zones. Tour companies take visitors diving but teach them how to avoid touching the reef.",
       "statements": [
         {
-          "text": "The Great Barrier Reef is small.",
-          "answer": false
+          "text": "Rising sea temperatures have killed large areas of coral.",
+          "answer": true
         },
         {
-          "text": "Rising temperatures damage the coral.",
-          "answer": true
+          "text": "Fishing is now forbidden everywhere on the reef.",
+          "answer": false
         },
         {
           "text": "Tourists are taught not to touch the reef.",
@@ -6171,11 +6175,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"in a few hours\", \"reduce their carbon footprint\", \"costs more time\".",
+      "explanation": "1 False: many also \"enjoy watching the landscape and meeting people\". 2 True: some do it \"to reduce their carbon footprint\". 3 False: slow travel \"usually costs more time\".",
       "passage": "In the past, people travelled by ship to cross the ocean, and the journey took weeks. Today, planes can do it in a few hours. However, some people are returning to slow travel. They take trains and buses instead of flying because they enjoy watching the landscape and meeting people along the way. Others do it to reduce their carbon footprint. Slow travel usually costs more time but can be cheaper.",
       "statements": [
         {
-          "text": "Today, crossing the ocean by plane takes weeks.",
+          "text": "People choose slow travel only to protect the environment.",
           "answer": false
         },
         {
@@ -6483,8 +6487,8 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"receive a discount\", \"bakes cakes every morning\", \"on Friday evenings there is live music\".",
-      "passage": "A new coffee shop has opened on our street, and it is already popular. Customers can bring their own cups and receive a discount. The owner bakes cakes every morning, and the smell of fresh bread fills the whole street. In the afternoons, students sit at the large wooden tables with their laptops, and on Friday evenings there is live music. The owner says he wanted to create a place where people feel at home.",
+      "explanation": "1 True: customers who bring their own cups \"receive a discount\". 2 False: the owner \"bakes bread and cakes every morning\". 3 True: \"on Friday evenings there is live music\".",
+      "passage": "A new coffee shop has opened on our street, and it is already popular. Customers can bring their own cups and receive a discount. The owner bakes bread and cakes every morning, and the smell of fresh bread fills the whole street. In the afternoons, students sit at the large wooden tables with their laptops, and on Friday evenings there is live music. The owner says he wanted to create a place where people feel at home.",
       "statements": [
         {
           "text": "Customers get a discount if they bring their own cup.",
@@ -6639,8 +6643,8 @@
         "everyday-life"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"one person goes to the supermarket\", \"divide the cost equally\", \"At first they argued\".",
-      "passage": "Julia and her flatmates have a system for shopping. Every Sunday they write a list of what they need, and one person goes to the supermarket while the others clean the flat. They keep all the receipts in a box and, at the end of the month, they divide the cost equally. At first they argued about who should buy the expensive items, such as cleaning products, but they solved the problem by buying those together once every three months. Julia says the system is simple and saves a lot of time.",
+      "explanation": "1 False: \"one person goes to the supermarket while the others clean\". 2 True: they \"divide the cost equally\". 3 False: \"At first they argued\" about who should buy big items.",
+      "passage": "Julia and her flatmates have a system for shopping. Every Sunday they write a list of what they need, and one person goes to the supermarket while the others clean the flat. They keep all the receipts in a box and, at the end of the month, they divide the cost equally. At first they argued about who should buy big items, such as washing powder and toilet paper, but they solved the problem by buying those together once every three months. Julia says the system is simple and saves a lot of time.",
       "statements": [
         {
           "text": "The flatmates go shopping together every Sunday.",
@@ -6651,7 +6655,7 @@
           "answer": true
         },
         {
-          "text": "They never argued about money.",
+          "text": "They have never argued about the shopping.",
           "answer": false
         }
       ]
@@ -6769,7 +6773,7 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"carbon neutral\", \"hundreds of kilometres of bicycle lanes\", \"on track to achieve it\".",
+      "explanation": "1 True: it \"aims to become carbon neutral\". 2 False: the city \"offers cheap electric buses\". 3 True: \"the city is on track to achieve it\".",
       "passage": "The city of Copenhagen aims to become carbon neutral in the next few years. It has built hundreds of kilometres of bicycle lanes and offers cheap electric buses. Many buildings are heated with energy from waste. Citizens receive information about how to reduce their own emissions, and schools teach children to sort rubbish at home. Experts say that although the goal is ambitious, the city is on track to achieve it.",
       "statements": [
         {
@@ -6777,7 +6781,7 @@
           "answer": true
         },
         {
-          "text": "The city has no bicycle lanes.",
+          "text": "The city's electric buses are expensive to use.",
           "answer": false
         },
         {
@@ -6795,16 +6799,16 @@
         "society-health-environment"
       ],
       "prompt": "Read the text and decide if each sentence is true or false.",
-      "explanation": "The text says: \"is rising\", \"melting faster\", \"demonstrations to demand faster action\".",
+      "explanation": "1 True: \"glaciers are melting faster\". 2 False: governments \"have agreed to reduce their emissions\", although critics say this is not enough. 3 True: young people organise \"demonstrations to demand faster action\".",
       "passage": "Climate scientists warn that the average temperature of the Earth is rising. One result is that glaciers are melting faster, and sea levels are rising. Some islands in the Pacific may disappear in the next fifty years. Governments have agreed to reduce their emissions, but critics say that the promises are not strong enough. Meanwhile, many young people are organising demonstrations to demand faster action.",
       "statements": [
         {
-          "text": "The temperature of the Earth is going down.",
-          "answer": false
-        },
-        {
           "text": "Glaciers are melting faster.",
           "answer": true
+        },
+        {
+          "text": "Governments have refused to reduce their emissions.",
+          "answer": false
         },
         {
           "text": "Young people are protesting for faster action.",

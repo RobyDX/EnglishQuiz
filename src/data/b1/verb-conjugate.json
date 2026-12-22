@@ -498,7 +498,8 @@
       "text": "The price of bread ___ (go) up a lot this year, and it is still rising.",
       "answers": [
         [
-          "has gone"
+          "has gone",
+          "has been going"
         ]
       ]
     },
@@ -619,7 +620,7 @@
       "prompt": "Write the correct form of the verb in brackets.",
       "explanation": "Use the past continuous for an action already in progress when something happened. Example: When I arrived, they were eating.",
       "wrongReasons": {
-        "talked": "'Talked' would mean they started talking after she came in.",
+        "talked": "'Talked' would mean they started talking only after the teacher came in.",
         "was talking": "'The students' is plural, so use 'were'."
       },
       "text": "When the teacher came in, the students ___ (talk) loudly.",
@@ -745,7 +746,7 @@
       "prompt": "Write the correct form of the verb in brackets.",
       "explanation": "Use the past continuous for an action that had started before another past event. Example: When I got home, my brother was sleeping.",
       "wrongReasons": {
-        "waited": "'Waited' would mean he started waiting after I arrived.",
+        "waited": "'Waited' would mean my friend started waiting only after I arrived.",
         "is waiting": "This is a past story, so use 'was', not 'is'."
       },
       "text": "When I arrived at the station, my friend ___ (wait) for me.",
@@ -3022,7 +3023,7 @@
         "never use to eat": "Without 'did', the form is 'used to', with -d.",
         "didn't never use to eat": "Do not use 'didn't' and 'never' together."
       },
-      "text": "He ___ (never / use to / eat) breakfast, but now he never misses it.",
+      "text": "He ___ (never / use to / eat) breakfast, but now he has a big breakfast every morning.",
       "answers": [
         [
           "never used to eat"
@@ -3717,7 +3718,8 @@
       "text": "Tom is a farmer, so he ___ (be used to / get) up at five o'clock.",
       "answers": [
         [
-          "is used to getting"
+          "is used to getting",
+          "'s used to getting"
         ]
       ]
     },
@@ -3849,7 +3851,8 @@
         [
           "will snow",
           "'ll snow",
-          "is going to snow"
+          "is going to snow",
+          "'s going to snow"
         ]
       ]
     },
@@ -3946,7 +3949,7 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The present perfect continuous stresses duration.",
+      "explanation": "Use the present perfect continuous (have/has been + -ing) for an activity that started in the past and is still going on. Example: It has been raining since this morning.",
       "text": "The children ___ (play) in the garden since lunch.",
       "answers": [
         [
@@ -3954,9 +3957,10 @@
         ]
       ],
       "wrongReasons": {
-        "played": "\"Since lunch\" needs the present perfect.",
-        "are playing": "The present continuous does not show duration.",
-        "play": "The present simple does not show duration."
+        "played": "'Played' is a finished past action; 'since lunch' means the playing continues up to now.",
+        "are playing": "The present continuous cannot be used with 'since'; use 'have been playing'.",
+        "play": "The present simple does not connect the past with now; with 'since' use 'have been playing'.",
+        "has been playing": "'The children' is plural, so use 'have', not 'has'."
       }
     },
     {
@@ -3968,17 +3972,20 @@
         "everyday-life"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Yet\" is used with the present perfect.",
+      "explanation": "Use the present perfect negative (haven't + past participle) with 'yet' for something that has not happened up to now. Example: We haven't eaten yet.",
       "text": "I ___ (not / find) my keys yet. Have you seen them?",
       "answers": [
         [
-          "haven't found"
+          "haven't found",
+          "have not found",
+          "'ve not found"
         ]
       ],
       "wrongReasons": {
-        "didn't find": "\"Yet\" with a present result needs the present perfect.",
-        "don't find": "The present simple does not fit \"yet\".",
-        "am not finding": "The present continuous does not fit \"yet\"."
+        "didn't find": "The keys are still lost now, and 'yet' means 'up to now', so use the present perfect: haven't found.",
+        "don't find": "The present simple is for habits; here you mean 'up to now', so use haven't found.",
+        "am not finding": "'Find' is not normally used in the continuous here; use haven't found.",
+        "haven't find": "After 'haven't', use the past participle 'found', not the base form."
       }
     },
     {
@@ -3990,7 +3997,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Write the correct form of the word in brackets.",
-      "explanation": "\"As ... as\" is used with the base form.",
+      "explanation": "In 'not as ... as' we use the base form of the adjective. Example: This film isn't as good as the book.",
       "text": "I'm not as ___ (tall) as my brother.",
       "answers": [
         [
@@ -3998,9 +4005,9 @@
         ]
       ],
       "wrongReasons": {
-        "taller": "After \"as ... as\" we use the base form.",
-        "tallest": "\"tallest\" does not work here, because after \"as ... as\" we use the base form.",
-        "more tall": "\"more tall\" does not work here, because after \"as ... as\" we use the base form."
+        "taller": "'Taller' needs 'than' (taller than); between 'as ... as' use the plain adjective.",
+        "tallest": "The superlative 'tallest' compares with a whole group and needs 'the'; 'as ... as' takes the base form.",
+        "more tall": "'More tall' is not a correct form, and 'as ... as' never takes a comparative."
       }
     },
     {
@@ -4012,17 +4019,21 @@
         "travel-places-leisure"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect continuous shows duration before a past event.",
+      "explanation": "Use the past perfect continuous (had been + -ing) for a long action that continued up to a moment in the past. Example: She had been driving for six hours when she stopped.",
       "text": "We ___ (wait) for the train for an hour when the announcement was made.",
       "answers": [
         [
-          "had been waiting"
+          "had been waiting",
+          "'d been waiting",
+          "had waited",
+          "'d waited"
         ]
       ],
       "wrongReasons": {
-        "waited": "This does not stress the long wait.",
-        "were waiting": "This does not stress the earlier period.",
-        "have been waiting": "The present perfect continuous does not fit a past story."
+        "waited": "The past simple does not show that the waiting had already lasted an hour before the announcement.",
+        "were waiting": "With 'for an hour' up to a past moment, the past continuous is not enough; use 'had been waiting'.",
+        "have been waiting": "'Have been waiting' connects with now, but this story is in the past ('was made'), so use 'had'.",
+        "had been wait": "After 'had been', use the -ing form: waiting."
       }
     },
     {
@@ -4034,17 +4045,20 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Pretend not to\" + verb.",
+      "explanation": "'Pretend' is followed by to + base form; to make it negative, put 'not' before 'to'. Example: She pretended not to hear me.",
       "text": "He pretended ___ (not / see) me.",
       "answers": [
         [
-          "not to see"
+          "not to see",
+          "to not see",
+          "not to have seen"
         ]
       ],
       "wrongReasons": {
-        "to not see": "The usual negative form is \"not to\".",
-        "not seeing": "\"Pretend\" is followed by \"to + verb\".",
-        "no to see": "\"No\" is not used to negate here."
+        "not seeing": "'Pretend' is followed by 'to' + base form, never by the -ing form.",
+        "no to see": "Use 'not', not 'no', to make a verb negative.",
+        "didn't see": "After 'pretended' you need an infinitive, not a second past verb: not to see.",
+        "not see": "You need 'to' after 'pretend': not to see."
       }
     },
     {
@@ -4056,7 +4070,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "First conditional: if + present simple.",
+      "explanation": "First conditional: if + present simple, will + base form, for a real possibility in the future. Example: If you call me tonight, I'll explain everything.",
       "text": "If you ___ (come) to my house tomorrow, I will show you the garden.",
       "answers": [
         [
@@ -4064,9 +4078,10 @@
         ]
       ],
       "wrongReasons": {
-        "will come": "\"Will\" is not used in the if-clause.",
-        "came": "A first conditional uses the present simple.",
-        "would come": "\"Would\" is not used in the if-clause."
+        "will come": "Do not use 'will' in the if-clause, even when it talks about tomorrow.",
+        "came": "'Came' would make it a second conditional, which needs 'would show', not 'will show'.",
+        "would come": "'Would' does not go in the if-clause, and the main clause has 'will', so use the present simple.",
+        "comes": "With 'you', the present simple has no -s: come."
       }
     },
     {
@@ -4078,17 +4093,18 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past continuous asks about the action in progress.",
-      "text": "What ___ (you / do) when the lights went out?",
+      "explanation": "Ask about an activity in progress at a past moment with was/were + subject + -ing. Example: What were you doing at ten o'clock?",
+      "text": "I called you at nine last night, but you didn't answer. What ___ (you / do)?",
       "answers": [
         [
           "were you doing"
         ]
       ],
       "wrongReasons": {
-        "did you do": "A longer action around the event needs the past continuous.",
-        "do you do": "The sentence is in the past.",
-        "have you done": "The present perfect does not fit."
+        "did you do": "'Did you do' asks about a complete action; you want the activity in progress when I called: were you doing.",
+        "do you do": "The call was last night, so the question must be in the past.",
+        "have you done": "The present perfect does not fit a finished time like 'last night'.",
+        "was you doing": "With 'you', use 'were', never 'was'."
       }
     },
     {
@@ -4100,17 +4116,19 @@
         "everyday-life"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past continuous passive shows an action in progress.",
-      "text": "The kitchen ___ (paint) when I came home.",
+      "explanation": "Use was/were + being + past participle for a passive action in progress at a past moment. Example: When we arrived, the car was being washed.",
+      "text": "When I came home, the kitchen ___ (paint); two painters were still working on the walls.",
       "answers": [
         [
           "was being painted"
         ]
       ],
       "wrongReasons": {
-        "was painted": "This does not show an action in progress.",
-        "is being painted": "The sentence is in the past.",
-        "painted": "A kitchen cannot paint."
+        "was painted": "'Was painted' presents the job as finished; the painters were still working, so use 'was being painted'.",
+        "is being painted": "The story is in the past ('came'), so use 'was', not 'is'.",
+        "painted": "The kitchen did not paint anything; it received the action, so you need a passive form.",
+        "had been painted": "'Had been painted' means the job was already finished, but the painters were still working.",
+        "was painting": "'Was painting' is active, as if the kitchen were the painter; use 'was being painted'."
       }
     },
     {
@@ -4122,7 +4140,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Write the correct form of the word in brackets.",
-      "explanation": "Long adjectives use \"the most\".",
+      "explanation": "Adjectives with two or more syllables form the superlative with 'the most'. Example: It was the most exciting day of my life.",
       "text": "This is the ___ (interesting) book I have ever read.",
       "answers": [
         [
@@ -4130,9 +4148,9 @@
         ]
       ],
       "wrongReasons": {
-        "more interesting": "\"More\" compares only two.",
-        "interestingest": "Long adjectives do not take -est.",
-        "interesting": "The base form does not express the highest degree."
+        "more interesting": "'More' compares two things; 'the ... I have ever read' compares with all books, so use 'most'.",
+        "interestingest": "Long adjectives never take -est; say 'most interesting'.",
+        "interesting": "'The interesting book I have ever read' makes no sense here; you need the superlative."
       }
     },
     {
@@ -4144,17 +4162,18 @@
         "society-health-environment"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "A finished past time uses the simple past.",
-      "text": "The government ___ (introduce) a new tax last month.",
+      "explanation": "Use the past simple with a finished past time such as 'last month' or 'in 2019'. Example: The city opened a new park last year.",
+      "text": "The government ___ (introduce) a new tax on plastic bags last month, and since then people have used far fewer of them.",
       "answers": [
         [
           "introduced"
         ]
       ],
       "wrongReasons": {
-        "introduces": "\"Last month\" needs the past.",
-        "has introduced": "\"Last month\" is a finished time.",
-        "introduce": "The sentence is in the past."
+        "introduces": "'Last month' is a finished time in the past, so the present simple does not fit.",
+        "has introduced": "We do not use the present perfect with a finished time like 'last month'; use 'introduced'.",
+        "introduce": "You need a past form for 'last month': introduced.",
+        "introducted": "Spelling: the past of 'introduce' is simply 'introduced'."
       }
     },
     {
@@ -4166,7 +4185,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Write the correct form of the word in brackets.",
-      "explanation": "The adjective \"careful\" is formed from the noun \"care\" plus -ful.",
+      "explanation": "Add -ful to some nouns to make adjectives meaning 'with a lot of': care → careful, help → helpful. Example: Be careful on the stairs.",
       "text": "She is a very ___ (care) driver and never has accidents.",
       "answers": [
         [
@@ -4188,17 +4207,19 @@
         "passive-reported-speech"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Was built\" is the past passive.",
-      "text": "This house ___ (build) in 1920.",
+      "explanation": "Past simple passive: was/were + past participle, for something done to the subject in the past. Example: These bridges were built in 1900.",
+      "text": "These houses ___ (build) more than a hundred years ago, but they are still in good condition.",
       "answers": [
         [
-          "was built"
+          "were built"
         ]
       ],
       "wrongReasons": {
-        "built": "The house did not build itself.",
-        "is built": "\"In 1920\" needs the past.",
-        "has been built": "\"In 1920\" is a finished time."
+        "was built": "'These houses' is plural, so use 'were', not 'was'.",
+        "built": "The houses did not build anything; people built them, so use the passive.",
+        "are built": "'A hundred years ago' is in the past, so use 'were', not 'are'.",
+        "have been built": "We do not use the present perfect with 'ago'; use 'were built'.",
+        "were builded": "'Build' is irregular: the past participle is 'built'."
       }
     },
     {
@@ -4210,7 +4231,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"I wish I had\" expresses a present wish.",
+      "explanation": "Use wish + past simple for a present situation you would like to be different. Example: I wish I lived near the sea.",
       "text": "I wish I ___ (have) a brother.",
       "answers": [
         [
@@ -4218,9 +4239,10 @@
         ]
       ],
       "wrongReasons": {
-        "have": "After \"wish\" the present moves to the past.",
-        "would have": "\"Would have\" does not express this wish.",
-        "will have": "\"Will\" is not used after \"wish\"."
+        "have": "After 'I wish' about the present, move the verb back to the past: had.",
+        "would have": "'Wish + would' is for wanting someone to change their behaviour, not for things you have.",
+        "will have": "'Will' never follows 'wish'.",
+        "had had": "'Had had' would be a regret about the past; you want a brother now."
       }
     },
     {
@@ -4232,17 +4254,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Write the correct form of the word in brackets.",
-      "explanation": "\"They\" is the subject pronoun.",
-      "text": "I like these shoes, but ___ (they) are too expensive.",
+      "explanation": "Use a possessive pronoun (mine, yours, his, hers, ours, theirs) on its own, without a noun after it. Example: That car isn't ours; it's theirs.",
+      "text": "This isn't my umbrella. I think it's ___ (they); they left it here yesterday.",
       "answers": [
         [
-          "they"
+          "theirs"
         ]
       ],
       "wrongReasons": {
-        "them": "\"Them\" is an object pronoun.",
-        "their": "\"Their\" is a possessive adjective.",
-        "theirs": "\"Theirs\" is a possessive pronoun."
+        "their": "'Their' must come before a noun (their umbrella); on its own, use 'theirs'.",
+        "them": "'Them' is an object pronoun; to show who owns something, use 'theirs'.",
+        "they": "'They' is a subject pronoun; to show ownership, use 'theirs'.",
+        "theirs'": "Possessive pronouns never take an apostrophe: theirs."
       }
     },
     {
@@ -4254,17 +4277,21 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Won't go\" is the first conditional main clause.",
+      "explanation": "With 'unless' (= if not) + present simple, the main clause uses will/won't + base form. Example: I won't call you unless there is a problem.",
       "text": "I ___ (not / go) out unless it stops raining.",
       "answers": [
         [
-          "won't go"
+          "won't go",
+          "will not go",
+          "am not going to go",
+          "'m not going to go"
         ]
       ],
       "wrongReasons": {
-        "don't go": "The sentence refers to a future decision.",
-        "wouldn't go": "This is a real future condition.",
-        "didn't go": "A past form does not fit."
+        "don't go": "This is a decision about the future, so use 'won't go', not the present simple.",
+        "wouldn't go": "'Wouldn't' is for imaginary situations; 'stops' shows a real possibility, so use 'won't'.",
+        "didn't go": "'Stops' is in the present, so the main clause cannot be in the past.",
+        "won't going": "After 'won't', use the base form: go."
       }
     },
     {
@@ -4276,17 +4303,19 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Must have gone\" is a deduction about the past.",
+      "explanation": "Use must have + past participle when you are almost sure something happened in the past. Example: The streets are wet; it must have rained.",
       "text": "He's not here. He ___ (must / go) home already.",
       "answers": [
         [
-          "must have gone"
+          "must have gone",
+          "must've gone"
         ]
       ],
       "wrongReasons": {
-        "must went": "\"Must\" is followed by \"have\" + past participle for deduction.",
-        "must go": "This refers to the present.",
-        "must had gone": "After \"must\" use \"have\"."
+        "must went": "After 'must', you cannot use a past form; for the past use 'must have gone'.",
+        "must go": "'Must go' means it is necessary to go; for a guess about the past use 'must have gone'.",
+        "must had gone": "After a modal, always use 'have', never 'had'.",
+        "must have went": "'Went' is the past simple; after 'have', use the participle 'gone'."
       }
     },
     {
@@ -4298,17 +4327,18 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Didn't mean\" is the past simple negative.",
-      "text": "I'm sorry. I ___ (not / mean) to hurt you.",
+      "explanation": "'Had to' + base form is the past of 'must' and 'have to' for an obligation. Example: I had to work late yesterday.",
+      "text": "Sorry I missed your call last night. I ___ (have to / put) the children to bed.",
       "answers": [
         [
-          "didn't mean"
+          "had to put"
         ]
       ],
       "wrongReasons": {
-        "don't mean": "The action is in the past.",
-        "haven't mean": "After \"haven't\" use a past participle.",
-        "not meant": "The auxiliary is missing."
+        "must put": "'Must' has no past form; for an obligation last night use 'had to'.",
+        "have to put": "The call was last night, so use the past: had to.",
+        "had to putting": "After 'had to', use the base form: put.",
+        "have had to put": "The present perfect does not fit a finished time like 'last night'."
       }
     },
     {
@@ -4320,7 +4350,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"If he worked\" is the unreal past form.",
+      "explanation": "Second conditional: if + past simple, would + base form, for an imaginary present or future situation. Example: If I had more time, I would learn Japanese.",
       "text": "If he ___ (work) harder, he would get a better job.",
       "answers": [
         [
@@ -4328,9 +4358,10 @@
         ]
       ],
       "wrongReasons": {
-        "works": "The second conditional uses the past simple.",
-        "would work": "\"Would\" is not used in the if-clause.",
-        "will work": "\"Will\" is not used in the if-clause."
+        "works": "With 'would get' in the main clause, the if-clause needs the past simple: worked.",
+        "would work": "Do not use 'would' in the if-clause; use 'worked'.",
+        "will work": "'Will' never goes in the if-clause, and it does not match 'would' in the main clause.",
+        "had worked": "'Had worked' is about the past and needs 'would have got'; here you mean now."
       }
     },
     {
@@ -4342,7 +4373,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"If I knew\" is an unreal present.",
+      "explanation": "In the second conditional the if-clause uses the past simple for a situation that is not true now. Example: If I knew the answer, I would tell you.",
       "text": "If I ___ (know) his address, I would send him a card.",
       "answers": [
         [
@@ -4350,9 +4381,10 @@
         ]
       ],
       "wrongReasons": {
-        "know": "The second conditional needs the past simple.",
-        "would know": "\"Would\" is not used in the if-clause.",
-        "had known": "This would require \"would have sent\"."
+        "know": "The main clause has 'would', so the if-clause needs the past simple: knew.",
+        "would know": "'Would' goes in the main clause, not after 'if'.",
+        "had known": "'Had known' talks about the past and needs 'would have sent'; here you mean now.",
+        "knowed": "'Know' is irregular: the past simple is 'knew'."
       }
     },
     {
@@ -4364,17 +4396,20 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Wish\" + past perfect expresses regret.",
+      "explanation": "Use wish + past perfect (had + past participle) to show regret about something in the past. Example: I wish I had studied harder.",
       "text": "I wish I ___ (not / eat) so much cake last night.",
       "answers": [
         [
-          "hadn't eaten"
+          "hadn't eaten",
+          "had not eaten",
+          "'d not eaten"
         ]
       ],
       "wrongReasons": {
-        "didn't eat": "A past regret needs the past perfect.",
-        "don't eat": "This refers to the present.",
-        "wouldn't eat": "\"Wouldn't\" does not express a past regret."
+        "didn't eat": "'Last night' is past, so a regret about it needs the past perfect: hadn't eaten.",
+        "don't eat": "The present simple cannot describe last night.",
+        "wouldn't eat": "'Wish + would' is about wanting a change in the future, not regret about last night.",
+        "hadn't ate": "After 'hadn't', use the past participle 'eaten'."
       }
     },
     {
@@ -4386,17 +4421,19 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Have never been\" expresses life experience.",
-      "text": "I ___ (never / be) to Australia, but I'd love to go.",
+      "explanation": "Use has/have + never + past participle for something that has not happened in someone's life up to now. Example: She has never eaten sushi.",
+      "text": "My little brother ___ (never / see) the sea, so we're taking him to the coast this summer.",
       "answers": [
         [
-          "have never been"
+          "has never seen",
+          "'s never seen"
         ]
       ],
       "wrongReasons": {
-        "never was": "The present perfect is used for life experience.",
-        "am never been": "This is not grammatical.",
-        "never have been": "The adverb goes after \"have\"."
+        "never saw": "For life experience up to now, use the present perfect: has never seen.",
+        "has never saw": "After 'has', use the past participle 'seen', not 'saw'.",
+        "have never seen": "'My little brother' is singular, so use 'has'.",
+        "never has seen": "'Never' goes after 'has': has never seen."
       }
     },
     {
@@ -4408,17 +4445,20 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Shouldn't have left\" criticises a past action.",
-      "text": "They ___ (should / not / leave) so early.",
+      "explanation": "Use shouldn't have + past participle to criticise something that happened in the past. Example: I shouldn't have eaten so much.",
+      "text": "The party got really good after midnight. They ___ (should / not / leave) so early.",
       "answers": [
         [
-          "shouldn't have left"
+          "shouldn't have left",
+          "should not have left",
+          "shouldn't've left"
         ]
       ],
       "wrongReasons": {
-        "shouldn't left": "\"Should\" needs \"have\" for the past.",
-        "shouldn't leave": "This refers to the present.",
-        "shouldn't had left": "After \"should\" use \"have\"."
+        "shouldn't left": "'Should' needs 'have' + past participle to talk about the past.",
+        "shouldn't leave": "'Shouldn't leave' is advice about now or the future; they already left.",
+        "shouldn't had left": "After a modal, always use 'have', never 'had'.",
+        "shouldn't have leave": "After 'have', use the past participle 'left'."
       }
     },
     {
@@ -4430,17 +4470,19 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Couldn't sleep\" expresses past inability.",
-      "text": "He's very tired. He ___ (can / not / sleep) last night.",
+      "explanation": "'Couldn't' + base form is the past of 'can't': it shows something someone was not able to do. Example: I couldn't open the door.",
+      "text": "Jack looks exhausted this morning. He ___ (can / not / sleep) because his neighbours were having a party.",
       "answers": [
         [
-          "couldn't sleep"
+          "couldn't sleep",
+          "could not sleep"
         ]
       ],
       "wrongReasons": {
-        "can't sleep": "The sentence is in the past.",
-        "didn't can sleep": "\"Can\" never takes \"didn't\".",
-        "wasn't sleep": "This is not a correct form."
+        "can't sleep": "The party was last night, so use the past form: couldn't sleep.",
+        "didn't can sleep": "'Can' never takes 'did'; its past negative is 'couldn't'.",
+        "wasn't sleep": "'Wasn't' cannot go before a base verb; use 'couldn't sleep'.",
+        "couldn't slept": "After 'couldn't', use the base form: sleep."
       }
     },
     {
@@ -4452,17 +4494,20 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The present perfect expresses experience up to now.",
+      "explanation": "Use the present perfect (haven't + past participle) with 'before' for something that has not happened at any time up to now. Example: I haven't been here before.",
       "text": "We ___ (not / meet) before. Nice to meet you.",
       "answers": [
         [
-          "haven't met"
+          "haven't met",
+          "have not met",
+          "'ve not met"
         ]
       ],
       "wrongReasons": {
-        "didn't meet": "The present perfect expresses a lack of experience up to now.",
-        "don't meet": "The present simple does not fit.",
-        "aren't meeting": "The present continuous does not fit."
+        "didn't meet": "'Before' here means at any time up to now, so use the present perfect: haven't met.",
+        "don't meet": "The present simple is for habits; use 'haven't met'.",
+        "aren't meeting": "The present continuous is for actions in progress; use 'haven't met'.",
+        "haven't meet": "After 'haven't', use the past participle 'met'."
       }
     },
     {
@@ -4474,17 +4519,18 @@
         "everyday-life"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past continuous shows the longer action.",
-      "text": "While I ___ (cook) dinner, the smoke alarm went off.",
+      "explanation": "Use the past continuous for a longer action that was in progress when a short event happened. Example: While I was having a shower, the phone rang.",
+      "text": "While my flatmate ___ (clean) the oven, the smoke alarm suddenly went off.",
       "answers": [
         [
-          "was cooking"
+          "was cleaning"
         ]
       ],
       "wrongReasons": {
-        "cooked": "A longer action interrupted by an event needs the past continuous.",
-        "cook": "The sentence is in the past.",
-        "had cooked": "The past perfect does not fit simultaneous actions."
+        "cleaned": "'Cleaned' does not show that the cleaning was in progress when the alarm went off.",
+        "clean": "This is a past story, so the present simple does not fit.",
+        "had cleaned": "'Had cleaned' means the cleaning was already finished, not in progress.",
+        "were cleaning": "'My flatmate' is singular, so use 'was'."
       }
     },
     {
@@ -4496,17 +4542,20 @@
         "passive-reported-speech"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "A reported question uses past simple and normal word order.",
-      "text": "He asked me where I ___ (come) from.",
+      "explanation": "In reported questions the verb usually moves one tense back, and the word order is like a statement. Example: 'Where are you?' → She asked where I was.",
+      "text": "My teacher asked me why I ___ (be) late that morning.",
       "answers": [
         [
-          "came"
+          "was",
+          "had been",
+          "'d been"
         ]
       ],
       "wrongReasons": {
-        "come": "Reported questions move back in time.",
-        "do come": "Reported questions use normal word order.",
-        "did come": "\"did come\" does not work here, because reported questions use normal word order."
+        "am": "The question was asked in the past about that morning, so move 'am' back to 'was'.",
+        "were": "With 'I', the past of 'be' is 'was'.",
+        "was i": "Reported questions use statement word order: why I was late.",
+        "is": "'Is' does not agree with 'I', and the time is past: was."
       }
     },
     {
@@ -4519,17 +4568,21 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect continuous shows an action in progress before another past event.",
+      "explanation": "Use the past perfect continuous (had been + -ing) for an activity that went on for some time before a past moment. Example: We had been walking for hours when we found the hotel.",
       "text": "I ___ (look) for my keys for an hour when I found them in my coat.",
       "answers": [
         [
-          "had been looking"
+          "had been looking",
+          "'d been looking",
+          "had looked",
+          "'d looked"
         ]
       ],
       "wrongReasons": {
-        "was looking": "The action before finding them lasted an hour, so the past perfect continuous fits better.",
-        "looked": "The simple past does not show the long period before the discovery.",
-        "have been looking": "The present perfect continuous does not fit a past story."
+        "was looking": "The past continuous does not show that the search had already lasted an hour before you found them.",
+        "looked": "The past simple does not show the long period before the moment you found them.",
+        "have been looking": "The present perfect continuous connects with now; this story is in the past.",
+        "had been look": "After 'had been', use the -ing form: looking."
       }
     },
     {
@@ -4541,17 +4594,19 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "Zero conditional: present simple + present simple.",
-      "text": "If you ___ (mix) red and blue, you get purple.",
+      "explanation": "Zero conditional: if + present simple, present simple, for things that are always true. Example: If you heat water to 100°C, it boils.",
+      "text": "If plants ___ (not / get) enough light, they turn yellow.",
       "answers": [
         [
-          "mix"
+          "don't get",
+          "do not get"
         ]
       ],
       "wrongReasons": {
-        "mixed": "A general truth uses the present simple.",
-        "will mix": "\"Will\" is not used in the if-clause.",
-        "would mix": "\"Would\" is not used here."
+        "won't get": "Do not use 'will' in the if-clause; use 'don't get'.",
+        "doesn't get": "'Plants' is plural, so use 'don't', not 'doesn't'.",
+        "didn't get": "This is a general truth, so use the present simple, not the past.",
+        "not get": "The present simple negative needs 'don't': don't get."
       }
     },
     {
@@ -4563,17 +4618,19 @@
         "everyday-life"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"If it were\" is an unreal present.",
+      "explanation": "Second conditional: if + past simple for an unreal present situation; with 'be' we can use 'were' (or 'was' in informal English). Example: If I were rich, I would travel.",
       "text": "If it ___ (be) warmer, we would eat outside.",
       "answers": [
         [
-          "were"
+          "were",
+          "was"
         ]
       ],
       "wrongReasons": {
-        "is": "The second conditional needs a past form.",
-        "would be": "\"Would\" is not used in the if-clause.",
-        "will be": "\"Will\" is not used in the if-clause."
+        "is": "With 'would eat' in the main clause, the if-clause needs a past form: were.",
+        "would be": "'Would' goes in the main clause, not in the if-clause.",
+        "will be": "'Will' never goes in the if-clause, and it does not match 'would eat'.",
+        "had been": "'Had been' is about the past and needs 'would have eaten'; here you mean now."
       }
     },
     {
@@ -4586,7 +4643,7 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Picked up\" means learned informally.",
+      "explanation": "'Pick up' a language means learn it without formal lessons; 'when he lived' is a finished past, so use the past simple. Example: She picked up some Italian on holiday.",
       "text": "He ___ (pick) up Spanish quickly when he lived in Madrid.",
       "answers": [
         [
@@ -4594,9 +4651,10 @@
         ]
       ],
       "wrongReasons": {
-        "pick": "The sentence is in the past.",
-        "picks": "\"picks\" does not work here, because the sentence is in the past.",
-        "picking": "\"Picking\" cannot be the main verb here."
+        "pick": "'When he lived in Madrid' is a finished past time, so use 'picked'.",
+        "picks": "The present simple is for habits now; this happened in the past.",
+        "picking": "The -ing form alone cannot be the main verb of the sentence.",
+        "has picked": "The present perfect does not fit a finished period like 'when he lived in Madrid'."
       }
     },
     {
@@ -4608,7 +4666,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Write the correct form of the word in brackets.",
-      "explanation": "The comparative of \"good\" is \"better\".",
+      "explanation": "'Good' has an irregular comparative: good – better – best. Use 'better' + 'than' to compare. Example: Her English is better than mine.",
       "text": "I'm feeling much ___ (good) today than yesterday.",
       "answers": [
         [
@@ -4616,9 +4674,9 @@
         ]
       ],
       "wrongReasons": {
-        "gooder": "\"Good\" has an irregular comparative.",
-        "best": "The superlative does not fit \"than\".",
-        "more good": "\"more good\" does not work here, because \"Good\" has an irregular comparative."
+        "gooder": "'Good' is irregular, so it does not take -er: better.",
+        "best": "'Best' is the superlative; with 'than' you need the comparative 'better'.",
+        "more good": "We do not say 'more good'; the comparative of 'good' is 'better'."
       }
     },
     {
@@ -4630,17 +4688,19 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"If only + past perfect\" shows regret about the past.",
-      "text": "If only I ___ (listen) to your advice!",
+      "explanation": "Use 'If only' + past perfect to show strong regret about the past. Example: If only I had left earlier!",
+      "text": "If only I ___ (listen) to your advice last year! Now I've lost all my savings.",
       "answers": [
         [
-          "had listened"
+          "had listened",
+          "'d listened"
         ]
       ],
       "wrongReasons": {
-        "listened": "A regret about the past needs the past perfect.",
-        "would listen": "\"Would listen\" does not express a past regret.",
-        "have listened": "The present perfect does not fit."
+        "listened": "'If only I listened' is about the present; for a regret about last year use 'had listened'.",
+        "would listen": "'If only ... would' is a wish for the future; you regret something in the past.",
+        "have listened": "After 'if only', the present perfect is not used; use 'had listened'.",
+        "had listen": "After 'had', use the past participle 'listened'."
       }
     },
     {
@@ -4652,7 +4712,7 @@
         "work-education-technology"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Was signed\" is the past passive.",
+      "explanation": "Past simple passive: was/were + past participle; 'by' says who did the action. Example: The letter was sent by the manager yesterday.",
       "text": "The contract ___ (sign) by both companies last week.",
       "answers": [
         [
@@ -4660,9 +4720,10 @@
         ]
       ],
       "wrongReasons": {
-        "signed": "A contract cannot sign.",
-        "is signed": "\"Last week\" needs the past.",
-        "has signed": "\"has signed\" does not work here, because a contract cannot sign."
+        "signed": "The contract did not sign anything; the companies signed it, so use the passive.",
+        "is signed": "'Last week' is in the past, so use 'was', not 'is'.",
+        "has signed": "'Has signed' is an active form, as if the contract signed something; it also clashes with 'last week'.",
+        "were signed": "'The contract' is singular, so use 'was'."
       }
     },
     {
@@ -4674,7 +4735,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Write the correct form of the word in brackets.",
-      "explanation": "\"Herself\" is a reflexive pronoun.",
+      "explanation": "Use a reflexive pronoun (myself, yourself, herself...) when the subject and the object are the same person. Example: He cut himself while cooking.",
       "text": "She looked at ___ (she) in the mirror.",
       "answers": [
         [
@@ -4682,9 +4743,10 @@
         ]
       ],
       "wrongReasons": {
-        "her": "\"Her\" refers to another person.",
-        "hers": "\"Hers\" is a possessive pronoun.",
-        "she": "\"She\" is a subject pronoun."
+        "her": "'Her' would mean another woman; when she looks at her own face, use 'herself'.",
+        "hers": "'Hers' shows possession (the bag is hers); it cannot be the object of 'looked at' here.",
+        "she": "'She' is a subject pronoun; it cannot come after the preposition 'at'.",
+        "herselves": "'Herself' is singular and has no plural form like 'herselves'."
       }
     },
     {
@@ -4696,17 +4758,20 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Always\" + continuous expresses irritation.",
+      "explanation": "Use the present simple with 'always' for a habit; 'is always + -ing' adds the idea that the habit is annoying. Example: She is always losing her keys!",
       "text": "He ___ (always / forget) his umbrella, which is annoying.",
       "answers": [
         [
-          "is always forgetting"
+          "is always forgetting",
+          "'s always forgetting",
+          "always forgets"
         ]
       ],
       "wrongReasons": {
-        "always forgets": "The continuous with \"always\" expresses annoyance.",
-        "has always forgotten": "This does not show present annoyance.",
-        "always forgot": "The sentence is about the present."
+        "has always forgotten": "The present perfect does not describe a repeated habit that still annoys you now.",
+        "always forgot": "The sentence ('which is annoying') is about the present, so do not use the past.",
+        "is always forget": "After 'is always', use the -ing form: forgetting.",
+        "always forget": "'He' is third person singular, so add -s: forgets."
       }
     },
     {
@@ -4718,17 +4783,20 @@
         "passive-reported-speech"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The future perfect passive \"will have been solved\" shows completion before a future time.",
-      "text": "The problem ___ (solve) by tomorrow.",
+      "explanation": "Future passive: will be + past participle. Example: The results will be announced tomorrow.",
+      "text": "Your new passport ___ (send) to your home address within two weeks.",
       "answers": [
         [
-          "will have been solved"
+          "will be sent",
+          "is going to be sent"
         ]
       ],
       "wrongReasons": {
-        "will be solve": "After \"be\" use a past participle.",
-        "has been solved": "The deadline is in the future.",
-        "will solved": "\"Be\" is missing."
+        "will send": "The passport does not send anything; someone sends it, so use 'will be sent'.",
+        "will be send": "After 'be', use the past participle 'sent'.",
+        "will sent": "You need 'be' between 'will' and the participle: will be sent.",
+        "was sent": "'Within two weeks' is in the future, so 'was' does not fit.",
+        "will be sended": "'Send' is irregular: the past participle is 'sent'."
       }
     },
     {
@@ -4740,17 +4808,19 @@
         "passive-reported-speech"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Was being painted\" is the past continuous passive.",
-      "text": "The classroom ___ (paint) when I came in.",
+      "explanation": "Use am/is/are + being + past participle for a passive action that is in progress now. Example: The lift is being fixed at the moment.",
+      "text": "Sorry, you can't park here at the moment. The road ___ (repair).",
       "answers": [
         [
-          "was being painted"
+          "is being repaired",
+          "'s being repaired"
         ]
       ],
       "wrongReasons": {
-        "was painted": "This does not show an action in progress.",
-        "is being painted": "The sentence is in the past.",
-        "painted": "The classroom did not paint."
+        "is repaired": "The present simple passive is for regular actions; the work is happening now, so use 'is being repaired'.",
+        "is repairing": "The road does not repair anything; it receives the action, so use the passive.",
+        "has been repaired": "If the work were already finished, you could park there; it is still in progress.",
+        "was being repaired": "'At the moment' refers to now, so use 'is', not 'was'."
       }
     },
     {
@@ -4762,17 +4832,19 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Should have told\" criticises a past omission.",
+      "explanation": "Use should have + past participle to say that someone did not do the right thing in the past. Example: You should have called me.",
       "text": "You ___ (should / tell) me about the problem earlier.",
       "answers": [
         [
-          "should have told"
+          "should have told",
+          "should've told"
         ]
       ],
       "wrongReasons": {
-        "should told": "\"Should\" needs \"have\" for the past.",
-        "should tell": "This refers to the present.",
-        "should had told": "After \"should\" use \"have\"."
+        "should told": "'Should' needs 'have' + past participle to talk about the past.",
+        "should tell": "'Should tell' is advice about now or the future; 'earlier' refers to the past.",
+        "should had told": "After a modal, always use 'have', never 'had'.",
+        "should have tell": "After 'have', use the past participle 'told'."
       }
     },
     {
@@ -4784,17 +4856,19 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect shows an earlier completed action.",
-      "text": "When I got home, my mother ___ (already / cook) dinner.",
+      "explanation": "Use the past perfect (had + past participle) for an action finished before another past moment. Example: When we arrived, the film had already started.",
+      "text": "When I got home, my mother ___ (already / cook) dinner, and it was waiting for me on the table.",
       "answers": [
         [
-          "had already cooked"
+          "had already cooked",
+          "'d already cooked"
         ]
       ],
       "wrongReasons": {
-        "already cooked": "The earlier action needs the past perfect.",
-        "has already cooked": "The present perfect does not fit \"got home\".",
-        "was already cooking": "This would show an action in progress."
+        "already cooked": "The cooking was finished before I got home, so use the past perfect: had already cooked.",
+        "has already cooked": "The present perfect does not fit a past story with 'got home'.",
+        "was already cooking": "Dinner was waiting on the table, so the cooking was finished, not in progress.",
+        "had already cook": "After 'had', use the past participle 'cooked'."
       }
     },
     {
@@ -4806,17 +4880,19 @@
         "passive-reported-speech"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "In reported speech the present simple becomes the past simple.",
-      "text": "She told me that she ___ (work) in a bank.",
+      "explanation": "In reported speech after a past verb like 'told' or 'said', the present simple usually becomes the past simple. Example: 'I live in Rome.' → He said he lived in Rome.",
+      "text": "When we first met, Anna told me that she ___ (work) in a bank. Now she runs her own café.",
       "answers": [
         [
-          "worked"
+          "worked",
+          "was working"
         ]
       ],
       "wrongReasons": {
-        "works": "In reported speech the present usually moves to the past.",
-        "was work": "After \"was\" use the -ing form.",
-        "has worked": "This changes the meaning."
+        "works": "She no longer works in a bank, so after 'told me' move the verb back: worked.",
+        "work": "'She' needs a past form here: worked.",
+        "was work": "'Was' cannot go before a base verb; use 'worked'.",
+        "has worked": "After 'told me that', the present perfect does not fit; use the past: worked."
       }
     },
     {
@@ -4828,17 +4904,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Fed up with\" + gerund.",
-      "text": "I'm fed up with ___ (wait).",
+      "explanation": "After a preposition such as 'with', 'of' or 'about', use the -ing form. Example: I'm tired of hearing excuses.",
+      "text": "I'm fed up with ___ (wait) for this bus; it's late every single day.",
       "answers": [
         [
           "waiting"
         ]
       ],
       "wrongReasons": {
-        "to wait": "After a preposition we use the -ing form.",
-        "wait": "After a preposition we need the -ing form.",
-        "waited": "The past form does not follow a preposition."
+        "to wait": "'With' is a preposition, and prepositions are followed by -ing, not 'to' + verb.",
+        "wait": "The base form cannot follow 'fed up with'; add -ing: waiting.",
+        "waited": "A past form cannot follow a preposition; use 'waiting'."
       }
     },
     {
@@ -4873,7 +4949,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Write the correct form of the word in brackets.",
-      "explanation": "The comparative of \"easy\" is \"easier\".",
+      "explanation": "For adjectives ending in consonant + y, change y to i and add -er: easy → easier, happy → happier. Example: Today is busier than yesterday.",
       "text": "This exam was ___ (easy) than the last one.",
       "answers": [
         [
@@ -4881,9 +4957,10 @@
         ]
       ],
       "wrongReasons": {
-        "easy": "A comparison needs a comparative form.",
-        "easiest": "The superlative does not fit \"than\".",
-        "more easy": "Adjectives ending in -y take -ier."
+        "easy": "'Than' needs a comparative form: easier.",
+        "easiest": "'Easiest' is the superlative; with 'than' use the comparative 'easier'.",
+        "more easy": "Short adjectives ending in -y take -ier, not 'more': easier.",
+        "easyer": "Spelling: the y changes to i before -er: easier."
       }
     },
     {
@@ -4895,17 +4972,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Apologise for\" + gerund.",
+      "explanation": "'Apologise for' is followed by the -ing form, because 'for' is a preposition. Example: She apologised for forgetting my birthday.",
       "text": "He apologised for ___ (be) late.",
       "answers": [
         [
-          "being"
+          "being",
+          "having been"
         ]
       ],
       "wrongReasons": {
-        "be": "After a preposition we need the -ing form.",
-        "to be": "After a preposition we cannot use \"to + verb\".",
-        "was": "The past form does not follow a preposition."
+        "be": "'For' is a preposition, so the base form 'be' cannot follow it; use 'being'.",
+        "to be": "A preposition is never followed by 'to' + verb; use 'being'.",
+        "was": "A finished verb like 'was' cannot follow 'for'; use 'being'."
       }
     },
     {
@@ -4917,7 +4995,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Stop\" + gerund means to give up.",
+      "explanation": "'Stop' + -ing means you no longer do something; 'stop to + verb' means you stop in order to do it. Example: He stopped eating meat last year.",
       "text": "She stopped ___ (smoke) five years ago.",
       "answers": [
         [
@@ -4925,9 +5003,9 @@
         ]
       ],
       "wrongReasons": {
-        "to smoke": "This would mean she stopped in order to smoke.",
-        "smoke": "The base form does not follow \"stop\" here.",
-        "smoked": "The past form does not follow \"stop\"."
+        "to smoke": "'Stopped to smoke' would mean she paused in order to smoke, the opposite of what you mean.",
+        "smoke": "The base form cannot follow 'stopped'; use 'smoking'.",
+        "smoked": "A second past form cannot follow 'stopped'; use the -ing form."
       }
     },
     {
@@ -4939,17 +5017,22 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Can't be\" is a negative deduction.",
-      "text": "She ___ (can / not / be) older than twenty.",
+      "explanation": "Use can't + base form when you are sure something is not true. Example: That can't be Tom; he's in London.",
+      "text": "She looks very young. She ___ (can / not / be) older than twenty.",
       "answers": [
         [
-          "can't be"
+          "can't be",
+          "cannot be",
+          "can not be",
+          "couldn't be",
+          "could not be"
         ]
       ],
       "wrongReasons": {
-        "mustn't be": "\"Mustn't\" is for prohibition.",
-        "doesn't can be": "\"Can\" never takes \"doesn't\".",
-        "cannot to be": "\"Cannot\" is not followed by \"to\"."
+        "mustn't be": "'Mustn't' means something is forbidden; for a sure negative guess use 'can't be'.",
+        "doesn't can be": "'Can' never takes 'does'; its negative is 'can't'.",
+        "cannot to be": "'Cannot' is followed by the base form without 'to'.",
+        "can't is": "After 'can't', use the base form 'be'."
       }
     },
     {
@@ -4961,17 +5044,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Enjoy\" + gerund.",
-      "text": "She enjoys ___ (read) novels in the evening.",
+      "explanation": "'Would you mind' + -ing is a polite way to ask someone to do something. Example: Would you mind waiting a moment?",
+      "text": "Would you mind ___ (open) the window? It's really hot in here.",
       "answers": [
         [
-          "reading"
+          "opening"
         ]
       ],
       "wrongReasons": {
-        "to read": "\"Enjoy\" is followed by a gerund.",
-        "read": "The base form does not follow \"enjoy\".",
-        "reads": "A third person form does not follow \"enjoy\"."
+        "to open": "'Mind' is followed by the -ing form, not 'to' + verb.",
+        "open": "After 'Would you mind', the verb takes -ing: opening.",
+        "opened": "A past form cannot follow 'mind'; use 'opening'."
       }
     },
     {
@@ -4983,17 +5066,18 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Might be\" expresses a possibility.",
-      "text": "He ___ (might / be) in the garden.",
+      "explanation": "'Might' + base form says that something is possible but not certain. Example: It might snow tonight.",
+      "text": "I'm not sure, but the meeting ___ (might / finish) late today, so don't wait for me.",
       "answers": [
         [
-          "might be"
+          "might finish"
         ]
       ],
       "wrongReasons": {
-        "might to be": "\"Might\" is not followed by \"to\".",
-        "mights be": "\"Might\" never takes -s.",
-        "may to be": "\"May\" is not followed by \"to\"."
+        "might to finish": "'Might' is followed by the base form without 'to'.",
+        "might finishes": "A modal is never followed by a verb with -s: might finish.",
+        "might finished": "After a modal, use the base form, not the past.",
+        "will might finish": "Two modals cannot go together; use 'might finish' alone."
       }
     },
     {
@@ -5005,11 +5089,12 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The if-clause uses the past perfect.",
+      "explanation": "Third conditional: if + past perfect, then would have + past participle. Example: If you had told me, I would have come.",
       "text": "He would have helped us if we ___ (ask) him.",
       "answers": [
         [
-          "had asked"
+          "had asked",
+          "'d asked"
         ]
       ],
       "wrongReasons": {
@@ -5075,7 +5160,9 @@
       "text": "They ___ (travel) around Asia for six months when they ran out of money.",
       "answers": [
         [
-          "had been travelling"
+          "had been travelling",
+          "'d been travelling",
+          "had been traveling"
         ]
       ],
       "wrongReasons": {
@@ -5093,17 +5180,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Can't\" becomes \"couldn't\" in reported speech.",
-      "text": "She said that she ___ (can / not) come.",
+      "explanation": "Past passive with a modal: could + not + be + past participle. Example: The car couldn't be repaired.",
+      "text": "The match ___ (can / not / play) yesterday because the pitch was flooded.",
       "answers": [
         [
-          "couldn't"
+          "couldn't be played",
+          "could not be played"
         ]
       ],
       "wrongReasons": {
-        "can't": "In reported speech \"can\" becomes \"could\".",
-        "doesn't can": "\"Can\" never takes \"doesn't\".",
-        "wasn't able": "This is possible, but this exercise practises \"could\"."
+        "couldn't play": "The match did not play; people play it, so we need the passive \"be played\".",
+        "can't be played": "\"Yesterday\" is in the past, so \"can\" becomes \"could\".",
+        "couldn't be play": "After \"be\" we need the past participle \"played\"."
       }
     },
     {
@@ -5203,7 +5291,7 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Saw\" is the past simple of \"see\".",
+      "explanation": "Use the past simple for a finished time such as \"yesterday\". \"See\" is irregular: see – saw – seen.",
       "text": "I ___ (see) her at the shop yesterday and she looked very happy.",
       "answers": [
         [
@@ -5225,15 +5313,18 @@
         "everyday-life"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Since\" needs the present perfect.",
+      "explanation": "Use the present perfect with \"since\" for a situation that started in the past and continues now. Example: She has worked here since 2019.",
       "text": "I ___ (live) in this street since I was born.",
       "answers": [
         [
-          "have lived"
+          "have lived",
+          "'ve lived",
+          "have been living",
+          "'ve been living"
         ]
       ],
       "wrongReasons": {
-        "lived": "\"Since\" needs the present perfect.",
+        "lived": "The past simple means the situation is finished, but I still live in this street.",
         "live": "The present simple does not show duration.",
         "am living": "The present continuous does not show duration."
       }
@@ -5248,7 +5339,7 @@
       ],
       "prompt": "Write the correct form of the verb in brackets.",
       "explanation": "\"Were posted\" is the past passive.",
-      "text": "The letters ___ (post) this morning.",
+      "text": "The letters ___ (post) yesterday morning.",
       "answers": [
         [
           "were posted"
@@ -5256,8 +5347,8 @@
       ],
       "wrongReasons": {
         "posted": "The letters did not post themselves.",
-        "are posted": "\"This morning\" refers to a past action.",
-        "have posted": "The letters cannot post."
+        "are posted": "\"Yesterday morning\" is a finished past time, so we need \"were\".",
+        "have posted": "The letters cannot post anything; they receive the action, so we need the passive."
       }
     },
     {
@@ -5295,7 +5386,8 @@
       "text": "My bag ___ (steal) while I was on the train.",
       "answers": [
         [
-          "was stolen"
+          "was stolen",
+          "got stolen"
         ]
       ],
       "wrongReasons": {
@@ -5317,7 +5409,8 @@
       "text": "She ___ (travel) around Europe for three months last summer.",
       "answers": [
         [
-          "travelled"
+          "travelled",
+          "traveled"
         ]
       ],
       "wrongReasons": {
@@ -5379,11 +5472,12 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Wish + would\" expresses annoyance.",
+      "explanation": "Use wish + would + base form to complain about someone's annoying behaviour. Example: I wish you would listen to me.",
       "text": "I wish she ___ (stop) talking!",
       "answers": [
         [
-          "would stop"
+          "would stop",
+          "'d stop"
         ]
       ],
       "wrongReasons": {
@@ -5467,11 +5561,12 @@
         "conditionals-wishes"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"If I were\" is the unreal past form.",
+      "explanation": "Second conditional: if + past simple for an unreal present. With \"I\", \"were\" is the standard form (\"was\" is informal). Example: If I were taller, I would play basketball.",
       "text": "If I ___ (be) rich, I would help the poor.",
       "answers": [
         [
-          "were"
+          "were",
+          "was"
         ]
       ],
       "wrongReasons": {
@@ -5515,7 +5610,8 @@
       "text": "If I had seen her, I ___ (say) hello.",
       "answers": [
         [
-          "would have said"
+          "would have said",
+          "'d have said"
         ]
       ],
       "wrongReasons": {
@@ -5556,16 +5652,16 @@
       ],
       "prompt": "Write the correct form of the verb in brackets.",
       "explanation": "\"Was closed\" is the past passive.",
-      "text": "The road ___ (close) because of the snow yesterday.",
+      "text": "The road ___ (close) by the police because of the snow yesterday.",
       "answers": [
         [
           "was closed"
         ]
       ],
       "wrongReasons": {
-        "closed": "A road cannot close itself in this sense.",
+        "closed": "\"By the police\" shows the road received the action, so we need the passive \"was closed\".",
         "is closed": "\"Yesterday\" needs the past.",
-        "has closed": "A road cannot close itself."
+        "has closed": "\"Yesterday\" is a finished time and the road is the receiver, so we need \"was closed\"."
       }
     },
     {
@@ -5577,17 +5673,20 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect shows an earlier action.",
-      "text": "She ___ (study) French for three years before she moved to Paris.",
+      "explanation": "Use the past perfect for an action that happened before another past action. Example: When we arrived, the film had already started.",
+      "text": "When she moved to Paris, she ___ (already / study) French for three years.",
       "answers": [
         [
-          "had studied"
+          "had already studied",
+          "had already been studying",
+          "'d already studied",
+          "'d already been studying"
         ]
       ],
       "wrongReasons": {
-        "studied": "The earlier action needs the past perfect.",
-        "has studied": "The present perfect does not fit a past story.",
-        "was studying": "The past continuous does not stress completion."
+        "already studied": "The studying happened before the move, so we need the past perfect \"had already studied\".",
+        "has already studied": "The present perfect connects to now, but this is a past story.",
+        "was already studying": "The past continuous shows an action in progress, not three years completed before the move."
       }
     },
     {
@@ -5625,7 +5724,8 @@
       "text": "They ___ (build) the bridge for two years, and it's still not finished.",
       "answers": [
         [
-          "have been building"
+          "have been building",
+          "'ve been building"
         ]
       ],
       "wrongReasons": {
@@ -5669,7 +5769,8 @@
       "text": "I ___ (work) on this report all morning, and I'm still not finished.",
       "answers": [
         [
-          "have been working"
+          "have been working",
+          "'ve been working"
         ]
       ],
       "wrongReasons": {
@@ -5735,7 +5836,8 @@
       "text": "You ___ (must / not / use) your phone in the exam.",
       "answers": [
         [
-          "must not use"
+          "must not use",
+          "mustn't use"
         ]
       ],
       "wrongReasons": {
@@ -5754,7 +5856,7 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Run\" is the past participle of \"run\".",
+      "explanation": "After \"have\" we use the past participle. \"Run\" is irregular: run – ran – run.",
       "text": "We have ___ (run) out of milk. Can you buy some?",
       "answers": [
         [
@@ -5776,17 +5878,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Look forward to\" + gerund.",
-      "text": "I look forward to ___ (hear) from you.",
+      "explanation": "After a preposition such as \"of\", \"about\" or \"in\" we use the -ing form. Example: She is interested in learning Spanish.",
+      "text": "We're thinking of ___ (buy) a bigger flat next year.",
       "answers": [
         [
-          "hearing"
+          "buying"
         ]
       ],
       "wrongReasons": {
-        "hear": "In \"look forward to\", \"to\" is a preposition.",
-        "to hear": "Another \"to\" is not needed.",
-        "heard": "The past form does not follow a preposition."
+        "buy": "\"Of\" is a preposition, so it must be followed by the -ing form, not the base form.",
+        "to buy": "We cannot put \"to + verb\" after the preposition \"of\".",
+        "bought": "A past form cannot follow the preposition \"of\"."
       }
     },
     {
@@ -5798,17 +5900,18 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Had to\" is the past of \"have to\".",
-      "text": "Anna ___ (have to) work last Sunday.",
+      "explanation": "The past of \"don't have to\" is \"didn't have to\": it means something was not necessary. Example: I didn't have to work last Saturday.",
+      "text": "We ___ (not / have to) wear a uniform at my old school.",
       "answers": [
         [
-          "had to"
+          "didn't have to",
+          "did not have to"
         ]
       ],
       "wrongReasons": {
-        "has to": "The sentence is in the past.",
-        "must": "\"Must\" has no past form.",
-        "have to": "\"Anna\" and the past need \"had to\"."
+        "don't have to": "The sentence is about my old school, so it needs the past \"didn't\".",
+        "mustn't": "\"Mustn't\" means something is forbidden, and it has no past form.",
+        "hadn't to": "In questions and negatives \"have to\" uses \"did\": \"didn't have to\"."
       }
     },
     {
@@ -5842,17 +5945,17 @@
         "work-education-technology"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"If I were\" is an unreal present.",
-      "text": "If I ___ (be) the manager, I would change the timetable.",
+      "explanation": "Second conditional: if + past simple, would + base form, for an unreal present. Example: If I had a car, I would drive to work.",
+      "text": "If my brother ___ (have) more free time, he would learn to play the guitar.",
       "answers": [
         [
-          "were"
+          "had"
         ]
       ],
       "wrongReasons": {
-        "am": "The second conditional needs a past form.",
-        "would be": "\"Would\" is not used in the if-clause.",
-        "will be": "\"Will\" is not used in the if-clause."
+        "has": "The situation is imaginary, so the second conditional needs the past simple \"had\".",
+        "would have": "\"Would\" goes in the main clause, not in the if-clause.",
+        "will have": "\"Will\" is not used in the if-clause, and this is an unreal situation."
       }
     },
     {
@@ -5868,13 +5971,15 @@
       "text": "I think the weather ___ (be) better tomorrow.",
       "answers": [
         [
-          "will be"
+          "will be",
+          "'ll be",
+          "is going to be"
         ]
       ],
       "wrongReasons": {
         "is": "A prediction needs \"will\".",
         "was": "\"Tomorrow\" is in the future.",
-        "has been": "\"has been\" does not work here, because \"Tomorrow\" is in the future."
+        "has been": "The present perfect looks back to now; \"tomorrow\" needs a future form."
       }
     },
     {
@@ -5890,11 +5995,12 @@
       "text": "I ___ (not / be able to) sleep last night.",
       "answers": [
         [
-          "wasn't able to"
+          "wasn't able to",
+          "was not able to"
         ]
       ],
       "wrongReasons": {
-        "couldn't be": "\"Couldn't be\" has a different meaning.",
+        "couldn't be": "\"Couldn't be\" means \"it was impossible to be\"; we need the verb \"sleep\", so \"wasn't able to\".",
         "can't": "The sentence is in the past.",
         "didn't able to": "\"Able to\" needs \"be\"."
       }
@@ -5934,7 +6040,8 @@
       "text": "She ___ (not / be) late if she had left earlier.",
       "answers": [
         [
-          "wouldn't have been"
+          "wouldn't have been",
+          "would not have been"
         ]
       ],
       "wrongReasons": {
@@ -5957,7 +6064,8 @@
       "text": "If you ___ (not / hurry) up, we'll miss the train.",
       "answers": [
         [
-          "don't hurry"
+          "don't hurry",
+          "do not hurry"
         ]
       ],
       "wrongReasons": {
@@ -6002,7 +6110,8 @@
       "text": "I ___ (not / understand) the question, so I asked the teacher.",
       "answers": [
         [
-          "didn't understand"
+          "didn't understand",
+          "did not understand"
         ]
       ],
       "wrongReasons": {
@@ -6068,7 +6177,8 @@
       "text": "We ___ (drive) for three hours when we saw a petrol station.",
       "answers": [
         [
-          "had been driving"
+          "had been driving",
+          "'d been driving"
         ]
       ],
       "wrongReasons": {
@@ -6090,7 +6200,8 @@
       "text": "I ___ (not / see) Mark since last summer.",
       "answers": [
         [
-          "haven't seen"
+          "haven't seen",
+          "have not seen"
         ]
       ],
       "wrongReasons": {
@@ -6112,7 +6223,8 @@
       "text": "Where ___ (this wine / produce)?",
       "answers": [
         [
-          "is this wine produced"
+          "is this wine produced",
+          "was this wine produced"
         ]
       ],
       "wrongReasons": {
@@ -6241,17 +6353,19 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The present simple is used for timetables.",
+      "explanation": "The present simple is used for timetables and fixed schedules, even for the future. Example: The film starts at eight tonight.",
       "text": "The meeting ___ (begin) at ten tomorrow morning.",
       "answers": [
         [
-          "begins"
+          "begins",
+          "will begin",
+          "is beginning"
         ]
       ],
       "wrongReasons": {
         "begin": "The third person needs -s.",
         "began": "\"Tomorrow\" is in the future.",
-        "is begin": "This is not grammatical."
+        "is begin": "After \"is\" we need the -ing form or a participle, not the base form."
       }
     },
     {
@@ -6263,17 +6377,22 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The future continuous or \"will study\" expresses the future.",
+      "explanation": "For a future plan we can use \"will (be) + verb\", \"be going to\" or the present continuous. Example: He is going to study law next year.",
       "text": "She ___ (study) medicine at university next year.",
       "answers": [
         [
-          "will be studying"
+          "will be studying",
+          "will study",
+          "'ll study",
+          "'ll be studying",
+          "is going to study",
+          "is studying"
         ]
       ],
       "wrongReasons": {
-        "studies": "The present simple does not suit this future plan.",
-        "studied": "\"Next year\" is in the future.",
-        "is study": "This is not grammatical."
+        "studies": "The present simple is for timetables, not for a personal plan like this.",
+        "studied": "\"Next year\" is in the future, so a past form is wrong.",
+        "is study": "After \"is\" we need the -ing form: \"is studying\"."
       }
     },
     {
@@ -6289,7 +6408,8 @@
       "text": "By the time we arrived, the shops ___ (already / close).",
       "answers": [
         [
-          "had already closed"
+          "had already closed",
+          "'d already closed"
         ]
       ],
       "wrongReasons": {
@@ -6311,7 +6431,9 @@
       "text": "If it is sunny tomorrow, we ___ (have) a picnic.",
       "answers": [
         [
-          "will have"
+          "will have",
+          "'ll have",
+          "are going to have"
         ]
       ],
       "wrongReasons": {
@@ -6351,11 +6473,13 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect expresses an earlier period.",
+      "explanation": "In reported speech the present perfect moves back to the past perfect. \"I have lived\" becomes \"he had lived\".",
       "text": "He told me he ___ (live) in Berlin since 2012.",
       "answers": [
         [
-          "had lived"
+          "had lived",
+          "'d lived",
+          "had been living"
         ]
       ],
       "wrongReasons": {
@@ -6418,17 +6542,17 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past continuous describes a state at a past moment.",
-      "text": "He ___ (wear) a blue suit when I met him.",
+      "explanation": "The past continuous describes what was happening around a past moment. Example: When I called, she was cooking.",
+      "text": "When I arrived, he ___ (wear) a blue suit and chatting with the guests.",
       "answers": [
         [
           "was wearing"
         ]
       ],
       "wrongReasons": {
-        "wore": "The background description needs the past continuous.",
-        "wears": "The sentence is in the past.",
-        "had worn": "The past perfect does not fit."
+        "wore": "\"And chatting\" shows an action in progress, so the first verb must also be continuous: \"was wearing\".",
+        "wears": "The sentence is about a past moment (\"When I arrived\").",
+        "had worn": "The past perfect shows an earlier finished action, not what was happening at that moment."
       }
     },
     {
@@ -6466,13 +6590,15 @@
       "text": "I ___ (work) here for ten years next month.",
       "answers": [
         [
-          "will have worked"
+          "will have worked",
+          "'ll have worked",
+          "will have been working"
         ]
       ],
       "wrongReasons": {
         "will work": "\"Next month\" with duration calls for the future perfect.",
         "have worked": "The present perfect does not fit \"next month\".",
-        "work": "The present simple does not fit."
+        "work": "The present simple cannot show a period that will be complete at a future time."
       }
     },
     {
@@ -6484,17 +6610,17 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past continuous shows an action in progress.",
-      "text": "She ___ (leave) the house when the postman arrived.",
+      "explanation": "The past continuous shows an action in progress when another action happened. Example: I was still eating when the taxi came.",
+      "text": "She ___ (still / sleep) when the postman rang the bell.",
       "answers": [
         [
-          "was leaving"
+          "was still sleeping"
         ]
       ],
       "wrongReasons": {
-        "left": "A longer action around the arrival needs the past continuous.",
-        "has left": "The present perfect does not fit.",
-        "leaves": "The sentence is in the past."
+        "still slept": "The sleeping was in progress when the bell rang, so we need the past continuous.",
+        "has still slept": "The present perfect does not fit a past moment like \"when the postman rang\".",
+        "is still sleeping": "The bell rang in the past, so we need \"was\", not \"is\"."
       }
     },
     {
@@ -6516,7 +6642,7 @@
       "wrongReasons": {
         "invited": "The people were guests, not hosts.",
         "are invited": "\"Last night\" needs the past.",
-        "have been invited": "\"Last night\" is a finished time."
+        "have been invited": "\"Last night\" is a finished time, so the present perfect is wrong."
       }
     },
     {
@@ -6572,11 +6698,12 @@
         "travel-places-leisure"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect shows an earlier experience.",
-      "text": "I ___ (never / visit) a castle before this trip.",
+      "explanation": "The past perfect shows an experience (or lack of one) before a past time. Example: Until 2010 she had never flown.",
+      "text": "Until we went to Scotland last year, I ___ (never / visit) a castle.",
       "answers": [
         [
-          "had never visited"
+          "had never visited",
+          "'d never visited"
         ]
       ],
       "wrongReasons": {
@@ -6620,13 +6747,14 @@
       "text": "As soon as it stops raining, we ___ (go) for a walk.",
       "answers": [
         [
-          "will go"
+          "will go",
+          "'ll go"
         ]
       ],
       "wrongReasons": {
         "go": "The main clause of a future plan takes \"will\".",
         "went": "The sentence refers to the future.",
-        "are go": "This is not grammatical."
+        "are go": "After \"are\" we need the -ing form or \"going to\"; the base form is wrong."
       }
     },
     {
@@ -6661,17 +6789,18 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"At the moment\" is typical of the present continuous.",
-      "text": "I ___ (not / get) on very well with my neighbours at the moment.",
+      "explanation": "Use the present continuous for an action happening right now. Example: Shh! The baby is sleeping.",
+      "text": "Be quiet, please! I ___ (try) to work out this maths problem.",
       "answers": [
         [
-          "am not getting"
+          "am trying",
+          "'m trying"
         ]
       ],
       "wrongReasons": {
-        "don't get": "\"At the moment\" suggests the present continuous.",
-        "didn't get": "\"At the moment\" refers to now.",
-        "not get": "The auxiliary is missing."
+        "try": "\"Be quiet, please!\" shows the action is happening now, so we need the present continuous.",
+        "tried": "The action is happening now, not in the past.",
+        "am try": "After \"am\" we need the -ing form: \"am trying\"."
       }
     },
     {
@@ -6687,7 +6816,8 @@
       "text": "They ___ (book) a hotel before they left, so they had no problems.",
       "answers": [
         [
-          "had booked"
+          "had booked",
+          "'d booked"
         ]
       ],
       "wrongReasons": {
@@ -6753,7 +6883,8 @@
       "text": "The suspect ___ (question) by the police right now.",
       "answers": [
         [
-          "is being questioned"
+          "is being questioned",
+          "'s being questioned"
         ]
       ],
       "wrongReasons": {
@@ -6775,13 +6906,14 @@
       "text": "The report ___ (finish) by Friday, so you can read it on Monday.",
       "answers": [
         [
-          "will have been finished"
+          "will have been finished",
+          "will be finished"
         ]
       ],
       "wrongReasons": {
         "will finish": "A report cannot finish itself.",
         "is finished": "The deadline is in the future.",
-        "has finished": "A report cannot finish."
+        "has finished": "The deadline is in the future, and the report receives the action, so we need a future passive."
       }
     },
     {
@@ -6797,12 +6929,13 @@
       "text": "The new teacher ___ (introduce) to the class tomorrow.",
       "answers": [
         [
-          "will be introduced"
+          "will be introduced",
+          "is going to be introduced"
         ]
       ],
       "wrongReasons": {
         "will introduce": "The teacher is the receiver.",
-        "introduces": "The passive is needed.",
+        "introduces": "\"Introduces\" is active: it would mean the teacher introduces someone else.",
         "is introduced": "\"Tomorrow\" calls for the future."
       }
     },
@@ -6841,7 +6974,9 @@
       "text": "The concert ___ (cancel) because of the storm.",
       "answers": [
         [
-          "was cancelled"
+          "was cancelled",
+          "has been cancelled",
+          "was canceled"
         ]
       ],
       "wrongReasons": {
@@ -6859,17 +6994,19 @@
         "travel-places-leisure"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Was cancelled\" is the past passive.",
-      "text": "The ferry ___ (cancel) because of the storm yesterday.",
+      "explanation": "The passive (be + past participle) is used when the subject receives the action. Example: The game was stopped because of rain.",
+      "text": "The school trip ___ (postpone) until next month because of a bus strike.",
       "answers": [
         [
-          "was cancelled"
+          "was postponed",
+          "has been postponed",
+          "'s been postponed"
         ]
       ],
       "wrongReasons": {
-        "cancelled": "A ferry cannot cancel itself.",
-        "is cancelled": "\"Yesterday\" needs the past.",
-        "has cancelled": "A ferry cannot cancel."
+        "postponed": "The trip did not postpone anything; someone postponed it, so we need the passive.",
+        "is postpone": "After \"is\" we need the past participle \"postponed\".",
+        "has postponed": "This is active: it means the trip postponed something."
       }
     },
     {
@@ -6929,7 +7066,9 @@
       "text": "I'm sure she ___ (arrive) by now.",
       "answers": [
         [
-          "has arrived"
+          "has arrived",
+          "'s arrived",
+          "will have arrived"
         ]
       ],
       "wrongReasons": {
@@ -6973,13 +7112,14 @@
       "text": "I ___ (see) that film three times already.",
       "answers": [
         [
-          "have seen"
+          "have seen",
+          "'ve seen"
         ]
       ],
       "wrongReasons": {
         "saw": "\"Already\" suggests a result connected to now.",
         "see": "The present simple does not show repeated experience.",
-        "am seeing": "The present continuous does not fit."
+        "am seeing": "\"See\" meaning watch a film is not used in the continuous to count how many times."
       }
     },
     {
@@ -7014,16 +7154,17 @@
       ],
       "prompt": "Write the correct form of the verb in brackets.",
       "explanation": "\"Didn't need to\" means it was unnecessary and I did not go.",
-      "text": "I ___ (needn't / go) to the meeting, so I stayed at home.",
+      "text": "I ___ (not / need / go) to the meeting, so I stayed at home.",
       "answers": [
         [
-          "didn't need to go"
+          "didn't need to go",
+          "did not need to go"
         ]
       ],
       "wrongReasons": {
         "needn't have gone": "This means I went but it was unnecessary.",
         "don't need to go": "The sentence is in the past.",
-        "needn't went": "\"Needn't\" is followed by the base form."
+        "needn't went": "After \"needn't\" we use the base form, and here we need a past form anyway."
       }
     },
     {
@@ -7036,8 +7177,8 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Put off\" has the same form in the past.",
-      "text": "We ___ (put) off the meeting until next week.",
+      "explanation": "\"Put\" is irregular and has the same form in the past: put – put – put. Example: She put on her coat and left.",
+      "text": "Yesterday we ___ (put) off the meeting until next week.",
       "answers": [
         [
           "put"
@@ -7085,7 +7226,9 @@
       "text": "We ___ (live) here for twenty years, and we have never wanted to move.",
       "answers": [
         [
-          "have lived"
+          "have lived",
+          "'ve lived",
+          "have been living"
         ]
       ],
       "wrongReasons": {
@@ -7107,13 +7250,14 @@
       "text": "She said she ___ (never / be) to Australia.",
       "answers": [
         [
-          "had never been"
+          "had never been",
+          "'d never been"
         ]
       ],
       "wrongReasons": {
         "has never been": "Reported speech moves back to the past perfect.",
         "never was": "The tense must move back.",
-        "is never been": "This is not grammatical."
+        "is never been": "\"Been\" needs \"have\" or \"had\", not \"is\"."
       }
     },
     {
@@ -7129,7 +7273,8 @@
       "text": "The documents ___ (not / sign) yet.",
       "answers": [
         [
-          "haven't been signed"
+          "haven't been signed",
+          "have not been signed"
         ]
       ],
       "wrongReasons": {
@@ -7240,7 +7385,8 @@
       "text": "He said that he ___ (call) me the next day.",
       "answers": [
         [
-          "would call"
+          "would call",
+          "'d call"
         ]
       ],
       "wrongReasons": {
@@ -7258,17 +7404,18 @@
         "society-health-environment"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "In reported speech \"will\" becomes \"would\".",
-      "text": "The doctor said that the patient ___ (recover) quickly.",
+      "explanation": "In reported speech \"has left\" moves back to \"had left\". Example: \"He has gone\" → She said he had gone.",
+      "text": "When I called the hospital, the nurse said that the doctor ___ (already / leave).",
       "answers": [
         [
-          "would recover"
+          "had already left",
+          "'d already left"
         ]
       ],
       "wrongReasons": {
-        "will recover": "Reported speech moves \"will\" to \"would\".",
-        "recovers": "The tense must move back.",
-        "recovered": "This changes the meaning."
+        "has already left": "The reporting verb \"said\" is in the past, so the present perfect moves back to the past perfect.",
+        "already left": "The leaving happened before the nurse spoke, so we need the past perfect.",
+        "already leaves": "The present simple does not fit a finished action in a past report."
       }
     },
     {
@@ -7325,16 +7472,17 @@
       ],
       "prompt": "Write the correct form of the verb in brackets.",
       "explanation": "The past perfect continuous shows an activity before a past moment.",
-      "text": "They ___ (look) forward to the holiday for months.",
+      "text": "They ___ (look) forward to the holiday for months, so they were very sad when it was cancelled.",
       "answers": [
         [
-          "had been looking"
+          "had been looking",
+          "'d been looking"
         ]
       ],
       "wrongReasons": {
         "looked": "The long period before a past moment needs the past perfect continuous.",
         "were looking": "The past continuous does not stress the duration.",
-        "have looked": "The present perfect does not fit."
+        "have looked": "The present perfect links to now, but the story is in the past (\"were\", \"was cancelled\")."
       }
     },
     {
@@ -7347,15 +7495,16 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Has always looked up to\" shows a continuing attitude.",
-      "text": "She ___ (always / look) up to her older brother.",
+      "explanation": "Use the present perfect with \"ever since\" for an attitude that started in the past and continues now. Example: I have always loved music.",
+      "text": "She ___ (always / look) up to her older brother, ever since she was a little girl.",
       "answers": [
         [
-          "has always looked"
+          "has always looked",
+          "'s always looked"
         ]
       ],
       "wrongReasons": {
-        "always looks": "The meaning refers to a past-to-present attitude in this context.",
+        "always looks": "\"Ever since she was a little girl\" connects the past to now, so we need the present perfect.",
         "is always looked": "This is not a passive here.",
         "always has looked": "The adverb goes between \"has\" and the participle."
       }
@@ -7391,8 +7540,8 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect shows an earlier state.",
-      "text": "He ___ (be) a teacher for five years before he became a headmaster.",
+      "explanation": "Use the past perfect with \"by the time\" for a period before another past event. Example: By the time I met her, she had lived in Rome for ten years.",
+      "text": "By the time he became a headmaster, he ___ (be) a teacher for fifteen years.",
       "answers": [
         [
           "had been"
@@ -7400,7 +7549,7 @@
       ],
       "wrongReasons": {
         "has been": "The sentence is about a past period.",
-        "was": "The earlier state calls for the past perfect.",
+        "was": "\"By the time\" shows the period was complete before he became headmaster, so we need \"had been\".",
         "is": "The sentence is in the past."
       }
     },
@@ -7413,15 +7562,18 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The present perfect continuous stresses an ongoing activity.",
+      "explanation": "Use the present perfect (continuous) with \"since\" for an activity that started in the past and continues now. Example: She has been living here since May.",
       "text": "I ___ (work) in this company since I left university.",
       "answers": [
         [
-          "have been working"
+          "have been working",
+          "have worked",
+          "'ve been working",
+          "'ve worked"
         ]
       ],
       "wrongReasons": {
-        "worked": "\"Since I left\" connects the past to now.",
+        "worked": "The past simple means the job is finished, but \"since I left university\" connects it to now.",
         "work": "The present simple does not show duration.",
         "am working": "The present continuous does not show duration."
       }
@@ -7439,7 +7591,8 @@
       "text": "If we leave now, we ___ (arrive) before dark.",
       "answers": [
         [
-          "will arrive"
+          "will arrive",
+          "'ll arrive"
         ]
       ],
       "wrongReasons": {
@@ -7461,12 +7614,13 @@
       "text": "We ___ (not / have) time to visit the museum, so we went to the beach.",
       "answers": [
         [
-          "didn't have"
+          "didn't have",
+          "did not have"
         ]
       ],
       "wrongReasons": {
         "don't have": "The sentence is in the past.",
-        "haven't": "The present perfect does not fit.",
+        "haven't": "\"Haven't\" alone is the present perfect auxiliary; this is a finished past event, so we need \"didn't have\".",
         "didn't had": "After \"didn't\" use the base form."
       }
     },
@@ -7483,11 +7637,12 @@
       "text": "The concert ___ (start) at eight, so we need to leave now.",
       "answers": [
         [
-          "starts"
+          "starts",
+          "is starting"
         ]
       ],
       "wrongReasons": {
-        "is start": "This is not grammatical.",
+        "is start": "After \"is\" we need the -ing form, not the base form.",
         "started": "The sentence is about the future.",
         "has started": "The present perfect does not fit a scheduled future."
       }
@@ -7505,7 +7660,8 @@
       "text": "She ___ (just / finish) her homework, so she can watch TV now.",
       "answers": [
         [
-          "has just finished"
+          "has just finished",
+          "'s just finished"
         ]
       ],
       "wrongReasons": {
@@ -7549,12 +7705,13 @@
       "text": "The new hospital ___ (open) next year by the mayor.",
       "answers": [
         [
-          "will be opened"
+          "will be opened",
+          "is going to be opened"
         ]
       ],
       "wrongReasons": {
         "will open": "The mayor does the opening.",
-        "opens": "The passive is needed.",
+        "opens": "\"Opens\" is active and the hospital does not open anything; the mayor opens it, so we need the passive.",
         "is opened": "\"Next year\" is in the future."
       }
     },
@@ -7593,7 +7750,8 @@
       "text": "By next June, I ___ (finish) my degree.",
       "answers": [
         [
-          "will have finished"
+          "will have finished",
+          "'ll have finished"
         ]
       ],
       "wrongReasons": {
@@ -7611,17 +7769,19 @@
         "passive-reported-speech"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Will\" becomes \"would\" in reported speech.",
-      "text": "They told us that they ___ (leave) the next day.",
+      "explanation": "Future passive: will be / is going to be + past participle. Example: The results will be announced tomorrow.",
+      "text": "Our old school ___ (knock) down next year to make space for a new one.",
       "answers": [
         [
-          "would leave"
+          "will be knocked",
+          "is going to be knocked",
+          "is being knocked"
         ]
       ],
       "wrongReasons": {
-        "will leave": "In reported speech \"will\" becomes \"would\".",
-        "left": "This changes the meaning.",
-        "are leaving": "In reported speech we move one tense back."
+        "will knock": "The school does not knock anything down; it receives the action, so we need \"will be knocked\".",
+        "is knocked": "The present simple passive does not fit a single event next year.",
+        "was knocked": "\"Next year\" is in the future, so a past form is wrong."
       }
     },
     {
@@ -7681,7 +7841,8 @@
       "text": "He is the most generous man I ___ (ever / meet).",
       "answers": [
         [
-          "have ever met"
+          "have ever met",
+          "'ve ever met"
         ]
       ],
       "wrongReasons": {
@@ -7748,7 +7909,8 @@
       "text": "He ___ (not / be) at home. I called, but nobody answered.",
       "answers": [
         [
-          "wasn't"
+          "wasn't",
+          "was not"
         ]
       ],
       "wrongReasons": {
@@ -7770,13 +7932,15 @@
       "text": "I think it ___ (rain) later, so take an umbrella.",
       "answers": [
         [
-          "will rain"
+          "will rain",
+          "'ll rain",
+          "is going to rain"
         ]
       ],
       "wrongReasons": {
         "rains": "A prediction takes \"will\".",
         "rained": "The prediction is about the future.",
-        "is rain": "This is not grammatical."
+        "is rain": "After \"is\" we need the -ing form or \"going to\", not the base form."
       }
     },
     {
@@ -7789,16 +7953,17 @@
       ],
       "prompt": "Write the correct form of the verb in brackets.",
       "explanation": "\"Will be opened\" is the future passive.",
-      "text": "The new bridge ___ (open) next week by the president.",
+      "text": "The winners of the competition ___ (announce) on the radio next Friday.",
       "answers": [
         [
-          "will be opened"
+          "will be announced",
+          "are going to be announced"
         ]
       ],
       "wrongReasons": {
-        "will open": "The president does the opening.",
-        "opens": "This is not the passive form.",
-        "is opened": "Next week is future."
+        "will announce": "The winners do not announce; they are announced, so we need the passive.",
+        "are announced": "The present simple passive does not fit one event next Friday.",
+        "were announced": "\"Next Friday\" is in the future, so a past form is wrong."
       }
     },
     {
@@ -7832,11 +7997,13 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The simple past expresses a past habit.",
+      "explanation": "For past habits we use the past simple, \"used to\" or \"would\". Example: We went to the beach every Sunday.",
       "text": "I ___ (visit) my grandparents every summer when I was a child.",
       "answers": [
         [
-          "visited"
+          "visited",
+          "used to visit",
+          "would visit"
         ]
       ],
       "wrongReasons": {
@@ -7858,7 +8025,8 @@
       "text": "He ___ (not / call) me yet, so I'm worried.",
       "answers": [
         [
-          "hasn't called"
+          "hasn't called",
+          "has not called"
         ]
       ],
       "wrongReasons": {
@@ -7877,14 +8045,15 @@
       ],
       "prompt": "Write the correct form of the verb in brackets.",
       "explanation": "The past perfect shows an earlier experience.",
-      "text": "She ___ (never / eat) Indian food before she visited Mumbai.",
+      "text": "When she visited Mumbai, she ___ (never / eat) Indian food before, so everything was new to her.",
       "answers": [
         [
-          "had never eaten"
+          "had never eaten",
+          "'d never eaten"
         ]
       ],
       "wrongReasons": {
-        "never ate": "The earlier experience calls for the past perfect.",
+        "never ate": "The lack of experience was before her visit, so we need the past perfect.",
         "has never eaten": "The present perfect does not fit a past story.",
         "never eats": "The sentence is in the past."
       }
@@ -7943,17 +8112,17 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Look forward to\" + gerund.",
-      "text": "I'm looking forward to ___ (see) you at the weekend.",
+      "explanation": "The phrasal verb \"give up\" is followed by the -ing form. Example: He gave up smoking last year.",
+      "text": "I've given up ___ (eat) sweets because they're bad for my teeth.",
       "answers": [
         [
-          "seeing"
+          "eating"
         ]
       ],
       "wrongReasons": {
-        "see": "\"To\" is a preposition here and needs a gerund.",
-        "saw": "A preposition cannot be followed by a past form.",
-        "seen": "A preposition cannot be followed by a past participle."
+        "eat": "\"Give up\" is followed by the -ing form, not the base form.",
+        "to eat": "\"Give up\" is never followed by \"to + verb\".",
+        "ate": "A past form cannot follow \"give up\"."
       }
     },
     {
@@ -7991,7 +8160,8 @@
       "text": "You ___ (must / not) tell anyone. It's a secret.",
       "answers": [
         [
-          "must not"
+          "must not",
+          "mustn't"
         ]
       ],
       "wrongReasons": {
@@ -8009,11 +8179,14 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Couldn't remember\" is the past negative of \"can remember\".",
+      "explanation": "For a past inability to remember we say \"couldn't remember\" (or \"didn't remember\"). After \"didn't\" always use the base form.",
       "text": "I ___ (not / remember) his name, so I asked my friend.",
       "answers": [
         [
-          "couldn't remember"
+          "couldn't remember",
+          "could not remember",
+          "didn't remember",
+          "did not remember"
         ]
       ],
       "wrongReasons": {
@@ -8101,7 +8274,9 @@
       "text": "The meeting ___ (hold) in the conference room tomorrow.",
       "answers": [
         [
-          "will be held"
+          "will be held",
+          "is going to be held",
+          "is being held"
         ]
       ],
       "wrongReasons": {
@@ -8119,17 +8294,18 @@
         "work-education-technology"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect shows an earlier period.",
-      "text": "He ___ (be) a manager for five years before he resigned.",
+      "explanation": "The past perfect with \"just\" shows an action that happened shortly before another past moment. Example: When we arrived, the bus had just left.",
+      "text": "When I met him, he ___ (just / resign) from his job as a manager.",
       "answers": [
         [
-          "had been"
+          "had just resigned",
+          "'d just resigned"
         ]
       ],
       "wrongReasons": {
-        "has been": "The sentence is about a past period.",
-        "was": "The earlier period calls for the past perfect.",
-        "is": "The sentence is in the past."
+        "has just resigned": "The present perfect connects to now, but \"When I met him\" is in the past.",
+        "just resigned": "The resignation came before the meeting, so the past perfect is clearer.",
+        "was just resigning": "The past continuous shows an action in progress, not a completed resignation."
       }
     },
     {
@@ -8278,13 +8454,14 @@
       "text": "I ___ (phone) you tonight if I get the chance.",
       "answers": [
         [
-          "will phone"
+          "will phone",
+          "'ll phone"
         ]
       ],
       "wrongReasons": {
         "phone": "The main clause of a first conditional uses \"will\".",
         "phoned": "The sentence refers to the future.",
-        "am phone": "This is not grammatical."
+        "am phone": "After \"am\" we need the -ing form; for a promise or decision we use \"will\"."
       }
     },
     {
@@ -8345,7 +8522,10 @@
       "text": "We ___ (need / not / go) out. We have enough food.",
       "answers": [
         [
-          "needn't go"
+          "needn't go",
+          "don't need to go",
+          "do not need to go",
+          "need not go"
         ]
       ],
       "wrongReasons": {
@@ -8373,8 +8553,8 @@
       ],
       "wrongReasons": {
         "get": "\"Be used to\" is followed by a gerund.",
-        "got": "\"got\" does not work here, because \"Be used to\" is followed by a gerund.",
-        "gets": "\"gets\" does not work here, because \"Be used to\" is followed by a gerund."
+        "got": "A past form cannot follow \"used to\" when it means \"accustomed to\".",
+        "gets": "In \"be used to\", \"to\" is a preposition, so it needs the -ing form."
       }
     },
     {
@@ -8412,7 +8592,8 @@
       "text": "If they hadn't missed the flight, they ___ (be) here now.",
       "answers": [
         [
-          "would be"
+          "would be",
+          "'d be"
         ]
       ],
       "wrongReasons": {
@@ -8500,7 +8681,9 @@
       "text": "It ___ (rain) all morning, so the streets are wet.",
       "answers": [
         [
-          "has been raining"
+          "has been raining",
+          "'s been raining",
+          "has rained"
         ]
       ],
       "wrongReasons": {
@@ -8544,7 +8727,8 @@
       "text": "She asked me if I ___ (finish) the report.",
       "answers": [
         [
-          "had finished"
+          "had finished",
+          "'d finished"
         ]
       ],
       "wrongReasons": {
@@ -8610,7 +8794,8 @@
       "text": "The students ___ (study) for the exam all night, so they were exhausted.",
       "answers": [
         [
-          "had been studying"
+          "had been studying",
+          "'d been studying"
         ]
       ],
       "wrongReasons": {
@@ -8632,7 +8817,10 @@
       "text": "The patient ___ (feel) much better since he started the treatment.",
       "answers": [
         [
-          "has felt"
+          "has felt",
+          "has been feeling",
+          "'s felt",
+          "'s been feeling"
         ]
       ],
       "wrongReasons": {
@@ -8654,7 +8842,9 @@
       "text": "I ___ (not / drink) coffee for a week, and I feel much better.",
       "answers": [
         [
-          "haven't drunk"
+          "haven't drunk",
+          "have not drunk",
+          "haven't been drinking"
         ]
       ],
       "wrongReasons": {
@@ -8698,13 +8888,16 @@
       "text": "They ___ (not / reach) the summit before it got dark.",
       "answers": [
         [
-          "didn't reach"
+          "didn't reach",
+          "hadn't reached",
+          "did not reach",
+          "had not reached"
         ]
       ],
       "wrongReasons": {
         "don't reach": "The sentence is in the past.",
         "haven't reached": "The present perfect does not fit a past story.",
-        "weren't reaching": "This does not fit a single event."
+        "weren't reaching": "The past continuous does not fit a single result like reaching the top."
       }
     },
     {
@@ -8783,17 +8976,19 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"May I borrow\" asks for permission.",
-      "text": "___ I (borrow) your pen, please?",
+      "explanation": "To ask for permission use May / Can / Could + I + base form. Example: Could I use your phone?",
+      "text": "___ (I / borrow) your pen, please?",
       "answers": [
         [
-          "May I borrow"
+          "May I borrow",
+          "Can I borrow",
+          "Could I borrow"
         ]
       ],
       "wrongReasons": {
-        "Do I may borrow": "\"May\" does not take \"do\".",
-        "May I to borrow": "\"May\" is not followed by \"to\".",
-        "I may borrow": "A question needs the modal first."
+        "do i may borrow": "\"May\" is a modal verb and never takes \"do\".",
+        "may i to borrow": "A modal verb is followed by the base form without \"to\".",
+        "i may borrow": "In a question the modal comes before the subject: \"May I borrow\"."
       }
     },
     {
@@ -8893,17 +9088,17 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Look\" as a linking verb takes the present simple.",
-      "text": "She ___ (look) very happy today. Did she win something?",
+      "explanation": "Sense verbs like \"taste\", \"smell\" and \"sound\" used with an adjective take the present simple. Example: This cake smells wonderful.",
+      "text": "This soup ___ (taste) delicious. What did you put in it?",
       "answers": [
         [
-          "looks"
+          "tastes"
         ]
       ],
       "wrongReasons": {
-        "is looking": "\"Look\" meaning \"seem\" is not used in the continuous.",
-        "looked": "The sentence is about today.",
-        "has looked": "The present perfect does not fit."
+        "is tasting": "\"Taste\" meaning \"has a flavour\" is a state verb and is not used in the continuous.",
+        "tasted": "The soup tastes delicious now, so we need the present.",
+        "taste": "\"This soup\" is third person singular, so we need -s."
       }
     },
     {
@@ -8919,7 +9114,9 @@
       "text": "By the end of this year, she ___ (work) here for ten years.",
       "answers": [
         [
-          "will have worked"
+          "will have worked",
+          "'ll have worked",
+          "will have been working"
         ]
       ],
       "wrongReasons": {
@@ -8985,7 +9182,10 @@
       "text": "She ___ (play) the piano since she was five.",
       "answers": [
         [
-          "has played"
+          "has played",
+          "has been playing",
+          "'s played",
+          "'s been playing"
         ]
       ],
       "wrongReasons": {
@@ -9003,11 +9203,16 @@
         "travel-places-leisure"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Will\" expresses a future plan or prediction.",
+      "explanation": "For a future plan we use \"will\", \"be going to\" or the present continuous. Example: Next week I'm going to start a new course.",
       "text": "Next year, I ___ (visit) Japan for the first time.",
       "answers": [
         [
-          "will visit"
+          "will visit",
+          "am going to visit",
+          "'m going to visit",
+          "am visiting",
+          "'m visiting",
+          "'ll visit"
         ]
       ],
       "wrongReasons": {
@@ -9096,7 +9301,8 @@
       "text": "Tourists ___ (not / allow) to take photographs inside the cathedral.",
       "answers": [
         [
-          "are not allowed"
+          "are not allowed",
+          "aren't allowed"
         ]
       ],
       "wrongReasons": {
@@ -9118,13 +9324,14 @@
       "text": "At this time tomorrow I ___ (fly) to New York.",
       "answers": [
         [
-          "will be flying"
+          "will be flying",
+          "'ll be flying"
         ]
       ],
       "wrongReasons": {
         "will fly": "The simple future does not show an action in progress.",
         "fly": "The present simple does not fit \"tomorrow\".",
-        "am fly": "This is not grammatical."
+        "am fly": "After \"am\" we need the -ing form; at a future moment we use \"will be flying\"."
       }
     },
     {
@@ -9140,7 +9347,8 @@
       "text": "By the time you arrive, I ___ (cook) dinner.",
       "answers": [
         [
-          "will have cooked"
+          "will have cooked",
+          "'ll have cooked"
         ]
       ],
       "wrongReasons": {
@@ -9206,7 +9414,10 @@
       "text": "My sister ___ (live) abroad for years, but she's coming home next month.",
       "answers": [
         [
-          "has lived"
+          "has lived",
+          "has been living",
+          "'s lived",
+          "'s been living"
         ]
       ],
       "wrongReasons": {
@@ -9273,13 +9484,14 @@
       "text": "If it ___ (not / rain) tomorrow, we'll have a barbecue in the garden.",
       "answers": [
         [
-          "doesn't rain"
+          "doesn't rain",
+          "does not rain"
         ]
       ],
       "wrongReasons": {
         "won't rain": "\"Won't\" is not used in the if-clause.",
         "didn't rain": "A first conditional uses the present simple.",
-        "isn't rain": "This is not grammatical."
+        "isn't rain": "\"Rain\" here is a verb, so the negative needs \"doesn't\", not \"isn't\"."
       }
     },
     {
@@ -9314,7 +9526,7 @@
       ],
       "prompt": "Write the correct form of the word in brackets.",
       "explanation": "\"Yours\" is a possessive pronoun.",
-      "text": "Is that car ___ (you)?",
+      "text": "My phone is broken. Can I use ___ (you)?",
       "answers": [
         [
           "yours"
@@ -9357,11 +9569,12 @@
         "passive-reported-speech"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The present perfect becomes the past perfect.",
+      "explanation": "In reported speech the present perfect moves back to the past perfect. \"I have seen it\" becomes \"he had seen it\".",
       "text": "He said that he ___ (see) the film already.",
       "answers": [
         [
-          "had seen"
+          "had seen",
+          "'d seen"
         ]
       ],
       "wrongReasons": {
@@ -9401,17 +9614,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The present perfect becomes the past perfect.",
-      "text": "The teacher asked if we ___ (finish) the exercise.",
+      "explanation": "Past perfect passive: had been + past participle, for something done to the subject before a past moment. Example: When I got home, the dinner had already been cooked.",
+      "text": "By the time we got our tests back, they ___ (already / mark) by two teachers.",
       "answers": [
         [
-          "had finished"
+          "had already been marked"
         ]
       ],
       "wrongReasons": {
-        "have finished": "A reported question moves one tense back.",
-        "finish": "\"finish\" does not work here, because a reported question moves one tense back.",
-        "did finish": "A reported question uses normal word order."
+        "had already marked": "The tests did not mark anything; they were marked, so we need \"been\".",
+        "have already been marked": "\"By the time we got\" is in the past, so the present perfect does not fit.",
+        "were already marking": "This is active and in progress; the tests were the receivers of a finished action."
       }
     },
     {
@@ -9471,7 +9684,8 @@
       "text": "He told me that he ___ (not / see) her for a long time.",
       "answers": [
         [
-          "hadn't seen"
+          "hadn't seen",
+          "had not seen"
         ]
       ],
       "wrongReasons": {
@@ -9579,17 +9793,17 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past simple \"came across\" interrupts the longer action.",
-      "text": "While I was cleaning, I ___ (come) across my old diary.",
+      "explanation": "\"Throw\" is irregular: throw – threw – thrown. The past simple shows a completed action during a longer one.",
+      "text": "While I was tidying my room, I ___ (throw) away a lot of old magazines.",
       "answers": [
         [
-          "came"
+          "threw"
         ]
       ],
       "wrongReasons": {
-        "was coming": "A short event interrupting a longer one uses the past simple.",
-        "had come": "The past perfect does not suit simultaneous actions.",
-        "come": "The base form does not fit the past."
+        "throwed": "\"Throw\" is irregular; the past simple is \"threw\".",
+        "thrown": "\"Thrown\" is the past participle and needs \"have\" or \"had\".",
+        "throw": "The sentence is in the past, so the base form is wrong."
       }
     },
     {
@@ -9627,7 +9841,8 @@
       "text": "Look! He ___ (wear) your jacket!",
       "answers": [
         [
-          "is wearing"
+          "is wearing",
+          "'s wearing"
         ]
       ],
       "wrongReasons": {
@@ -9649,7 +9864,8 @@
       "text": "The manager ___ (not / agree) to our suggestion yesterday.",
       "answers": [
         [
-          "didn't agree"
+          "didn't agree",
+          "did not agree"
         ]
       ],
       "wrongReasons": {
@@ -9667,17 +9883,18 @@
         "modal-verbs"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Are not allowed to\" expresses a rule.",
-      "text": "Visitors ___ (not / be allowed) to touch the exhibits.",
+      "explanation": "\"Don't have to\" means something is not necessary. \"Mustn't\" means it is forbidden. Example: You don't have to come, but you can.",
+      "text": "You ___ (not / have to) bring food – lunch is included in the price.",
       "answers": [
         [
-          "are not allowed"
+          "don't have to",
+          "do not have to"
         ]
       ],
       "wrongReasons": {
-        "not allowed": "The auxiliary is missing.",
-        "do not allow": "Visitors are the receivers.",
-        "are not allowing": "This is not a passive."
+        "mustn't": "\"Mustn't\" means bringing food is forbidden; here it is only unnecessary.",
+        "doesn't have to": "\"You\" takes \"don't\", not \"doesn't\".",
+        "haven't to": "In negatives \"have to\" needs \"do\": \"don't have to\"."
       }
     },
     {
@@ -9711,17 +9928,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Write the correct form of the word in brackets.",
-      "explanation": "The superlative of \"clever\" is \"cleverest\".",
+      "explanation": "Use the superlative to compare one person with a whole group. \"Clever\" usually adds -est: cleverest (\"most clever\" is also possible).",
       "text": "She is the ___ (clever) student in the school.",
       "answers": [
         [
-          "cleverest"
+          "cleverest",
+          "most clever"
         ]
       ],
       "wrongReasons": {
         "cleverer": "\"Cleverer\" compares only two.",
-        "more clever": "Two-syllable adjectives ending in -er usually take -est.",
-        "clever": "The base form does not express the highest degree."
+        "clever": "The base form does not express the highest degree.",
+        "more clever": "\"More\" makes a comparative; after \"the ... in the school\" we need a superlative."
       }
     },
     {
@@ -9733,17 +9951,18 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "\"Since\" needs the present perfect.",
-      "text": "I ___ (live) here since 2015.",
+      "explanation": "Use the present perfect with \"since\" for a state that continues now. \"Know\" is a state verb, so we do not use the continuous.",
+      "text": "We ___ (know) each other since we were at primary school.",
       "answers": [
         [
-          "have lived"
+          "have known",
+          "'ve known"
         ]
       ],
       "wrongReasons": {
-        "lived": "\"Since 2015\" needs the present perfect.",
-        "live": "The present simple does not show duration.",
-        "am living": "The present continuous suggests a temporary situation."
+        "knew": "The past simple means it is finished, but we still know each other.",
+        "know": "The present simple cannot be used with \"since\" for a period up to now.",
+        "have been knowing": "\"Know\" is a state verb and is not used in the continuous."
       }
     },
     {
@@ -9759,7 +9978,8 @@
       "text": "She ___ (win) three medals so far this year.",
       "answers": [
         [
-          "has won"
+          "has won",
+          "'s won"
         ]
       ],
       "wrongReasons": {
@@ -9799,17 +10019,18 @@
         "everyday-life"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect shows an earlier action.",
-      "text": "He ___ (tidy) his room before his friends came, so it looked perfect.",
+      "explanation": "Use the past perfect (had + past participle) for an action finished before another past action. Example: When I got to the cinema, the film had already started.",
+      "text": "When his friends arrived, he ___ (already / tidy) his room, so it looked perfect.",
       "answers": [
         [
-          "had tidied"
+          "had already tidied",
+          "'d already tidied"
         ]
       ],
       "wrongReasons": {
-        "tidied": "The earlier action calls for the past perfect.",
-        "has tidied": "The present perfect does not fit a past story.",
-        "was tidying": "This does not stress completion."
+        "already tidied": "The tidying was finished before the friends arrived, so we need \"had already tidied\".",
+        "has already tidied": "The present perfect connects to now, but this is a past story.",
+        "was already tidying": "This shows an action in progress, not a finished room."
       }
     },
     {
@@ -9821,17 +10042,17 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect shows an earlier period before now.",
+      "explanation": "Use the past simple for a finished period in the past. Example: I was in hospital for three days, but now I'm at home.",
       "text": "He ___ (be) ill for a week, but he's better now.",
       "answers": [
         [
-          "had been"
+          "was"
         ]
       ],
       "wrongReasons": {
-        "has been": "The sentence says he is better now.",
-        "was being": "\"Was being\" has another meaning.",
-        "is": "The sentence is about a past period."
+        "had been": "The past perfect needs a later past event; here the illness is simply finished before now.",
+        "has been": "\"Has been ill for a week\" would mean he is still ill, but he is better now.",
+        "is": "The illness is over, so the present is wrong."
       }
     },
     {
@@ -9866,16 +10087,17 @@
       ],
       "prompt": "Write the correct form of the verb in brackets.",
       "explanation": "\"Are being cleaned\" is the present continuous passive.",
-      "text": "The streets ___ (clean) at the moment.",
+      "text": "Please use the side entrance – the main door ___ (paint) at the moment.",
       "answers": [
         [
-          "are being cleaned"
+          "is being painted",
+          "'s being painted"
         ]
       ],
       "wrongReasons": {
-        "are cleaned": "This does not show an action in progress.",
-        "clean": "The streets do not clean themselves.",
-        "have cleaned": "The streets do not clean."
+        "is painted": "This does not show that the painting is happening now.",
+        "is painting": "The door does not paint; it is painted, so we need \"being painted\".",
+        "has painted": "This is active and means the door painted something."
       }
     },
     {
@@ -9935,7 +10157,8 @@
       "text": "She would have called if she ___ (have) my number.",
       "answers": [
         [
-          "had had"
+          "had had",
+          "'d had"
         ]
       ],
       "wrongReasons": {
@@ -9957,7 +10180,8 @@
       "text": "How long ___ (you / wait) here?",
       "answers": [
         [
-          "have you been waiting"
+          "have you been waiting",
+          "have you waited"
         ]
       ],
       "wrongReasons": {
@@ -9997,17 +10221,18 @@
         "verb-tenses"
       ],
       "prompt": "Write the correct form of the verb in brackets.",
-      "explanation": "The past perfect shows an action before another past action.",
-      "text": "The phone ___ (ring) three times before I picked it up.",
+      "explanation": "Use the past perfect with \"by the time\" for an action finished before another past action. Example: By the time we got there, the shop had closed.",
+      "text": "By the time I found my phone in my bag, it ___ (stop) ringing.",
       "answers": [
         [
-          "had rung"
+          "had stopped",
+          "'d stopped"
         ]
       ],
       "wrongReasons": {
-        "rang": "The earlier action calls for the past perfect.",
-        "was ringing": "The past continuous does not stress completion.",
-        "has rung": "The present perfect does not fit."
+        "stopped": "\"By the time\" shows the ringing ended before I found it, so we need the past perfect.",
+        "has stopped": "The present perfect connects to now, but this is a past story.",
+        "was stopping": "The past continuous does not show that the ringing was already over."
       }
     },
     {
@@ -10023,7 +10248,10 @@
       "text": "If she ___ (not / be) so shy, she would have more friends.",
       "answers": [
         [
-          "weren't"
+          "weren't",
+          "were not",
+          "wasn't",
+          "was not"
         ]
       ],
       "wrongReasons": {
@@ -10089,7 +10317,8 @@
       "text": "They ___ (not / finish) the project by the end of the week.",
       "answers": [
         [
-          "won't have finished"
+          "won't have finished",
+          "will not have finished"
         ]
       ],
       "wrongReasons": {
@@ -10111,7 +10340,8 @@
       "text": "If I were you, I ___ (not / buy) that car.",
       "answers": [
         [
-          "wouldn't buy"
+          "wouldn't buy",
+          "would not buy"
         ]
       ],
       "wrongReasons": {

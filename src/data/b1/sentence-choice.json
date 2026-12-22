@@ -57,12 +57,12 @@
       "prompt": "Which sentence is correct?",
       "explanation": "Use 'yet' at the end of negative present perfect sentences: I haven't eaten yet.",
       "wrongReasons": {
-        "0": "With 'yet' for an unfinished action up to now, British English uses the present perfect, not the past simple.",
+        "0": "The present simple 'doesn't finish' cannot describe something still unfinished up to now; use 'hasn't finished'.",
         "1": "'Yet' goes at the end of the sentence, not before the object.",
         "2": "After 'hasn't' we need the past participle 'finished'."
       },
       "options": [
-        "She didn't finish her report yet.",
+        "She doesn't finish her report yet.",
         "She hasn't finished yet her report.",
         "She hasn't finish her report yet.",
         "She hasn't finished her report yet."
@@ -170,7 +170,7 @@
         "verb-tenses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Use the past simple with finished times like 'yesterday' and the present perfect for a result now: I broke my arm last year.",
+      "explanation": "Use the past simple with a finished time like 'yesterday', and the present perfect for a result that is true now: I broke my glasses last week, but I have fixed them now.",
       "wrongReasons": {
         "0": "Do not use the present perfect with a finished time like 'yesterday'.",
         "1": "After 'have' we need the past participle 'found', not 'find'.",
@@ -219,12 +219,12 @@
       "explanation": "After 'This is the first time' we use the present perfect: It's the first time I've been here.",
       "wrongReasons": {
         "0": "After 'the first time' we use the present perfect, not the present simple.",
-        "1": "The present continuous is wrong after 'This is the first time'.",
+        "1": "After 'This is the first time' we use the present perfect, not the past simple 'flew'.",
         "3": "'Flew' is the past simple; the past participle is 'flown'."
       },
       "options": [
         "This is the first time I fly in a plane.",
-        "This is the first time I am flying in a plane.",
+        "This is the first time I flew in a plane.",
         "This is the first time I have flown in a plane.",
         "This is the first time I have flew in a plane."
       ],
@@ -633,13 +633,13 @@
       "explanation": "Use the present simple passive for regular actions when the doer is not important: The rooms are checked every day.",
       "wrongReasons": {
         "0": "Windows cannot clean; we need the passive 'are cleaned'.",
-        "2": "'Are clean' is an adjective, not a passive; use 'are cleaned'.",
+        "2": "'Are cleaning' is active and means the windows clean something; use the passive 'are cleaned'.",
         "3": "'Windows' is plural, so use 'are', not 'is'."
       },
       "options": [
         "The windows clean every Friday.",
         "The windows are cleaned every Friday.",
-        "The windows are clean every Friday.",
+        "The windows are cleaning every Friday.",
         "The windows is cleaned every Friday."
       ],
       "correct": 1
@@ -1460,15 +1460,15 @@
       "prompt": "Which sentence is correct?",
       "explanation": "Use the present continuous for fixed future arrangements with a time and place: We're flying to Rome on Friday.",
       "wrongReasons": {
-        "0": "After 'will' we use the base verb, not the -ing form.",
-        "2": "The present continuous needs the -ing form 'meeting'.",
-        "3": "The present continuous needs 'am' before 'meeting'."
+        "0": "After 'will' we use the base verb 'see', not the -ing form.",
+        "2": "The present continuous needs the -ing form 'seeing' after 'am'.",
+        "3": "The present continuous needs 'am' ('I'm') before 'seeing'."
       },
       "options": [
-        "I will meeting my dentist at three o'clock tomorrow.",
-        "I'm meeting my dentist at three o'clock tomorrow.",
-        "I'm meet my dentist at three o'clock tomorrow.",
-        "I meeting my dentist at three o'clock tomorrow."
+        "I will seeing the dentist at three o'clock tomorrow.",
+        "I'm seeing the dentist at three o'clock tomorrow.",
+        "I'm see the dentist at three o'clock tomorrow.",
+        "I seeing the dentist at three o'clock tomorrow."
       ],
       "correct": 1
     },
@@ -1921,12 +1921,12 @@
       "explanation": "'However' starts a new sentence to show contrast and is followed by a comma: It was sunny. However, it was cold.",
       "wrongReasons": {
         "0": "'However' cannot join two sentences with only a comma.",
-        "1": "'But' cannot go at the end of a sentence.",
-        "2": "'Although' is not followed by a comma at the start; it needs a full clause after it."
+        "1": "'But' and 'however' both show contrast; use only one of them.",
+        "2": "'Although' must join two clauses in one sentence; it cannot start a sentence followed by a comma like 'However'."
       },
       "options": [
         "The hotel was cheap, however the rooms were clean and comfortable.",
-        "The hotel was cheap. However the rooms were clean and comfortable, but.",
+        "The hotel was cheap, but however the rooms were clean and comfortable.",
         "The hotel was cheap. Although, the rooms were clean and comfortable.",
         "The hotel was cheap. However, the rooms were clean and comfortable."
       ],
@@ -2056,16 +2056,16 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"An\" is used before a vowel sound.",
+      "explanation": "Use 'an' before a word that starts with a vowel sound and 'a' before a consonant sound: an apple, an hour, a banana.",
       "options": [
         "I'd like a orange juice, please.",
-        "I'd like orange juice please an.",
+        "I'd like an orange juices, please.",
         "I'd like an orange juice, please."
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Orange\" begins with a vowel sound.",
-        "1": "The word order is incorrect."
+        "0": "'Orange' starts with a vowel sound, so we need 'an', not 'a'.",
+        "1": "'An' is used with one thing, so the noun must be singular: 'an orange juice'."
       }
     },
     {
@@ -2077,7 +2077,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Since\" is followed by a point in time.",
+      "explanation": "Use the present perfect + 'since' with the moment something started: We've lived here since 2018.",
       "options": [
         "They've been friends for 2010.",
         "They've been friends from 2010.",
@@ -2085,8 +2085,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"For\" is followed by a length of time.",
-        "1": "\"From\" needs an end point."
+        "0": "'For' is followed by a length of time, like 'for ten years'; 2010 is a point in time.",
+        "1": "With the present perfect we use 'since' for the starting point, not 'from'."
       }
     },
     {
@@ -2098,7 +2098,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"More beautifully\" is the comparative adverb.",
+      "explanation": "Adverbs ending in -ly make the comparative with 'more': He drives more carefully than me.",
       "options": [
         "She sings more beautifully than her sister.",
         "She sings beautifuller than her sister.",
@@ -2106,8 +2106,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "A verb needs an adverb.",
-        "1": "Long adverbs take \"more\"."
+        "2": "'Sings' is a verb, so it needs the adverb 'beautifully', not the adjective 'beautiful'.",
+        "1": "Long adverbs like 'beautifully' form the comparative with 'more'; 'beautifuller' does not exist."
       }
     },
     {
@@ -2119,7 +2119,7 @@
         "work-education-technology"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "A reported yes/no question uses \"whether\" or \"if\".",
+      "explanation": "Report a yes/no question with 'if' or 'whether' + statement word order: She asked me if I was hungry.",
       "options": [
         "He asked me whether I could work on Saturday.",
         "He asked me that I could work on Saturday.",
@@ -2127,8 +2127,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "A reported question uses \"whether\" or \"if\".",
-        "1": "\"That\" is not used for a question."
+        "2": "A reported question uses statement order and backshift: 'whether I could work', not 'can I work'.",
+        "1": "A reported yes/no question uses 'if' or 'whether', not 'that'."
       }
     },
     {
@@ -2140,16 +2140,16 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Give up\" + gerund.",
+      "explanation": "'Take up' means to start a new hobby or activity: My dad took up golf when he retired.",
       "options": [
-        "He gave out smoking last year.",
-        "He gave up to smoke last year.",
-        "He gave up smoking last year."
+        "She took up yoga last year.",
+        "She took on yoga last year.",
+        "She took off yoga last year."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "1": "\"Give up\" is followed by a gerund.",
-        "0": "\"Give out\" means to distribute."
+        "1": "'Take on' means to accept work or responsibility, or to employ someone; it is not used for starting a hobby.",
+        "2": "'Take off' means to remove clothes or (for a plane) to leave the ground."
       }
     },
     {
@@ -2161,7 +2161,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Explain something to someone\".",
+      "explanation": "We say 'explain something to someone', never 'explain someone something': Can you explain this word to me?",
       "options": [
         "I explained to my teacher of the problem.",
         "I explained the problem to my teacher.",
@@ -2169,8 +2169,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Explain\" is followed by the thing and then \"to\" plus the person.",
-        "0": "\"Of\" is not used."
+        "2": "'Explain' cannot take the person directly as its object; the person comes after 'to'.",
+        "0": "'Explain' is not followed by 'of'; say 'explain the problem to someone'."
       }
     },
     {
@@ -2182,7 +2182,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Call off\" means to cancel.",
+      "explanation": "'Call off' means to cancel an event: The match was called off because of the rain.",
       "options": [
         "The meeting was called up.",
         "The meeting was called off.",
@@ -2190,8 +2190,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"Call up\" means to telephone or draft.",
-        "2": "\"Call in\" means to ask someone to come."
+        "0": "'Call up' means to phone someone; it does not mean to cancel.",
+        "2": "'Call in' means to ask someone to come and help, for example a doctor or an expert."
       }
     },
     {
@@ -2203,7 +2203,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "Use 'whose' + noun to show that something belongs to the person: That's the woman whose dog bit me.",
       "options": [
         "The man which car was stolen called the police.",
         "The man whose car was stolen called the police.",
@@ -2211,8 +2211,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Who\" cannot show possession.",
-        "0": "\"Which\" cannot show possession."
+        "2": "'Who' refers to a person but does not show possession; 'whose car' means 'his car'.",
+        "0": "'Which' is a pronoun for things and cannot show possession here; use 'whose'."
       }
     },
     {
@@ -2224,7 +2224,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Admit\" + gerund.",
+      "explanation": "'Admit' is followed by the -ing form: He admitted taking the money.",
       "options": [
         "She admitted break the window.",
         "She admitted breaking the window.",
@@ -2232,8 +2232,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Admit\" is followed by a gerund.",
-        "0": "The base form does not follow \"admit\"."
+        "2": "'Admit' is followed by the -ing form, not 'to' + base verb.",
+        "0": "'Admit' cannot be followed by the base verb; use the -ing form 'breaking'."
       }
     },
     {
@@ -2245,7 +2245,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Arrive at\" is used with places.",
+      "explanation": "Use 'arrive at' for buildings and specific places: We arrived at the airport at noon.",
       "options": [
         "He arrived at the station at six.",
         "He arrived on the station at six.",
@@ -2253,8 +2253,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"Arrive\" is not followed by \"to\".",
-        "1": "\"On\" does not fit with \"arrive\"."
+        "2": "'Arrive' is never followed by 'to'; use 'at' for buildings and 'in' for cities.",
+        "1": "We do not say 'arrive on' a building like a station; use 'arrive at'."
       }
     },
     {
@@ -2266,7 +2266,7 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Have been living since\".",
+      "explanation": "Use the present perfect continuous + 'since' for something that started in the past and continues now: She has been working here since May.",
       "options": [
         "I have lived here since in 2015.",
         "I have been living here since 2015.",
@@ -2274,8 +2274,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Since\" needs a perfect form.",
-        "0": "\"Since in\" is not used."
+        "2": "With 'since' for a situation that continues now we need a perfect form, not the present continuous.",
+        "0": "'Since' is followed directly by the year; do not add 'in'."
       }
     },
     {
@@ -2287,16 +2287,16 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Good at\" is used for skills.",
+      "explanation": "'Proud' is followed by 'of': We are very proud of our team.",
       "options": [
-        "She is good at drawing.",
-        "She is good in drawing.",
-        "She is good on drawing."
+        "She is proud of her son's success.",
+        "She is proud on her son's success.",
+        "She is proud for her son's success."
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Good in\" is not used for skills.",
-        "2": "\"Good on\" has a different meaning."
+        "1": "'Proud' is never followed by 'on'; the preposition is 'of'.",
+        "2": "'Proud for' is a common learner mistake; we say 'proud of' something or someone."
       }
     },
     {
@@ -2308,7 +2308,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Boring\" describes the thing.",
+      "explanation": "Adjectives ending in -ing describe the thing that causes a feeling: The film was boring, so I was bored.",
       "options": [
         "The lesson was bore.",
         "The lesson was bored.",
@@ -2316,8 +2316,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Bored\" describes how a person feels.",
-        "0": "\"Bore\" is a verb or noun."
+        "1": "'Bored' describes how a person feels; a lesson cannot feel anything.",
+        "0": "'Bore' is a verb or a noun, not an adjective, so it cannot describe the lesson."
       }
     },
     {
@@ -2329,7 +2329,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Tell\" can take a person and a \"that\" clause.",
+      "explanation": "'Tell' is followed by the person: He told me the news. 'Say' is used without the person: He said it was late.",
       "options": [
         "He spoke me that he was tired.",
         "He said me that he was tired.",
@@ -2337,8 +2337,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Say\" cannot take a person directly.",
-        "0": "\"Speak\" does not take \"that\"."
+        "1": "'Say' cannot have the person directly after it; say 'said to me' or use 'told me'.",
+        "0": "'Speak' is not followed by a person and a 'that' clause; it is used for languages or talking in general."
       }
     },
     {
@@ -2350,16 +2350,16 @@
         "conditionals-wishes"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Unless\" = \"if not\".",
+      "explanation": "'Unless' means 'if not' and is followed by a present verb: I'll walk to work unless it snows.",
       "options": [
-        "Unless you don't hurry, you'll be late.",
-        "Unless you hurry, you'll be late.",
-        "Unless you will hurry, you'll be late."
+        "We'll eat in the garden unless it rains.",
+        "We'll eat in the garden unless it doesn't rain.",
+        "We'll eat in the garden unless it will rain."
       ],
-      "correct": 1,
+      "correct": 0,
       "wrongReasons": {
-        "0": "\"Unless\" already has a negative meaning.",
-        "2": "\"Will\" is not used after \"unless\"."
+        "1": "'Unless' already means 'if not', so 'unless it doesn't rain' gives the opposite meaning.",
+        "2": "After 'unless' we use the present simple for the future, not 'will'."
       }
     },
     {
@@ -2371,7 +2371,7 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Traffic\" is uncountable.",
+      "explanation": "'Traffic' is an uncountable noun, so we use 'a lot of' or 'much' and a singular verb: There isn't much traffic today.",
       "options": [
         "There was a lot of traffic this morning.",
         "There were a lot of traffics this morning.",
@@ -2379,8 +2379,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Traffic\" is uncountable.",
-        "2": "\"Many\" is for countable nouns."
+        "1": "'Traffic' is uncountable, so it has no plural 's' and takes 'was'.",
+        "2": "'Many' is used with plural countable nouns; with 'traffic' use 'a lot of' or 'much'."
       }
     },
     {
@@ -2392,16 +2392,18 @@
         "modal-verbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Used to\" + base form.",
+      "explanation": "'Don't need to' + base verb means something is not necessary: You don't need to pay; it's free.",
       "options": [
-        "I used to play football.",
-        "I used to playing football.",
-        "I use to play football."
+        "You don't need to bring any food to the party.",
+        "You don't need bring any food to the party.",
+        "You doesn't need to bring any food to the party.",
+        "You don't need to bringing any food to the party."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "In the affirmative we need \"used\".",
-        "1": "After \"used to\" use the base form."
+        "1": "When 'need' is a main verb, it is followed by 'to' + base verb.",
+        "2": "With 'you' we use 'don't', not 'doesn't'.",
+        "3": "After 'to' we use the base verb 'bring', not the -ing form."
       }
     },
     {
@@ -2413,7 +2415,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Put up with\" means to tolerate.",
+      "explanation": "'Put up with' means to accept something unpleasant: I can't put up with his rude jokes.",
       "options": [
         "We can't put with up the noise.",
         "We can't put up the noise.",
@@ -2421,8 +2423,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Put up with\" needs \"with\".",
-        "0": "The order of the particles is wrong."
+        "1": "'Put up' alone means to build or to give someone a bed; 'tolerate' needs 'put up with'.",
+        "0": "The words of a three-part phrasal verb stay in order: 'put up with'."
       }
     },
     {
@@ -2434,7 +2436,7 @@
         "modal-verbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Should have\" + past participle.",
+      "explanation": "'Should have' + past participle criticises or regrets a past action: You should have told me the truth.",
       "options": [
         "You should had called me.",
         "You should call me yesterday.",
@@ -2442,8 +2444,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "After \"should\" use \"have\".",
-        "1": "This does not express the past regret."
+        "0": "After 'should' we use the base verb 'have' + past participle, not 'had'.",
+        "1": "'Should call' is about now or the future, so it does not match 'yesterday'; use 'should have called'."
       }
     },
     {
@@ -2455,7 +2457,7 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"A lot of\" works with uncountable nouns.",
+      "explanation": "'A lot of' can be used with uncountable nouns like 'work', 'money' and 'time': I have a lot of time today.",
       "options": [
         "I have a lot of work to do.",
         "I have a lot of works to do.",
@@ -2463,8 +2465,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Work\" is uncountable here.",
-        "2": "\"Much of\" is not used like this."
+        "1": "'Work' meaning a job or tasks is uncountable, so it has no plural 's'.",
+        "2": "We do not say 'much of' before a noun without 'the' or 'my'; say 'a lot of work'."
       }
     },
     {
@@ -2476,7 +2478,7 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Worried about\".",
+      "explanation": "'Worried' is followed by 'about': She is worried about her exams.",
       "options": [
         "Many peoples are worried about climate change.",
         "Many people are worried for climate change.",
@@ -2484,8 +2486,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Worried\" takes \"about\".",
-        "0": "\"People\" is already plural."
+        "1": "We are 'worried about' something, not 'worried for' a problem.",
+        "0": "'People' is already the plural of 'person', so it does not take 's' here."
       }
     },
     {
@@ -2497,7 +2499,7 @@
         "work-education-technology"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Passive: was + past participle.",
+      "explanation": "The past simple passive is 'was/were' + past participle: The letter was written in French.",
       "options": [
         "The report was wrote by our assistant.",
         "The report written by our assistant.",
@@ -2505,8 +2507,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "The passive needs the past participle \"written\".",
-        "1": "\"Was\" is missing."
+        "0": "'Wrote' is the past simple; the passive needs the past participle 'written'.",
+        "1": "Without 'was' there is no passive verb, so the sentence is incomplete."
       }
     },
     {
@@ -2518,7 +2520,7 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Quickly\" is an adverb.",
+      "explanation": "Use an adverb to describe how someone does something, and 'recover from' an illness: He recovered slowly from the flu.",
       "options": [
         "He recovered quick from the operation.",
         "He recovered quickly from the operation.",
@@ -2526,8 +2528,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "A verb needs an adverb.",
-        "2": "\"Recover\" takes \"from\"."
+        "0": "'Recovered' is a verb, so it needs the adverb 'quickly', not the adjective 'quick'.",
+        "2": "We 'recover from' an illness or operation, not 'recover of'."
       }
     },
     {
@@ -2538,8 +2540,8 @@
       "topics": [
         "work-education-technology"
       ],
-      "prompt": "Which sentence is correct?",
-      "explanation": "\"Look for\" means to search.",
+      "prompt": "Which sentence says that the company is trying to find new workers?",
+      "explanation": "'Look for' means to try to find someone or something: I'm looking for my glasses.",
       "options": [
         "Our company is looking at new employees.",
         "Our company is looking for new employees.",
@@ -2547,8 +2549,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"Look at\" means to direct eyes.",
-        "2": "\"Look after\" means to care for."
+        "0": "'Look at' means to turn your eyes towards something or to examine it, not to search for it.",
+        "2": "'Look after' means to take care of someone, not to search for them."
       }
     },
     {
@@ -2560,7 +2562,7 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"No\" is used in a positive structure with a negative meaning.",
+      "explanation": "'There is no' + noun has a negative meaning with a positive verb: There is no bread in the cupboard.",
       "options": [
         "There are no milk left.",
         "There is no milk left.",
@@ -2568,8 +2570,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Any\" needs a negative verb.",
-        "0": "\"Milk\" takes a singular verb."
+        "2": "We do not use 'any' in a positive statement like this; say 'There is no milk' or 'There isn't any milk'.",
+        "0": "'Milk' is uncountable, so the verb must be singular: 'there is'."
       }
     },
     {
@@ -2581,7 +2583,7 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Get on with\".",
+      "explanation": "'Get on with' someone means to have a friendly relationship with them: I get on well with my boss.",
       "options": [
         "They don't get along their neighbours.",
         "They don't get on with their neighbours.",
@@ -2589,8 +2591,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "The correct preposition is \"with\".",
-        "0": "\"With\" is missing."
+        "2": "'Get on to' someone means to contact them; for a good relationship use 'get on with'.",
+        "0": "'Get along' needs 'with' before the person: 'get along with'."
       }
     },
     {
@@ -2602,7 +2604,7 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Ask someone to + verb\".",
+      "explanation": "To report a request use 'ask' + person + 'to' + base verb: She asked me to close the window.",
       "options": [
         "He asked me turning down the music.",
         "He asked me that I turn down the music.",
@@ -2610,8 +2612,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "A request is followed by \"to + verb\".",
-        "1": "This is not natural here."
+        "0": "'Ask someone' is followed by 'to' + base verb, not the -ing form.",
+        "1": "For a request, 'ask' is not followed by a 'that' clause; say 'ask someone to do something'."
       }
     },
     {
@@ -2623,16 +2625,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Hard\" is the adverb of \"hard\".",
+      "explanation": "'Hard' is both an adjective and an adverb, and the adverb goes after the verb: He trains hard. 'Hardly' means 'almost not'.",
       "options": [
         "She works hard every day.",
-        "She works harder every day.",
+        "She hard works every day.",
         "She works hardly every day."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"Hardly\" means almost not.",
-        "1": "This is a comparative."
+        "1": "An adverb of manner like 'hard' goes after the verb, not between the subject and the verb.",
+        "2": "'Hardly' means 'almost not', so it gives the opposite meaning."
       }
     },
     {
@@ -2644,7 +2646,7 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Names of rivers take \"the\".",
+      "explanation": "We use 'the' with the names of rivers, seas and oceans: the Danube, the Atlantic.",
       "options": [
         "The Nile is longer than the Thames.",
         "Nile is longer than Thames.",
@@ -2652,8 +2654,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "Rivers take \"the\".",
-        "2": "\"Than\" is needed."
+        "1": "Names of rivers always take 'the': 'the Nile', 'the Thames'.",
+        "2": "Comparatives are followed by 'than', not 'that'."
       }
     },
     {
@@ -2665,7 +2667,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Everyone\" takes a singular verb.",
+      "explanation": "'Everyone', 'everybody' and 'everything' take a singular verb: Everybody is here.",
       "options": [
         "Everyone have finished the test.",
         "Everyone are finished the test.",
@@ -2673,8 +2675,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Everyone\" takes a singular verb.",
-        "1": "\"Are finished\" is a wrong form."
+        "0": "'Everyone' is singular, so it takes 'has', not 'have'.",
+        "1": "The present perfect uses 'has' + past participle, not 'are'; and 'everyone' is singular."
       }
     },
     {
@@ -2686,16 +2688,16 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Tell\" takes a person directly.",
+      "explanation": "Use 'say' with words like goodbye, hello and sorry, and add 'to' before the person: Say hello to your mum.",
       "options": [
-        "He said me the whole story.",
-        "He spoke me the whole story.",
-        "He told me the whole story."
+        "She said goodbye to everyone and left.",
+        "She told goodbye to everyone and left.",
+        "She said everyone goodbye and left."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "0": "\"Say\" cannot take a person directly.",
-        "1": "\"Speak\" does not take a story."
+        "1": "We 'say' words like 'goodbye', 'hello' and 'thank you'; we do not 'tell' them.",
+        "2": "'Say' cannot have the person directly after it; use 'say goodbye to someone'."
       }
     },
     {
@@ -2707,16 +2709,18 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Have never been\" is the present perfect.",
+      "explanation": "'Have gone to' means someone is there now; 'have been to' means they went and came back: Tom has gone to Spain (he is there now).",
       "options": [
-        "We have never been to Italy.",
-        "We have never be to Italy.",
-        "We never have been to Italy."
+        "My parents aren't at home. They've gone to the supermarket.",
+        "My parents aren't at home. They've been to the supermarket.",
+        "My parents aren't at home. They've went to the supermarket.",
+        "My parents aren't at home. They've go to the supermarket."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "The adverb goes between \"have\" and the participle.",
-        "1": "\"Be\" is not a participle."
+        "1": "'Have been to' means they went and came back, but they are not at home, so they are still there.",
+        "2": "'Went' is the past simple; after 'have' we need the past participle 'gone'.",
+        "3": "After 'have' we need the past participle 'gone', not the base verb."
       }
     },
     {
@@ -2728,7 +2732,7 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Information\" is uncountable.",
+      "explanation": "'Information' is uncountable: use 'some' or 'a piece of', never 'an' or -s: Can you give me some information?",
       "options": [
         "I'd like an information about the flat.",
         "I'd like some informations about the flat.",
@@ -2736,8 +2740,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Information\" is uncountable.",
-        "0": "This version is wrong in another way: \"Information\" is uncountable."
+        "1": "'Information' has no plural form, so 'informations' is wrong.",
+        "0": "'Information' is uncountable, so it cannot take 'an'."
       }
     },
     {
@@ -2749,7 +2753,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Second conditional: past simple + would.",
+      "explanation": "Second conditional for imaginary situations: if + past simple, would + base verb: If I won the lottery, I would travel.",
       "options": [
         "If I had more time, I would learn Spanish.",
         "If I have more time, I would learn Spanish.",
@@ -2757,8 +2761,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"Would\" is not used in the if-clause.",
-        "1": "This mixes first and second conditional."
+        "2": "We do not use 'would' in the if-clause; use the past simple 'had'.",
+        "1": "'Have' is a first conditional form but 'would' is second conditional; for an imaginary situation use 'had'."
       }
     },
     {
@@ -2769,17 +2773,19 @@
       "topics": [
         "passive-reported-speech"
       ],
-      "prompt": "Which sentence is correct?",
-      "explanation": "Backshift: will → would.",
+      "prompt": "Last year my neighbours said, 'We will help you with the garden.' Which sentence reports this correctly?",
+      "explanation": "In reported speech 'will' usually becomes 'would': She said, 'I will call.' → She said that she would call.",
       "options": [
-        "They said that they helped us.",
-        "They said that they would help us.",
-        "They said that they will help us."
+        "My neighbours said that they helped us with the garden.",
+        "My neighbours said that they would help us with the garden.",
+        "My neighbours said us that they would help us with the garden.",
+        "My neighbours told that they would help us with the garden."
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "In reported speech \"will\" becomes \"would\".",
-        "0": "This changes the meaning."
+        "0": "'Helped' changes the meaning: they promised to help in the future, they did not say they had helped.",
+        "2": "'Say' cannot have the person directly after it; use 'said' alone or 'told us'.",
+        "3": "'Tell' needs a person after it: 'told us that...'."
       }
     },
     {
@@ -2791,7 +2797,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Experience\" is uncountable when it means knowledge.",
+      "explanation": "'Experience' meaning skill or knowledge is uncountable and is followed by 'in': She has experience in marketing.",
       "options": [
         "He has a lot of experience in teaching.",
         "He has a lot of experience on teaching.",
@@ -2799,8 +2805,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "In this sense \"experience\" is uncountable.",
-        "1": "\"Experience in\" is the usual collocation."
+        "2": "When 'experience' means knowledge or skill, it is uncountable and has no plural.",
+        "1": "We have experience 'in' a job or activity, not 'on' it."
       }
     },
     {
@@ -2812,7 +2818,7 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"The number of ... has increased\".",
+      "explanation": "'The number of' + plural noun takes a singular verb: The number of tourists has grown.",
       "options": [
         "The number of cars on the roads has increased.",
         "The number of car on the roads has increased.",
@@ -2820,8 +2826,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"The number of\" takes a singular verb.",
-        "1": "A plural noun is needed."
+        "2": "The subject is 'the number', which is singular, so the verb is 'has'.",
+        "1": "After 'the number of' we need a plural noun: 'cars'."
       }
     },
     {
@@ -2833,16 +2839,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Was opened\" is the past passive.",
+      "explanation": "The past simple passive is 'was/were' + past participle: The castle was built in the 12th century.",
       "options": [
-        "The new library was open by the mayor last month.",
-        "The new library opened by the mayor last month.",
-        "The new library was opened last month."
+        "The bridge was built in 1890.",
+        "The bridge was build in 1890.",
+        "The bridge built in 1890.",
+        "The bridge has been built in 1890."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "1": "The passive needs \"was\".",
-        "0": "The passive needs a participle."
+        "1": "The passive needs the past participle 'built', not the base verb 'build'.",
+        "2": "Without 'was' the bridge seems to do the building; we need the passive 'was built'.",
+        "3": "With a finished time like 'in 1890' we use the past simple passive, not the present perfect."
       }
     },
     {
@@ -2854,16 +2862,16 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Neither of\" takes a singular verb.",
+      "explanation": "'Neither of' + plural noun means 'not one and not the other' and is followed by a positive verb: Neither of us was hungry.",
       "options": [
-        "Neither of the girls were late.",
+        "Neither of the girls weren't late.",
         "Neither of the girls was late.",
         "Neither of the girl was late."
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"Neither of\" usually takes a singular verb.",
-        "2": "A plural noun is needed."
+        "0": "'Neither' is already negative, so adding 'weren't' makes a double negative.",
+        "2": "After 'neither of the' we need a plural noun: 'girls'."
       }
     },
     {
@@ -2875,7 +2883,7 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Both\" takes a plural verb.",
+      "explanation": "'Both (of)' + plural noun takes a plural verb: Both of my brothers live in Rome.",
       "options": [
         "Both of my parent are teachers.",
         "Both my parents is teachers.",
@@ -2883,8 +2891,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Both\" takes a plural verb.",
-        "0": "\"Parents\" needs the plural."
+        "1": "'Both' refers to two people, so the verb must be plural: 'are'.",
+        "0": "After 'both of my' we need the plural noun 'parents'."
       }
     },
     {
@@ -2896,7 +2904,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Interested in\" is the fixed expression.",
+      "explanation": "'Interested' is always followed by 'in': Are you interested in history?",
       "options": [
         "I'm interested on photography.",
         "I'm interested in photography.",
@@ -2904,8 +2912,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"Interested on\" is not a correct collocation.",
-        "2": "\"Interested about\" is not the standard combination."
+        "0": "We are interested 'in' something, never 'on' it.",
+        "2": "'Interested about' is a common mistake; the adjective is always followed by 'in'."
       }
     },
     {
@@ -2917,7 +2925,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Anything\" is used after a negative verb.",
+      "explanation": "Use 'anything' after a negative verb, or 'nothing' with a positive verb: I didn't buy anything. / I bought nothing.",
       "options": [
         "I haven't got something to wear.",
         "I haven't got nothing to wear.",
@@ -2925,8 +2933,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "A double negative is incorrect.",
-        "0": "\"Something\" is used in positive sentences."
+        "1": "'Haven't' and 'nothing' are both negative, so this is a double negative.",
+        "0": "'Something' is used in positive sentences; after a negative verb use 'anything'."
       }
     },
     {
@@ -2938,16 +2946,16 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Suffer from\".",
+      "explanation": "We 'suffer from' an illness or a problem: My grandmother suffers from back pain.",
       "options": [
         "He suffers of a serious illness.",
-        "He suffers a serious illness from.",
+        "He suffers for a serious illness.",
         "He suffers from a serious illness."
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Suffer\" takes \"from\".",
-        "1": "The word order is incorrect."
+        "0": "'Suffer' is not followed by 'of'; for an illness we say 'suffer from'.",
+        "1": "'Suffer for' means to be punished because of something you did, not to have an illness."
       }
     },
     {
@@ -2959,7 +2967,7 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Much\" with uncountable nouns.",
+      "explanation": "Use 'much' with uncountable nouns in negatives and questions: We haven't got much time.",
       "options": [
         "There aren't much milk left.",
         "There isn't many milk left.",
@@ -2967,8 +2975,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Milk\" is uncountable.",
-        "1": "\"Many\" is for countable nouns."
+        "0": "'Milk' is uncountable, so the verb must be singular: 'isn't'.",
+        "1": "'Many' is for plural countable nouns; with 'milk' use 'much'."
       }
     },
     {
@@ -2980,7 +2988,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "The adjective goes before the noun.",
+      "explanation": "Adjectives go before the noun, and 'near' (not 'nearly') shows place: a big house near the park.",
       "options": [
         "They are building a new hospital nearly the river.",
         "They are building a hospital new near the river.",
@@ -2988,8 +2996,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "The adjective comes before the noun.",
-        "0": "\"Nearly\" is an adverb."
+        "1": "In English an adjective goes before the noun: 'a new hospital'.",
+        "0": "'Nearly' means 'almost'; for location we need the preposition 'near'."
       }
     },
     {
@@ -3001,7 +3009,7 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Accused of\" + gerund.",
+      "explanation": "'Accuse someone of' + -ing form; in the passive: He was accused of stealing the money.",
       "options": [
         "The company has accused of polluting the river.",
         "The company has been accused of polluting the river.",
@@ -3009,8 +3017,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Accuse\" is followed by \"of\" and a gerund.",
-        "0": "The passive needs \"been\"."
+        "2": "'Accuse' is followed by 'of' + -ing form, not 'to' + base verb.",
+        "0": "Without 'been' it means the company accused someone; the passive needs 'has been accused'."
       }
     },
     {
@@ -3022,16 +3030,18 @@
         "modal-verbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Should have\" + participle criticises the past.",
+      "explanation": "'Shouldn't have' + past participle says that a past action was a mistake: I shouldn't have stayed up so late.",
       "options": [
-        "You should had called me earlier.",
-        "You should have called me earlier.",
-        "You should call me earlier yesterday."
+        "You shouldn't have eaten so much cake.",
+        "You shouldn't have ate so much cake.",
+        "You shouldn't eaten so much cake.",
+        "You mustn't have eaten so much cake."
       ],
-      "correct": 1,
+      "correct": 0,
       "wrongReasons": {
-        "2": "\"Yesterday\" needs the past.",
-        "0": "After \"should\" use \"have\"."
+        "1": "'Ate' is the past simple; after 'have' we need the past participle 'eaten'.",
+        "2": "'Have' is missing; the structure is 'shouldn't have' + past participle.",
+        "3": "'Mustn't have' is not used to criticise a past action; use 'shouldn't have'."
       }
     },
     {
@@ -3043,7 +3053,7 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Every\" takes a singular noun.",
+      "explanation": "'Every' + singular noun + singular verb: Every room has a balcony.",
       "options": [
         "Every students have a book.",
         "Every student has a book.",
@@ -3051,8 +3061,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"Every\" is followed by a singular noun and verb.",
-        "2": "\"Every of\" is not used."
+        "0": "'Every' is followed by a singular noun and a singular verb: 'every student has'.",
+        "2": "We cannot say 'every of'; use 'every student' or 'each of the students'."
       }
     },
     {
@@ -3064,7 +3074,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Look forward to\".",
+      "explanation": "'Look forward to' + noun or -ing form means to feel happy about something in the future: We're looking forward to the trip.",
       "options": [
         "I'm looking forward for my holiday.",
         "I'm looking forward to my holiday.",
@@ -3072,8 +3082,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"To\" is missing.",
-        "0": "\"Forward\" takes \"to\"."
+        "2": "'To' is missing after 'forward'.",
+        "0": "The phrase is 'look forward to', not 'look forward for'."
       }
     },
     {
@@ -3085,7 +3095,7 @@
         "work-education-technology"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"If I were you, I would ...\".",
+      "explanation": "Use 'If I were you, I would...' to give advice: If I were you, I would take an umbrella.",
       "options": [
         "If I were you, I would apply for that job.",
         "If I am you, I would apply for that job.",
@@ -3093,8 +3103,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "With \"was\" the main clause should use \"would\".",
-        "1": "The unreal condition needs \"were\"."
+        "2": "After a past form in the if-clause, the main clause needs 'would', not 'will'.",
+        "1": "To give advice with an imaginary situation we use the past form: 'If I were you'."
       }
     },
     {
@@ -3106,7 +3116,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"At\" is used with clock times.",
+      "explanation": "Use 'at' with clock times: The shop opens at nine o'clock.",
       "options": [
         "The film starts in half past eight.",
         "The film starts at half past eight.",
@@ -3114,8 +3124,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"On\" is used with days.",
-        "0": "\"In\" is used with months and periods."
+        "2": "'On' is used with days and dates, not with clock times.",
+        "0": "'In' is used with months, years and parts of the day, not with clock times."
       }
     },
     {
@@ -3127,16 +3137,18 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Neither of\" is used for two things.",
+      "explanation": "Use 'neither of the' + plural noun, or 'neither' + singular noun, with a positive verb: Neither of the shops was open.",
       "options": [
-        "None of the answer is correct.",
         "Neither of the answers is correct.",
-        "Neither of the answers are correct."
+        "Neither of the answer is correct.",
+        "Neither of the answers isn't correct.",
+        "Neither answers is correct."
       ],
-      "correct": 1,
+      "correct": 0,
       "wrongReasons": {
-        "2": "\"Neither\" usually takes a singular verb.",
-        "0": "\"None of\" needs a plural noun."
+        "1": "After 'neither of the' we need a plural noun: 'answers'.",
+        "2": "'Neither' is already negative, so 'isn't' makes a double negative.",
+        "3": "Without 'of', 'neither' is followed by a singular noun: 'neither answer'."
       }
     },
     {
@@ -3148,7 +3160,7 @@
         "work-education-technology"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Wish\" + past perfect.",
+      "explanation": "Use 'wish' + past perfect to regret something in the past: I wish I had taken more photos.",
       "options": [
         "I wish I studied harder at school.",
         "I wish I would study harder at school.",
@@ -3156,8 +3168,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "A regret about the past needs the past perfect.",
-        "1": "\"Would\" is not used for this regret."
+        "0": "'I wish I studied' is about now; a regret about the past needs the past perfect 'had studied'.",
+        "1": "'Wish + would' is used to complain about other people's behaviour, not for your own past regrets."
       }
     },
     {
@@ -3169,7 +3181,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "The order is opinion, then size.",
+      "explanation": "When we use two adjectives, opinion comes before size: a beautiful big garden, a nice small car.",
       "options": [
         "They have a cottage lovely little.",
         "They have a lovely little cottage.",
@@ -3177,8 +3189,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "Opinion comes before size.",
-        "0": "The adjectives must come before the noun."
+        "2": "An opinion adjective like 'lovely' comes before a size adjective like 'little'.",
+        "0": "In English the adjectives must come before the noun 'cottage'."
       }
     },
     {
@@ -3190,7 +3202,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"In\" is used with years and cities.",
+      "explanation": "Use 'in' with years and with cities or countries: She was born in 2001 in Lisbon.",
       "options": [
         "He was born at 1998 in Madrid.",
         "He was born in 1998 at Madrid.",
@@ -3198,8 +3210,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"At\" is used with clock times.",
-        "1": "\"At\" is used with small places."
+        "0": "'At' is used with clock times, not years; we say 'in 1998'.",
+        "1": "We use 'in' with cities and countries, so 'in Madrid', not 'at Madrid'."
       }
     },
     {
@@ -3211,7 +3223,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Turn down\" means to refuse.",
+      "explanation": "'Turn down' means to refuse an offer or invitation: She turned down the job because the pay was low.",
       "options": [
         "They turned our offer down it.",
         "They turned up our offer.",
@@ -3219,8 +3231,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "The word order is incorrect.",
-        "1": "\"Turn up\" means to arrive or increase."
+        "0": "The pronoun 'it' is extra here; the object 'our offer' is already in the sentence.",
+        "1": "'Turn up' means to arrive or to make louder; it does not mean to refuse."
       }
     },
     {
@@ -3232,16 +3244,16 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"In the world\" is the usual phrase.",
+      "explanation": "We use 'do' for homework, jobs and tasks, and 'make' for things we create: do the shopping, make a cake.",
       "options": [
-        "My mother makes the best pasta in the world.",
-        "My mother cooks the best pasta of the world.",
-        "My mother does the best pasta in the world."
+        "I need to do my homework before dinner.",
+        "I need to make my homework before dinner.",
+        "I need to do my homeworks before dinner."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "The collocation is \"make pasta\".",
-        "1": "\"In the world\" is correct."
+        "1": "We 'do' homework, not 'make' it; 'make' is for creating things like a cake or a plan.",
+        "2": "'Homework' is uncountable, so it has no plural 's'."
       }
     },
     {
@@ -3253,7 +3265,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Reported questions use \"if\" and statement word order.",
+      "explanation": "Reported yes/no questions use 'if' + statement word order and a past tense: He asked me if I was ready.",
       "options": [
         "She asked me did I like the film.",
         "She asked me if I liked the film.",
@@ -3261,8 +3273,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "A reported question does not invert the verb.",
-        "2": "A reported question uses statement order."
+        "0": "In a reported question we do not use question word order; say 'if I liked'.",
+        "2": "After 'if' in a reported question we use statement order without 'did'."
       }
     },
     {
@@ -3274,16 +3286,18 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"The dentist's\" means the dentist's surgery.",
+      "explanation": "'The dentist's' means the dentist's surgery, and 'go' is followed by 'to': I'm going to the hairdresser's on Friday.",
       "options": [
-        "I'm go to the dentist's next week.",
-        "I'm going to the dentist next week's.",
-        "I'm going to the dentist's next week."
+        "I'm going to the dentist's next week.",
+        "I'm going at the dentist's next week.",
+        "I'm going to dentist's next week.",
+        "I'm go to the dentist's next week."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "1": "The apostrophe is in the wrong place.",
-        "0": "\"Going\" is needed after \"am\"."
+        "1": "After 'go' we use 'to' for a destination, not 'at'.",
+        "2": "We need 'the' before 'dentist's', as in 'the doctor's' or 'the hairdresser's'.",
+        "3": "The present continuous needs the -ing form: 'I'm going'."
       }
     },
     {
@@ -3295,16 +3309,16 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Since\" is followed by a point in time.",
+      "explanation": "Use 'since' + a point in time and 'for' + a length of time: since Monday, for three days.",
       "options": [
         "We've been waiting since nine o'clock.",
         "We've been waiting from nine o'clock.",
-        "We've been waiting for nine o'clock."
+        "We've been waiting since two hours."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"For\" is followed by a length of time.",
-        "1": "\"From\" needs an end point."
+        "1": "With a perfect tense we use 'since' for the starting point, not 'from'.",
+        "2": "'Since' needs a point in time; for a length of time say 'for two hours'."
       }
     },
     {
@@ -3316,7 +3330,7 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "No article is used for the purpose of the place.",
+      "explanation": "With places like prison, school, hospital and church we use no article when we mean their main purpose: She is in hospital.",
       "options": [
         "He went to the prison for ten years.",
         "He went to a prison for ten years.",
@@ -3324,8 +3338,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "Here we mean the state of being a prisoner.",
-        "1": "\"A prison\" refers to a building."
+        "0": "'The prison' means a specific building, for example when you visit it; for being a prisoner we use no article.",
+        "1": "'A prison' just means some prison building; for being a prisoner we say 'go to prison'."
       }
     },
     {
@@ -3337,7 +3351,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Interested\" describes how a person feels.",
+      "explanation": "'-ed' adjectives describe how people feel: I'm interested in music. '-ing' adjectives describe things: Music is interesting.",
       "options": [
         "I'm interest in learning Chinese.",
         "I'm interested in learning Chinese.",
@@ -3345,8 +3359,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Interesting\" describes the thing, not the person.",
-        "0": "\"Interest\" is a noun."
+        "2": "'Interesting' describes the thing that causes the feeling, not the person.",
+        "0": "'Interest' is a noun or a verb; to describe a feeling we need the adjective 'interested'."
       }
     },
     {
@@ -3358,7 +3372,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "The pronoun goes between \"pick\" and \"up\".",
+      "explanation": "With separable phrasal verbs, a pronoun goes between the verb and the particle: Turn it off. Pick me up.",
       "options": [
         "I'll pick you out at six.",
         "I'll pick up you at six.",
@@ -3366,8 +3380,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "With a pronoun, the pronoun goes between the verb and the particle.",
-        "0": "\"Pick out\" means to choose."
+        "1": "With a pronoun like 'you', it must go between 'pick' and 'up'.",
+        "0": "'Pick out' means to choose something from a group, not to collect someone."
       }
     },
     {
@@ -3379,7 +3393,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Told someone to + verb\".",
+      "explanation": "To report a command use 'tell' + person + 'to' + base verb: The teacher told us to sit down.",
       "options": [
         "He told me to wait outside.",
         "He told me wait outside.",
@@ -3387,8 +3401,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "A reported command needs \"to\".",
-        "2": "A reported command uses the infinitive."
+        "1": "A reported command needs 'to' before the verb: 'told me to wait'.",
+        "2": "A reported command uses 'to' + base verb, not the -ing form."
       }
     },
     {
@@ -3400,7 +3414,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Wish + past form.",
+      "explanation": "Use 'wish' + past form to talk about a present situation you want to be different: I wish I had more free time.",
       "options": [
         "I wish I will swim better.",
         "I wish I could swim better.",
@@ -3408,8 +3422,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "After \"wish\" the verb moves back.",
-        "0": "\"Will\" is not used after \"wish\"."
+        "2": "After 'wish' the verb goes back one tense, so 'can' becomes 'could'.",
+        "0": "We do not use 'will' after 'wish'; for a present wish we use a past form like 'could'."
       }
     },
     {
@@ -3421,7 +3435,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Second conditional.",
+      "explanation": "Second conditional questions: What would you do if + past simple? What would you buy if you had a million euros?",
       "options": [
         "What would you do if you will be rich?",
         "What would you do if you were rich?",
@@ -3429,8 +3443,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "With \"were\" the question needs \"would\".",
-        "0": "\"Will\" is not used in the if-clause."
+        "2": "With an imaginary 'if' clause ('were'), the main clause needs 'would', not 'will'.",
+        "0": "We do not use 'will' in the if-clause; for an imaginary situation use 'were'."
       }
     },
     {
@@ -3442,16 +3456,16 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Few\" is used with plural countable nouns.",
+      "explanation": "'Few' is used with plural countable nouns and means 'not many': There are few people here today.",
       "options": [
-        "There are little seats left.",
+        "There is few seats left.",
         "There are much seats left.",
         "There are few seats left."
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Little\" is used with uncountable nouns.",
-        "1": "\"Much\" is used with uncountable nouns."
+        "0": "'Seats' is plural, so we need 'there are', not 'there is'.",
+        "1": "'Much' is used with uncountable nouns; 'seats' is countable."
       }
     },
     {
@@ -3463,7 +3477,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"As ... as\" is used with the base form.",
+      "explanation": "Use 'as' + adjective + 'as' to say two things are equal: My bag is as heavy as yours.",
       "options": [
         "He is as taller as his father.",
         "He is so tall than his father.",
@@ -3471,8 +3485,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "After \"as ... as\" we use the base form.",
-        "1": "\"Than\" is not used after \"as ... as\"."
+        "0": "In 'as ... as' we use the normal adjective 'tall', not the comparative.",
+        "1": "'So ... than' is not correct; for equality we say 'as tall as'."
       }
     },
     {
@@ -3484,7 +3498,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Much better than\".",
+      "explanation": "Use 'much' before a comparative to make it stronger: This test was much easier than the last one.",
       "options": [
         "The hotel was much good than I expected.",
         "The hotel was much better than I expected.",
@@ -3492,8 +3506,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Better\" is already a comparative.",
-        "0": "The comparative is needed."
+        "2": "'Better' is already comparative, so we cannot add 'more'.",
+        "0": "To compare we need the comparative 'better', not 'good'."
       }
     },
     {
@@ -3505,16 +3519,18 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Both of the\" + plural noun.",
+      "explanation": "'Both' + plural noun + plural verb: Both buses were late.",
       "options": [
-        "Both of the girls is tall.",
-        "Both of the girl are tall.",
-        "Both of the girls are tall."
+        "Both cafés were closed, so we had lunch at home.",
+        "Both café were closed, so we had lunch at home.",
+        "Both the café was closed, so we had lunch at home.",
+        "The both cafés were closed, so we had lunch at home."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "1": "A plural noun is needed.",
-        "0": "\"Both\" takes a plural verb."
+        "1": "'Both' refers to two things, so the noun must be plural: 'cafés'.",
+        "2": "'Both' needs a plural noun and a plural verb: 'both cafés were'.",
+        "3": "'The' does not go before 'both'; say 'both cafés' or 'both the cafés'."
       }
     },
     {
@@ -3526,16 +3542,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"As ... as\" is used with the base form.",
+      "explanation": "'Just as ... as' says two things are exactly equal: The second film is just as good as the first.",
       "options": [
-        "She isn't so taller as her sister.",
-        "She isn't as tall than her sister.",
-        "She isn't as tall as her sister."
+        "This phone is just as expensive as the new model.",
+        "This phone is just as expensive than the new model.",
+        "This phone is just as more expensive as the new model.",
+        "This phone is just expensive as the new model."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "0": "After \"so ... as\" we use the base form.",
-        "1": "\"Than\" is not used after \"as\"."
+        "1": "After 'as' + adjective we use a second 'as', not 'than'.",
+        "2": "We do not use 'more' in 'as ... as'; use the normal adjective.",
+        "3": "The first 'as' is missing: 'just as expensive as'."
       }
     },
     {
@@ -3547,7 +3565,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Such a\" + adjective + noun.",
+      "explanation": "Use 'such a' + adjective + noun and 'so' + adjective alone: It was such a hot day. It was so hot.",
       "options": [
         "I've never seen so a beautiful place.",
         "I've never seen such a beautiful place.",
@@ -3555,8 +3573,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"So a\" is not used.",
-        "2": "\"Such\" comes before \"a\"."
+        "0": "We cannot say 'so a'; before 'a' + adjective + noun use 'such'.",
+        "2": "'Such' goes before 'a', and the adjective goes after it: 'such a beautiful place'."
       }
     },
     {
@@ -3568,7 +3586,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Some of\" + plural noun.",
+      "explanation": "'Some of' + my/the + plural noun talks about part of a group: Some of the students were late.",
       "options": [
         "Some of my friends live abroad.",
         "Some of my friend live abroad.",
@@ -3576,8 +3594,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "A plural noun is needed after \"some of my\".",
-        "2": "\"Some of\" is the usual structure."
+        "1": "After 'some of my' we need a plural noun: 'friends'.",
+        "2": "To talk about part of a group we use 'some of', not 'some from'."
       }
     },
     {
@@ -3589,7 +3607,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Suggest\" + gerund.",
+      "explanation": "'Suggest' is followed by the -ing form: She suggested taking a taxi.",
       "options": [
         "He suggested to go to the cinema.",
         "He suggested going to the cinema.",
@@ -3597,8 +3615,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"Suggest\" is followed by a gerund.",
-        "2": "The base form does not follow \"suggest\"."
+        "0": "'Suggest' is not followed by 'to' + verb; use the -ing form.",
+        "2": "'Suggest' cannot be followed by the base verb alone; use 'going'."
       }
     },
     {
@@ -3609,8 +3627,8 @@
       "topics": [
         "phrasal-collocations-idioms"
       ],
-      "prompt": "Which sentence is correct?",
-      "explanation": "\"Look after\" means to care for.",
+      "prompt": "Which sentence says that he took care of his younger brother?",
+      "explanation": "'Look after' means to take care of someone or something: Can you look after my cat this weekend?",
       "options": [
         "He looked after his younger brother.",
         "He looked at his younger brother.",
@@ -3618,8 +3636,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Look at\" means to direct your eyes.",
-        "2": "\"Look for\" means to search."
+        "1": "'Look at' means to turn your eyes towards someone, not to take care of them.",
+        "2": "'Look for' means to try to find someone, not to take care of them."
       }
     },
     {
@@ -3631,7 +3649,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Present passive: are + past participle.",
+      "explanation": "Present simple passive: am/is/are + past participle: These cars are made in Germany.",
       "options": [
         "These shirts made in Portugal.",
         "These shirts are making in Portugal.",
@@ -3639,8 +3657,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Are\" is missing.",
-        "1": "The shirts do not make."
+        "0": "Without 'are' there is no passive verb, so the sentence is incomplete.",
+        "1": "'Are making' is active and means the shirts make something; use the passive 'are made'."
       }
     },
     {
@@ -3652,16 +3670,18 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Second conditional.",
+      "explanation": "Second conditional for an imaginary situation now: if + past simple, would + base verb: If I had a garden, I would grow vegetables.",
       "options": [
-        "If I have more time, I would visit the museum.",
-        "If I would have more time, I would visit the museum.",
-        "If I had more time, I would visit the museum."
+        "If we lived near the sea, we would go swimming every day.",
+        "If we would live near the sea, we would go swimming every day.",
+        "If we lived near the sea, we will go swimming every day.",
+        "If we live near the sea, we would go swimming every day."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "1": "The if-clause uses the past simple.",
-        "0": "This mixes conditionals."
+        "1": "We do not use 'would' in the if-clause; use the past simple 'lived'.",
+        "2": "With the past simple in the if-clause, the main clause needs 'would', not 'will'.",
+        "3": "'Live' is present, but 'would' needs an imaginary past form: 'If we lived'."
       }
     },
     {
@@ -3673,16 +3693,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"As ... as\" is used with the base form.",
+      "explanation": "'Not as ... as' means 'less ... than': The test wasn't as hard as I expected.",
       "options": [
-        "I'm not so tall than my brother.",
-        "I'm not as taller as my brother.",
-        "I'm not as tall as my brother."
+        "My new flat isn't as big as my old one.",
+        "My new flat isn't as bigger as my old one.",
+        "My new flat isn't as big than my old one.",
+        "My new flat isn't big as my old one."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "1": "After \"as ... as\" we use the base form.",
-        "0": "\"Than\" is not used after \"as ... as\"."
+        "1": "In 'as ... as' we use the normal adjective 'big', not the comparative.",
+        "2": "After 'as big' we need a second 'as', not 'than'.",
+        "3": "The first 'as' is missing: 'isn't as big as'."
       }
     },
     {
@@ -3694,7 +3716,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"So ... that\" expresses a result.",
+      "explanation": "Use 'so' + adjective + 'that' to show a result: It was so cold that the lake froze.",
       "options": [
         "The film was such boring that we left.",
         "The film was too boring that we left.",
@@ -3702,8 +3724,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Such\" needs a noun phrase.",
-        "1": "\"Too\" is not followed by \"that\"."
+        "0": "'Such' needs a noun after the adjective; with an adjective alone use 'so'.",
+        "1": "'Too' is followed by 'to' + verb, not by a 'that' clause."
       }
     },
     {
@@ -3715,7 +3737,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Superlatives take \"the\".",
+      "explanation": "Short adjectives make the superlative with 'the' + -est: the longest river, the oldest city.",
       "options": [
         "Mount Everest is the most high mountain in the world.",
         "Mount Everest is highest mountain in the world.",
@@ -3723,8 +3745,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "Short adjectives take -est.",
-        "1": "A superlative needs \"the\"."
+        "0": "'High' is a short adjective, so its superlative is 'highest', not 'most high'.",
+        "1": "A superlative needs 'the' before it: 'the highest'."
       }
     },
     {
@@ -3736,7 +3758,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Himself\" is used when subject and object are the same.",
+      "explanation": "Use a reflexive pronoun when the subject and the object are the same person: She cut herself.",
       "options": [
         "He hurt his while playing football.",
         "He hurt him while playing football.",
@@ -3744,8 +3766,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Him\" would refer to another person.",
-        "0": "\"His\" needs a noun."
+        "1": "'Him' would mean he hurt another person, not his own body.",
+        "0": "'His' must be followed by a noun, for example 'his leg'."
       }
     },
     {
@@ -3757,7 +3779,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Arrive in\" a city and \"on\" a day.",
+      "explanation": "Use 'arrive in' with cities and countries, and 'on' with days: We arrived in Berlin on Monday.",
       "options": [
         "We arrived at Paris on Sunday.",
         "We arrived to Paris in Sunday.",
@@ -3765,8 +3787,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "Both prepositions are wrong.",
-        "0": "\"Arrive at\" is used with smaller places."
+        "1": "'Arrive' is never followed by 'to', and with days we use 'on', not 'in'.",
+        "0": "With cities we use 'arrive in', not 'arrive at'."
       }
     },
     {
@@ -3778,16 +3800,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"If it hadn't been for\" = without.",
+      "explanation": "Third conditional for an imaginary past: if + past perfect, would have + past participle: If you had asked me, I would have helped.",
       "options": [
-        "If it hadn't been for you, I would have failed.",
-        "If it wasn't for you, I would have failed.",
-        "If it hadn't been for you, I would fail."
+        "If we had left earlier, we wouldn't have missed the train.",
+        "If we would have left earlier, we wouldn't have missed the train.",
+        "If we had left earlier, we wouldn't have miss the train.",
+        "If we had leave earlier, we wouldn't have missed the train."
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "A third conditional needs the past perfect.",
-        "2": "This mixes past and present."
+        "1": "We do not use 'would' in the if-clause; use the past perfect 'had left'.",
+        "2": "After 'wouldn't have' we need the past participle 'missed'.",
+        "3": "The past perfect needs the past participle 'left', not the base verb."
       }
     },
     {
@@ -3799,16 +3823,18 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Boring\" describes what causes the feeling.",
+      "explanation": "Use '-ed' adjectives for how people feel and '-ing' adjectives for the thing: The match was exciting, so the fans were excited.",
       "options": [
-        "The lesson was really bored.",
-        "The lesson was really bore.",
-        "The lesson was really boring."
+        "We were very excited about the trip.",
+        "We were very exciting about the trip.",
+        "We were very excite about the trip.",
+        "We were very excitement about the trip."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "0": "\"Bored\" describes how a person feels.",
-        "1": "\"Bore\" is a verb."
+        "1": "'Exciting' describes the thing that causes the feeling, like the trip, not the people.",
+        "2": "'Excite' is a verb; after 'were very' we need an adjective.",
+        "3": "'Excitement' is a noun; after 'very' we need an adjective."
       }
     },
     {
@@ -3820,7 +3846,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Too ... to\" expresses excess.",
+      "explanation": "'Too' + adjective + 'to' + base verb means something is more than we can accept: This bag is too heavy to carry.",
       "options": [
         "The soup is too hot for eating it.",
         "The soup is too hot to eat.",
@@ -3828,8 +3854,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Too\" goes before the adjective.",
-        "0": "\"Too ... to\" is followed by an infinitive."
+        "2": "'Too' goes before the adjective: 'too hot'.",
+        "0": "After 'too' + adjective we use 'to' + base verb, not 'for' + -ing, and no 'it'."
       }
     },
     {
@@ -3841,7 +3867,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"As ... as\" shows equality.",
+      "explanation": "Use 'not as' + adjective + 'as' to compare: I'm not as busy as I was last week.",
       "options": [
         "I'm not as more tired as I was yesterday.",
         "I'm not as tired as I was yesterday.",
@@ -3849,8 +3875,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"As ... as\" is used with the base form, not \"than\".",
-        "0": "\"More\" cannot be used with \"as ... as\"."
+        "2": "'So ... than' is not a correct structure; use 'as tired as'.",
+        "0": "We do not use 'more' inside 'as ... as'."
       }
     },
     {
@@ -3862,7 +3888,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Depend on\" is the fixed combination.",
+      "explanation": "'Depend' is always followed by 'on': It depends on the weather.",
       "options": [
         "I depend on my parents for money.",
         "I depend of my parents for money.",
@@ -3870,8 +3896,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Depend of\" is not correct.",
-        "2": "\"Depend from\" is not correct."
+        "1": "'Depend' is followed by 'on', not 'of'.",
+        "2": "'Depend from' is a common mistake; the preposition is 'on'."
       }
     },
     {
@@ -3883,16 +3909,18 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Arrive at\" is used for places.",
+      "explanation": "We say 'get to' a place, 'arrive at/in' a place and 'reach' a place: We reached the hotel at midnight.",
       "options": [
-        "The train arrives at the station at six.",
-        "The train arrives to the station at six.",
-        "The train arrives in the station at six."
+        "We got to the airport two hours before our flight.",
+        "We got at the airport two hours before our flight.",
+        "We reached to the airport two hours before our flight.",
+        "We arrived to the airport two hours before our flight."
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Arrive\" is not followed by \"to\".",
-        "2": "\"In the station\" suggests inside the building."
+        "1": "'Get' meaning 'arrive' is followed by 'to', not 'at'.",
+        "2": "'Reach' takes a direct object, so there is no 'to': 'reached the airport'.",
+        "3": "'Arrive' is never followed by 'to'; say 'arrived at the airport'."
       }
     },
     {
@@ -3904,7 +3932,7 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Fond of\" + gerund.",
+      "explanation": "'Be fond of' + noun or -ing form means to like something: He is fond of cooking.",
       "options": [
         "She is fond to dance.",
         "She is fond with dancing.",
@@ -3912,8 +3940,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Fond\" is followed by \"of\" and a gerund.",
-        "1": "\"Fond\" takes \"of\"."
+        "0": "'Fond' is followed by 'of' + -ing form, not 'to' + verb.",
+        "1": "'Fond with' is a common mistake; the preposition is 'of'."
       }
     },
     {
@@ -3925,7 +3953,7 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Run out of\" = have no more.",
+      "explanation": "'Run out of' something means to have none left: We've run out of coffee.",
       "options": [
         "We ran off of petrol.",
         "We ran out of petrol.",
@@ -3933,8 +3961,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Of\" is missing.",
-        "0": "\"Run off\" has a different meaning."
+        "2": "'Run out' needs 'of' before the thing: 'ran out of petrol'.",
+        "0": "'Run off' means to leave quickly; it does not mean to have none left."
       }
     },
     {
@@ -3946,16 +3974,16 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Look forward to\" is the fixed phrase.",
+      "explanation": "'Fill in' a form means to write the information in the spaces: Please fill in your name and address.",
       "options": [
-        "I'm looking forward to the holidays.",
-        "I'm looking forward at the holidays.",
-        "I'm looking forward the holidays."
+        "Please fill in this form before you see the doctor.",
+        "Please fill on this form before you see the doctor.",
+        "Please fill up this form before you see the doctor."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"To\" is missing.",
-        "1": "\"Forward\" takes \"to\"."
+        "1": "'Fill on' is not a phrasal verb in English.",
+        "2": "'Fill up' means to make a container full, for example a glass or a car's tank, not to write on a form."
       }
     },
     {
@@ -3967,7 +3995,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Disappointed\" describes how I felt.",
+      "explanation": "'Disappointed' describes how a person feels; 'disappointing' describes the thing: The film was disappointing, so we were disappointed.",
       "options": [
         "I was disappointed with the result.",
         "I was disappointing with the result.",
@@ -3975,8 +4003,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Disappointing\" describes what causes the feeling.",
-        "2": "A participle is needed."
+        "1": "'Disappointing' describes the thing that causes the feeling, like the result, not the person.",
+        "2": "'Disappoint' is a verb; after 'was' we need the adjective 'disappointed'."
       }
     },
     {
@@ -3988,16 +4016,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Decide to\" + verb.",
+      "explanation": "'Agree' is followed by 'to' + base verb: She agreed to help me.",
       "options": [
-        "He decided to leave.",
-        "He decided leave.",
-        "He decided leaving."
+        "They agreed to meet at the station.",
+        "They agreed meeting at the station.",
+        "They agreed meet at the station.",
+        "They agreed to meeting at the station."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"Decide\" is followed by \"to + verb\".",
-        "1": "\"Decide\" needs \"to\"."
+        "1": "'Agree' is followed by 'to' + base verb, not the -ing form.",
+        "2": "'To' is missing between 'agreed' and the verb.",
+        "3": "After 'agree to' we use the base verb 'meet', not the -ing form."
       }
     },
     {
@@ -4009,7 +4039,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Which\" refers to things.",
+      "explanation": "Use 'which' or 'that' after a thing: The bike which I bought is red.",
       "options": [
         "The book what I lent you is mine.",
         "The book which I lent you is mine.",
@@ -4017,8 +4047,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"What\" is not a relative pronoun for things.",
-        "2": "\"Who\" refers to people."
+        "0": "'What' cannot follow a noun as a relative pronoun; use 'which' or 'that'.",
+        "2": "'Who' refers to people, and a book is a thing."
       }
     },
     {
@@ -4030,16 +4060,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "After \"smell\" we use an adjective.",
+      "explanation": "After sense verbs like smell, taste, look and sound we use an adjective: This soup tastes good.",
       "options": [
         "It smells deliciously.",
-        "It smells delicate.",
+        "It smells of delicious.",
         "It smells delicious."
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "After verbs of the senses we use an adjective.",
-        "1": "\"Delicate\" means fragile."
+        "0": "After 'smell' meaning 'have a smell' we use an adjective, not an adverb.",
+        "1": "'Smell of' is followed by a noun, for example 'smells of garlic'; 'delicious' is an adjective."
       }
     },
     {
@@ -4051,7 +4081,7 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Any\" is used in negative sentences.",
+      "explanation": "Use 'any' in negative sentences and questions: We don't have any eggs.",
       "options": [
         "I don't have no brothers.",
         "I don't have any brothers.",
@@ -4059,8 +4089,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Some\" is not used after a negative verb.",
-        "0": "A double negative is incorrect."
+        "2": "'Some' is used in positive sentences; after a negative verb use 'any'.",
+        "0": "'Don't' and 'no' are both negative, so this is a double negative."
       }
     },
     {
@@ -4072,7 +4102,7 @@
         "work-education-technology"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Present perfect passive: has been + past participle.",
+      "explanation": "Present perfect passive: has/have been + past participle: The flight has been cancelled.",
       "options": [
         "The meeting has been postponed until next week.",
         "The meeting has been postpone until next week.",
@@ -4080,8 +4110,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "The passive needs \"been\".",
-        "1": "A past participle is needed."
+        "2": "Without 'been' it means the meeting postponed something; the passive needs 'has been postponed'.",
+        "1": "After 'has been' we need the past participle 'postponed'."
       }
     },
     {
@@ -4093,7 +4123,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Lend\" means to give temporarily.",
+      "explanation": "'Lend' means to give something for a short time; 'borrow' means to take it: Can you lend me your car? Can I borrow your car?",
       "options": [
         "Can you lent me some money until Friday?",
         "Can you lend me some money until Friday?",
@@ -4101,8 +4131,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Borrow\" means to take.",
-        "0": "After \"can\" we use the base form."
+        "2": "'Borrow' means to take something from someone; to give it we use 'lend'.",
+        "0": "After 'can' we use the base verb 'lend', not the past form."
       }
     },
     {
@@ -4114,16 +4144,18 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Information\" is uncountable.",
+      "explanation": "'Furniture' is uncountable: use 'some' or 'a piece of', never 'a' or -s: We bought some furniture.",
       "options": [
-        "I need informations about the course.",
-        "I need some information about the course.",
-        "I need an information about the course."
+        "We need some new furniture for the living room.",
+        "We need some new furnitures for the living room.",
+        "We need a new furniture for the living room.",
+        "We need many new furniture for the living room."
       ],
-      "correct": 1,
+      "correct": 0,
       "wrongReasons": {
-        "2": "\"Information\" is uncountable.",
-        "0": "\"Information\" has no plural."
+        "1": "'Furniture' is uncountable, so it has no plural 's'.",
+        "2": "'Furniture' is uncountable, so it cannot take 'a'; say 'a piece of furniture'.",
+        "3": "'Many' is for plural countable nouns; with 'furniture' use 'some' or 'a lot of'."
       }
     },
     {
@@ -4135,16 +4167,16 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Lend\" means to give temporarily.",
+      "explanation": "We 'borrow' something 'from' someone and 'lend' something 'to' someone: I lent my bike to Sara.",
       "options": [
-        "Could you borrow me your dictionary?",
-        "Could you lent me your dictionary?",
-        "Could you lend me your dictionary?"
+        "I borrowed this dictionary from the library.",
+        "I lent this dictionary from the library.",
+        "I borrowed this dictionary to the library."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "0": "\"Borrow\" means to take temporarily.",
-        "1": "After \"could\" use the base form."
+        "1": "'Lend' means to give something to someone; when you take it from a place, use 'borrow from'.",
+        "2": "We 'borrow' something 'from' a person or place, not 'to' it."
       }
     },
     {
@@ -4156,16 +4188,16 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "After \"to\" we use an object pronoun.",
+      "explanation": "After a preposition we use an object pronoun (me, him, her, us, them): Come with us.",
       "options": [
         "I gave the book to her.",
-        "I gave the book at she.",
+        "I gave the book to hers.",
         "I gave the book to she."
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"At\" is not used here and \"she\" is a subject pronoun.",
-        "2": "After a preposition we use an object pronoun."
+        "1": "'Hers' is a possessive pronoun meaning 'her thing'; after 'to' we need the object pronoun 'her'.",
+        "2": "'She' is a subject pronoun; after a preposition we use the object pronoun 'her'."
       }
     },
     {
@@ -4177,7 +4209,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Must show\".",
+      "explanation": "'Must' + base verb expresses a rule or obligation: All visitors must sign in at reception.",
       "options": [
         "Passengers must to show their passports at the gate.",
         "Passengers must showing their passports at the gate.",
@@ -4185,8 +4217,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Must\" is followed by the base form.",
-        "1": "This version is wrong in another way: \"Must\" is followed by the base form."
+        "0": "'Must' is followed by the base verb without 'to'.",
+        "1": "'Must' is never followed by the -ing form; use the base verb 'show'."
       }
     },
     {
@@ -4197,17 +4229,19 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Which sentence is correct?",
-      "explanation": "\"Forget\" or \"leave\" fits a known place.",
+      "prompt": "Which sentence says that you didn't bring your umbrella because it is still at home?",
+      "explanation": "Use 'leave' to say you forgot to take something from a place: I left my keys in the car.",
       "options": [
-        "I forgot my umbrella at home.",
+        "I left my umbrella at home.",
         "I lost my umbrella at home.",
-        "I missed my umbrella at home."
+        "I missed my umbrella at home.",
+        "I let my umbrella at home."
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Lose\" does not go with a known place.",
-        "2": "\"Miss\" means to fail to catch."
+        "1": "'Lose' means you cannot find something; you know exactly where the umbrella is.",
+        "2": "'Miss' means to fail to catch or to feel sad without something; it does not mean to forget it.",
+        "3": "'Let' means to allow; the verb for forgetting something in a place is 'leave'."
       }
     },
     {
@@ -4219,16 +4253,16 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Police\" is plural.",
+      "explanation": "'The police' always takes a plural verb: The police have arrested two men.",
       "options": [
-        "The police are looking at the thief.",
+        "The police are look for the thief.",
         "The police is looking for the thief.",
         "The police are looking for the thief."
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Police\" takes a plural verb.",
-        "0": "\"Look at\" has a different meaning."
+        "0": "The present continuous needs the -ing form 'looking' after 'are'.",
+        "1": "'Police' is always a plural noun, so it takes 'are'."
       }
     },
     {
@@ -4240,7 +4274,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Because of\" is followed by a noun.",
+      "explanation": "'Because of' is followed by a noun, and 'because' by a clause: We stayed in because of the storm.",
       "options": [
         "The flight was delayed by cause of the fog.",
         "The flight was delayed because of the fog.",
@@ -4248,8 +4282,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"By cause of\" is not an expression.",
-        "2": "The passive needs a participle."
+        "0": "'By cause of' is not an English expression; use 'because of'.",
+        "2": "The passive needs the past participle 'delayed', not the base verb."
       }
     },
     {
@@ -4261,7 +4295,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Make progress\" is the standard collocation.",
+      "explanation": "'Progress' is uncountable and goes with 'make': He has made good progress this term.",
       "options": [
         "She made a lot of progress last year.",
         "She made a lot of progresses last year.",
@@ -4269,8 +4303,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Progress\" is uncountable.",
-        "2": "The collocation is \"make progress\"."
+        "1": "'Progress' is uncountable, so it has no plural 's'.",
+        "2": "We 'make' progress, not 'do' progress."
       }
     },
     {
@@ -4282,7 +4316,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Look forward to\" + gerund.",
+      "explanation": "'Look forward to' + -ing form; it is a common ending for emails: I look forward to seeing you.",
       "options": [
         "I look forward hearing from you.",
         "I look forward to hear from you.",
@@ -4290,8 +4324,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"To\" is a preposition here, so a gerund follows.",
-        "0": "\"To\" is missing."
+        "1": "In 'look forward to', 'to' is a preposition, so it is followed by the -ing form.",
+        "0": "'To' is missing: the phrase is 'look forward to'."
       }
     },
     {
@@ -4303,16 +4337,16 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Run out of\" means to have none left.",
+      "explanation": "We get on and get off buses, trains and planes, but get into and get out of cars and taxis.",
       "options": [
-        "We ran off of milk.",
-        "We ran out milk.",
-        "We ran out of milk."
+        "We got off the bus at the last stop.",
+        "We got down the bus at the last stop.",
+        "We got out the bus at the last stop."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "1": "\"Of\" is missing after \"run out\".",
-        "0": "\"Run off\" means to leave quickly."
+        "1": "'Get down' is not used for leaving a bus; we say 'get off'.",
+        "2": "'Get out' needs 'of' and is used for cars and taxis: 'get out of the car'."
       }
     },
     {
@@ -4324,7 +4358,7 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Since\" + present perfect.",
+      "explanation": "Use the present perfect with 'since' for a period up to now: I haven't eaten meat since 2020.",
       "options": [
         "I haven't seen a doctor since last year.",
         "I didn't see a doctor since last year.",
@@ -4332,8 +4366,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Since\" needs the present perfect.",
-        "2": "\"Saw\" is not a participle."
+        "1": "With 'since' up to now we need the present perfect, not the past simple.",
+        "2": "'Saw' is the past simple; after 'haven't' we need the past participle 'seen'."
       }
     },
     {
@@ -4345,16 +4379,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "'Whose' shows possession and can be used for people, places and things: That's the hotel whose pool is on the roof.",
       "options": [
-        "This is the girl who's bag was stolen.",
-        "This is the girl whose bag was stolen.",
-        "This is the girl which bag was stolen."
+        "That's the restaurant whose chef was on TV.",
+        "That's the restaurant who's chef was on TV.",
+        "That's the restaurant which chef was on TV.",
+        "That's the restaurant that's chef was on TV."
       ],
-      "correct": 1,
+      "correct": 0,
       "wrongReasons": {
-        "0": "\"Who's\" means \"who is\".",
-        "2": "\"Which\" does not show possession."
+        "1": "'Who's' means 'who is' or 'who has', so it cannot show possession.",
+        "2": "'Which' cannot show possession here; use 'whose'.",
+        "3": "'That's' means 'that is'; to show possession we need 'whose'."
       }
     },
     {
@@ -4366,7 +4402,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Present perfect passive: has been + past participle.",
+      "explanation": "Present perfect passive: has/have been + past participle: The tickets have already been sold.",
       "options": [
         "The cake has already been eaten.",
         "The cake has already eaten.",
@@ -4374,8 +4410,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "The cake cannot eat.",
-        "2": "\"Has\" is missing."
+        "1": "Without 'been' it means the cake ate something; the passive needs 'has been eaten'.",
+        "2": "'Has' is missing; the present perfect passive is 'has been' + past participle."
       }
     },
     {
@@ -4387,16 +4423,16 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Wait for\" is the fixed combination.",
+      "explanation": "We 'wait for' someone or something, and 'wait at' a place: I'm waiting for Tom at the station.",
       "options": [
-        "I'm waiting the bus for.",
+        "I'm waiting the bus.",
         "I'm waiting for the bus.",
         "I'm waiting at the bus."
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "The word order is incorrect.",
-        "2": "\"Wait at\" is followed by a place."
+        "0": "'Wait' needs 'for' before the person or thing you are expecting.",
+        "2": "'Wait at' is followed by a place, like 'at the bus stop', not the bus itself."
       }
     },
     {
@@ -4408,7 +4444,7 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Superlatives take \"the\".",
+      "explanation": "Superlatives take 'the': She is the youngest person in the office.",
       "options": [
         "He is best player in the team.",
         "He is the best player in the team.",
@@ -4416,8 +4452,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "A superlative needs \"the\".",
-        "2": "\"A\" cannot go with a superlative."
+        "0": "A superlative needs 'the' before it: 'the best'.",
+        "2": "We use 'the', not 'a', with superlatives."
       }
     },
     {
@@ -4429,7 +4465,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Enough\" goes after the adjective.",
+      "explanation": "'Enough' goes after an adjective and before a noun: She is tall enough. We have enough chairs.",
       "options": [
         "He is enough old to drive.",
         "He is too old to drive.",
@@ -4437,8 +4473,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Enough\" goes after the adjective.",
-        "1": "This changes the meaning."
+        "0": "'Enough' goes after an adjective, not before it.",
+        "1": "'Too old' means he is older than the limit, which is the opposite meaning."
       }
     },
     {
@@ -4450,7 +4486,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Despite\" is followed by a noun.",
+      "explanation": "'Despite' is followed by a noun or -ing form, not a clause: Despite the cold, they swam in the sea.",
       "options": [
         "Despite the rain, we went for a walk.",
         "Although the rain, we went for a walk.",
@@ -4458,8 +4494,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"Despite\" is not followed by \"of\".",
-        "1": "\"Although\" needs a clause."
+        "2": "'Despite' is never followed by 'of'; 'in spite of' has 'of'.",
+        "1": "'Although' is followed by a full clause, for example 'Although it was raining'."
       }
     },
     {
@@ -4471,16 +4507,18 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"The number ... has increased\".",
+      "explanation": "The verb agrees with the main noun of the subject, not the noun after 'of': The cost of flights has risen.",
       "options": [
-        "The number of cars has increased.",
-        "The number of cars have increased.",
-        "The number of cars has been increase."
+        "The price of vegetables has gone up.",
+        "The price of vegetables have gone up.",
+        "The price of vegetables has went up.",
+        "The price of vegetables has go up."
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"The number of\" takes a singular verb.",
-        "2": "\"Been\" needs a participle."
+        "1": "The subject is 'the price', which is singular, so the verb is 'has'.",
+        "2": "'Went' is the past simple; after 'has' we need the past participle 'gone'.",
+        "3": "After 'has' we need the past participle 'gone', not the base verb."
       }
     },
     {
@@ -4492,16 +4530,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Neither of\" takes a singular verb.",
+      "explanation": "'Neither of' + my/the + plural noun is followed by a positive verb: Neither of my friends likes jazz.",
       "options": [
-        "Neither of my parents drives.",
-        "Neither of my parents drive.",
-        "Neither of my parent drives."
+        "Neither of my parents can drive.",
+        "Neither of my parents can't drive.",
+        "Neither of my parent can drive.",
+        "Neither my parents can drive."
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Neither of\" usually takes a singular verb.",
-        "2": "A plural noun is needed."
+        "1": "'Neither' is already negative, so 'can't' makes a double negative.",
+        "2": "After 'neither of my' we need a plural noun: 'parents'.",
+        "3": "Before 'my' + noun we need 'neither of'."
       }
     },
     {
@@ -4513,7 +4553,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "The passive is formed with \"be\" + past participle.",
+      "explanation": "The passive is 'be' + past participle, with 'by' for the cause: The tree was hit by lightning.",
       "options": [
         "The window was broken by a stone.",
         "The window broke by a stone.",
@@ -4521,8 +4561,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Broke\" is active; the passive needs \"was broken\".",
-        "2": "The passive needs the past participle."
+        "1": "'Broke' is active; to show what caused it with 'by', we need the passive 'was broken'.",
+        "2": "The passive needs the past participle 'broken', not the base verb."
       }
     },
     {
@@ -4534,16 +4574,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Irregular participle: steal – stole – stolen.",
+      "explanation": "The past simple passive is 'was/were' + past participle: The parcels were sent yesterday.",
       "options": [
-        "My bag was stolen last week.",
-        "My bag stolen last week.",
-        "My bag was stole last week."
+        "The letters were delivered this morning.",
+        "The letters were deliver this morning.",
+        "The letters delivered this morning.",
+        "The letters was delivered this morning."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "The passive needs the past participle \"stolen\".",
-        "1": "\"Was\" is missing."
+        "1": "The passive needs the past participle 'delivered', not the base verb.",
+        "2": "Without 'were' there is no passive verb, and letters cannot deliver themselves.",
+        "3": "'Letters' is plural, so we need 'were', not 'was'."
       }
     },
     {
@@ -4555,16 +4597,16 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Have been travelling\".",
+      "explanation": "Use the present perfect continuous + 'for' for an activity that started in the past and is still going on: She's been studying for two hours.",
       "options": [
         "We've been travelling for three weeks.",
         "We have travel for three weeks.",
-        "We are travelling for three weeks."
+        "We have been travelled for three weeks."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"For three weeks\" needs a perfect form.",
-        "1": "After \"have\" use a participle."
+        "1": "After 'have' we need a past participle or 'been' + -ing, not the base verb.",
+        "2": "The present perfect continuous needs the -ing form: 'have been travelling'."
       }
     },
     {
@@ -4576,7 +4618,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Near the airport\".",
+      "explanation": "Singular countable nouns need an article, and 'near' shows location: We had lunch at a café near the beach.",
       "options": [
         "We stayed in a hotel nearly the airport.",
         "We stayed at hotel near the airport.",
@@ -4584,8 +4626,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Nearly\" is an adverb.",
-        "1": "An article is needed."
+        "0": "'Nearly' means 'almost'; for location we use 'near'.",
+        "1": "'Hotel' is a countable noun, so it needs an article: 'a hotel'."
       }
     },
     {
@@ -4597,16 +4639,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Second conditional: past simple + would.",
+      "explanation": "Second conditional questions: would + subject + verb + if + past form: What would you do if you could fly?",
       "options": [
-        "If I would have a car, I would drive to work.",
-        "If I have a car, I would drive to work.",
-        "If I had a car, I would drive to work."
+        "Where would you live if you could choose any country?",
+        "Where will you live if you could choose any country?",
+        "Where would you live if you would choose any country?",
+        "Where would you live if you can choose any country?"
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "0": "\"Would\" is not used in the if-clause.",
-        "1": "This mixes first and second conditional."
+        "1": "With 'could' in the if-clause the situation is imaginary, so the main clause needs 'would'.",
+        "2": "We do not use 'would' in the if-clause; use 'could' or a past form.",
+        "3": "'Can' is present; an imaginary situation needs the past form 'could'."
       }
     },
     {
@@ -4618,7 +4662,7 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "No article is used with meals.",
+      "explanation": "We use no article with breakfast, lunch and dinner in general: We have lunch at one.",
       "options": [
         "We have a breakfast at eight.",
         "We have breakfast at eight.",
@@ -4626,8 +4670,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "With meals in general we do not use \"the\".",
-        "0": "With meals in general we do not use \"a\"."
+        "2": "We do not use 'the' with the names of meals in general.",
+        "0": "We do not use 'a' with the names of meals in general."
       }
     },
     {
@@ -4639,7 +4683,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Afraid of\" is the fixed expression.",
+      "explanation": "'Afraid' is followed by 'of': My son is afraid of the dark.",
       "options": [
         "She's afraid of spiders.",
         "She's afraid from spiders.",
@@ -4647,8 +4691,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "\"Afraid from\" is not a correct collocation.",
-        "2": "\"Afraid with\" is not a correct collocation."
+        "1": "'Afraid' is followed by 'of', not 'from'.",
+        "2": "'Afraid with' is not used; the preposition is 'of'."
       }
     },
     {
@@ -4660,16 +4704,16 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Were given\" is passive.",
+      "explanation": "Verbs like 'give' can have the person as the subject of the passive: I was given a prize.",
       "options": [
         "The patients were given medicine.",
         "The patients were given a medicines.",
-        "The patients gave medicine."
+        "The patients were give medicine."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "The passive is needed.",
-        "1": "\"Medicine\" is uncountable here."
+        "1": "'A' cannot go with a plural noun, and here 'medicine' is uncountable.",
+        "2": "The passive needs the past participle 'given', not the base verb."
       }
     },
     {
@@ -4681,16 +4725,18 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"The children\" refers to the specific children.",
+      "explanation": "Use 'the' when there is only one of something in that place: the centre of the town, the top of the hill.",
       "options": [
-        "A children are in the garden.",
-        "The children are in the garden.",
-        "Children are in the garden."
+        "My sister lives in the centre of the city.",
+        "My sister lives in centre of the city.",
+        "My sister lives in a centre of the city.",
+        "My sister lives in the centre of city."
       ],
-      "correct": 1,
+      "correct": 0,
       "wrongReasons": {
-        "2": "Here we mean specific children, so \"the\" is needed.",
-        "0": "\"A\" cannot be used with a plural noun."
+        "1": "'Centre' is a countable noun and needs an article: 'the centre'.",
+        "2": "A city has only one centre, so we use 'the', not 'a'.",
+        "3": "In 'the centre of the city' we also need 'the' before 'city'."
       }
     },
     {
@@ -4702,7 +4748,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Bump into\" means to meet by chance.",
+      "explanation": "'Bump into' someone means to meet them by chance: I bumped into my teacher at the supermarket.",
       "options": [
         "I bumped into an old friend yesterday.",
         "I bumped at an old friend yesterday.",
@@ -4710,8 +4756,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"Bump on\" is not a phrasal verb.",
-        "1": "\"Bump at\" is not a phrasal verb."
+        "2": "'Bump on' is not used for meeting someone; the phrasal verb is 'bump into'.",
+        "1": "'Bump at' is not a phrasal verb in English."
       }
     },
     {
@@ -4723,7 +4769,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"A piece of advice\" is the correct phrase.",
+      "explanation": "'Advice' is uncountable; for one item say 'a piece of advice': She gave me some good advice.",
       "options": [
         "It's a very useful pieces of advice.",
         "It's a very useful piece of advice.",
@@ -4731,8 +4777,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Advice\" is uncountable and cannot take \"a\".",
-        "0": "\"Piece\" is singular here."
+        "2": "'Advice' is uncountable, so it cannot take 'a'; say 'a piece of advice'.",
+        "0": "After 'a' we need the singular 'piece'."
       }
     },
     {
@@ -4744,7 +4790,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Everyone\" takes a singular verb.",
+      "explanation": "'Everyone' takes a singular verb, but we often use 'their' to refer back to it: Everyone has their own room.",
       "options": [
         "Everyone have to bring their own food.",
         "Everyone has to bring their own food.",
@@ -4752,8 +4798,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "\"Everyone\" takes a singular verb.",
-        "2": "\"Theirs\" cannot be followed by a noun."
+        "0": "'Everyone' is singular, so it takes 'has', not 'have'.",
+        "2": "'Theirs' stands alone without a noun; before 'food' use 'their'."
       }
     },
     {
@@ -4765,7 +4811,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Anywhere\" is used after a negative verb.",
+      "explanation": "Use 'anywhere' after a negative verb and in questions: I didn't go anywhere last weekend.",
       "options": [
         "I can't find my keys nowhere.",
         "I can't find my keys anywhere.",
@@ -4773,8 +4819,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "A double negative is incorrect.",
-        "2": "\"Somewhere\" is used in positive sentences."
+        "0": "'Can't' and 'nowhere' are both negative, so this is a double negative.",
+        "2": "'Somewhere' is used in positive sentences; after a negative verb use 'anywhere'."
       }
     },
     {
@@ -4786,7 +4832,7 @@
         "modal-verbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Can't have\" + past participle.",
+      "explanation": "'Can't have' + past participle says something in the past is impossible: He can't have seen me; he wasn't there.",
       "options": [
         "She can't have finished already.",
         "She can't finished already.",
@@ -4794,8 +4840,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "After \"can't\" use \"have\".",
-        "1": "\"Have\" is missing."
+        "2": "After a modal we use the base verb 'have', not 'has'.",
+        "1": "After 'can't' for a past deduction we need 'have' + past participle."
       }
     },
     {
@@ -4807,16 +4853,16 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Himself\" emphasises doing something alone.",
+      "explanation": "A reflexive pronoun after the verb can mean 'without help': I painted the room myself.",
       "options": [
         "He did the work himself.",
-        "He did the work his.",
+        "He did the work by him.",
         "He did the work him."
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"Him\" is an object pronoun and does not mean \"alone\".",
-        "1": "\"His\" must be followed by a noun."
+        "1": "'By him' would mean another person; to mean 'alone' we say 'by himself'.",
+        "2": "'Him' is an object pronoun and does not mean 'alone'."
       }
     },
     {
@@ -4828,7 +4874,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"If I were you\".",
+      "explanation": "Use 'If I were you, I'd...' to give advice: If I were you, I'd call her.",
       "options": [
         "If I would be you, I'd apologise.",
         "If I am you, I'd apologise.",
@@ -4836,8 +4882,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Would\" is not used in the if-clause.",
-        "1": "The advice structure needs \"were\"."
+        "0": "We do not use 'would' in the if-clause; the advice structure is 'If I were you'.",
+        "1": "'Am' is a real present form; to imagine being someone else we use 'were'."
       }
     },
     {
@@ -4849,16 +4895,18 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Information\" is uncountable.",
+      "explanation": "'Luggage' is uncountable, so we ask 'How much luggage?' and say 'a bag' or 'a suitcase' for one item.",
       "options": [
-        "She gave me some information.",
-        "She gave me an information.",
-        "She gave me some informations."
+        "How much luggage have you got?",
+        "How many luggages have you got?",
+        "How many luggage have you got?",
+        "How much luggages have you got?"
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"Information\" is uncountable.",
-        "1": "This version is wrong in another way: \"Information\" is uncountable."
+        "1": "'Luggage' is uncountable, so it has no plural 's' and we ask 'how much'.",
+        "2": "'How many' is for plural countable nouns; 'luggage' is uncountable.",
+        "3": "'Luggage' is uncountable, so it never takes 's'."
       }
     },
     {
@@ -4870,7 +4918,7 @@
         "work-education-technology"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Interested in\" + gerund.",
+      "explanation": "'Interested in' + -ing form: He is interested in starting his own business.",
       "options": [
         "I'm interested on applying for the job.",
         "I'm interested in applying for the job.",
@@ -4878,8 +4926,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Interested in\" is followed by a gerund.",
-        "0": "\"Interested\" takes \"in\"."
+        "2": "After 'interested' we normally use 'in' + -ing form to talk about something we would like to do.",
+        "0": "'Interested' is followed by 'in', not 'on'."
       }
     },
     {
@@ -4891,7 +4939,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"It's a pity that\" is the fixed expression.",
+      "explanation": "'It's a pity (that)' + clause means 'it's sad': It's a pity you missed the party.",
       "options": [
         "It's a pity that she can't come.",
         "This is a pity that she can't come.",
@@ -4899,8 +4947,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"It\" is used for this expression.",
-        "1": "\"It's a pity\" is the fixed expression."
+        "2": "'There is' introduces things that exist; the expression is 'It's a pity'.",
+        "1": "In this fixed expression we use 'it', not 'this', before 'a pity that'."
       }
     },
     {
@@ -4912,16 +4960,18 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "We use \"the\" with musical instruments.",
+      "explanation": "Use 'a/an' before jobs: She is a doctor. He is an architect.",
       "options": [
-        "She plays guitar in a band.",
-        "She plays a guitar in a band.",
-        "She plays the guitar in a band."
+        "My brother is an engineer and my sister is a nurse.",
+        "My brother is engineer and my sister is nurse.",
+        "My brother is a engineer and my sister is a nurse.",
+        "My brother is an engineer and my sister is an nurse."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "0": "With musical instruments we normally use \"the\".",
-        "1": "\"A guitar\" does not describe playing the instrument."
+        "1": "In English we need 'a' or 'an' before a job after 'is'.",
+        "2": "'Engineer' starts with a vowel sound, so we need 'an'.",
+        "3": "'Nurse' starts with a consonant sound, so we need 'a'."
       }
     },
     {
@@ -4932,8 +4982,8 @@
       "topics": [
         "work-education-technology"
       ],
-      "prompt": "Which sentence is correct?",
-      "explanation": "\"Hand in\" means to submit.",
+      "prompt": "Which sentence says that the students must give their essays to the teacher?",
+      "explanation": "'Hand in' means to give your work to a teacher or an office: Please hand in your forms at reception.",
       "options": [
         "The students must hand out their essays by Friday.",
         "The students must hand in their essays by Friday.",
@@ -4941,8 +4991,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "\"Hand on\" means to pass to another person.",
-        "0": "\"Hand out\" means to distribute."
+        "2": "'Hand on' means to pass something to the next person; it is not used for giving work to a teacher.",
+        "0": "'Hand out' means to give things to everyone in a group, as a teacher does with worksheets."
       }
     },
     {
@@ -4954,16 +5004,16 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Arrive in\" + city.",
+      "explanation": "We 'miss' a bus, train or plane when we arrive too late to catch it: Hurry or we'll miss the train.",
       "options": [
-        "They arrived at London on Tuesday.",
-        "They arrived in London on Tuesday.",
-        "They arrived to London on Tuesday."
+        "I missed the bus, so I was late for work.",
+        "I lost the bus, so I was late for work.",
+        "I failed the bus, so I was late for work."
       ],
-      "correct": 1,
+      "correct": 0,
       "wrongReasons": {
-        "2": "\"Arrive\" does not take \"to\".",
-        "0": "\"Arrive at\" is for small places."
+        "1": "'Lose' means you cannot find something; when you arrive too late for a bus, you 'miss' it.",
+        "2": "'Fail' is used for exams or tasks, not for transport."
       }
     },
     {
@@ -4975,16 +5025,16 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Interested in\" is the fixed combination.",
+      "explanation": "'Keen on' something means you like it a lot: She is very keen on photography.",
       "options": [
-        "She is interested at modern art.",
-        "She is interested on modern art.",
-        "She is interested in modern art."
+        "Are you keen on football?",
+        "Are you keen of football?",
+        "Are you keen in football?"
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "1": "\"Interested on\" is not correct.",
-        "0": "\"Interested at\" is not correct."
+        "1": "'Keen' is followed by 'on', not 'of' (as in 'fond of').",
+        "2": "'Keen in' is not used; the preposition is 'on'."
       }
     },
     {
@@ -4996,7 +5046,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "The superlative of short adjectives takes -est.",
+      "explanation": "Use the superlative to compare one thing with the whole group: She is the fastest runner in the school.",
       "options": [
         "He is the taller boy in the class.",
         "He is the tallest boy in the class.",
@@ -5004,8 +5054,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "Short adjectives take -est.",
-        "0": "\"Taller\" compares only two."
+        "2": "'Tall' is a short adjective, so its superlative is 'tallest', not 'most tall'.",
+        "0": "'Taller' compares two people; for one person in a group we need the superlative 'the tallest'."
       }
     },
     {
@@ -5017,7 +5067,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Too ... to\" is followed by an infinitive.",
+      "explanation": "'Too' + adjective + 'to' + base verb: It's too late to call him now.",
       "options": [
         "It's too cold for go out.",
         "It's too cold that we go out.",
@@ -5025,8 +5075,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"For\" is followed by a noun or gerund.",
-        "1": "\"Too ... that\" is not used."
+        "0": "After 'too' + adjective we need 'to' + base verb, not 'for' + verb.",
+        "1": "'Too' is not followed by a 'that' clause; use 'too cold to go out'."
       }
     },
     {
@@ -5038,16 +5088,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"That\" introduces a defining relative clause.",
+      "explanation": "Use 'who' or 'that' for people in a relative clause: The woman who works here is very kind.",
       "options": [
-        "The book who I bought yesterday is great.",
-        "The book that I bought yesterday is great.",
-        "The book what I bought yesterday is great."
+        "The man who lives next door is a firefighter.",
+        "The man which lives next door is a firefighter.",
+        "The man what lives next door is a firefighter.",
+        "The man who he lives next door is a firefighter."
       ],
-      "correct": 1,
+      "correct": 0,
       "wrongReasons": {
-        "2": "\"What\" is not a relative pronoun for things.",
-        "0": "\"Who\" refers to people."
+        "1": "'Which' is for things; for a person we use 'who' or 'that'.",
+        "2": "'What' is not a relative pronoun after a noun.",
+        "3": "'Who' is already the subject of 'lives', so we do not add 'he'."
       }
     },
     {
@@ -5059,7 +5111,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Third conditional: past perfect + would have.",
+      "explanation": "Third conditional: if + past perfect, would have + past participle: If it had snowed, we would have gone skiing.",
       "options": [
         "If she had told me, I would have helped her.",
         "If she had told me, I would help her.",
@@ -5067,8 +5119,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "A third conditional needs the past perfect.",
-        "1": "This mixes past and present."
+        "2": "A third conditional needs the past perfect in the if-clause: 'had told'.",
+        "1": "This sentence talks about the past, so the main clause needs 'would have helped'."
       }
     },
     {
@@ -5080,7 +5132,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Take after\" means to resemble.",
+      "explanation": "'Take after' means to look or behave like an older family member: He takes after his grandfather.",
       "options": [
         "She takes up her mother.",
         "She takes over her mother.",
@@ -5088,8 +5140,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Take over\" means to assume control.",
-        "0": "\"Take up\" means to start a hobby."
+        "1": "'Take over' means to take control of something, like a company.",
+        "0": "'Take up' means to start a hobby; it does not describe being similar to someone."
       }
     },
     {
@@ -5101,7 +5153,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Take care of\" is the standard collocation.",
+      "explanation": "'Take care of' someone means to look after them: Who takes care of your dog when you travel?",
       "options": [
         "He always makes care of his little sister.",
         "He always takes care of his little sister.",
@@ -5109,8 +5161,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "The collocation is \"take care of\".",
-        "2": "This version is wrong in another way: The collocation is \"take care of\"."
+        "0": "We do not 'make care'; the collocation is 'take care of'.",
+        "2": "'Do care of' is not English; we always say 'take care of'."
       }
     },
     {
@@ -5122,7 +5174,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"By\" introduces the doer.",
+      "explanation": "In a passive sentence 'by' introduces who did the action: The film was directed by a woman from Chile.",
       "options": [
         "The book was written by a young author.",
         "The book was written of a young author.",
@@ -5130,8 +5182,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "2": "\"From\" does not introduce the author.",
-        "1": "\"Of\" does not introduce the author."
+        "2": "'From' does not introduce the doer in a passive sentence; use 'by'.",
+        "1": "In a passive sentence the person who did the action is introduced by 'by', not 'of'."
       }
     },
     {
@@ -5143,7 +5195,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Married to\" is standard.",
+      "explanation": "We are 'married to' someone and 'get married to' someone: She got married to a Scottish man.",
       "options": [
         "Jack is married with Sophie.",
         "Jack is married by Sophie.",
@@ -5151,8 +5203,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Married with\" is not standard English.",
-        "1": "\"By\" is not used here."
+        "0": "'Married with' is a common learner mistake; we say 'married to' a person.",
+        "1": "'Married by' would mean the person who did the ceremony, like a priest."
       }
     },
     {
@@ -5164,7 +5216,7 @@
         "prepositions"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"The matter with\" asks about a problem.",
+      "explanation": "'What's the matter with...?' asks what the problem is: What's the matter with your car?",
       "options": [
         "What's the matter to you?",
         "What's the matter of you?",
@@ -5172,8 +5224,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Matter of\" is not used here.",
-        "0": "\"Matter to\" has a different meaning."
+        "1": "'The matter of you' is not English; we ask 'What's the matter with you?'",
+        "0": "'Matter to' means to be important to someone, as in 'It doesn't matter to me'."
       }
     },
     {
@@ -5185,16 +5237,16 @@
         "articles-determiners"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Homework\" is uncountable.",
+      "explanation": "'Homework' is uncountable: use 'a lot of' or 'much', never 'many' or -s: I haven't got much homework.",
       "options": [
-        "He has much homework of tonight.",
+        "He has many homework tonight.",
         "He has a lot of homeworks tonight.",
         "He has a lot of homework tonight."
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"Homework\" is uncountable.",
-        "0": "\"Much of\" is not used here."
+        "0": "'Many' is used with plural countable nouns; 'homework' is uncountable.",
+        "1": "'Homework' is uncountable, so it has no plural 's'."
       }
     },
     {
@@ -5206,7 +5258,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Be used to\" + gerund.",
+      "explanation": "'Be used to' + -ing means something is normal for you: She is used to working at night.",
       "options": [
         "I'm used to travelling alone.",
         "I'm used to travel alone.",
@@ -5214,8 +5266,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "In \"be used to\", \"to\" is a preposition.",
-        "2": "\"Used\" needs -d."
+        "1": "In 'be used to', 'to' is a preposition, so it is followed by the -ing form.",
+        "2": "The expression is 'be used to', with -d."
       }
     },
     {
@@ -5227,16 +5279,16 @@
         "passive-reported-speech"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Passive and backshift: was told that ... was.",
+      "explanation": "With 'tell' the person can be the subject of a passive verb: We were told to wait outside.",
       "options": [
         "I told that the shop was closed.",
         "I was told that the shop was closed.",
-        "I was told that the shop is closed."
+        "I was said that the shop was closed."
       ],
       "correct": 1,
       "wrongReasons": {
-        "0": "This active sentence needs a receiver.",
-        "2": "In this reported sentence \"is\" should be \"was\"."
+        "0": "'Tell' needs a person after it, so this active sentence is incomplete.",
+        "2": "'Say' cannot have the person as the subject of the passive; use 'I was told'."
       }
     },
     {
@@ -5248,7 +5300,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Not to touch\".",
+      "explanation": "To report a negative request use 'ask/tell' + person + 'not to' + base verb: He told us not to be late.",
       "options": [
         "The guide asked us don't touch the paintings.",
         "The guide asked us to not touching the paintings.",
@@ -5256,8 +5308,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "The negative infinitive is \"not to touch\".",
-        "0": "A reported command uses the infinitive."
+        "1": "The negative form is 'not to' + base verb: 'not to touch'.",
+        "0": "A reported request uses 'not to' + base verb, not 'don't'."
       }
     },
     {
@@ -5269,16 +5321,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "The superlative of \"good\" is \"best\".",
+      "explanation": "'Good' and 'bad' have irregular forms: good – better – best, bad – worse – worst.",
       "options": [
-        "He is the most good player in the world.",
-        "He is the goodest player in the world.",
-        "He is the best player in the world."
+        "This is the most bad film I've ever seen.",
+        "This is the baddest film I've ever seen.",
+        "This is the worse film I've ever seen.",
+        "This is the worst film I've ever seen."
       ],
-      "correct": 2,
+      "correct": 3,
       "wrongReasons": {
-        "1": "\"Good\" has an irregular superlative.",
-        "0": "This version is wrong in another way: \"Good\" has an irregular superlative."
+        "0": "'Bad' has an irregular superlative, so we do not use 'most bad'.",
+        "1": "'Baddest' is not standard English; the superlative of 'bad' is 'worst'.",
+        "2": "'Worse' is the comparative; with 'the' and 'ever' we need the superlative 'worst'."
       }
     },
     {
@@ -5290,7 +5344,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Was fully booked\" is the passive.",
+      "explanation": "'Fully booked' means there are no free rooms or seats: Sorry, the restaurant is fully booked tonight.",
       "options": [
         "The hotel was fully booked, so we stayed at a hostel.",
         "The hotel was fully booking, so we stayed at a hostel.",
@@ -5298,8 +5352,8 @@
       ],
       "correct": 0,
       "wrongReasons": {
-        "1": "The passive needs the past participle.",
-        "2": "The adverb is in the wrong place."
+        "1": "'Booking' is active; the hotel did not book anything, so we need 'booked'.",
+        "2": "'Fully' goes after 'was', between the verb and the participle."
       }
     },
     {
@@ -5311,16 +5365,18 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Look forward to\".",
+      "explanation": "We say 'at the seaside' and 'go to the seaside': We stayed at the seaside for a week.",
       "options": [
-        "I'm looking forward the weekend.",
-        "I look forward on the weekend.",
-        "I'm looking forward to the weekend."
+        "We're spending the weekend at the seaside.",
+        "We're spending the weekend on the seaside.",
+        "We're spending the weekend in the seaside.",
+        "We're spending the weekend to the seaside."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "0": "\"To\" is missing.",
-        "1": "\"Look forward\" takes \"to\"."
+        "1": "'On' is used with 'the coast' or 'the beach', not with 'the seaside'.",
+        "2": "We do not say 'in the seaside'; the expression is 'at the seaside'.",
+        "3": "'To' shows movement towards a place and does not go with 'spend'."
       }
     },
     {
@@ -5332,7 +5388,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Was cancelled\" is the past passive.",
+      "explanation": "Past simple passive: was/were + past participle: The concert was cancelled because of the storm.",
       "options": [
         "The meeting cancelled because of the snow.",
         "The meeting was cancel because of the snow.",
@@ -5340,8 +5396,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "The passive needs a participle.",
-        "0": "A meeting cannot cancel itself."
+        "1": "The passive needs the past participle 'cancelled', not the base verb.",
+        "0": "Without 'was' it means the meeting cancelled something; the passive needs 'was cancelled'."
       }
     },
     {
@@ -5353,7 +5409,7 @@
         "modal-verbs"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "Modal + base form.",
+      "explanation": "'Must be' can show that we are sure something is true: You've worked all day, so you must be hungry.",
       "options": [
         "You must to be tired.",
         "You must being tired.",
@@ -5361,8 +5417,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "0": "\"Must\" is followed by the base form.",
-        "1": "This version is wrong in another way: \"Must\" is followed by the base form."
+        "0": "'Must' is followed by the base verb without 'to'.",
+        "1": "'Must' is never followed by the -ing form; use 'be'."
       }
     },
     {
@@ -5374,16 +5430,18 @@
         "everyday-life"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Be used to\" + gerund.",
+      "explanation": "'Not be used to' + -ing means something is new or strange for you: I'm not used to driving on the left.",
       "options": [
-        "I'm used to live alone.",
-        "I'm used living alone.",
-        "I'm used to living alone."
+        "She isn't used to getting up so early.",
+        "She isn't used to get up so early.",
+        "She doesn't used to getting up so early.",
+        "She isn't use to getting up so early."
       ],
-      "correct": 2,
+      "correct": 0,
       "wrongReasons": {
-        "0": "In \"be used to\", \"to\" is a preposition.",
-        "1": "\"To\" is missing."
+        "1": "In 'be used to', 'to' is a preposition, so the verb must be in the -ing form.",
+        "2": "'Be used to' is made negative with 'isn't', not 'doesn't'.",
+        "3": "The expression is 'be used to', with -d."
       }
     },
     {
@@ -5395,7 +5453,7 @@
         "verb-tenses"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "The present perfect continuous stresses duration.",
+      "explanation": "Use the present perfect continuous + 'for' to say how long an action has been happening up to now: I've been studying for two hours.",
       "options": [
         "I waited for you since an hour.",
         "I am waiting for you for an hour.",
@@ -5403,8 +5461,8 @@
       ],
       "correct": 2,
       "wrongReasons": {
-        "1": "\"For an hour\" up to now needs a perfect form.",
-        "0": "\"Since\" is followed by a point in time."
+        "1": "'For an hour' up to now needs the present perfect continuous, not the present continuous.",
+        "0": "'Since' is followed by a point in time; with 'an hour' use 'for' and a perfect form."
       }
     },
     {
@@ -5416,7 +5474,7 @@
         "society-health-environment"
       ],
       "prompt": "Which sentence is correct?",
-      "explanation": "\"Allergic to\".",
+      "explanation": "'Allergic' is followed by 'to': My brother is allergic to nuts.",
       "options": [
         "She is allergic of cats.",
         "She is allergic to cats.",
@@ -5424,8 +5482,8 @@
       ],
       "correct": 1,
       "wrongReasons": {
-        "2": "The adjective takes \"to\".",
-        "0": "This version is wrong in another way: The adjective takes \"to\"."
+        "2": "'Allergic with' is not used; the preposition is 'to'.",
+        "0": "'Allergic' is followed by 'to', not 'of'."
       }
     }
   ]
