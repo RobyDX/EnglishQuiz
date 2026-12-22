@@ -124,7 +124,10 @@
           "homework",
           "already"
         ]
-      ]
+      ],
+      "wrongReasons": {
+        "she has finished already her homework": "Already does not go between the verb and its object. Put it before the past participle (has already finished) or at the end."
+      }
     },
     {
       "id": "b1-wo-005",
@@ -135,7 +138,7 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "Yet is used in negatives and usually goes at the end. They haven't arrived yet.",
+      "explanation": "Yet is used in negatives and questions and usually goes at the end of the sentence. They haven't arrived yet.",
       "words": [
         "They",
         "haven't",
@@ -238,7 +241,10 @@
           "to",
           "Scotland"
         ]
-      ]
+      ],
+      "wrongReasons": {
+        "my brother has been never to scotland": "Never goes before the past participle: has never been, not has been never."
+      }
     },
     {
       "id": "b1-wo-008",
@@ -304,7 +310,10 @@
           "washing",
           "machine"
         ]
-      ]
+      ],
+      "wrongReasons": {
+        "we have bought just a new washing machine": "Just goes between have and the past participle: have just bought."
+      }
     },
     {
       "id": "b1-wo-011",
@@ -1150,7 +1159,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "Present passive with a plural or uncountable subject: is/are + past participle. Coffee is grown in Brazil.",
+      "explanation": "Rice is uncountable, so the present passive uses is + past participle. Coffee is grown in Brazil.",
       "words": [
         "Rice",
         "is",
@@ -1171,16 +1180,6 @@
           "parts",
           "of",
           "Asia"
-        ],
-        [
-          "In",
-          "many",
-          "parts",
-          "of",
-          "Asia",
-          "rice",
-          "is",
-          "grown"
         ]
       ]
     },
@@ -3089,7 +3088,10 @@
           "little",
           "brother"
         ]
-      ]
+      ],
+      "wrongReasons": {
+        "she looks her little brother after on saturdays": "Look after cannot be separated: the object always comes after the whole verb (look after her brother)."
+      }
     },
     {
       "id": "b1-wo-098",
@@ -3122,7 +3124,10 @@
           "the",
           "station"
         ]
-      ]
+      ],
+      "wrongReasons": {
+        "can you pick up me at the station": "With a pronoun (me, it, them) the pronoun must go between the verb and the particle: pick me up, not pick up me."
+      }
     },
     {
       "id": "b1-wo-099",
@@ -3767,7 +3772,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The woman who works in the bakery is my cousin.\"",
+      "explanation": "Who introduces a clause about a person and comes right after the noun; the main verb (is) comes after the clause. The man who lives here is my uncle.",
       "words": [
         "who",
         "woman",
@@ -3804,7 +3809,7 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The company is planning to launch a new product next month.\"",
+      "explanation": "Plan is followed by to + base verb, and the time phrase goes at the end or the start. We are planning to open a new shop.",
       "words": [
         "The",
         "new",
@@ -3831,6 +3836,19 @@
           "product",
           "next",
           "month"
+        ],
+        [
+          "Next",
+          "month",
+          "the",
+          "company",
+          "is",
+          "planning",
+          "to",
+          "launch",
+          "a",
+          "new",
+          "product"
         ]
       ]
     },
@@ -3843,29 +3861,33 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"My bike has been stolen from outside the school.\"",
+      "explanation": "Present perfect passive: has/have + been + past participle. The windows have been cleaned.",
       "words": [
-        "the",
-        "My",
-        "been",
-        "bike",
-        "outside",
-        "from",
+        "Our",
+        "car",
         "has",
-        "school",
-        "stolen"
+        "been",
+        "repaired",
+        "at",
+        "the",
+        "garage",
+        "near",
+        "the",
+        "station"
       ],
       "solutions": [
         [
-          "My",
-          "bike",
+          "Our",
+          "car",
           "has",
           "been",
-          "stolen",
-          "from",
-          "outside",
+          "repaired",
+          "at",
           "the",
-          "school"
+          "garage",
+          "near",
+          "the",
+          "station"
         ]
       ]
     },
@@ -3878,7 +3900,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They moved to a bigger flat because they needed more space.\"",
+      "explanation": "Because + clause gives the reason; it can go after or before the main clause. She stayed in bed because she was ill.",
       "words": [
         "space",
         "moved",
@@ -3905,6 +3927,19 @@
           "needed",
           "more",
           "space"
+        ],
+        [
+          "Because",
+          "they",
+          "needed",
+          "more",
+          "space",
+          "they",
+          "moved",
+          "to",
+          "a",
+          "bigger",
+          "flat"
         ]
       ]
     },
@@ -3917,20 +3952,20 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"If I had more time, I would learn to play the piano.\"",
+      "explanation": "Second conditional for an unreal present situation: if + past simple, would + base verb. If I had a car, I would drive to work.",
       "words": [
-        "had",
         "If",
         "I",
-        "play",
-        "I",
-        "the",
+        "had",
         "more",
-        "to",
-        "time,",
+        "time",
+        "I",
+        "would",
         "learn",
-        "piano",
-        "would"
+        "to",
+        "play",
+        "the",
+        "piano"
       ],
       "solutions": [
         [
@@ -3938,7 +3973,7 @@
           "I",
           "had",
           "more",
-          "time,",
+          "time",
           "I",
           "would",
           "learn",
@@ -3946,6 +3981,20 @@
           "play",
           "the",
           "piano"
+        ],
+        [
+          "I",
+          "would",
+          "learn",
+          "to",
+          "play",
+          "the",
+          "piano",
+          "if",
+          "I",
+          "had",
+          "more",
+          "time"
         ]
       ]
     },
@@ -3958,7 +4007,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We had to call off the match because of the rain.\"",
+      "explanation": "Call off means cancel; it is separable, so call off the match and call the match off are both correct. They called off the party.",
       "words": [
         "We",
         "the",
@@ -3985,6 +4034,45 @@
           "of",
           "the",
           "rain"
+        ],
+        [
+          "We",
+          "had",
+          "to",
+          "call",
+          "the",
+          "match",
+          "off",
+          "because",
+          "of",
+          "the",
+          "rain"
+        ],
+        [
+          "Because",
+          "of",
+          "the",
+          "rain",
+          "we",
+          "had",
+          "to",
+          "call",
+          "off",
+          "the",
+          "match"
+        ],
+        [
+          "Because",
+          "of",
+          "the",
+          "rain",
+          "we",
+          "had",
+          "to",
+          "call",
+          "the",
+          "match",
+          "off"
         ]
       ]
     },
@@ -3997,7 +4085,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Can you turn the music down a little, please?\"",
+      "explanation": "Turn down (make quieter) is separable: turn the music down or turn down the music. Please can go at the end of a request.",
       "words": [
         "please",
         "music",
@@ -4020,6 +4108,17 @@
           "a",
           "little,",
           "please"
+        ],
+        [
+          "Can",
+          "you",
+          "turn",
+          "down",
+          "the",
+          "music",
+          "a",
+          "little,",
+          "please"
         ]
       ]
     },
@@ -4032,7 +4131,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She has been looking after her grandmother since January.\"",
+      "explanation": "Present perfect continuous (has been + -ing) with since for an action that started in the past and continues now. He has been working here since May.",
       "words": [
         "looking",
         "January",
@@ -4067,16 +4166,21 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She can't have forgotten about the meeting yet.\"",
+      "explanation": "Can't have + past participle shows you are sure something did not happen. He can't have seen me; it was too dark.",
       "words": [
-        "have",
         "She",
-        "yet",
         "can't",
+        "have",
+        "forgotten",
+        "about",
         "the",
         "meeting",
-        "forgotten",
-        "about"
+        "because",
+        "I",
+        "reminded",
+        "her",
+        "this",
+        "morning"
       ],
       "solutions": [
         [
@@ -4087,7 +4191,12 @@
           "about",
           "the",
           "meeting",
-          "yet"
+          "because",
+          "I",
+          "reminded",
+          "her",
+          "this",
+          "morning"
         ]
       ]
     },
@@ -4100,7 +4209,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They have decided to spend the holidays by the sea.\"",
+      "explanation": "Decide is followed by to + base verb; by the sea means near the sea. We decided to stay at home.",
       "words": [
         "They",
         "decided",
@@ -4137,7 +4246,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She gave me some very useful advice about my career.\"",
+      "explanation": "Advice is uncountable: use some advice, never an advice or advices. He gave me some useful information.",
       "words": [
         "She",
         "advice",
@@ -4174,7 +4283,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I need to do the shopping before the shops close.\"",
+      "explanation": "We say do the shopping (not make the shopping). Before + present simple talks about a future time. I'll call you before I leave.",
       "words": [
         "I",
         "close",
@@ -4199,6 +4308,18 @@
           "the",
           "shops",
           "close"
+        ],
+        [
+          "Before",
+          "the",
+          "shops",
+          "close",
+          "I",
+          "need",
+          "to",
+          "do",
+          "the",
+          "shopping"
         ]
       ]
     },
@@ -4211,7 +4332,7 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He has never been to a foreign country before.\"",
+      "explanation": "Never goes between has/have and the past participle; before can go at the end. I have never eaten sushi before.",
       "words": [
         "has",
         "He",
@@ -4246,7 +4367,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Climate change is affecting the weather all over the world.\"",
+      "explanation": "Affect is a verb (to change or influence something); the present continuous shows something happening now. Pollution is affecting our health.",
       "words": [
         "world",
         "the",
@@ -4271,6 +4392,18 @@
           "over",
           "the",
           "world"
+        ],
+        [
+          "All",
+          "over",
+          "the",
+          "world",
+          "climate",
+          "change",
+          "is",
+          "affecting",
+          "the",
+          "weather"
         ]
       ]
     },
@@ -4283,7 +4416,7 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He explained how the new software works to the staff.\"",
+      "explanation": "We say explain something to someone; when the thing explained is a long clause, to + person usually comes first. She explained to me how the machine works.",
       "words": [
         "explained",
         "the",
@@ -4297,6 +4430,18 @@
         "new"
       ],
       "solutions": [
+        [
+          "He",
+          "explained",
+          "to",
+          "the",
+          "staff",
+          "how",
+          "the",
+          "new",
+          "software",
+          "works"
+        ],
         [
           "He",
           "explained",
@@ -4320,7 +4465,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Nothing is as important as your health.\"",
+      "explanation": "As + adjective + as compares two things that are equal; with nothing it means 'the most important thing is'. Nothing is as relaxing as a hot bath.",
       "words": [
         "your",
         "health",
@@ -4351,7 +4496,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The weather was so awful that we stayed inside all day.\"",
+      "explanation": "So + adjective + that + result clause. The film was so boring that I fell asleep.",
       "words": [
         "weather",
         "inside",
@@ -4390,7 +4535,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She wants to be a doctor when she grows up.\"",
+      "explanation": "Use a/an before a job: be a doctor, an engineer. After when, use the present simple for the future: when she grows up.",
       "words": [
         "She",
         "doctor",
@@ -4415,6 +4560,18 @@
           "she",
           "grows",
           "up"
+        ],
+        [
+          "When",
+          "she",
+          "grows",
+          "up",
+          "she",
+          "wants",
+          "to",
+          "be",
+          "a",
+          "doctor"
         ]
       ]
     },
@@ -4427,7 +4584,7 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'll call you as soon as I get home tonight.\"",
+      "explanation": "After as soon as, use the present simple for a future action, not will. I'll text you as soon as I arrive.",
       "words": [
         "I'll",
         "as",
@@ -4464,7 +4621,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'm looking forward to meeting your parents next week.\"",
+      "explanation": "Look forward to: to is a preposition, so it is followed by a noun or -ing form. I'm looking forward to the party.",
       "words": [
         "forward",
         "to",
@@ -4499,18 +4656,19 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He must have missed the bus because he is late.\"",
+      "explanation": "Must have + past participle shows you are almost sure about a past action, based on what you know now. She must have gone home; her coat isn't here.",
       "words": [
-        "the",
-        "have",
-        "bus",
-        "must",
         "He",
-        "is",
-        "late",
+        "must",
+        "have",
         "missed",
+        "the",
+        "bus",
         "because",
-        "he"
+        "he",
+        "isn't",
+        "here",
+        "yet"
       ],
       "solutions": [
         [
@@ -4522,8 +4680,9 @@
           "bus",
           "because",
           "he",
-          "is",
-          "late"
+          "isn't",
+          "here",
+          "yet"
         ]
       ]
     },
@@ -4536,7 +4695,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We booked a room with a view of the sea.\"",
+      "explanation": "A view of something: of introduces what you can see. We had a view of the mountains.",
       "words": [
         "view",
         "of",
@@ -4573,7 +4732,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We arrived at the airport two hours before the flight.\"",
+      "explanation": "Use arrive at for a building or place like an airport or station, and arrive in for a city or country. We arrived in Paris at noon.",
       "words": [
         "before",
         "at",
@@ -4610,7 +4769,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The police arrested two men after the robbery.\"",
+      "explanation": "Arrest means the police take someone away because of a crime. A time phrase with after can go at the end or the start. After the match, the fans went home.",
       "words": [
         "men",
         "police",
@@ -4631,6 +4790,16 @@
           "after",
           "the",
           "robbery"
+        ],
+        [
+          "After",
+          "the",
+          "robbery",
+          "the",
+          "police",
+          "arrested",
+          "two",
+          "men"
         ]
       ]
     },
@@ -4643,7 +4812,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I was so tired that I fell asleep at once.\"",
+      "explanation": "So + adjective + that introduces a result; at once means immediately. It was so hot that we went swimming.",
       "words": [
         "at",
         "asleep",
@@ -4680,7 +4849,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"My sister is much taller than I thought she was.\"",
+      "explanation": "Much + comparative makes the difference stronger: much taller, much cheaper. The test was much easier than I expected.",
       "words": [
         "taller",
         "thought",
@@ -4717,31 +4886,58 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We used to go swimming every day in the summer.\"",
+      "explanation": "Used to + base verb describes a past habit that does not happen now. When I was young, I used to walk to school.",
       "words": [
-        "go",
-        "every",
+        "When",
+        "I",
+        "was",
+        "a",
+        "child",
+        "I",
         "used",
-        "swimming",
         "to",
-        "in",
-        "We",
+        "spend",
+        "every",
         "summer",
-        "day",
-        "the"
+        "at",
+        "my",
+        "grandparents'",
+        "farm"
       ],
       "solutions": [
         [
-          "We",
+          "When",
+          "I",
+          "was",
+          "a",
+          "child",
+          "I",
           "used",
           "to",
-          "go",
-          "swimming",
+          "spend",
           "every",
-          "day",
-          "in",
-          "the",
-          "summer"
+          "summer",
+          "at",
+          "my",
+          "grandparents'",
+          "farm"
+        ],
+        [
+          "I",
+          "used",
+          "to",
+          "spend",
+          "every",
+          "summer",
+          "at",
+          "my",
+          "grandparents'",
+          "farm",
+          "when",
+          "I",
+          "was",
+          "a",
+          "child"
         ]
       ]
     },
@@ -4754,7 +4950,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She explained the problem to the whole class very clearly.\"",
+      "explanation": "Explain something to someone: the thing comes first, then to + person. The adverb clearly can go at the end or before to.",
       "words": [
         "the",
         "She",
@@ -4779,6 +4975,18 @@
           "class",
           "very",
           "clearly"
+        ],
+        [
+          "She",
+          "explained",
+          "the",
+          "problem",
+          "very",
+          "clearly",
+          "to",
+          "the",
+          "whole",
+          "class"
         ]
       ]
     },
@@ -4791,7 +4999,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'm afraid I missed the last train home last night.\"",
+      "explanation": "Use miss for a train or bus you did not catch; I'm afraid is a polite way to give bad news. I'm afraid I missed the bus.",
       "words": [
         "missed",
         "train",
@@ -4828,7 +5036,7 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They had already left when we arrived at the party.\"",
+      "explanation": "Past perfect (had + past participle) shows an action finished before another past action. When I got home, everyone had gone to bed.",
       "words": [
         "They",
         "had",
@@ -4853,6 +5061,18 @@
           "at",
           "the",
           "party"
+        ],
+        [
+          "When",
+          "we",
+          "arrived",
+          "at",
+          "the",
+          "party",
+          "they",
+          "had",
+          "already",
+          "left"
         ]
       ]
     },
@@ -4865,7 +5085,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Could you tell me where the nearest supermarket is?\"",
+      "explanation": "In an indirect question (Could you tell me...?) use normal statement order: where the supermarket is, not where is the supermarket.",
       "words": [
         "where",
         "supermarket",
@@ -4889,7 +5109,10 @@
           "supermarket",
           "is"
         ]
-      ]
+      ],
+      "wrongReasons": {
+        "could you tell me where is the nearest supermarket": "After Could you tell me, the question part uses statement order: subject before verb (where the nearest supermarket is)."
+      }
     },
     {
       "id": "b1-wo-147",
@@ -4900,7 +5123,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She sings more beautifully than any other student.\"",
+      "explanation": "Adverbs with two or more syllables form the comparative with more: more beautifully, more carefully. He drives more carefully than me.",
       "words": [
         "more",
         "beautifully",
@@ -4933,7 +5156,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She wanted to know if I could help her.\"",
+      "explanation": "In reported questions, use if + statement order, and move the verb back a tense (can → could). He asked if I was hungry.",
       "words": [
         "her",
         "She",
@@ -4968,7 +5191,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He answered the questions quickly and correctly.\"",
+      "explanation": "Adverbs of manner usually go after the verb and its object. She read the text slowly and carefully.",
       "words": [
         "He",
         "quickly",
@@ -4987,6 +5210,15 @@
           "quickly",
           "and",
           "correctly"
+        ],
+        [
+          "He",
+          "answered",
+          "the",
+          "questions",
+          "correctly",
+          "and",
+          "quickly"
         ]
       ]
     },
@@ -4999,7 +5231,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He cut himself while he was preparing dinner.\"",
+      "explanation": "Use a reflexive pronoun (himself) when the subject and object are the same person. She hurt herself playing tennis.",
       "words": [
         "preparing",
         "was",
@@ -5020,6 +5252,16 @@
           "was",
           "preparing",
           "dinner"
+        ],
+        [
+          "While",
+          "he",
+          "was",
+          "preparing",
+          "dinner",
+          "he",
+          "cut",
+          "himself"
         ]
       ]
     },
@@ -5032,7 +5274,7 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She can't have finished the report already.\"",
+      "explanation": "Can't have + past participle shows you are sure something did not happen, here because it is too early. He can't have read the book already; he only bought it today.",
       "words": [
         "She",
         "finished",
@@ -5063,7 +5305,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"This is by far the best restaurant in the whole city.\"",
+      "explanation": "By far makes a superlative stronger; it goes before the best or at the end of the sentence. She is by far the fastest runner.",
       "words": [
         "whole",
         "the",
@@ -5090,6 +5332,19 @@
           "the",
           "whole",
           "city"
+        ],
+        [
+          "This",
+          "is",
+          "the",
+          "best",
+          "restaurant",
+          "in",
+          "the",
+          "whole",
+          "city",
+          "by",
+          "far"
         ]
       ]
     },
@@ -5102,7 +5357,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We had a wonderful time at the beach yesterday.\"",
+      "explanation": "We say have a good/wonderful time (not pass a time). Time words like yesterday go at the end or the start. We had a great time at the party.",
       "words": [
         "had",
         "wonderful",
@@ -5125,6 +5380,17 @@
           "the",
           "beach",
           "yesterday"
+        ],
+        [
+          "Yesterday",
+          "we",
+          "had",
+          "a",
+          "wonderful",
+          "time",
+          "at",
+          "the",
+          "beach"
         ]
       ]
     },
@@ -5137,7 +5403,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She speaks English much better than her brother.\"",
+      "explanation": "Much + comparative makes the comparison stronger; better is the comparative of well. He plays tennis much better than me.",
       "words": [
         "than",
         "English",
@@ -5170,7 +5436,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Could you lend me some money until the end of the month?\"",
+      "explanation": "Lend means give something for a short time; borrow means take it. Could you lend me your pen? / Could I borrow your pen?",
       "words": [
         "some",
         "you",
@@ -5211,7 +5477,7 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"By next year I will have finished my degree.\"",
+      "explanation": "Future perfect (will have + past participle) with by + time for an action complete before a future point. By Friday I will have finished the report.",
       "words": [
         "have",
         "my",
@@ -5234,6 +5500,17 @@
           "finished",
           "my",
           "degree"
+        ],
+        [
+          "I",
+          "will",
+          "have",
+          "finished",
+          "my",
+          "degree",
+          "by",
+          "next",
+          "year"
         ]
       ]
     },
@@ -5246,7 +5523,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They ran out of petrol on the motorway.\"",
+      "explanation": "Run out of means have no more of something left. We ran out of coffee this morning.",
       "words": [
         "on",
         "the",
@@ -5267,6 +5544,16 @@
           "on",
           "the",
           "motorway"
+        ],
+        [
+          "On",
+          "the",
+          "motorway",
+          "they",
+          "ran",
+          "out",
+          "of",
+          "petrol"
         ]
       ]
     },
@@ -5279,7 +5566,7 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I've been invited to an interview for a job in marketing.\"",
+      "explanation": "Present perfect passive: have/has been + past participle. Invite someone to something. I've been invited to a wedding.",
       "words": [
         "for",
         "a",
@@ -5318,7 +5605,7 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The school offers a wide range of evening courses.\"",
+      "explanation": "A wide range of + plural noun means many different kinds. The shop sells a wide range of shoes.",
       "words": [
         "wide",
         "range",
@@ -5353,7 +5640,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"There are very few seats left for the concert.\"",
+      "explanation": "Very few + plural countable noun means almost none; left means still available. There are very few tickets left.",
       "words": [
         "the",
         "left",
@@ -5388,7 +5675,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The man who lives next door is a retired teacher.\"",
+      "explanation": "Who + clause comes right after the person it describes; the main verb (is) comes after the clause. The woman who lives opposite is a nurse.",
       "words": [
         "The",
         "retired",
@@ -5425,7 +5712,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I don't know anyone who can help us with this.\"",
+      "explanation": "Use anyone in negative sentences; who + clause describes the person. I don't know anyone who speaks Chinese.",
       "words": [
         "know",
         "with",
@@ -5462,7 +5749,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'll pick you up from the airport at six.\"",
+      "explanation": "Pick up (collect someone by car) is separable; with a pronoun it must go in the middle: pick you up.",
       "words": [
         "six",
         "I'll",
@@ -5485,8 +5772,22 @@
           "airport",
           "at",
           "six"
+        ],
+        [
+          "I'll",
+          "pick",
+          "you",
+          "up",
+          "at",
+          "six",
+          "from",
+          "the",
+          "airport"
         ]
-      ]
+      ],
+      "wrongReasons": {
+        "I'll pick up you from the airport at six": "With a pronoun, the pronoun goes between pick and up: pick you up, not pick up you."
+      }
     },
     {
       "id": "b1-wo-164",
@@ -5497,7 +5798,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'm very excited about our trip to Italy next week.\"",
+      "explanation": "Excited is followed by about: excited about a trip. Use -ed adjectives for how people feel. I'm excited about the concert.",
       "words": [
         "trip",
         "next",
@@ -5534,7 +5835,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"It was too cold to sit outside in the garden.\"",
+      "explanation": "Too + adjective + to + base verb means something is not possible because of the degree. It was too dark to read.",
       "words": [
         "to",
         "outside",
@@ -5571,7 +5872,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Our house is being painted at the moment.\"",
+      "explanation": "Present continuous passive: am/is/are + being + past participle, for an action happening now. The road is being repaired.",
       "words": [
         "house",
         "painted",
@@ -5592,6 +5893,16 @@
           "at",
           "the",
           "moment"
+        ],
+        [
+          "At",
+          "the",
+          "moment",
+          "our",
+          "house",
+          "is",
+          "being",
+          "painted"
         ]
       ]
     },
@@ -5604,7 +5915,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I would like to book a double room for three nights.\"",
+      "explanation": "Use I would like to + base verb for a polite request; book a room means reserve it. I would like to book a table for two.",
       "words": [
         "for",
         "would",
@@ -5643,7 +5954,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She jumped into the water without thinking.\"",
+      "explanation": "Into shows movement from outside to inside; after without, use the -ing form. He left without saying goodbye.",
       "words": [
         "into",
         "jumped",
@@ -5674,7 +5985,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"There isn't anything interesting on television this evening.\"",
+      "explanation": "Use anything in negative sentences; an adjective goes after anything/something. There isn't anything good to eat.",
       "words": [
         "evening",
         "There",
@@ -5695,6 +6006,16 @@
           "television",
           "this",
           "evening"
+        ],
+        [
+          "This",
+          "evening",
+          "there",
+          "isn't",
+          "anything",
+          "interesting",
+          "on",
+          "television"
         ]
       ]
     },
@@ -5707,7 +6028,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Doctors advise people to do some exercise every day.\"",
+      "explanation": "Advise + person + to + base verb; we say do exercise, not make exercise. My teacher advised me to read more.",
       "words": [
         "to",
         "Doctors",
@@ -5742,7 +6063,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He lost his luggage on the way to the hotel.\"",
+      "explanation": "Luggage is uncountable (his luggage, not his luggages); on the way to means during the journey to. I met her on the way to school.",
       "words": [
         "luggage",
         "way",
@@ -5767,6 +6088,18 @@
           "to",
           "the",
           "hotel"
+        ],
+        [
+          "On",
+          "the",
+          "way",
+          "to",
+          "the",
+          "hotel",
+          "he",
+          "lost",
+          "his",
+          "luggage"
         ]
       ]
     },
@@ -5779,31 +6112,43 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Despite the cold weather, we went for a long walk.\"",
+      "explanation": "Despite is followed by a noun or -ing form, not a full clause. Despite the rain, we played football.",
       "words": [
-        "walk",
         "Despite",
-        "for",
-        "cold",
-        "we",
-        "weather,",
-        "long",
-        "went",
         "the",
-        "a"
+        "cold",
+        "weather",
+        "we",
+        "went",
+        "for",
+        "a",
+        "long",
+        "walk"
       ],
       "solutions": [
         [
           "Despite",
           "the",
           "cold",
-          "weather,",
+          "weather",
           "we",
           "went",
           "for",
           "a",
           "long",
           "walk"
+        ],
+        [
+          "We",
+          "went",
+          "for",
+          "a",
+          "long",
+          "walk",
+          "despite",
+          "the",
+          "cold",
+          "weather"
         ]
       ]
     },
@@ -5816,7 +6161,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The shop is on the corner of Green Street.\"",
+      "explanation": "Use on the corner of for a position at the place where two streets meet. The bank is on the corner of High Street.",
       "words": [
         "on",
         "of",
@@ -5851,29 +6196,40 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"If I were you, I would talk to her.\"",
+      "explanation": "If I were you, I would... gives advice; use were (not was) after if I. If I were you, I would see a doctor.",
       "words": [
-        "I",
-        "I",
-        "talk",
-        "her",
-        "would",
-        "to",
         "If",
+        "I",
         "were",
-        "you,"
+        "you",
+        "I",
+        "would",
+        "talk",
+        "to",
+        "her"
       ],
       "solutions": [
         [
           "If",
           "I",
           "were",
-          "you,",
+          "you",
           "I",
           "would",
           "talk",
           "to",
           "her"
+        ],
+        [
+          "I",
+          "would",
+          "talk",
+          "to",
+          "her",
+          "if",
+          "I",
+          "were",
+          "you"
         ]
       ]
     },
@@ -5886,7 +6242,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The results will be announced on the school website.\"",
+      "explanation": "Future passive: will be + past participle. The winners will be announced tomorrow.",
       "words": [
         "will",
         "the",
@@ -5921,7 +6277,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"You can stay here as long as you keep quiet.\"",
+      "explanation": "As long as means 'only if'; it is followed by the present simple. You can borrow my car as long as you drive carefully.",
       "words": [
         "as",
         "as",
@@ -5946,6 +6302,18 @@
           "you",
           "keep",
           "quiet"
+        ],
+        [
+          "As",
+          "long",
+          "as",
+          "you",
+          "keep",
+          "quiet",
+          "you",
+          "can",
+          "stay",
+          "here"
         ]
       ]
     },
@@ -5958,7 +6326,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We walked along the river for about an hour.\"",
+      "explanation": "Along means following the line of something long, like a river or road; for + period of time. We walked along the beach for hours.",
       "words": [
         "the",
         "for",
@@ -5993,7 +6361,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Our flight was delayed because of the bad weather.\"",
+      "explanation": "Because of is followed by a noun; because is followed by a clause. The game was stopped because of the snow.",
       "words": [
         "Our",
         "the",
@@ -6016,6 +6384,17 @@
           "the",
           "bad",
           "weather"
+        ],
+        [
+          "Because",
+          "of",
+          "the",
+          "bad",
+          "weather",
+          "our",
+          "flight",
+          "was",
+          "delayed"
         ]
       ]
     },
@@ -6028,17 +6407,17 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"If she had studied harder, she would have passed.\"",
+      "explanation": "Third conditional for an unreal past: if + had + past participle, would have + past participle. If I had known, I would have helped.",
       "words": [
-        "she",
         "If",
-        "passed",
-        "have",
-        "would",
-        "harder,",
-        "studied",
         "she",
-        "had"
+        "had",
+        "studied",
+        "harder",
+        "she",
+        "would",
+        "have",
+        "passed"
       ],
       "solutions": [
         [
@@ -6046,11 +6425,22 @@
           "she",
           "had",
           "studied",
-          "harder,",
+          "harder",
           "she",
           "would",
           "have",
           "passed"
+        ],
+        [
+          "She",
+          "would",
+          "have",
+          "passed",
+          "if",
+          "she",
+          "had",
+          "studied",
+          "harder"
         ]
       ]
     },
@@ -6063,7 +6453,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Volunteers cleaned the beach and collected plastic bottles.\"",
+      "explanation": "Two past simple verbs can share one subject, joined by and. She opened the door and turned on the light.",
       "words": [
         "beach",
         "bottles",
@@ -6096,7 +6486,7 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Students are expected to attend all lectures and seminars.\"",
+      "explanation": "Be expected to + base verb means it is a rule or duty. Employees are expected to arrive on time.",
       "words": [
         "attend",
         "Students",
@@ -6131,7 +6521,7 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Most employees prefer working in teams to working alone.\"",
+      "explanation": "Prefer + -ing + to + -ing compares two activities. I prefer walking to driving.",
       "words": [
         "in",
         "alone",
@@ -6166,7 +6556,7 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"You should have told me about the problem earlier.\"",
+      "explanation": "Should have + past participle criticises a past action that did not happen. You should have called me.",
       "words": [
         "should",
         "about",
@@ -6201,7 +6591,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The tourists were taken on a tour of the old town.\"",
+      "explanation": "Past passive: were + past participle. Take someone on a tour of a place. We were taken on a tour of the castle.",
       "words": [
         "The",
         "the",
@@ -6240,7 +6630,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The books that I borrowed from the library are overdue.\"",
+      "explanation": "That + clause describes the thing; the main verb (are) agrees with the plural subject books. The keys that I lost were in my bag.",
       "words": [
         "the",
         "books",
@@ -6277,7 +6667,7 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"You shouldn't have spoken to her in that way.\"",
+      "explanation": "Shouldn't have + past participle says a past action was a mistake. You shouldn't have shouted at him.",
       "words": [
         "shouldn't",
         "You",
@@ -6312,7 +6702,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She has been feeling ill since the beginning of the week.\"",
+      "explanation": "Present perfect continuous with since + a starting point. She has been feeling tired since Monday.",
       "words": [
         "beginning",
         "ill",
@@ -6351,7 +6741,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They are thinking of moving to a bigger house.\"",
+      "explanation": "Think of/about + -ing talks about a possible plan; after a preposition use the -ing form. We are thinking of buying a car.",
       "words": [
         "moving",
         "house",
@@ -6386,7 +6776,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They spent the whole weekend decorating their new flat.\"",
+      "explanation": "Spend + time + -ing form: spend the day cleaning. I spent the afternoon reading.",
       "words": [
         "weekend",
         "spent",
@@ -6421,7 +6811,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"What would you do if you won a million?\"",
+      "explanation": "Second conditional for an imaginary situation: would + base verb, if + past simple. What would you do if you saw a ghost?",
       "words": [
         "you",
         "you",
@@ -6444,6 +6834,17 @@
           "won",
           "a",
           "million"
+        ],
+        [
+          "If",
+          "you",
+          "won",
+          "a",
+          "million",
+          "what",
+          "would",
+          "you",
+          "do"
         ]
       ]
     },
@@ -6456,7 +6857,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The number of people living alone is increasing.\"",
+      "explanation": "The number of + plural noun takes a singular verb (is). The number of students is growing.",
       "words": [
         "The",
         "of",
@@ -6489,7 +6890,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Everybody was surprised when the lights went out.\"",
+      "explanation": "Everybody takes a singular verb (was, not were). Everybody is here.",
       "words": [
         "out",
         "when",
@@ -6510,6 +6911,16 @@
           "lights",
           "went",
           "out"
+        ],
+        [
+          "When",
+          "the",
+          "lights",
+          "went",
+          "out",
+          "everybody",
+          "was",
+          "surprised"
         ]
       ]
     },
@@ -6522,7 +6933,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I've got something important to tell you tonight.\"",
+      "explanation": "An adjective goes after something; then to + base verb. I have something nice to show you.",
       "words": [
         "something",
         "you",
@@ -6543,6 +6954,16 @@
           "tell",
           "you",
           "tonight"
+        ],
+        [
+          "Tonight",
+          "I've",
+          "got",
+          "something",
+          "important",
+          "to",
+          "tell",
+          "you"
         ]
       ]
     },
@@ -6555,7 +6976,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"My brother usually does the washing-up after dinner.\"",
+      "explanation": "Usually goes before the main verb; we say do the washing-up (not make). She usually does the ironing on Sunday.",
       "words": [
         "washing-up",
         "does",
@@ -6576,6 +6997,16 @@
           "washing-up",
           "after",
           "dinner"
+        ],
+        [
+          "After",
+          "dinner",
+          "my",
+          "brother",
+          "usually",
+          "does",
+          "the",
+          "washing-up"
         ]
       ]
     },
@@ -6588,7 +7019,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They live in a beautiful old stone house.\"",
+      "explanation": "Adjective order: opinion (beautiful) + age (old) + material (stone) + noun. A lovely new wooden table.",
       "words": [
         "live",
         "in",
@@ -6621,7 +7052,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He is the tallest boy in our class.\"",
+      "explanation": "Use the before a superlative: the tallest, the best. She is the youngest girl in the team.",
       "words": [
         "our",
         "He",
@@ -6654,7 +7085,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Both of my sisters live in the same town.\"",
+      "explanation": "Both of + my/the + plural noun, with a plural verb. Both of my parents work.",
       "words": [
         "my",
         "town",
@@ -6689,7 +7120,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I wish I had more time to read books.\"",
+      "explanation": "Wish + past simple for a present situation you want to be different. I wish I lived near the sea.",
       "words": [
         "time",
         "wish",
@@ -6724,7 +7155,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"It was such a good film that we saw it twice.\"",
+      "explanation": "Such + a + adjective + noun + that introduces a result. It was such a nice day that we went to the beach.",
       "words": [
         "twice",
         "it",
@@ -6763,7 +7194,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She is not as tall as her older brother.\"",
+      "explanation": "Not as + adjective + as means less than. My car is not as fast as yours.",
       "words": [
         "is",
         "older",
@@ -6798,7 +7229,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The ferry to the island leaves from the main harbour.\"",
+      "explanation": "Present simple for timetables; leave from a place. The train leaves from platform 4.",
       "words": [
         "The",
         "leaves",
@@ -6835,7 +7266,7 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They needn't have bought so much food for the party.\"",
+      "explanation": "Needn't have + past participle: someone did something that was not necessary. You needn't have brought a gift.",
       "words": [
         "They",
         "so",
@@ -6872,7 +7303,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"It is a good idea to arrive at the airport early.\"",
+      "explanation": "It is a good idea + to + base verb gives advice. It is a good idea to book early.",
       "words": [
         "airport",
         "is",
@@ -6911,7 +7342,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He plays the guitar in a band at weekends.\"",
+      "explanation": "Use the with musical instruments: play the guitar, play the piano. In British English we say at weekends.",
       "words": [
         "a",
         "plays",
@@ -6934,6 +7365,17 @@
           "band",
           "at",
           "weekends"
+        ],
+        [
+          "At",
+          "weekends",
+          "he",
+          "plays",
+          "the",
+          "guitar",
+          "in",
+          "a",
+          "band"
         ]
       ]
     },
@@ -6946,29 +7388,43 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'm looking forward to the weekend with my friends.\"",
+      "explanation": "Stay with + person means sleep at their home; over the weekend means during the weekend. I stayed with my aunt over Easter.",
       "words": [
-        "my",
-        "looking",
+        "We",
+        "stayed",
         "with",
-        "to",
-        "weekend",
+        "our",
+        "friends",
+        "in",
+        "Bristol",
+        "over",
         "the",
-        "I'm",
-        "forward",
-        "friends"
+        "weekend"
       ],
       "solutions": [
         [
-          "I'm",
-          "looking",
-          "forward",
-          "to",
+          "We",
+          "stayed",
+          "with",
+          "our",
+          "friends",
+          "in",
+          "Bristol",
+          "over",
+          "the",
+          "weekend"
+        ],
+        [
+          "Over",
           "the",
           "weekend",
+          "we",
+          "stayed",
           "with",
-          "my",
-          "friends"
+          "our",
+          "friends",
+          "in",
+          "Bristol"
         ]
       ]
     },
@@ -6981,7 +7437,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The hospital needs more nurses to look after the patients.\"",
+      "explanation": "Need + more + plural noun; to + base verb gives the purpose. Look after means take care of. We need more volunteers to help.",
       "words": [
         "patients",
         "more",
@@ -7018,31 +7474,29 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I am looking forward to meeting your friends this weekend.\"",
+      "explanation": "Would you mind is followed by the -ing form; it is a polite request. Would you mind opening the window?",
       "words": [
-        "friends",
-        "your",
-        "to",
-        "weekend",
-        "this",
-        "meeting",
-        "I",
-        "am",
-        "forward",
-        "looking"
+        "Would",
+        "you",
+        "mind",
+        "waiting",
+        "here",
+        "for",
+        "a",
+        "few",
+        "minutes"
       ],
       "solutions": [
         [
-          "I",
-          "am",
-          "looking",
-          "forward",
-          "to",
-          "meeting",
-          "your",
-          "friends",
-          "this",
-          "weekend"
+          "Would",
+          "you",
+          "mind",
+          "waiting",
+          "here",
+          "for",
+          "a",
+          "few",
+          "minutes"
         ]
       ]
     },
@@ -7055,7 +7509,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He has made a lot of progress since last year.\"",
+      "explanation": "We say make progress (not do progress); progress is uncountable, so a lot of progress, not progresses.",
       "words": [
         "last",
         "He",
@@ -7080,6 +7534,18 @@
           "since",
           "last",
           "year"
+        ],
+        [
+          "Since",
+          "last",
+          "year",
+          "he",
+          "has",
+          "made",
+          "a",
+          "lot",
+          "of",
+          "progress"
         ]
       ]
     },
@@ -7092,7 +7558,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The tourists were told not to leave their bags.\"",
+      "explanation": "Tell someone not to + base verb reports a negative order; in the passive: were told not to. We were told not to run.",
       "words": [
         "not",
         "told",
@@ -7127,29 +7593,33 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He gave me some good advice about my studies.\"",
+      "explanation": "Furniture is uncountable: some furniture, not a furniture or furnitures. We bought some new furniture.",
       "words": [
-        "me",
-        "He",
-        "good",
-        "my",
-        "studies",
+        "We",
+        "need",
+        "to",
+        "buy",
         "some",
-        "advice",
-        "about",
-        "gave"
+        "new",
+        "furniture",
+        "for",
+        "the",
+        "living",
+        "room"
       ],
       "solutions": [
         [
-          "He",
-          "gave",
-          "me",
+          "We",
+          "need",
+          "to",
+          "buy",
           "some",
-          "good",
-          "advice",
-          "about",
-          "my",
-          "studies"
+          "new",
+          "furniture",
+          "for",
+          "the",
+          "living",
+          "room"
         ]
       ]
     },
@@ -7162,7 +7632,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'd like another cup of coffee, please.\"",
+      "explanation": "Another + singular noun means one more. Can I have another piece of cake, please?",
       "words": [
         "cup",
         "please",
@@ -7193,7 +7663,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The old bridge was destroyed by the flood last spring.\"",
+      "explanation": "Past passive: was + past participle, with by + the cause. The house was damaged by the storm.",
       "words": [
         "the",
         "bridge",
@@ -7218,6 +7688,18 @@
           "flood",
           "last",
           "spring"
+        ],
+        [
+          "Last",
+          "spring",
+          "the",
+          "old",
+          "bridge",
+          "was",
+          "destroyed",
+          "by",
+          "the",
+          "flood"
         ]
       ]
     },
@@ -7230,17 +7712,16 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They were having dinner when the lights went out.\"",
+      "explanation": "Past continuous for the longer action, past simple for the short action that interrupts it. I was cooking when you called.",
       "words": [
-        "the",
-        "were",
-        "lights",
-        "out",
-        "when",
-        "having",
         "They",
-        "went",
-        "dinner"
+        "were",
+        "having",
+        "dinner",
+        "when",
+        "the",
+        "phone",
+        "rang"
       ],
       "solutions": [
         [
@@ -7250,9 +7731,18 @@
           "dinner",
           "when",
           "the",
-          "lights",
-          "went",
-          "out"
+          "phone",
+          "rang"
+        ],
+        [
+          "When",
+          "the",
+          "phone",
+          "rang",
+          "they",
+          "were",
+          "having",
+          "dinner"
         ]
       ]
     },
@@ -7265,33 +7755,46 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We have lived in this house since the year two thousand.\"",
+      "explanation": "Use since + a point in time (the end of the summer) and for + a period. I haven't seen him since Christmas.",
       "words": [
+        "I",
+        "haven't",
+        "seen",
+        "my",
+        "cousin",
         "since",
-        "in",
-        "house",
-        "We",
-        "year",
-        "have",
         "the",
-        "this",
-        "lived",
-        "two",
-        "thousand"
+        "end",
+        "of",
+        "the",
+        "summer"
       ],
       "solutions": [
         [
-          "We",
-          "have",
-          "lived",
-          "in",
-          "this",
-          "house",
+          "I",
+          "haven't",
+          "seen",
+          "my",
+          "cousin",
           "since",
           "the",
-          "year",
-          "two",
-          "thousand"
+          "end",
+          "of",
+          "the",
+          "summer"
+        ],
+        [
+          "Since",
+          "the",
+          "end",
+          "of",
+          "the",
+          "summer",
+          "I",
+          "haven't",
+          "seen",
+          "my",
+          "cousin"
         ]
       ]
     },
@@ -7304,25 +7807,46 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'm looking forward to the summer holidays.\"",
+      "explanation": "Look up (find information in a book or online) is separable: look up the word or look the word up. I looked it up online.",
       "words": [
-        "holidays",
-        "forward",
-        "to",
-        "summer",
-        "looking",
+        "Could",
+        "you",
+        "look",
+        "up",
+        "this",
+        "word",
+        "in",
         "the",
-        "I'm"
+        "dictionary",
+        "for",
+        "me"
       ],
       "solutions": [
         [
-          "I'm",
-          "looking",
-          "forward",
-          "to",
+          "Could",
+          "you",
+          "look",
+          "up",
+          "this",
+          "word",
+          "in",
           "the",
-          "summer",
-          "holidays"
+          "dictionary",
+          "for",
+          "me"
+        ],
+        [
+          "Could",
+          "you",
+          "look",
+          "this",
+          "word",
+          "up",
+          "in",
+          "the",
+          "dictionary",
+          "for",
+          "me"
         ]
       ]
     },
@@ -7335,7 +7859,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She asked me whether I had ever been to Japan.\"",
+      "explanation": "In a reported yes/no question use whether or if + statement order; the present perfect moves back to the past perfect. He asked me whether I had seen the film.",
       "words": [
         "to",
         "been",
@@ -7372,35 +7896,46 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They had to call off the picnic because of the heavy rain.\"",
+      "explanation": "Put off means postpone (move to a later time); it is separable. We put off the meeting until Monday.",
       "words": [
-        "of",
+        "They",
         "had",
         "to",
-        "because",
-        "call",
-        "the",
+        "put",
         "off",
         "the",
         "picnic",
-        "heavy",
-        "They",
-        "rain"
+        "until",
+        "the",
+        "following",
+        "weekend"
       ],
       "solutions": [
         [
           "They",
           "had",
           "to",
-          "call",
+          "put",
           "off",
           "the",
           "picnic",
-          "because",
-          "of",
+          "until",
           "the",
-          "heavy",
-          "rain"
+          "following",
+          "weekend"
+        ],
+        [
+          "They",
+          "had",
+          "to",
+          "put",
+          "the",
+          "picnic",
+          "off",
+          "until",
+          "the",
+          "following",
+          "weekend"
         ]
       ]
     },
@@ -7413,7 +7948,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They have been married for more than twenty years.\"",
+      "explanation": "Use for + a period of time with the present perfect. We have been friends for ten years.",
       "words": [
         "years",
         "married",
@@ -7448,7 +7983,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We were stuck in a huge traffic jam for two hours.\"",
+      "explanation": "Be stuck in a traffic jam means you cannot move because of too many cars. For + period of time. We were stuck in the lift for an hour.",
       "words": [
         "jam",
         "in",
@@ -7475,6 +8010,19 @@
           "for",
           "two",
           "hours"
+        ],
+        [
+          "For",
+          "two",
+          "hours",
+          "we",
+          "were",
+          "stuck",
+          "in",
+          "a",
+          "huge",
+          "traffic",
+          "jam"
         ]
       ]
     },
@@ -7487,7 +8035,7 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"You must not use your mobile phone during the lesson.\"",
+      "explanation": "Must not + base verb means something is not allowed. You must not park here.",
       "words": [
         "use",
         "during",
@@ -7524,7 +8072,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The government has introduced a new law to reduce pollution.\"",
+      "explanation": "Present perfect for a recent action with a result now; to + base verb gives the purpose. They have opened a new park to help children play outside.",
       "words": [
         "new",
         "pollution",
@@ -7561,7 +8109,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The new stadium will be opened by the mayor.\"",
+      "explanation": "Future passive with by: will be + past participle + by + the person. The prizes will be given by the head teacher.",
       "words": [
         "mayor",
         "new",
@@ -7596,31 +8144,27 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"It depends on the weather whether we go or not.\"",
+      "explanation": "Depend is followed by on: depend on the weather, not depend of. Everything depends on the result.",
       "words": [
-        "It",
-        "the",
-        "whether",
-        "go",
-        "depends",
-        "we",
+        "Our",
+        "plans",
+        "for",
+        "Sunday",
+        "depend",
         "on",
-        "weather",
-        "not",
-        "or"
+        "the",
+        "weather"
       ],
       "solutions": [
         [
-          "It",
-          "depends",
+          "Our",
+          "plans",
+          "for",
+          "Sunday",
+          "depend",
           "on",
           "the",
-          "weather",
-          "whether",
-          "we",
-          "go",
-          "or",
-          "not"
+          "weather"
         ]
       ]
     },
@@ -7633,7 +8177,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"A balanced diet includes fruit, vegetables and protein.\"",
+      "explanation": "Include + a list of nouns; in a list, use commas and put and before the last item. The price includes breakfast, lunch and dinner.",
       "words": [
         "balanced",
         "includes",
@@ -7666,7 +8210,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He finally gave up smoking after twenty years.\"",
+      "explanation": "Give up + -ing means stop doing something. Finally goes before the main verb. She finally gave up eating sweets.",
       "words": [
         "up",
         "twenty",
@@ -7687,6 +8231,16 @@
           "after",
           "twenty",
           "years"
+        ],
+        [
+          "After",
+          "twenty",
+          "years",
+          "he",
+          "finally",
+          "gave",
+          "up",
+          "smoking"
         ]
       ]
     },
@@ -7699,7 +8253,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"There isn't much information on the website about the course.\"",
+      "explanation": "Information is uncountable, so use much (not many) in negatives. There isn't much time.",
       "words": [
         "on",
         "There",
@@ -7724,6 +8278,18 @@
           "about",
           "the",
           "course"
+        ],
+        [
+          "There",
+          "isn't",
+          "much",
+          "information",
+          "about",
+          "the",
+          "course",
+          "on",
+          "the",
+          "website"
         ]
       ]
     },
@@ -7736,33 +8302,29 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He must have missed the last bus because he is late.\"",
+      "explanation": "Must have + past participle shows you are almost sure about a past action. You must have been tired after the trip.",
       "words": [
-        "the",
-        "bus",
-        "He",
-        "he",
+        "You",
         "must",
-        "is",
         "have",
-        "last",
-        "because",
-        "missed",
-        "late"
+        "left",
+        "your",
+        "umbrella",
+        "on",
+        "the",
+        "train"
       ],
       "solutions": [
         [
-          "He",
+          "You",
           "must",
           "have",
-          "missed",
+          "left",
+          "your",
+          "umbrella",
+          "on",
           "the",
-          "last",
-          "bus",
-          "because",
-          "he",
-          "is",
-          "late"
+          "train"
         ]
       ]
     },
@@ -7775,7 +8337,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She said that she would call me the next day.\"",
+      "explanation": "In reported speech will changes to would and tomorrow often becomes the next day. He said he would come the next day.",
       "words": [
         "me",
         "the",
@@ -7812,31 +8374,37 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The weather was so bad that we stayed at home.\"",
+      "explanation": "So + adjective + that introduces a result. We say heavy traffic, not strong traffic. The rain was so heavy that the road was closed.",
       "words": [
-        "bad",
-        "weather",
-        "stayed",
-        "was",
-        "we",
-        "that",
         "The",
-        "home",
+        "traffic",
+        "was",
         "so",
-        "at"
+        "heavy",
+        "that",
+        "we",
+        "missed",
+        "the",
+        "start",
+        "of",
+        "the",
+        "film"
       ],
       "solutions": [
         [
           "The",
-          "weather",
+          "traffic",
           "was",
           "so",
-          "bad",
+          "heavy",
           "that",
           "we",
-          "stayed",
-          "at",
-          "home"
+          "missed",
+          "the",
+          "start",
+          "of",
+          "the",
+          "film"
         ]
       ]
     },
@@ -7849,7 +8417,7 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She was promoted after she had worked there for two years.\"",
+      "explanation": "Past perfect (had worked) shows an action before another past action (was promoted). After she had finished, she went home.",
       "words": [
         "after",
         "had",
@@ -7888,7 +8456,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He apologised for forgetting my birthday.\"",
+      "explanation": "Apologise for + -ing form: the preposition for is followed by -ing. He apologised for being late.",
       "words": [
         "apologised",
         "forgetting",
@@ -7917,7 +8485,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Every student must hand in the essay on Monday.\"",
+      "explanation": "Every + singular noun takes a singular verb; hand in means give work to a teacher. Every child has a book.",
       "words": [
         "essay",
         "in",
@@ -7952,7 +8520,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I completely agree with you about this problem.\"",
+      "explanation": "Agree with + person, about + topic. Completely goes before agree. I totally agree with you about that.",
       "words": [
         "problem",
         "agree",
@@ -7985,7 +8553,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We don't have any milk left in the fridge.\"",
+      "explanation": "Use any in negative sentences with uncountable nouns; left means still remaining. We don't have any bread left.",
       "words": [
         "fridge",
         "We",
@@ -8020,7 +8588,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He hardly ever watches television in the evening.\"",
+      "explanation": "Hardly ever (almost never) goes before the main verb. She hardly ever eats meat.",
       "words": [
         "in",
         "watches",
@@ -8041,6 +8609,16 @@
           "in",
           "the",
           "evening"
+        ],
+        [
+          "In",
+          "the",
+          "evening",
+          "he",
+          "hardly",
+          "ever",
+          "watches",
+          "television"
         ]
       ]
     },
@@ -8053,29 +8631,40 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Unless you hurry, you will miss the last train.\"",
+      "explanation": "Unless means 'if not' and is followed by the present simple. Unless you study, you will fail.",
       "words": [
+        "Unless",
         "you",
+        "hurry",
+        "you",
+        "will",
+        "miss",
         "the",
         "last",
-        "will",
-        "train",
-        "hurry,",
-        "you",
-        "Unless",
-        "miss"
+        "train"
       ],
       "solutions": [
         [
           "Unless",
           "you",
-          "hurry,",
+          "hurry",
           "you",
           "will",
           "miss",
           "the",
           "last",
           "train"
+        ],
+        [
+          "You",
+          "will",
+          "miss",
+          "the",
+          "last",
+          "train",
+          "unless",
+          "you",
+          "hurry"
         ]
       ]
     },
@@ -8088,7 +8677,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She has been to Italy more than ten times.\"",
+      "explanation": "Use the present perfect (has been to) for experiences, with no specific time. I have been to London three times.",
       "words": [
         "Italy",
         "than",
@@ -8123,7 +8712,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I regret not telling her the truth earlier.\"",
+      "explanation": "Regret + not + -ing means you are sorry you did not do something in the past. I regret not studying harder.",
       "words": [
         "regret",
         "not",
@@ -8156,7 +8745,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The children are playing in the park near the school.\"",
+      "explanation": "Use the for a specific place both speakers know: the park near the school. The shop next to the bank.",
       "words": [
         "the",
         "children",
@@ -8193,7 +8782,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He has lived in this town since he was a child.\"",
+      "explanation": "Since can be followed by a past simple clause that gives the starting point. I have known her since I was ten.",
       "words": [
         "he",
         "since",
@@ -8220,6 +8809,19 @@
           "was",
           "a",
           "child"
+        ],
+        [
+          "Since",
+          "he",
+          "was",
+          "a",
+          "child",
+          "he",
+          "has",
+          "lived",
+          "in",
+          "this",
+          "town"
         ]
       ]
     },
@@ -8232,7 +8834,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We're going to have a barbecue if the weather is nice.\"",
+      "explanation": "If + present simple can be followed by going to for a plan. If it's sunny, we're going to go to the beach.",
       "words": [
         "barbecue",
         "to",
@@ -8259,6 +8861,19 @@
           "weather",
           "is",
           "nice"
+        ],
+        [
+          "If",
+          "the",
+          "weather",
+          "is",
+          "nice",
+          "we're",
+          "going",
+          "to",
+          "have",
+          "a",
+          "barbecue"
         ]
       ]
     },
@@ -8271,7 +8886,7 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The meeting has been postponed until next Wednesday.\"",
+      "explanation": "Postpone means move to a later time; present perfect passive: has been + past participle. The match has been postponed until Sunday.",
       "words": [
         "Wednesday",
         "The",
@@ -8304,7 +8919,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He is responsible for organising the school trip.\"",
+      "explanation": "Responsible is followed by for + -ing or noun. She is responsible for training new staff.",
       "words": [
         "is",
         "trip",
@@ -8337,7 +8952,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"You can use my laptop as long as you are careful.\"",
+      "explanation": "As long as means 'on the condition that' and is followed by the present simple. You can go out as long as you are back by ten.",
       "words": [
         "careful",
         "use",
@@ -8364,6 +8979,19 @@
           "you",
           "are",
           "careful"
+        ],
+        [
+          "As",
+          "long",
+          "as",
+          "you",
+          "are",
+          "careful",
+          "you",
+          "can",
+          "use",
+          "my",
+          "laptop"
         ]
       ]
     },
@@ -8376,7 +9004,7 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She has been learning the guitar for about two years.\"",
+      "explanation": "Present perfect continuous with for + a period shows how long an activity has continued. I have been playing chess for three years.",
       "words": [
         "years",
         "guitar",
@@ -8413,35 +9041,29 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"You must hand in your essays before the end of the week.\"",
+      "explanation": "Find a job means get a job; part-time means only some hours each week. During + noun says when. My brother found a part-time job in a café.",
       "words": [
-        "in",
+        "Many",
+        "students",
+        "find",
+        "part-time",
+        "jobs",
+        "during",
         "the",
-        "must",
-        "You",
-        "essays",
-        "hand",
-        "week",
-        "your",
-        "the",
-        "before",
-        "end",
-        "of"
+        "summer",
+        "holidays"
       ],
       "solutions": [
         [
-          "You",
-          "must",
-          "hand",
-          "in",
-          "your",
-          "essays",
-          "before",
+          "Many",
+          "students",
+          "find",
+          "part-time",
+          "jobs",
+          "during",
           "the",
-          "end",
-          "of",
-          "the",
-          "week"
+          "summer",
+          "holidays"
         ]
       ]
     },
@@ -8454,7 +9076,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I've got a few friends who live abroad.\"",
+      "explanation": "A few + plural countable noun means some, a small number. I have a few questions.",
       "words": [
         "live",
         "I've",
@@ -8487,7 +9109,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Each of the students has to bring a dictionary.\"",
+      "explanation": "Each of + plural noun takes a singular verb (has, not have). Each of the rooms has a TV.",
       "words": [
         "the",
         "students",
@@ -8522,7 +9144,7 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I have been waiting for you since nine o'clock.\"",
+      "explanation": "Use since + a point in time (nine o'clock) with the present perfect continuous. She has been sleeping since ten.",
       "words": [
         "since",
         "you",
@@ -8557,7 +9179,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"This is the most interesting book I have ever read.\"",
+      "explanation": "The most + long adjective + noun + I have ever + past participle. It's the best film I have ever seen.",
       "words": [
         "book",
         "the",
@@ -8594,7 +9216,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He is not old enough to drive a car yet.\"",
+      "explanation": "Not + adjective + enough + to + base verb; enough goes after the adjective. She is not tall enough to reach the shelf.",
       "words": [
         "car",
         "He",
@@ -8631,27 +9253,27 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'm looking forward to seeing my friends again.\"",
+      "explanation": "Imagine is followed by the -ing form. I can't imagine working at night.",
       "words": [
-        "looking",
-        "I'm",
-        "friends",
-        "to",
-        "seeing",
-        "again",
+        "I",
+        "can't",
+        "imagine",
+        "living",
+        "without",
         "my",
-        "forward"
+        "mobile",
+        "phone"
       ],
       "solutions": [
         [
-          "I'm",
-          "looking",
-          "forward",
-          "to",
-          "seeing",
+          "I",
+          "can't",
+          "imagine",
+          "living",
+          "without",
           "my",
-          "friends",
-          "again"
+          "mobile",
+          "phone"
         ]
       ]
     },
@@ -8664,7 +9286,7 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"What were you doing at this time yesterday?\"",
+      "explanation": "Past continuous question: Wh- word + was/were + subject + -ing, for an action in progress at a past time. What were you doing at eight o'clock?",
       "words": [
         "at",
         "you",
@@ -8685,6 +9307,16 @@
           "this",
           "time",
           "yesterday"
+        ],
+        [
+          "What",
+          "were",
+          "you",
+          "doing",
+          "yesterday",
+          "at",
+          "this",
+          "time"
         ]
       ]
     },
@@ -8697,18 +9329,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"If she had called earlier, we could have helped her.\"",
+      "explanation": "Third conditional: if + had + past participle, could have + past participle for a past possibility that did not happen.",
       "words": [
+        "If",
+        "she",
         "had",
         "called",
-        "If",
-        "have",
+        "earlier",
         "we",
-        "she",
-        "earlier,",
         "could",
-        "her",
-        "helped"
+        "have",
+        "helped",
+        "her"
       ],
       "solutions": [
         [
@@ -8716,12 +9348,24 @@
           "she",
           "had",
           "called",
-          "earlier,",
+          "earlier",
           "we",
           "could",
           "have",
           "helped",
           "her"
+        ],
+        [
+          "We",
+          "could",
+          "have",
+          "helped",
+          "her",
+          "if",
+          "she",
+          "had",
+          "called",
+          "earlier"
         ]
       ]
     },
@@ -8734,7 +9378,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"It took me ages to get over the flu.\"",
+      "explanation": "Get over means recover from an illness or a bad experience. It took him weeks to get over his cold.",
       "words": [
         "flu",
         "It",
@@ -8769,31 +9413,43 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He gave up smoking when his first child was born.\"",
+      "explanation": "Give up + -ing form means stop doing something for ever. He gave up playing football last year.",
       "words": [
-        "his",
-        "child",
-        "first",
-        "smoking",
-        "when",
-        "up",
+        "She",
         "gave",
-        "born",
+        "up",
+        "eating",
+        "meat",
+        "when",
+        "she",
         "was",
-        "He"
+        "a",
+        "student"
       ],
       "solutions": [
         [
-          "He",
+          "She",
           "gave",
           "up",
-          "smoking",
+          "eating",
+          "meat",
           "when",
-          "his",
-          "first",
-          "child",
+          "she",
           "was",
-          "born"
+          "a",
+          "student"
+        ],
+        [
+          "When",
+          "she",
+          "was",
+          "a",
+          "student",
+          "she",
+          "gave",
+          "up",
+          "eating",
+          "meat"
         ]
       ]
     },
@@ -8806,7 +9462,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He doesn't mind washing the dishes after dinner.\"",
+      "explanation": "Mind is followed by the -ing form; doesn't mind means it is not a problem for him. I don't mind cooking.",
       "words": [
         "dinner",
         "He",
@@ -8827,6 +9483,16 @@
           "dishes",
           "after",
           "dinner"
+        ],
+        [
+          "After",
+          "dinner",
+          "he",
+          "doesn't",
+          "mind",
+          "washing",
+          "the",
+          "dishes"
         ]
       ]
     },
@@ -8839,7 +9505,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"This is the house where I was born and grew up.\"",
+      "explanation": "Where introduces a relative clause about a place; one subject (I) can have two verbs joined by and. This is the school where I learnt to read.",
       "words": [
         "grew",
         "house",
@@ -8878,31 +9544,46 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She had already left when I arrived at the station.\"",
+      "explanation": "By the time + past simple, then past perfect for the action that happened first. By the time we got there, the film had started.",
       "words": [
-        "She",
+        "By",
         "the",
-        "had",
-        "at",
-        "I",
-        "when",
+        "time",
+        "the",
+        "ambulance",
         "arrived",
-        "already",
-        "station",
-        "left"
+        "the",
+        "man",
+        "had",
+        "woken",
+        "up"
       ],
       "solutions": [
         [
-          "She",
-          "had",
-          "already",
-          "left",
-          "when",
-          "I",
-          "arrived",
-          "at",
+          "By",
           "the",
-          "station"
+          "time",
+          "the",
+          "ambulance",
+          "arrived",
+          "the",
+          "man",
+          "had",
+          "woken",
+          "up"
+        ],
+        [
+          "The",
+          "man",
+          "had",
+          "woken",
+          "up",
+          "by",
+          "the",
+          "time",
+          "the",
+          "ambulance",
+          "arrived"
         ]
       ]
     },
@@ -8915,7 +9596,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She made the cake herself without any help at all.\"",
+      "explanation": "A reflexive pronoun (herself) after the object means she did it alone, with no help. I painted the room myself.",
       "words": [
         "at",
         "help",
@@ -8952,29 +9633,27 @@
         "modal-verbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"You needn't bring anything. We have everything we need.\"",
+      "explanation": "Needn't + base verb means it is not necessary. You needn't wait for me.",
       "words": [
         "You",
-        "everything",
         "needn't",
-        "have",
-        "We",
         "bring",
-        "need",
-        "anything.",
-        "we"
+        "any",
+        "food",
+        "to",
+        "the",
+        "party"
       ],
       "solutions": [
         [
           "You",
           "needn't",
           "bring",
-          "anything.",
-          "We",
-          "have",
-          "everything",
-          "we",
-          "need"
+          "any",
+          "food",
+          "to",
+          "the",
+          "party"
         ]
       ]
     },
@@ -8987,29 +9666,39 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The film was cancelled because of the bad weather.\"",
+      "explanation": "Use from ... until/to for the start and end of a period of time. The shop is open from 8 until 8.",
       "words": [
-        "film",
-        "weather",
-        "because",
-        "bad",
-        "was",
-        "of",
         "The",
-        "cancelled",
-        "the"
+        "museum",
+        "is",
+        "open",
+        "from",
+        "nine",
+        "in",
+        "the",
+        "morning",
+        "until",
+        "six",
+        "in",
+        "the",
+        "evening"
       ],
       "solutions": [
         [
           "The",
-          "film",
-          "was",
-          "cancelled",
-          "because",
-          "of",
+          "museum",
+          "is",
+          "open",
+          "from",
+          "nine",
+          "in",
           "the",
-          "bad",
-          "weather"
+          "morning",
+          "until",
+          "six",
+          "in",
+          "the",
+          "evening"
         ]
       ]
     },
@@ -9022,29 +9711,31 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The film was directed by a famous Italian director.\"",
+      "explanation": "In a passive sentence, by introduces the person who did the action. The picture was painted by my grandfather.",
       "words": [
-        "by",
-        "Italian",
+        "This",
+        "song",
         "was",
-        "film",
+        "written",
+        "by",
         "a",
-        "director",
-        "famous",
-        "The",
-        "directed"
+        "young",
+        "singer",
+        "from",
+        "Ireland"
       ],
       "solutions": [
         [
-          "The",
-          "film",
+          "This",
+          "song",
           "was",
-          "directed",
+          "written",
           "by",
           "a",
-          "famous",
-          "Italian",
-          "director"
+          "young",
+          "singer",
+          "from",
+          "Ireland"
         ]
       ]
     },
@@ -9057,33 +9748,25 @@
         "verb-tenses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We have lived in this house for more than ten years.\"",
+      "explanation": "Ask about the length of an activity that is still going on with How long + have + subject + been + -ing? How long have you been waiting?",
       "words": [
-        "years",
-        "more",
+        "How",
+        "long",
         "have",
-        "this",
-        "than",
-        "We",
-        "house",
-        "for",
-        "ten",
-        "lived",
-        "in"
+        "you",
+        "been",
+        "learning",
+        "English"
       ],
       "solutions": [
         [
-          "We",
+          "How",
+          "long",
           "have",
-          "lived",
-          "in",
-          "this",
-          "house",
-          "for",
-          "more",
-          "than",
-          "ten",
-          "years"
+          "you",
+          "been",
+          "learning",
+          "English"
         ]
       ]
     },
@@ -9096,33 +9779,52 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"If I were you, I would accept the new job offer.\"",
+      "explanation": "Second conditional: if + past simple, would + base verb, for an imaginary present situation. If I lived in London, I would visit museums.",
       "words": [
-        "would",
-        "the",
         "If",
-        "accept",
-        "new",
-        "were",
-        "you,",
-        "job",
-        "I",
-        "offer",
-        "I"
+        "my",
+        "sister",
+        "had",
+        "a",
+        "car",
+        "she",
+        "would",
+        "drive",
+        "to",
+        "work",
+        "every",
+        "morning"
       ],
       "solutions": [
         [
           "If",
-          "I",
-          "were",
-          "you,",
-          "I",
+          "my",
+          "sister",
+          "had",
+          "a",
+          "car",
+          "she",
           "would",
-          "accept",
-          "the",
-          "new",
-          "job",
-          "offer"
+          "drive",
+          "to",
+          "work",
+          "every",
+          "morning"
+        ],
+        [
+          "My",
+          "sister",
+          "would",
+          "drive",
+          "to",
+          "work",
+          "every",
+          "morning",
+          "if",
+          "she",
+          "had",
+          "a",
+          "car"
         ]
       ]
     },
@@ -9135,7 +9837,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We enjoyed ourselves so much that we stayed until midnight.\"",
+      "explanation": "Enjoy yourself/ourselves means have a good time; so + adverb + that gives a result. We laughed so much that we cried.",
       "words": [
         "until",
         "much",
@@ -9172,29 +9874,27 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She is interested in learning more about foreign cultures.\"",
+      "explanation": "Afraid is followed by of: afraid of dogs, afraid of flying. She is afraid of spiders.",
       "words": [
-        "more",
-        "cultures",
-        "foreign",
-        "in",
-        "about",
-        "interested",
-        "She",
-        "learning",
-        "is"
+        "My",
+        "little",
+        "brother",
+        "is",
+        "afraid",
+        "of",
+        "the",
+        "dark"
       ],
       "solutions": [
         [
-          "She",
+          "My",
+          "little",
+          "brother",
           "is",
-          "interested",
-          "in",
-          "learning",
-          "more",
-          "about",
-          "foreign",
-          "cultures"
+          "afraid",
+          "of",
+          "the",
+          "dark"
         ]
       ]
     },
@@ -9207,7 +9907,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The weather is getting colder and colder every day.\"",
+      "explanation": "Repeat a comparative with and (colder and colder) to show a continuing change. Prices are getting higher and higher.",
       "words": [
         "getting",
         "and",
@@ -9230,6 +9930,17 @@
           "colder",
           "every",
           "day"
+        ],
+        [
+          "Every",
+          "day",
+          "the",
+          "weather",
+          "is",
+          "getting",
+          "colder",
+          "and",
+          "colder"
         ]
       ]
     },
@@ -9242,7 +9953,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She is very good at explaining difficult things.\"",
+      "explanation": "Good at + -ing form: at is a preposition, so the verb takes -ing. He is good at fixing bikes.",
       "words": [
         "is",
         "very",
@@ -9275,7 +9986,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The teacher told us to open our books at page ten.\"",
+      "explanation": "Tell + person + to + base verb reports an order. In British English we say open a book at page ten. She told me to sit down.",
       "words": [
         "to",
         "at",
@@ -9314,7 +10025,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Neither of my brothers speaks a foreign language.\"",
+      "explanation": "Neither of + plural noun usually takes a singular verb (speaks). Neither of the shops is open.",
       "words": [
         "of",
         "my",
@@ -9347,7 +10058,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Neither of the answers is completely correct.\"",
+      "explanation": "Neither of the + plural noun means not one and not the other; it takes a singular verb (is). Neither of the films is good.",
       "words": [
         "completely",
         "Neither",
@@ -9378,7 +10089,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The match was cancelled because of the heavy rain.\"",
+      "explanation": "Because of + noun gives the reason; we say heavy rain, not strong rain. The trip was cancelled because of the storm.",
       "words": [
         "heavy",
         "the",
@@ -9401,6 +10112,17 @@
           "the",
           "heavy",
           "rain"
+        ],
+        [
+          "Because",
+          "of",
+          "the",
+          "heavy",
+          "rain",
+          "the",
+          "match",
+          "was",
+          "cancelled"
         ]
       ]
     },
@@ -9413,7 +10135,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"There was hardly any traffic on the road this morning.\"",
+      "explanation": "Hardly any means almost no; it goes before the noun. There was hardly any food left.",
       "words": [
         "hardly",
         "any",
@@ -9438,6 +10160,18 @@
           "road",
           "this",
           "morning"
+        ],
+        [
+          "This",
+          "morning",
+          "there",
+          "was",
+          "hardly",
+          "any",
+          "traffic",
+          "on",
+          "the",
+          "road"
         ]
       ]
     },
@@ -9450,7 +10184,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The old castle was built more than five hundred years ago.\"",
+      "explanation": "Past passive: was + past participle; ago goes after the period of time. The bridge was built 200 years ago.",
       "words": [
         "castle",
         "The",
@@ -9489,7 +10223,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"He asked me where I had bought my jacket.\"",
+      "explanation": "Reported question with a wh- word: statement order, and the past simple moves back to the past perfect. She asked me where I had been.",
       "words": [
         "my",
         "me",
@@ -9524,7 +10258,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The view from the top of the hill was breathtaking.\"",
+      "explanation": "Breathtaking means extremely beautiful; the view from the top of something. The view from my window is lovely.",
       "words": [
         "breathtaking",
         "The",
@@ -9561,7 +10295,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The first mobile phone was invented in the 1970s.\"",
+      "explanation": "Past passive: was + past participle, for things made or discovered in the past. The telephone was invented in 1876.",
       "words": [
         "The",
         "in",
@@ -9584,6 +10318,17 @@
           "in",
           "the",
           "1970s"
+        ],
+        [
+          "In",
+          "the",
+          "1970s",
+          "the",
+          "first",
+          "mobile",
+          "phone",
+          "was",
+          "invented"
         ]
       ]
     },
@@ -9596,27 +10341,29 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"They are interested in learning more about history.\"",
+      "explanation": "Finish is followed by the -ing form, not to + base verb. I have finished cleaning the kitchen.",
       "words": [
-        "in",
-        "interested",
-        "history",
-        "learning",
-        "They",
-        "about",
-        "are",
-        "more"
+        "Have",
+        "you",
+        "finished",
+        "packing",
+        "your",
+        "suitcase",
+        "for",
+        "the",
+        "trip"
       ],
       "solutions": [
         [
-          "They",
-          "are",
-          "interested",
-          "in",
-          "learning",
-          "more",
-          "about",
-          "history"
+          "Have",
+          "you",
+          "finished",
+          "packing",
+          "your",
+          "suitcase",
+          "for",
+          "the",
+          "trip"
         ]
       ]
     },
@@ -9629,29 +10376,37 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Could you lend me your dictionary for a minute?\"",
+      "explanation": "Lend means give something to someone for a short time (lent is the past); borrow means take it. Can you lend me a pen?",
       "words": [
-        "you",
-        "your",
-        "for",
+        "My",
+        "neighbour",
+        "lent",
         "me",
-        "dictionary",
-        "lend",
-        "a",
-        "minute",
-        "Could"
+        "his",
+        "ladder",
+        "last",
+        "weekend"
       ],
       "solutions": [
         [
-          "Could",
-          "you",
-          "lend",
+          "My",
+          "neighbour",
+          "lent",
           "me",
-          "your",
-          "dictionary",
-          "for",
-          "a",
-          "minute"
+          "his",
+          "ladder",
+          "last",
+          "weekend"
+        ],
+        [
+          "Last",
+          "weekend",
+          "my",
+          "neighbour",
+          "lent",
+          "me",
+          "his",
+          "ladder"
         ]
       ]
     },
@@ -9664,7 +10419,7 @@
         "work-education-technology"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She has been working as a nurse for fifteen years.\"",
+      "explanation": "Work as + a/an + job; present perfect continuous with for + period. He has been working as a chef for five years.",
       "words": [
         "has",
         "She",
@@ -9701,7 +10456,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The girl whose bag was stolen called the police.\"",
+      "explanation": "Whose shows possession in a relative clause: the girl whose bag... = her bag. That's the man whose car was stolen.",
       "words": [
         "whose",
         "The",
@@ -9736,7 +10491,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I wish I hadn't said those unkind words.\"",
+      "explanation": "Wish + past perfect (hadn't said) shows regret about the past. I wish I hadn't eaten so much.",
       "words": [
         "I",
         "hadn't",
@@ -9769,7 +10524,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I wish I had listened to your advice last year.\"",
+      "explanation": "Wish + past perfect (had listened) shows regret that you did not do something in the past. I wish I had studied harder.",
       "words": [
         "to",
         "listened",
@@ -9806,7 +10561,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'd rather stay at home than go out in the rain.\"",
+      "explanation": "Would rather + base verb + than + base verb shows preference. I'd rather walk than take the bus.",
       "words": [
         "go",
         "I'd",
@@ -9845,7 +10600,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The longer you wait, the more difficult it gets.\"",
+      "explanation": "The + comparative, the + comparative shows two things change together. The more you practise, the better you get.",
       "words": [
         "wait,",
         "gets",
@@ -9880,7 +10635,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She wants to go to university next year.\"",
+      "explanation": "Go to university (no article) when you mean studying there. She went to school by bus.",
       "words": [
         "go",
         "to",
@@ -9913,7 +10668,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The washing machine was delivered a week ago.\"",
+      "explanation": "Past passive: was + past participle; ago goes after a period of time. The parcel was sent three days ago.",
       "words": [
         "ago",
         "was",
@@ -9946,7 +10701,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"You can reach me on my mobile phone after six.\"",
+      "explanation": "Reach someone on a phone means contact them by calling; after + time. You can call me on this number.",
       "words": [
         "six",
         "reach",
@@ -9983,7 +10738,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I can't put up with this noise any longer.\"",
+      "explanation": "Put up with means accept something unpleasant without complaining; any longer is used in negatives. I can't put up with his behaviour.",
       "words": [
         "with",
         "this",
@@ -10018,25 +10773,46 @@
         "conditionals-wishes"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"If only the weather were better today.\"",
+      "explanation": "First conditional: if + present simple, will ('ll) + base verb for a likely future situation. If it rains, we'll stay in.",
       "words": [
-        "were",
         "If",
+        "it's",
+        "sunny",
+        "tomorrow",
+        "we'll",
+        "have",
+        "a",
+        "picnic",
+        "in",
         "the",
-        "better",
-        "only",
-        "today",
-        "weather"
+        "park"
       ],
       "solutions": [
         [
           "If",
-          "only",
+          "it's",
+          "sunny",
+          "tomorrow",
+          "we'll",
+          "have",
+          "a",
+          "picnic",
+          "in",
           "the",
-          "weather",
-          "were",
-          "better",
-          "today"
+          "park"
+        ],
+        [
+          "We'll",
+          "have",
+          "a",
+          "picnic",
+          "in",
+          "the",
+          "park",
+          "if",
+          "it's",
+          "sunny",
+          "tomorrow"
         ]
       ]
     },
@@ -10049,7 +10825,7 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I need some advice about the course I'm taking.\"",
+      "explanation": "Advice is uncountable (some advice); a relative clause can leave out that: the course (that) I'm taking. I need some help with the homework I got.",
       "words": [
         "need",
         "I'm",
@@ -10084,7 +10860,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I was told that the shop would be closed on Monday.\"",
+      "explanation": "Past passive was told + that clause; will changes to would in reported speech. I was told that the train would be late.",
       "words": [
         "shop",
         "would",
@@ -10123,7 +10899,7 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"I'm afraid I'm not used to getting up so early.\"",
+      "explanation": "Be used to + -ing means be familiar with something; it is followed by the -ing form. I'm used to working at night.",
       "words": [
         "I'm",
         "early",
@@ -10160,7 +10936,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She takes after her mother in many ways.\"",
+      "explanation": "Take after means look or behave like an older family member. He takes after his father.",
       "words": [
         "takes",
         "She",
@@ -10193,7 +10969,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"A lot of cars are produced in this factory.\"",
+      "explanation": "Present passive with a plural subject: are + past participle. A lot of wine is made in this region.",
       "words": [
         "factory",
         "in",
@@ -10228,25 +11004,35 @@
         "passive-reported-speech"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"The results will be announced on Friday.\"",
+      "explanation": "Future passive: will be + past participle. The tickets will be sold online.",
       "words": [
-        "results",
         "The",
-        "on",
-        "announced",
-        "Friday",
+        "new",
+        "timetable",
         "will",
-        "be"
+        "be",
+        "published",
+        "at",
+        "the",
+        "end",
+        "of",
+        "the",
+        "month"
       ],
       "solutions": [
         [
           "The",
-          "results",
+          "new",
+          "timetable",
           "will",
           "be",
-          "announced",
-          "on",
-          "Friday"
+          "published",
+          "at",
+          "the",
+          "end",
+          "of",
+          "the",
+          "month"
         ]
       ]
     },
@@ -10259,7 +11045,7 @@
         "prepositions"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"We have been waiting for the bus for twenty minutes.\"",
+      "explanation": "Wait for + person or thing; present perfect continuous with for + period. I've been waiting for an hour.",
       "words": [
         "for",
         "minutes",
@@ -10296,7 +11082,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Some of my friends have never been abroad.\"",
+      "explanation": "Some of + my + plural noun takes a plural verb; never goes before the past participle. Some of my friends have never seen snow.",
       "words": [
         "abroad",
         "Some",
@@ -10329,27 +11115,35 @@
         "articles-determiners"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"There isn't much traffic on the road today.\"",
+      "explanation": "Use many with plural countable nouns (eggs) and much with uncountable nouns (milk) in negatives. We don't have many apples.",
       "words": [
-        "today",
-        "road",
-        "isn't",
-        "much",
+        "We",
+        "don't",
+        "have",
+        "many",
+        "eggs",
+        "so",
+        "I'll",
+        "buy",
+        "some",
+        "at",
         "the",
-        "on",
-        "traffic",
-        "There"
+        "shop"
       ],
       "solutions": [
         [
-          "There",
-          "isn't",
-          "much",
-          "traffic",
-          "on",
+          "We",
+          "don't",
+          "have",
+          "many",
+          "eggs",
+          "so",
+          "I'll",
+          "buy",
+          "some",
+          "at",
           "the",
-          "road",
-          "today"
+          "shop"
         ]
       ]
     },
@@ -10362,7 +11156,7 @@
         "society-health-environment"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"Many people were injured in the accident yesterday.\"",
+      "explanation": "Past passive: were + past participle; be injured means be hurt in an accident. Two people were injured in the fire.",
       "words": [
         "people",
         "in",
@@ -10383,6 +11177,16 @@
           "the",
           "accident",
           "yesterday"
+        ],
+        [
+          "Yesterday",
+          "many",
+          "people",
+          "were",
+          "injured",
+          "in",
+          "the",
+          "accident"
         ]
       ]
     },
@@ -10395,29 +11199,35 @@
         "everyday-life"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"There used to be a cinema in this street.\"",
+      "explanation": "The negative of there used to be is there didn't use to be (without d). There didn't use to be a supermarket here.",
       "words": [
-        "this",
-        "be",
-        "a",
-        "street",
-        "in",
-        "cinema",
-        "to",
         "There",
-        "used"
+        "didn't",
+        "use",
+        "to",
+        "be",
+        "so",
+        "many",
+        "cars",
+        "in",
+        "the",
+        "city",
+        "centre"
       ],
       "solutions": [
         [
           "There",
-          "used",
+          "didn't",
+          "use",
           "to",
           "be",
-          "a",
-          "cinema",
+          "so",
+          "many",
+          "cars",
           "in",
-          "this",
-          "street"
+          "the",
+          "city",
+          "centre"
         ]
       ]
     },
@@ -10430,7 +11240,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Put the words in the correct order.",
-      "explanation": "The correct sentence is: \"She promised to call me as soon as she arrived.\"",
+      "explanation": "Promise is followed by to + base verb; after as soon as use a past tense in a past story. He promised to write as soon as he arrived.",
       "words": [
         "call",
         "as",
