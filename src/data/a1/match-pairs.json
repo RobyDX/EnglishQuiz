@@ -11,7 +11,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the words with the same meaning.",
-      "explanation": "These words are synonyms: they have almost the same meaning.",
+      "explanation": "Synonyms have almost the same meaning: \"big\" and \"large\" both describe something that is not small.",
       "pairs": [
         {
           "left": "big",
@@ -40,7 +40,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites (antonyms) have a completely different meaning.",
+      "explanation": "Opposites have completely different meanings: hot is the opposite of cold, and open is the opposite of closed.",
       "pairs": [
         {
           "left": "hot",
@@ -52,7 +52,7 @@
         },
         {
           "left": "open",
-          "right": "close"
+          "right": "closed"
         },
         {
           "left": "old",
@@ -69,7 +69,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a teacher works in a school, and a doctor helps sick people.",
       "pairs": [
         {
           "left": "teacher",
@@ -126,8 +126,8 @@
       "topics": [
         "society-health-environment"
       ],
-      "prompt": "Match each animal with the sound or place it is linked to.",
-      "explanation": "Each animal has a typical home or action.",
+      "prompt": "Match each animal with what it does or where it lives.",
+      "explanation": "Each animal has a typical action, home or feature: a fish swims in water, and a bird flies in the sky.",
       "pairs": [
         {
           "left": "fish",
@@ -156,7 +156,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place with the person who works there.",
-      "explanation": "Each place has a typical worker.",
+      "explanation": "Think about who works in each place: a waiter works in a restaurant, and a nurse works in a hospital.",
       "pairs": [
         {
           "left": "restaurant",
@@ -185,7 +185,7 @@
         "everyday-life"
       ],
       "prompt": "Match each food or drink with its group.",
-      "explanation": "Each food belongs to a group, like fruit or vegetable.",
+      "explanation": "Each food or drink belongs to a group: a carrot is a vegetable, and a grape is a fruit.",
       "pairs": [
         {
           "left": "carrot",
@@ -214,7 +214,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each animal with something it does or has.",
-      "explanation": "Each animal has a typical action or feature.",
+      "explanation": "Each animal has a typical action, home or feature: a fish swims in water, and a sheep gives wool.",
       "pairs": [
         {
           "left": "fish",
@@ -243,7 +243,7 @@
         "everyday-life"
       ],
       "prompt": "Match each thing with how we use it.",
-      "explanation": "Each thing has a typical use.",
+      "explanation": "Each thing has a typical use: we use a pen to write, and a bed to sleep.",
       "pairs": [
         {
           "left": "pen",
@@ -272,7 +272,7 @@
         "everyday-life"
       ],
       "prompt": "Match each food or drink with its group.",
-      "explanation": "Each food belongs to a group, like fruit or vegetable.",
+      "explanation": "Each food or drink belongs to a group: beef is meat, and coffee is a drink.",
       "pairs": [
         {
           "left": "beef",
@@ -300,8 +300,8 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each piece of clothing with the part of the body.",
-      "explanation": "Each piece of clothing goes on a part of the body.",
+      "prompt": "Match each thing you wear with the part of the body.",
+      "explanation": "We wear each thing on a part of the body: a hat on your head, and gloves on your hands.",
       "pairs": [
         {
           "left": "hat",
@@ -330,7 +330,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a farmer grows food, and a doctor helps sick people.",
       "pairs": [
         {
           "left": "farmer",
@@ -345,8 +345,8 @@
           "right": "teaches students"
         },
         {
-          "left": "nurse",
-          "right": "looks after patients"
+          "left": "pilot",
+          "right": "flies planes"
         }
       ]
     },
@@ -359,7 +359,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a farmer grows food, and a nurse looks after patients.",
       "pairs": [
         {
           "left": "farmer",
@@ -374,8 +374,8 @@
           "right": "brings food to the tables"
         },
         {
-          "left": "doctor",
-          "right": "helps sick people"
+          "left": "singer",
+          "right": "sings songs"
         }
       ]
     },
@@ -388,7 +388,7 @@
         "everyday-life"
       ],
       "prompt": "Match each thing with how we use it.",
-      "explanation": "Each thing has a typical use.",
+      "explanation": "Each thing has a typical use: we use a clock to tell the time, and a knife to cut bread.",
       "pairs": [
         {
           "left": "clock",
@@ -416,8 +416,8 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each piece of clothing with the part of the body.",
-      "explanation": "Each piece of clothing goes on a part of the body.",
+      "prompt": "Match each thing you wear with the part of the body.",
+      "explanation": "We wear each thing on a part of the body: a belt around your waist, and trousers on your legs.",
       "pairs": [
         {
           "left": "belt",
@@ -446,7 +446,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a farmer grows food, and a waiter brings food to the tables.",
       "pairs": [
         {
           "left": "farmer",
@@ -458,7 +458,7 @@
         },
         {
           "left": "bus driver",
-          "right": "drives a bus"
+          "right": "takes passengers around the town"
         },
         {
           "left": "singer",
@@ -475,7 +475,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place with what people do there.",
-      "explanation": "Each place has a typical activity.",
+      "explanation": "Each place has a typical activity: you go to a library to read books, and to a hospital to see a doctor.",
       "pairs": [
         {
           "left": "library",
@@ -504,7 +504,7 @@
         "everyday-life"
       ],
       "prompt": "Match each food or drink with its group.",
-      "explanation": "Each food belongs to a group, like fruit or vegetable.",
+      "explanation": "Each food or drink belongs to a group: beef is meat, and butter is dairy food (made from milk).",
       "pairs": [
         {
           "left": "beef",
@@ -515,7 +515,7 @@
           "right": "dairy"
         },
         {
-          "left": "milk",
+          "left": "orange juice",
           "right": "drink"
         },
         {
@@ -533,7 +533,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a dentist checks your teeth, and a bus driver takes passengers around the town.",
       "pairs": [
         {
           "left": "dentist",
@@ -541,7 +541,7 @@
         },
         {
           "left": "bus driver",
-          "right": "drives a bus"
+          "right": "takes passengers around the town"
         },
         {
           "left": "teacher",
@@ -562,7 +562,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each animal with something it does or has.",
-      "explanation": "Each animal has a typical action or feature.",
+      "explanation": "Each animal has a typical action, home or feature: a bee makes honey, and a chicken lays eggs.",
       "pairs": [
         {
           "left": "bee",
@@ -590,8 +590,8 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each piece of clothing with the part of the body.",
-      "explanation": "Each piece of clothing goes on a part of the body.",
+      "prompt": "Match each thing you wear with the part of the body.",
+      "explanation": "We wear each thing on a part of the body: a ring on your finger, and a watch on your wrist.",
       "pairs": [
         {
           "left": "ring",
@@ -620,11 +620,11 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with the place where the person works.",
-      "explanation": "Each job has a typical place of work.",
+      "explanation": "Think about where each person works: a mechanic works in a garage, and a waiter works in a restaurant.",
       "pairs": [
         {
-          "left": "judge",
-          "right": "court"
+          "left": "mechanic",
+          "right": "garage"
         },
         {
           "left": "waiter",
@@ -649,7 +649,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each animal with something it does or has.",
-      "explanation": "Each animal has a typical action or feature.",
+      "explanation": "Each animal has a typical action, home or feature: a dog barks, and a cat catches mice.",
       "pairs": [
         {
           "left": "dog",
@@ -678,7 +678,7 @@
         "everyday-life"
       ],
       "prompt": "Match each family word with its meaning.",
-      "explanation": "Each family word has its own meaning.",
+      "explanation": "Family words name the people in your family: your grandmother is the mother of your mother or father.",
       "pairs": [
         {
           "left": "grandmother",
@@ -707,15 +707,15 @@
         "society-health-environment"
       ],
       "prompt": "Match each animal with something it does or has.",
-      "explanation": "Each animal has a typical action or feature.",
+      "explanation": "Each animal has a typical action, home or feature: a cat catches mice, and a cow gives milk.",
       "pairs": [
         {
           "left": "cat",
           "right": "catches mice"
         },
         {
-          "left": "duck",
-          "right": "swims on a lake"
+          "left": "cow",
+          "right": "gives milk"
         },
         {
           "left": "spider",
@@ -736,11 +736,11 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a bus driver takes passengers around the town, and a pilot flies planes.",
       "pairs": [
         {
           "left": "bus driver",
-          "right": "drives a bus"
+          "right": "takes passengers around the town"
         },
         {
           "left": "pilot",
@@ -765,7 +765,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each animal with something it does or has.",
-      "explanation": "Each animal has a typical action or feature.",
+      "explanation": "Each animal has a typical action, home or feature: a sheep gives wool, and a bee makes honey.",
       "pairs": [
         {
           "left": "sheep",
@@ -794,7 +794,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with the place where the person works.",
-      "explanation": "Each job has a typical place of work.",
+      "explanation": "Think about where each person works: a cook works in a kitchen, and an actor works in a theatre.",
       "pairs": [
         {
           "left": "cook",
@@ -823,7 +823,7 @@
         "everyday-life"
       ],
       "prompt": "Match each family word with its meaning.",
-      "explanation": "Each family word has its own meaning.",
+      "explanation": "Family words name the people in your family: your grandfather is the father of your mother or father.",
       "pairs": [
         {
           "left": "wife",
@@ -852,7 +852,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a doctor helps sick people, and an artist paints pictures.",
       "pairs": [
         {
           "left": "doctor",
@@ -881,7 +881,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a cook makes meals, and a doctor helps sick people.",
       "pairs": [
         {
           "left": "cook",
@@ -910,7 +910,7 @@
         "everyday-life"
       ],
       "prompt": "Match each family word with its meaning.",
-      "explanation": "Each family word has its own meaning.",
+      "explanation": "Family words name the people in your family: your aunt is the sister of your mother or father.",
       "pairs": [
         {
           "left": "aunt",
@@ -939,7 +939,7 @@
         "everyday-life"
       ],
       "prompt": "Match each family word with its meaning.",
-      "explanation": "Each family word has its own meaning.",
+      "explanation": "Family words name the people in your family: your daughter is your female child.",
       "pairs": [
         {
           "left": "daughter",
@@ -967,8 +967,8 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each piece of clothing with the part of the body.",
-      "explanation": "Each piece of clothing goes on a part of the body.",
+      "prompt": "Match each thing you wear with the part of the body.",
+      "explanation": "We wear each thing on a part of the body: glasses in front of your eyes, and trousers on your legs.",
       "pairs": [
         {
           "left": "glasses",
@@ -996,8 +996,8 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each piece of clothing with the part of the body.",
-      "explanation": "Each piece of clothing goes on a part of the body.",
+      "prompt": "Match each thing you wear with the part of the body.",
+      "explanation": "We wear each thing on a part of the body: gloves on your hands, and a scarf around your neck.",
       "pairs": [
         {
           "left": "gloves",
@@ -1026,7 +1026,7 @@
         "everyday-life"
       ],
       "prompt": "Match each food or drink with its group.",
-      "explanation": "Each food belongs to a group, like fruit or vegetable.",
+      "explanation": "Each food or drink belongs to a group: pork is meat, and an onion is a vegetable.",
       "pairs": [
         {
           "left": "pork",
@@ -1037,7 +1037,7 @@
           "right": "vegetable"
         },
         {
-          "left": "chocolate",
+          "left": "ice cream",
           "right": "dessert"
         },
         {
@@ -1055,7 +1055,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with the place where the person works.",
-      "explanation": "Each job has a typical place of work.",
+      "explanation": "Think about where each person works: a farmer works on a farm, and a cook works in a kitchen.",
       "pairs": [
         {
           "left": "farmer",
@@ -1084,7 +1084,7 @@
         "everyday-life"
       ],
       "prompt": "Match each food or drink with its group.",
-      "explanation": "Each food belongs to a group, like fruit or vegetable.",
+      "explanation": "Each food or drink belongs to a group: pork is meat, and a pear is a fruit.",
       "pairs": [
         {
           "left": "pork",
@@ -1113,11 +1113,11 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with the place where the person works.",
-      "explanation": "Each job has a typical place of work.",
+      "explanation": "Think about where each person works: a librarian works in a library, and a doctor works in a hospital.",
       "pairs": [
         {
-          "left": "judge",
-          "right": "court"
+          "left": "librarian",
+          "right": "library"
         },
         {
           "left": "doctor",
@@ -1142,14 +1142,14 @@
         "everyday-life"
       ],
       "prompt": "Match each food or drink with its group.",
-      "explanation": "Each food belongs to a group, like fruit or vegetable.",
+      "explanation": "Each food or drink belongs to a group: a pear is a fruit, and an apple pie is a dessert.",
       "pairs": [
         {
           "left": "pear",
           "right": "fruit"
         },
         {
-          "left": "biscuit",
+          "left": "apple pie",
           "right": "dessert"
         },
         {
@@ -1171,7 +1171,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place with what people do there.",
-      "explanation": "Each place has a typical activity.",
+      "explanation": "Each place has a typical activity: you go to a school to learn English, and to a station to take a train.",
       "pairs": [
         {
           "left": "school",
@@ -1200,7 +1200,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a farmer grows food, and a singer sings songs.",
       "pairs": [
         {
           "left": "farmer",
@@ -1229,7 +1229,7 @@
         "everyday-life"
       ],
       "prompt": "Match each thing with how we use it.",
-      "explanation": "Each thing has a typical use.",
+      "explanation": "Each thing has a typical use: we use a key to open a door, and a phone to call a friend.",
       "pairs": [
         {
           "left": "key",
@@ -1258,7 +1258,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with the place where the person works.",
-      "explanation": "Each job has a typical place of work.",
+      "explanation": "Think about where each person works: a doctor works in a hospital, and a teacher works in a school.",
       "pairs": [
         {
           "left": "doctor",
@@ -1287,7 +1287,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each animal with something it does or has.",
-      "explanation": "Each animal has a typical action or feature.",
+      "explanation": "Each animal has a typical action, home or feature: a spider has eight legs, and a chicken lays eggs.",
       "pairs": [
         {
           "left": "spider",
@@ -1315,8 +1315,8 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each piece of clothing with the part of the body.",
-      "explanation": "Each piece of clothing goes on a part of the body.",
+      "prompt": "Match each thing you wear with the part of the body.",
+      "explanation": "We wear each thing on a part of the body: a scarf around your neck, and shoes on your feet.",
       "pairs": [
         {
           "left": "scarf",
@@ -1345,7 +1345,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place with what people do there.",
-      "explanation": "Each place has a typical activity.",
+      "explanation": "Each place has a typical activity: you go to a school to learn English, and to a bakery to buy bread.",
       "pairs": [
         {
           "left": "school",
@@ -1360,8 +1360,8 @@
           "right": "keep money"
         },
         {
-          "left": "shop",
-          "right": "buy things"
+          "left": "post office",
+          "right": "send a letter"
         }
       ]
     },
@@ -1374,15 +1374,15 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a dentist checks your teeth, and a pilot flies planes.",
       "pairs": [
         {
           "left": "dentist",
           "right": "checks your teeth"
         },
         {
-          "left": "cook",
-          "right": "makes meals"
+          "left": "pilot",
+          "right": "flies planes"
         },
         {
           "left": "singer",
@@ -1403,7 +1403,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with the place where the person works.",
-      "explanation": "Each job has a typical place of work.",
+      "explanation": "Think about where each person works: a baker works in a bakery, and a sailor works on a ship.",
       "pairs": [
         {
           "left": "baker",
@@ -1432,7 +1432,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "Each job has a typical activity.",
+      "explanation": "Think about what each person does at work: a pilot flies planes, and a bus driver takes passengers around the town.",
       "pairs": [
         {
           "left": "pilot",
@@ -1440,7 +1440,7 @@
         },
         {
           "left": "bus driver",
-          "right": "drives a bus"
+          "right": "takes passengers around the town"
         },
         {
           "left": "teacher",
@@ -1461,7 +1461,7 @@
         "everyday-life"
       ],
       "prompt": "Match each family word with its meaning.",
-      "explanation": "Each family word has its own meaning.",
+      "explanation": "Family words name the people in your family: your uncle is the brother of your mother or father.",
       "pairs": [
         {
           "left": "uncle",
@@ -1490,7 +1490,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with the place where the person works.",
-      "explanation": "Each job has a typical place of work.",
+      "explanation": "Think about where each person works: a sailor works on a ship, and a librarian works in a library.",
       "pairs": [
         {
           "left": "sailor",
@@ -1519,11 +1519,11 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with the place where the person works.",
-      "explanation": "Each job has a typical place of work.",
+      "explanation": "Think about where each person works: a shop assistant works in a shop, and a teacher works in a school.",
       "pairs": [
         {
-          "left": "judge",
-          "right": "court"
+          "left": "shop assistant",
+          "right": "shop"
         },
         {
           "left": "teacher",
@@ -1548,7 +1548,7 @@
         "everyday-life"
       ],
       "prompt": "Match each family word with its meaning.",
-      "explanation": "Each family word has its own meaning.",
+      "explanation": "Family words name the people in your family: your grandmother is the mother of your mother or father.",
       "pairs": [
         {
           "left": "grandmother",
@@ -1577,7 +1577,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each animal with something it does or has.",
-      "explanation": "Each animal has a typical action or feature.",
+      "explanation": "Each animal has a typical action, home or feature: a chicken lays eggs, and a bee makes honey.",
       "pairs": [
         {
           "left": "chicken",
@@ -1592,8 +1592,8 @@
           "right": "flies in the sky"
         },
         {
-          "left": "duck",
-          "right": "swims on a lake"
+          "left": "frog",
+          "right": "jumps"
         }
       ]
     },
@@ -1606,7 +1606,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place with what people do there.",
-      "explanation": "Each place has a typical activity.",
+      "explanation": "Each place has a typical activity: you go to a library to read books, and to a station to take a train.",
       "pairs": [
         {
           "left": "library",
@@ -1635,7 +1635,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"tall\" is the opposite of \"short\", and \"clean\" is the opposite of \"dirty\".",
       "pairs": [
         {
           "left": "tall",
@@ -1664,7 +1664,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"tall\" is the opposite of \"short\", and \"open\" is the opposite of \"closed\".",
       "pairs": [
         {
           "left": "tall",
@@ -1693,7 +1693,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"strong\" is the opposite of \"weak\", and \"full\" is the opposite of \"empty\".",
       "pairs": [
         {
           "left": "strong",
@@ -1722,7 +1722,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"fast\" is the opposite of \"slow\", and \"full\" is the opposite of \"empty\".",
       "pairs": [
         {
           "left": "fast",
@@ -1751,7 +1751,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"early\" is the opposite of \"late\", and \"clean\" is the opposite of \"dirty\".",
       "pairs": [
         {
           "left": "early",
@@ -1780,7 +1780,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"hot\" is the opposite of \"cold\", and \"happy\" is the opposite of \"sad\".",
       "pairs": [
         {
           "left": "hot",
@@ -1809,7 +1809,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"tall\" is the opposite of \"short\", and \"clean\" is the opposite of \"dirty\".",
       "pairs": [
         {
           "left": "tall",
@@ -1838,23 +1838,23 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "These words are opposites: \"always\" means every time and \"never\" means not one time; \"before\" is the opposite of \"after\".",
       "pairs": [
         {
-          "left": "light",
-          "right": "dark"
+          "left": "always",
+          "right": "never"
         },
         {
-          "left": "wet",
-          "right": "dry"
+          "left": "inside",
+          "right": "outside"
         },
         {
-          "left": "near",
-          "right": "far"
+          "left": "before",
+          "right": "after"
         },
         {
-          "left": "right",
-          "right": "wrong"
+          "left": "top",
+          "right": "bottom"
         }
       ]
     },
@@ -1867,7 +1867,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"long\" is the opposite of \"short\", and \"thin\" is the opposite of \"fat\".",
       "pairs": [
         {
           "left": "long",
@@ -1896,23 +1896,23 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "These words are opposites: \"first\" is the opposite of \"last\", and \"heavy\" is the opposite of \"light\" (a bag can be heavy or light).",
       "pairs": [
         {
-          "left": "full",
-          "right": "empty"
+          "left": "first",
+          "right": "last"
         },
         {
-          "left": "strong",
-          "right": "weak"
+          "left": "same",
+          "right": "different"
         },
         {
-          "left": "black",
-          "right": "white"
+          "left": "heavy",
+          "right": "light"
         },
         {
-          "left": "quiet",
-          "right": "noisy"
+          "left": "true",
+          "right": "false"
         }
       ]
     },
@@ -1925,7 +1925,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"right\" is the opposite of \"wrong\", and \"hot\" is the opposite of \"cold\".",
       "pairs": [
         {
           "left": "right",
@@ -1954,23 +1954,23 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "These words are opposites: \"high\" is the opposite of \"low\", and \"hard\" is the opposite of \"soft\" (a hard chair, a soft bed).",
       "pairs": [
         {
-          "left": "cheap",
-          "right": "expensive"
+          "left": "high",
+          "right": "low"
         },
         {
-          "left": "good",
-          "right": "bad"
+          "left": "hard",
+          "right": "soft"
         },
         {
-          "left": "near",
-          "right": "far"
+          "left": "loud",
+          "right": "quiet"
         },
         {
-          "left": "young",
-          "right": "old"
+          "left": "left",
+          "right": "right"
         }
       ]
     },
@@ -1983,7 +1983,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"near\" is the opposite of \"far\", and \"big\" is the opposite of \"small\".",
       "pairs": [
         {
           "left": "near",
@@ -2012,7 +2012,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"open\" is the opposite of \"closed\", and \"long\" is the opposite of \"short\".",
       "pairs": [
         {
           "left": "open",
@@ -2040,24 +2040,24 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "prompt": "Match each adverb with its opposite.",
+      "explanation": "Adverbs can have opposites too: \"slowly\" is the opposite of \"quickly\", and \"well\" is the opposite of \"badly\" (She sings well. I sing badly.).",
       "pairs": [
         {
-          "left": "quiet",
-          "right": "noisy"
+          "left": "slowly",
+          "right": "quickly"
         },
         {
-          "left": "open",
-          "right": "closed"
+          "left": "well",
+          "right": "badly"
         },
         {
-          "left": "young",
-          "right": "old"
+          "left": "loudly",
+          "right": "quietly"
         },
         {
-          "left": "thin",
-          "right": "fat"
+          "left": "here",
+          "right": "there"
         }
       ]
     },
@@ -2070,7 +2070,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"thick\" is the opposite of \"thin\", and \"quiet\" is the opposite of \"noisy\".",
       "pairs": [
         {
           "left": "thick",
@@ -2099,7 +2099,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"rich\" is the opposite of \"poor\", and \"fast\" is the opposite of \"slow\".",
       "pairs": [
         {
           "left": "rich",
@@ -2128,7 +2128,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"rich\" is the opposite of \"poor\", and \"hot\" is the opposite of \"cold\".",
       "pairs": [
         {
           "left": "rich",
@@ -2156,24 +2156,24 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "prompt": "Match the opposites.",
+      "explanation": "These words are opposites: \"boring\" is the opposite of \"interesting\", and after a big lunch you are not hungry, you are full.",
       "pairs": [
         {
-          "left": "fast",
-          "right": "slow"
+          "left": "beautiful",
+          "right": "ugly"
         },
         {
-          "left": "old",
-          "right": "new"
+          "left": "boring",
+          "right": "interesting"
         },
         {
-          "left": "full",
-          "right": "empty"
+          "left": "hungry",
+          "right": "full"
         },
         {
-          "left": "near",
-          "right": "far"
+          "left": "dangerous",
+          "right": "safe"
         }
       ]
     },
@@ -2186,7 +2186,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"strong\" is the opposite of \"weak\", and \"quiet\" is the opposite of \"noisy\".",
       "pairs": [
         {
           "left": "strong",
@@ -2215,7 +2215,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"easy\" is the opposite of \"difficult\", and \"long\" is the opposite of \"short\".",
       "pairs": [
         {
           "left": "easy",
@@ -2243,24 +2243,24 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "prompt": "Match the words with the same meaning.",
+      "explanation": "Synonyms have almost the same meaning: a fast car is a quick car, and an ill person is a sick person.",
       "pairs": [
         {
-          "left": "tall",
-          "right": "short"
+          "left": "fast",
+          "right": "quick"
         },
         {
-          "left": "good",
-          "right": "bad"
+          "left": "ill",
+          "right": "sick"
         },
         {
-          "left": "quiet",
-          "right": "noisy"
+          "left": "pretty",
+          "right": "beautiful"
         },
         {
-          "left": "old",
-          "right": "new"
+          "left": "correct",
+          "right": "right"
         }
       ]
     },
@@ -2273,7 +2273,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"black\" is the opposite of \"white\", and \"long\" is the opposite of \"short\".",
       "pairs": [
         {
           "left": "black",
@@ -2302,7 +2302,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"big\" is the opposite of \"small\", and \"happy\" is the opposite of \"sad\".",
       "pairs": [
         {
           "left": "big",
@@ -2330,24 +2330,24 @@
       "topics": [
         "adjectives-adverbs"
       ],
-      "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "prompt": "Match the words with the same meaning.",
+      "explanation": "Synonyms have almost the same meaning: a difficult test is a hard test, and \"finish\" means the same as \"end\".",
       "pairs": [
         {
-          "left": "hot",
-          "right": "cold"
+          "left": "finish",
+          "right": "end"
         },
         {
-          "left": "thin",
-          "right": "fat"
+          "left": "difficult",
+          "right": "hard"
         },
         {
-          "left": "strong",
-          "right": "weak"
+          "left": "unhappy",
+          "right": "sad"
         },
         {
-          "left": "long",
-          "right": "short"
+          "left": "simple",
+          "right": "easy"
         }
       ]
     },
@@ -2360,7 +2360,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"big\" is the opposite of \"small\", and \"quiet\" is the opposite of \"noisy\".",
       "pairs": [
         {
           "left": "big",
@@ -2389,7 +2389,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"good\" is the opposite of \"bad\", and \"hot\" is the opposite of \"cold\".",
       "pairs": [
         {
           "left": "good",
@@ -2418,7 +2418,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"cheap\" is the opposite of \"expensive\", and \"hot\" is the opposite of \"cold\".",
       "pairs": [
         {
           "left": "cheap",
@@ -2447,7 +2447,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites have the opposite meaning, like big and small.",
+      "explanation": "Opposites have the opposite meaning: \"black\" is the opposite of \"white\", and \"open\" is the opposite of \"closed\".",
       "pairs": [
         {
           "left": "black",
@@ -2476,7 +2476,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match the opposites.",
-      "explanation": "Opposites have the opposite meaning, like hot and cold.",
+      "explanation": "Opposites have the opposite meaning: \"right\" is the opposite of \"wrong\", and \"old\" is the opposite of \"new\".",
       "pairs": [
         {
           "left": "right",
@@ -2505,7 +2505,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 66 have a hyphen between the two words: 66 = sixty-six. Numbers from 13 to 19 end in -teen: 14 = fourteen.",
       "pairs": [
         {
           "left": "14",
@@ -2534,7 +2534,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 75 have a hyphen between the two words: 75 = seventy-five. Numbers from 13 to 19 end in -teen: 17 = seventeen.",
       "pairs": [
         {
           "left": "75",
@@ -2563,7 +2563,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 44 have a hyphen between the two words: 44 = forty-four. We say 100 = one hundred (or a hundred).",
       "pairs": [
         {
           "left": "6",
@@ -2592,7 +2592,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 99 have a hyphen between the two words: 99 = ninety-nine.",
       "pairs": [
         {
           "left": "99",
@@ -2621,7 +2621,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 36 have a hyphen between the two words: 36 = thirty-six. Numbers from 13 to 19 end in -teen: 16 = sixteen.",
       "pairs": [
         {
           "left": "5",
@@ -2650,7 +2650,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 55 have a hyphen between the two words: 55 = fifty-five. Tens end in -ty: 80 = eighty.",
       "pairs": [
         {
           "left": "55",
@@ -2679,7 +2679,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 82 have a hyphen between the two words: 82 = eighty-two. Numbers from 13 to 19 end in -teen: 19 = nineteen.",
       "pairs": [
         {
           "left": "19",
@@ -2707,24 +2707,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "prompt": "Match each number with its word. Be careful with -teen and -ty.",
+      "explanation": "Numbers from 13 to 19 end in -teen (13 = thirteen) and tens end in -ty (30 = thirty). Say -TEEN with a strong end: thirTEEN, but THIRty.",
       "pairs": [
-        {
-          "left": "80",
-          "right": "eighty"
-        },
-        {
-          "left": "16",
-          "right": "sixteen"
-        },
         {
           "left": "13",
           "right": "thirteen"
         },
         {
-          "left": "15",
-          "right": "fifteen"
+          "left": "30",
+          "right": "thirty"
+        },
+        {
+          "left": "14",
+          "right": "fourteen"
+        },
+        {
+          "left": "40",
+          "right": "forty"
         }
       ]
     },
@@ -2737,7 +2737,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 21 have a hyphen between the two words: 21 = twenty-one. Tens end in -ty: 60 = sixty.",
       "pairs": [
         {
           "left": "100",
@@ -2765,24 +2765,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "prompt": "Match each number with its ordinal word.",
+      "explanation": "Most ordinal numbers add -th: 4th = fourth. Watch the spelling: 9th = ninth (no e), 12th = twelfth, 20th = twentieth.",
       "pairs": [
         {
-          "left": "19",
-          "right": "nineteen"
+          "left": "4th",
+          "right": "fourth"
         },
         {
-          "left": "7",
-          "right": "seven"
+          "left": "9th",
+          "right": "ninth"
         },
         {
-          "left": "36",
-          "right": "thirty-six"
+          "left": "12th",
+          "right": "twelfth"
         },
         {
-          "left": "3",
-          "right": "three"
+          "left": "20th",
+          "right": "twentieth"
         }
       ]
     },
@@ -2795,7 +2795,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 71 have a hyphen between the two words: 71 = seventy-one. Tens end in -ty: 90 = ninety.",
       "pairs": [
         {
           "left": "90",
@@ -2823,24 +2823,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "prompt": "Match each number with its word. Be careful with -teen and -ty.",
+      "explanation": "Numbers from 13 to 19 end in -teen (15 = fifteen) and tens end in -ty (50 = fifty). Note the spelling: fifteen and fifty, eighteen and eighty.",
       "pairs": [
         {
-          "left": "90",
-          "right": "ninety"
+          "left": "15",
+          "right": "fifteen"
         },
         {
-          "left": "91",
-          "right": "ninety-one"
+          "left": "50",
+          "right": "fifty"
         },
         {
-          "left": "12",
-          "right": "twelve"
+          "left": "18",
+          "right": "eighteen"
         },
         {
-          "left": "10",
-          "right": "ten"
+          "left": "80",
+          "right": "eighty"
         }
       ]
     },
@@ -2853,7 +2853,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 63 have a hyphen between the two words: 63 = sixty-three. Numbers from 13 to 19 end in -teen: 17 = seventeen.",
       "pairs": [
         {
           "left": "3",
@@ -2882,7 +2882,7 @@
         "everyday-life"
       ],
       "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "explanation": "Numbers like 55 have a hyphen between the two words: 55 = fifty-five. Numbers from 13 to 19 end in -teen: 18 = eighteen.",
       "pairs": [
         {
           "left": "18",
@@ -2910,24 +2910,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each number with its word.",
-      "explanation": "Each number has its own word, for example 14 is \"fourteen\" and 40 is \"forty\".",
+      "prompt": "Match each number with its ordinal word.",
+      "explanation": "Ordinal numbers show order: 1st = first, 2nd = second, 3rd = third. Most other ordinals add -th: 4th = fourth, but 5th = fifth.",
       "pairs": [
         {
-          "left": "12",
-          "right": "twelve"
+          "left": "1st",
+          "right": "first"
         },
         {
-          "left": "25",
-          "right": "twenty-five"
+          "left": "2nd",
+          "right": "second"
         },
         {
-          "left": "18",
-          "right": "eighteen"
+          "left": "3rd",
+          "right": "third"
         },
         {
-          "left": "11",
-          "right": "eleven"
+          "left": "5th",
+          "right": "fifth"
         }
       ]
     },
@@ -2940,7 +2940,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: Where → a place, How many → a number, How → the way (by bus, by train), How much → a price.",
       "pairs": [
         {
           "left": "Where is your sister from?",
@@ -2969,7 +2969,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: How many → a number, Where → a place, Who → a person, Why → a reason (Because …).",
       "pairs": [
         {
           "left": "How many brothers do you have?",
@@ -2998,7 +2998,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: How → the way (by bus, by train), What → a thing or information, Where → a place, How many → a number.",
       "pairs": [
         {
           "left": "How does she travel to work?",
@@ -3027,7 +3027,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: When → a time or day, How → the way (by bus, by train), Why → a reason (Because …), How many → a number.",
       "pairs": [
         {
           "left": "When do you have lunch?",
@@ -3056,7 +3056,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: How much → a price, How old → an age, What → a thing or information, Who → a person.",
       "pairs": [
         {
           "left": "How much is the apple?",
@@ -3071,8 +3071,8 @@
           "right": "Bread and milk."
         },
         {
-          "left": "What is in your bag?",
-          "right": "A book and a pen."
+          "left": "Who is your best friend?",
+          "right": "Tom."
         }
       ]
     },
@@ -3085,11 +3085,11 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: Who → a person, How old → an age, Where → a place, How much → a price.",
       "pairs": [
         {
-          "left": "Where do you live?",
-          "right": "In London."
+          "left": "Who is your teacher?",
+          "right": "Mr Brown."
         },
         {
           "left": "How old is your sister?",
@@ -3114,7 +3114,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: When → a time or day, What → a thing or information, Who → a person, How old → an age.",
       "pairs": [
         {
           "left": "When do you get up?",
@@ -3143,11 +3143,11 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: When → a time or day, Where → a place, What → a thing or information.",
       "pairs": [
         {
-          "left": "What do you drink in the morning?",
-          "right": "Tea."
+          "left": "When do you go to bed?",
+          "right": "At ten."
         },
         {
           "left": "Where is the cat?",
@@ -3172,7 +3172,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: How old → an age, Where → a place, When → a time or day, How much → a price.",
       "pairs": [
         {
           "left": "How old is your dog?",
@@ -3201,15 +3201,15 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: What → a thing or information, How many → a number, How old → an age, Where → a place.",
       "pairs": [
         {
           "left": "What is your favourite colour?",
           "right": "Blue."
         },
         {
-          "left": "Where is the station?",
-          "right": "Next to the bank."
+          "left": "How many cats do you have?",
+          "right": "One."
         },
         {
           "left": "How old is your brother?",
@@ -3230,7 +3230,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: What → a thing or information, When → a time or day, Why → a reason (Because …), Where → a place.",
       "pairs": [
         {
           "left": "What is your favourite colour?",
@@ -3259,7 +3259,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: How old → an age, Who → a person, Why → a reason (Because …), How much → a price.",
       "pairs": [
         {
           "left": "How old are you?",
@@ -3288,7 +3288,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: Why → a reason (Because …), What → a thing or information, Where → a place.",
       "pairs": [
         {
           "left": "Why do you study English?",
@@ -3317,7 +3317,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: Who → a person, How much → a price, What → a thing or information, When → a time or day.",
       "pairs": [
         {
           "left": "Who lives next door?",
@@ -3346,7 +3346,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: How old → an age, When → a time or day, Where → a place.",
       "pairs": [
         {
           "left": "How old is your sister?",
@@ -3361,8 +3361,8 @@
           "right": "I am twelve."
         },
         {
-          "left": "When do you get up?",
-          "right": "At seven."
+          "left": "Where is your school?",
+          "right": "In the town centre."
         }
       ]
     },
@@ -3375,7 +3375,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: Why → a reason (Because …), When → a time or day, What → a thing or information.",
       "pairs": [
         {
           "left": "Why do you study English?",
@@ -3404,7 +3404,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: Where → a place, Why → a reason (Because …), How old → an age, When → a time or day.",
       "pairs": [
         {
           "left": "Where do they play football?",
@@ -3433,7 +3433,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: How are you → how you feel, How much → a price, Why → a reason (Because …), Where → a place.",
       "pairs": [
         {
           "left": "How are you?",
@@ -3462,7 +3462,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: Who → a person, When → a time or day, How much → a price, How old → an age.",
       "pairs": [
         {
           "left": "Who lives next door?",
@@ -3491,7 +3491,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each question with its answer.",
-      "explanation": "The question word tells you what kind of answer you need: Where → a place, Who → a person, How old → an age.",
+      "explanation": "The question word tells you what kind of answer you need: How much → a price, Where → a place, Who → a person, Why → a reason (Because …).",
       "pairs": [
         {
           "left": "How much is this bag?",
@@ -3519,23 +3519,23 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each meaning with the correct preposition of place.",
+      "explanation": "Each preposition shows where something is. Examples: The cat is under the table. The garden is behind the house.",
       "pairs": [
         {
-          "left": "below",
+          "left": "lower than something, below it",
           "right": "under"
         },
         {
-          "left": "at the back of",
+          "left": "at the back of something",
           "right": "behind"
         },
         {
-          "left": "in the middle of two things",
+          "left": "with one thing on each side",
           "right": "between"
         },
         {
-          "left": "beside",
+          "left": "very near, at the side of something",
           "right": "next to"
         }
       ]
@@ -3548,24 +3548,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each meaning with the correct preposition of place.",
+      "explanation": "Each preposition shows where something is. Examples: The keys are in my bag. The book is on the desk. \"On\" touches the top; \"above\" does not touch.",
       "pairs": [
         {
-          "left": "inside",
+          "left": "inside something, like a box or a room",
           "right": "in"
         },
         {
-          "left": "at the back of",
-          "right": "behind"
+          "left": "touching the top of something",
+          "right": "on"
         },
         {
-          "left": "below",
+          "left": "lower than something, below it",
           "right": "under"
         },
         {
-          "left": "in the middle of two things",
-          "right": "between"
+          "left": "higher than something, not touching it",
+          "right": "above"
         }
       ]
     },
@@ -3577,24 +3577,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each meaning with the correct preposition of place.",
+      "explanation": "Each preposition shows where something is. Examples: The garden is behind the house. The bus stops in front of the school.",
       "pairs": [
         {
-          "left": "on the top of",
-          "right": "on"
+          "left": "at the back of something",
+          "right": "behind"
         },
         {
-          "left": "below",
-          "right": "under"
+          "left": "at the front of something (the opposite of behind)",
+          "right": "in front of"
         },
         {
-          "left": "beside",
+          "left": "on the other side of the street, facing something",
+          "right": "opposite"
+        },
+        {
+          "left": "very near, at the side of something",
           "right": "next to"
-        },
-        {
-          "left": "inside",
-          "right": "in"
         }
       ]
     },
@@ -3606,24 +3606,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each meaning with the correct preposition of place.",
+      "explanation": "Each preposition shows where something is. Examples: The book is on the desk. The clock is above the door. \"On\" touches the top; \"above\" does not touch.",
       "pairs": [
         {
-          "left": "beside",
-          "right": "next to"
-        },
-        {
-          "left": "on the top of",
+          "left": "touching the top of something",
           "right": "on"
         },
         {
-          "left": "at the back of",
-          "right": "behind"
+          "left": "higher than something, not touching it",
+          "right": "above"
         },
         {
-          "left": "below",
-          "right": "under"
+          "left": "with one thing on each side",
+          "right": "between"
+        },
+        {
+          "left": "at the back of something",
+          "right": "behind"
         }
       ]
     },
@@ -3635,23 +3635,23 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each meaning with the correct preposition of place.",
+      "explanation": "Each preposition shows where something is. Examples: The keys are in my bag. The cat is under the table.",
       "pairs": [
         {
-          "left": "inside",
+          "left": "inside something, like a box or a room",
           "right": "in"
         },
         {
-          "left": "at the front of",
-          "right": "in front of"
-        },
-        {
-          "left": "below",
+          "left": "lower than something, below it",
           "right": "under"
         },
         {
-          "left": "in the middle of two things",
+          "left": "at the front of something (the opposite of behind)",
+          "right": "in front of"
+        },
+        {
+          "left": "with one thing on each side",
           "right": "between"
         }
       ]
@@ -3664,24 +3664,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each meaning with the correct preposition of place.",
+      "explanation": "Each preposition shows where something is. Examples: I sit next to my friend. The park is opposite my house.",
       "pairs": [
         {
-          "left": "beside",
+          "left": "very near, at the side of something",
           "right": "next to"
         },
         {
-          "left": "below",
-          "right": "under"
+          "left": "on the other side of the street, facing something",
+          "right": "opposite"
         },
         {
-          "left": "at the front of",
-          "right": "in front of"
+          "left": "higher than something, not touching it",
+          "right": "above"
         },
         {
-          "left": "at the back of",
-          "right": "behind"
+          "left": "inside something, like a box or a room",
+          "right": "in"
         }
       ]
     },
@@ -3693,24 +3693,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each meaning with the correct preposition of place.",
+      "explanation": "Each preposition shows where something is. Examples: The book is on the desk. The garden is behind the house.",
       "pairs": [
         {
-          "left": "in the middle of two things",
-          "right": "between"
-        },
-        {
-          "left": "at the front of",
-          "right": "in front of"
-        },
-        {
-          "left": "on the top of",
+          "left": "touching the top of something",
           "right": "on"
         },
         {
-          "left": "below",
+          "left": "at the back of something",
+          "right": "behind"
+        },
+        {
+          "left": "lower than something, below it",
           "right": "under"
+        },
+        {
+          "left": "very near, at the side of something",
+          "right": "next to"
         }
       ]
     },
@@ -3722,24 +3722,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each sentence with the missing preposition.",
+      "explanation": "Use \"at\" with clock times, \"on\" with days and dates, and \"in\" with months, seasons and years: at seven, on Monday, in June. \"From … to\" gives the start and the end.",
       "pairs": [
         {
-          "left": "below",
-          "right": "under"
+          "left": "I get up ___ seven o'clock.",
+          "right": "at"
         },
         {
-          "left": "on the top of",
+          "left": "My birthday is ___ June.",
+          "right": "in"
+        },
+        {
+          "left": "We have English ___ Tuesday.",
           "right": "on"
         },
         {
-          "left": "beside",
-          "right": "next to"
-        },
-        {
-          "left": "in the middle of two things",
-          "right": "between"
+          "left": "The shop is open from nine ___ six.",
+          "right": "to"
         }
       ]
     },
@@ -3751,24 +3751,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each sentence with the missing preposition.",
+      "explanation": "Use \"at\" with clock times, \"on\" with days and dates, and \"in\" with months, seasons and years: at seven, on Monday, in June. \"From Monday to Friday\" gives the first and the last day.",
       "pairs": [
         {
-          "left": "in the middle of two things",
-          "right": "between"
+          "left": "The film starts ___ eight.",
+          "right": "at"
         },
         {
-          "left": "beside",
-          "right": "next to"
+          "left": "It is cold ___ winter.",
+          "right": "in"
         },
         {
-          "left": "at the front of",
-          "right": "in front of"
-        },
-        {
-          "left": "on the top of",
+          "left": "We don't go to school ___ Sundays.",
           "right": "on"
+        },
+        {
+          "left": "I work ___ Monday to Friday.",
+          "right": "from"
         }
       ]
     },
@@ -3780,24 +3780,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each sentence with the missing preposition.",
+      "explanation": "We say at one o'clock, on Saturday and in the evening (but at night). \"From … to\" gives the start and the end.",
       "pairs": [
         {
-          "left": "below",
-          "right": "under"
+          "left": "I have lunch ___ one o'clock.",
+          "right": "at"
         },
         {
-          "left": "beside",
-          "right": "next to"
-        },
-        {
-          "left": "inside",
+          "left": "I watch TV ___ the evening.",
           "right": "in"
         },
         {
-          "left": "at the front of",
-          "right": "in front of"
+          "left": "Her party is ___ Saturday.",
+          "right": "on"
+        },
+        {
+          "left": "The lesson is from ten ___ eleven.",
+          "right": "to"
         }
       ]
     },
@@ -3809,24 +3809,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each sentence with the missing preposition.",
+      "explanation": "We say at night, in July and on Friday afternoon (a day + part of the day takes \"on\"). \"From ten to five\" gives the start and the end.",
       "pairs": [
         {
-          "left": "in the middle of two things",
-          "right": "between"
+          "left": "The stars come out ___ night.",
+          "right": "at"
         },
         {
-          "left": "beside",
-          "right": "next to"
-        },
-        {
-          "left": "below",
-          "right": "under"
-        },
-        {
-          "left": "inside",
+          "left": "We go to the beach ___ July.",
           "right": "in"
+        },
+        {
+          "left": "I play tennis ___ Friday afternoon.",
+          "right": "on"
+        },
+        {
+          "left": "The museum is open ___ ten to five.",
+          "right": "from"
         }
       ]
     },
@@ -3838,24 +3838,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each sentence with the missing preposition.",
+      "explanation": "Use \"at\" with clock times, \"in\" with years and \"on\" with dates: at half past six, in 2015, on 25 December.",
       "pairs": [
         {
-          "left": "inside",
+          "left": "The train leaves ___ half past six.",
+          "right": "at"
+        },
+        {
+          "left": "I was born ___ 2015.",
           "right": "in"
         },
         {
-          "left": "at the back of",
-          "right": "behind"
+          "left": "Christmas Day is ___ 25 December.",
+          "right": "on"
         },
         {
-          "left": "below",
-          "right": "under"
-        },
-        {
-          "left": "beside",
-          "right": "next to"
+          "left": "The class is from nine ___ twelve.",
+          "right": "to"
         }
       ]
     },
@@ -3867,24 +3867,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each sentence with the missing preposition.",
+      "explanation": "We say \"by bus\" and \"by car\", but \"on foot\". We put things in a fridge or a box, and we look at a picture.",
       "pairs": [
         {
-          "left": "in the middle of two things",
-          "right": "between"
+          "left": "I go to school ___ bus.",
+          "right": "by"
         },
         {
-          "left": "at the front of",
-          "right": "in front of"
-        },
-        {
-          "left": "at the back of",
-          "right": "behind"
-        },
-        {
-          "left": "on the top of",
+          "left": "We walk to the park. We go ___ foot.",
           "right": "on"
+        },
+        {
+          "left": "Put the milk ___ the fridge.",
+          "right": "in"
+        },
+        {
+          "left": "Look ___ the picture on the wall!",
+          "right": "at"
         }
       ]
     },
@@ -3896,24 +3896,24 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each meaning with the correct preposition.",
-      "explanation": "Each preposition shows where something is: \"under\" means below, \"behind\" means at the back of.",
+      "prompt": "Match each sentence with the missing preposition.",
+      "explanation": "Use \"from\" for where you come from and \"to\" for where you go. Use \"in\" with cities and countries, and \"at\" with a point like a bus stop.",
       "pairs": [
         {
-          "left": "at the front of",
-          "right": "in front of"
+          "left": "She comes ___ Italy.",
+          "right": "from"
         },
         {
-          "left": "in the middle of two things",
-          "right": "between"
+          "left": "We go ___ school every day.",
+          "right": "to"
         },
         {
-          "left": "on the top of",
-          "right": "on"
-        },
-        {
-          "left": "inside",
+          "left": "I live ___ Rome.",
           "right": "in"
+        },
+        {
+          "left": "Wait for me ___ the bus stop.",
+          "right": "at"
         }
       ]
     },
@@ -4245,7 +4245,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"goat\" means \"a farm animal with horns and a small beard\"; \"gorilla\" means \"the biggest kind of monkey\"; \"starfish\" means \"a sea animal with five arms like a star\"; \"sunny\" means \"with the sun shining and no clouds\".",
+      "explanation": "Read each meaning and find the word it describes: \"starfish\" means \"a sea animal with five arms like a star\"; \"goat\" means \"a farm animal with horns and a small beard\"; \"sunny\" means \"with the sun shining and no clouds\"; \"gorilla\" means \"a very big, strong animal from Africa that looks like a monkey\".",
       "pairs": [
         {
           "left": "starfish",
@@ -4261,7 +4261,7 @@
         },
         {
           "left": "gorilla",
-          "right": "the biggest kind of monkey"
+          "right": "a very big, strong animal from Africa that looks like a monkey"
         }
       ]
     },
@@ -4274,7 +4274,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"farm\" means \"the land and buildings where a farmer works\"; \"board\" means \"the big flat surface on the classroom wall where the teacher writes\"; \"computer\" means \"a machine that you use for work, games and the internet\"; \"student\" means \"a person who studies at a school or university\".",
+      "explanation": "Read each meaning and find the word it describes: \"student\" means \"a person who studies at a school or university\"; \"board\" means \"the big flat surface on the classroom wall where the teacher writes\"; \"computer\" means \"a machine that you use for work, games and the internet\"; \"farm\" means \"the land and buildings where people grow food and keep animals\".",
       "pairs": [
         {
           "left": "student",
@@ -4290,7 +4290,7 @@
         },
         {
           "left": "farm",
-          "right": "the land and buildings where a farmer works"
+          "right": "the land and buildings where people grow food and keep animals"
         }
       ]
     },
@@ -4535,7 +4535,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"orange\" is a colour; \"butter\" is a kind of food; \"bookcase\" is a piece of furniture; \"gloves\" is a piece of clothing.",
+      "explanation": "\"butter\" is a kind of food; \"bookcase\" is a piece of furniture; \"grey\" is a colour; \"gloves\" is a piece of clothing.",
       "pairs": [
         {
           "left": "butter",
@@ -4546,7 +4546,7 @@
           "right": "piece of furniture"
         },
         {
-          "left": "orange",
+          "left": "grey",
           "right": "colour"
         },
         {
@@ -4593,7 +4593,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"Chinese\" means \"a person from China\"; \"school\" means \"the place where children learn\"; \"playing cards\" means \"the activity of playing a game with a pack of cards\"; \"judo\" means \"the sport from Japan where you throw your partner\".",
+      "explanation": "Read each meaning and find the word it describes: \"judo\" means \"the sport from Japan where you throw your partner\"; \"school\" means \"the place where children learn\"; \"chess\" means \"a game for two players on a black and white board\"; \"Chinese\" means \"a person from China\".",
       "pairs": [
         {
           "left": "judo",
@@ -4604,8 +4604,8 @@
           "right": "the place where children learn"
         },
         {
-          "left": "playing cards",
-          "right": "the activity of playing a game with a pack of cards"
+          "left": "chess",
+          "right": "a game for two players on a black and white board"
         },
         {
           "left": "Chinese",
@@ -4622,7 +4622,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"keyboard\" means \"the part of a computer with letters that you press\"; \"homework\" means \"work that a teacher gives you to do at home\"; \"chalk\" means \"a white stick for writing on a blackboard\"; \"courtroom\" means \"the room where a judge works\".",
+      "explanation": "Read each meaning and find the word it describes: \"homework\" means \"work that a teacher gives you to do at home\"; \"keyboard\" means \"the part of a computer with letters that you press\"; \"chalk\" means \"a white stick for writing on a blackboard\"; \"office\" means \"a room with desks and computers where people work\".",
       "pairs": [
         {
           "left": "homework",
@@ -4637,8 +4637,8 @@
           "right": "a white stick for writing on a blackboard"
         },
         {
-          "left": "courtroom",
-          "right": "the room where a judge works"
+          "left": "office",
+          "right": "a room with desks and computers where people work"
         }
       ]
     },
@@ -4651,11 +4651,11 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"marker\" means \"a thick pen with bright ink\"; \"term\" means \"one of the parts of a school year\"; \"call centre\" means \"a place where many people answer the phone\"; \"drama\" means \"the subject where you act in plays\".",
+      "explanation": "Read each meaning and find the word it describes: \"library\" means \"a place with many books that you can borrow\"; \"marker\" means \"a thick pen with bright ink\"; \"drama\" means \"the subject where you act in plays\"; \"term\" means \"one of the parts of a school year\".",
       "pairs": [
         {
-          "left": "call centre",
-          "right": "a place where many people answer the phone"
+          "left": "library",
+          "right": "a place with many books that you can borrow"
         },
         {
           "left": "marker",
@@ -4738,7 +4738,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"princess\" means \"the daughter of a king or queen\"; \"crab\" means \"a sea animal with hard shell and big claws\"; \"butterfly\" means \"an insect with big, colourful wings\"; \"elephant\" means \"a very big grey animal with a long nose called a trunk\".",
+      "explanation": "Read each meaning and find the word it describes: \"princess\" means \"the daughter of a king or queen\"; \"butterfly\" means \"an insect with big, colourful wings\"; \"elephant\" means \"a very big grey animal with a long nose called a trunk\"; \"crab\" means \"a sea animal with a hard shell and big claws\".",
       "pairs": [
         {
           "left": "princess",
@@ -4754,7 +4754,7 @@
         },
         {
           "left": "crab",
-          "right": "a sea animal with hard shell and big claws"
+          "right": "a sea animal with a hard shell and big claws"
         }
       ]
     },
@@ -5028,7 +5028,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"chemistry\" means \"the science of substances and how they change\"; \"classroom\" means \"a room in a school where lessons happen\"; \"computer\" means \"a machine that you use for work, games and the internet\"; \"baker\" means \"a person who makes bread and cakes\".",
+      "explanation": "Read each meaning and find the word it describes: \"baker\" means \"a person who makes bread and cakes\"; \"computer\" means \"a machine that you use for work, games and the internet\"; \"classroom\" means \"a room in a school where lessons happen\"; \"chemistry\" means \"the science of what things are made of and how they change\".",
       "pairs": [
         {
           "left": "baker",
@@ -5044,7 +5044,7 @@
         },
         {
           "left": "chemistry",
-          "right": "the science of substances and how they change"
+          "right": "the science of what things are made of and how they change"
         }
       ]
     },
@@ -5086,7 +5086,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"paper\" means \"the thin material that you write on\"; \"student\" means \"a person who studies at a school or university\"; \"electrician\" means \"a person who fixes electrical problems in a house\"; \"message\" means \"a short text that you send to a friend\".",
+      "explanation": "Read each meaning and find the word it describes: \"student\" means \"a person who studies at a school or university\"; \"paper\" means \"the thin material that you write on\"; \"message\" means \"a short text that you send to a friend\"; \"electrician\" means \"a person who fixes lights and wires in a house\".",
       "pairs": [
         {
           "left": "student",
@@ -5102,7 +5102,7 @@
         },
         {
           "left": "electrician",
-          "right": "a person who fixes electrical problems in a house"
+          "right": "a person who fixes lights and wires in a house"
         }
       ]
     },
@@ -5173,7 +5173,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"bat\" is a bird or an insect; \"ocean\" is a thing in nature; \"stomachache\" is a health word; \"adult\" is a word about people or places.",
+      "explanation": "\"ocean\" is a thing in nature; \"stomachache\" is a health word; \"adult\" is a word about people or places; \"bee\" is a bird or insect.",
       "pairs": [
         {
           "left": "ocean",
@@ -5188,8 +5188,8 @@
           "right": "word about people or places"
         },
         {
-          "left": "bat",
-          "right": "bird or an insect"
+          "left": "bee",
+          "right": "bird or insect"
         }
       ]
     },
@@ -5289,7 +5289,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"pasta\" means \"an Italian food made from flour in many shapes\"; \"gold\" means \"the shiny yellow colour of a ring made from precious metal\"; \"melon\" means \"a big, round fruit with a thick skin and many seeds\"; \"tie\" means \"a long, thin piece of cloth that men wear around the neck with a shirt\".",
+      "explanation": "Read each meaning and find the word it describes: \"pasta\" means \"an Italian food made from flour in many shapes\"; \"melon\" means \"a big, round fruit with a thick skin and many seeds\"; \"gold\" means \"a shiny yellow colour, like the colour of an expensive ring\"; \"tie\" means \"a long, thin piece of cloth that men wear around the neck with a shirt\".",
       "pairs": [
         {
           "left": "pasta",
@@ -5301,7 +5301,7 @@
         },
         {
           "left": "gold",
-          "right": "the shiny yellow colour of a ring made from precious metal"
+          "right": "a shiny yellow colour, like the colour of an expensive ring"
         },
         {
           "left": "tie",
@@ -5434,15 +5434,15 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"dining room\" means \"the room where a family eats dinner\"; \"broccoli\" means \"a small green vegetable that looks like a little tree\"; \"chocolate\" means \"a sweet brown food that is made from cocoa\"; \"hot chocolate\" means \"a sweet, hot drink made with milk and chocolate\".",
+      "explanation": "Read each meaning and find the word it describes: \"broccoli\" means \"a small green vegetable that looks like a little tree\"; \"biscuit\" means \"a small, flat, sweet food that we often eat with tea\"; \"dining room\" means \"the room where a family eats dinner\"; \"hot chocolate\" means \"a sweet, hot drink made with milk and chocolate\".",
       "pairs": [
         {
           "left": "broccoli",
           "right": "a small green vegetable that looks like a little tree"
         },
         {
-          "left": "chocolate",
-          "right": "a sweet brown food that is made from cocoa"
+          "left": "biscuit",
+          "right": "a small, flat, sweet food that we often eat with tea"
         },
         {
           "left": "dining room",
@@ -5463,7 +5463,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"park\" means \"a green place in a town where people walk and play\"; \"Spain\" means \"the country in Europe where people speak Spanish and dance flamenco\"; \"German\" means \"a person from Germany\"; \"tourist\" means \"a person who visits a place for a holiday\".",
+      "explanation": "Read each meaning and find the word it describes: \"park\" means \"a green place in a town where people walk and play\"; \"Spain\" means \"the country in Europe with Madrid as its capital\"; \"German\" means \"a person from Germany\"; \"tourist\" means \"a person who visits a place for a holiday\".",
       "pairs": [
         {
           "left": "park",
@@ -5471,7 +5471,7 @@
         },
         {
           "left": "Spain",
-          "right": "the country in Europe where people speak Spanish and dance flamenco"
+          "right": "the country in Europe with Madrid as its capital"
         },
         {
           "left": "German",
@@ -5550,7 +5550,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"ant\" means \"a very small insect that lives in a big group\"; \"cloudy\" means \"with many clouds in the sky\"; \"autumn\" means \"the season when leaves fall from the trees\"; \"seal\" means \"a sea animal with a round head that lives on cold coasts\".",
+      "explanation": "Read each meaning and find the word it describes: \"autumn\" means \"the season when leaves fall from the trees\"; \"ant\" means \"a very small insect that lives in a big group\"; \"seal\" means \"a sea animal with a round head that lives in cold seas\"; \"cloudy\" means \"with many clouds in the sky\".",
       "pairs": [
         {
           "left": "autumn",
@@ -5562,7 +5562,7 @@
         },
         {
           "left": "seal",
-          "right": "a sea animal with a round head that lives on cold coasts"
+          "right": "a sea animal with a round head that lives in cold seas"
         },
         {
           "left": "cloudy",
@@ -5695,7 +5695,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"princess\" is a word about people or places; \"camel\" is a wild animal; \"injury\" is a health word; \"ice\" is a weather word.",
+      "explanation": "\"princess\" is a word about people or places; \"injury\" is a health word; \"camel\" is a wild animal; \"snow\" is a weather word.",
       "pairs": [
         {
           "left": "princess",
@@ -5710,7 +5710,7 @@
           "right": "wild animal"
         },
         {
-          "left": "ice",
+          "left": "snow",
           "right": "weather word"
         }
       ]
@@ -5927,10 +5927,10 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"tiger\" is a wild animal; \"pill\" is a health word; \"country\" is a word about people or places; \"environment\" is an environment word.",
+      "explanation": "\"recycling\" is an environment word; \"tiger\" is a wild animal; \"pill\" is a health word; \"country\" is a word about people or places.",
       "pairs": [
         {
-          "left": "environment",
+          "left": "recycling",
           "right": "environment word"
         },
         {
@@ -5956,15 +5956,15 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"gardener\" means \"a person who looks after plants and grass\"; \"board\" means \"the big flat surface on the classroom wall where the teacher writes\"; \"courtroom\" means \"the room where a judge works\"; \"salary\" means \"the money that you get each month for your job\".",
+      "explanation": "Read each meaning and find the word it describes: \"board\" means \"the big flat surface on the classroom wall where the teacher writes\"; \"colleague\" means \"a person who works with you\"; \"salary\" means \"the money that you get each month for your job\"; \"gardener\" means \"a person who looks after plants and grass\".",
       "pairs": [
         {
           "left": "board",
           "right": "the big flat surface on the classroom wall where the teacher writes"
         },
         {
-          "left": "courtroom",
-          "right": "the room where a judge works"
+          "left": "colleague",
+          "right": "a person who works with you"
         },
         {
           "left": "salary",
@@ -6159,7 +6159,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"cauliflower\" means \"a white vegetable with a round head\"; \"April\" means \"the fourth month of the year\"; \"ham\" means \"pink meat from a pig that we eat in sandwiches\"; \"wallet\" means \"a small case for money and cards that men carry in a pocket\".",
+      "explanation": "Read each meaning and find the word it describes: \"ham\" means \"pink meat from a pig that we eat in sandwiches\"; \"cauliflower\" means \"a white vegetable with a round head\"; \"April\" means \"the fourth month of the year\"; \"wallet\" means \"a small case for money and cards that you keep in a pocket or bag\".",
       "pairs": [
         {
           "left": "ham",
@@ -6175,7 +6175,7 @@
         },
         {
           "left": "wallet",
-          "right": "a small case for money and cards that men carry in a pocket"
+          "right": "a small case for money and cards that you keep in a pocket or bag"
         }
       ]
     },
@@ -6188,19 +6188,19 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"contract\" means \"a paper that explains the rules of your job\"; \"university\" means \"a place where people study after school\"; \"call centre\" means \"a place where many people answer the phone\"; \"drama\" means \"the subject where you act in plays\".",
+      "explanation": "Read each meaning and find the word it describes: \"university\" means \"a place where people study after school\"; \"playground\" means \"the outdoor place where children play at school\"; \"lesson\" means \"a time when a teacher teaches a class\"; \"drama\" means \"the subject where you act in plays\".",
       "pairs": [
         {
           "left": "university",
           "right": "a place where people study after school"
         },
         {
-          "left": "call centre",
-          "right": "a place where many people answer the phone"
+          "left": "playground",
+          "right": "the outdoor place where children play at school"
         },
         {
-          "left": "contract",
-          "right": "a paper that explains the rules of your job"
+          "left": "lesson",
+          "right": "a time when a teacher teaches a class"
         },
         {
           "left": "drama",
@@ -6304,10 +6304,10 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"watch\" is a personal thing; \"attic\" is a place in a house; \"cheese\" is a kind of food; \"June\" is a month.",
+      "explanation": "\"bathroom\" is a place in a house; \"watch\" is a personal thing; \"cheese\" is a kind of food; \"June\" is a month.",
       "pairs": [
         {
-          "left": "attic",
+          "left": "bathroom",
           "right": "place in a house"
         },
         {
@@ -6391,7 +6391,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"cola\" is a drink; \"pink\" is a colour; \"towel\" is a personal thing; \"pillow\" is a piece of furniture.",
+      "explanation": "\"pink\" is a colour; \"cola\" is a drink; \"towel\" is a personal thing; \"sofa\" is a piece of furniture.",
       "pairs": [
         {
           "left": "pink",
@@ -6406,7 +6406,7 @@
           "right": "personal thing"
         },
         {
-          "left": "pillow",
+          "left": "sofa",
           "right": "piece of furniture"
         }
       ]
@@ -6536,7 +6536,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"backpack\" means \"a bag that you carry on your back\"; \"overtime\" means \"extra hours that you work after your normal day\"; \"workshop\" means \"a place where people make or repair things\"; \"mouse\" means \"a small tool that you move with your hand to use a computer\".",
+      "explanation": "Read each meaning and find the word it describes: \"workshop\" means \"a place where people make or repair things\"; \"backpack\" means \"a bag that you carry on your back\"; \"mouse\" means \"a small tool that you move with your hand to use a computer\"; \"keyboard\" means \"the part of a computer with letters that you press\".",
       "pairs": [
         {
           "left": "workshop",
@@ -6551,8 +6551,8 @@
           "right": "a small tool that you move with your hand to use a computer"
         },
         {
-          "left": "overtime",
-          "right": "extra hours that you work after your normal day"
+          "left": "keyboard",
+          "right": "the part of a computer with letters that you press"
         }
       ]
     },
@@ -6768,11 +6768,11 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"teenager\" means \"a person between thirteen and nineteen years old\"; \"knee\" means \"the part in the middle of your leg that bends\"; \"gorilla\" means \"the biggest kind of monkey\"; \"sleep\" means \"the rest that your body needs every night\".",
+      "explanation": "Read each meaning and find the word it describes: \"gorilla\" means \"a very big, strong animal from Africa that looks like a monkey\"; \"sleep\" means \"the rest that your body needs every night\"; \"knee\" means \"the part in the middle of your leg that bends\"; \"teenager\" means \"a person between thirteen and nineteen years old\".",
       "pairs": [
         {
           "left": "gorilla",
-          "right": "the biggest kind of monkey"
+          "right": "a very big, strong animal from Africa that looks like a monkey"
         },
         {
           "left": "sleep",
@@ -6971,11 +6971,11 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"wildlife\" means \"wild animals and plants\"; \"cat\" means \"a small pet that says meow\"; \"bee\" means \"an insect that makes honey\"; \"winter\" means \"the coldest season of the year\".",
+      "explanation": "Read each meaning and find the word it describes: \"wildlife\" means \"animals and plants that live free in nature\"; \"bee\" means \"an insect that makes honey\"; \"cat\" means \"a small pet that says meow\"; \"winter\" means \"the coldest season of the year\".",
       "pairs": [
         {
           "left": "wildlife",
-          "right": "wild animals and plants"
+          "right": "animals and plants that live free in nature"
         },
         {
           "left": "bee",
@@ -7000,7 +7000,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"volleyball\" means \"the sport where teams hit a ball over a high net with their hands\"; \"British\" means \"a person from the United Kingdom\"; \"ferry\" means \"a boat that carries people and cars across the water\"; \"roundabout\" means \"a circle at a road junction where cars go round\".",
+      "explanation": "Read each meaning and find the word it describes: \"ferry\" means \"a boat that carries people and cars across the water\"; \"volleyball\" means \"the sport where teams hit a ball over a high net with their hands\"; \"British\" means \"a person from the United Kingdom\"; \"roundabout\" means \"a round place where roads meet and cars drive around it\".",
       "pairs": [
         {
           "left": "ferry",
@@ -7016,7 +7016,7 @@
         },
         {
           "left": "roundabout",
-          "right": "a circle at a road junction where cars go round"
+          "right": "a round place where roads meet and cars drive around it"
         }
       ]
     },
@@ -7319,7 +7319,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"chemistry\" means \"the science of substances and how they change\"; \"farm\" means \"the land and buildings where a farmer works\"; \"singer\" means \"a person who sings songs\"; \"laptop\" means \"a small computer that you can carry\".",
+      "explanation": "Read each meaning and find the word it describes: \"laptop\" means \"a small computer that you can carry\"; \"singer\" means \"a person who sings songs\"; \"chemistry\" means \"the science of what things are made of and how they change\"; \"farm\" means \"the land and buildings where people grow food and keep animals\".",
       "pairs": [
         {
           "left": "laptop",
@@ -7331,11 +7331,11 @@
         },
         {
           "left": "chemistry",
-          "right": "the science of substances and how they change"
+          "right": "the science of what things are made of and how they change"
         },
         {
           "left": "farm",
-          "right": "the land and buildings where a farmer works"
+          "right": "the land and buildings where people grow food and keep animals"
         }
       ]
     },
@@ -7406,7 +7406,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"ambulance\" means \"the vehicle that takes sick people to hospital\"; \"arm\" means \"the long part of the body that goes from your shoulder to your hand\"; \"queen\" means \"the female ruler of a country in a royal family\"; \"crab\" means \"a sea animal with hard shell and big claws\".",
+      "explanation": "Read each meaning and find the word it describes: \"queen\" means \"the female ruler of a country in a royal family\"; \"crab\" means \"a sea animal with a hard shell and big claws\"; \"ambulance\" means \"the vehicle that takes sick people to hospital\"; \"arm\" means \"the long part of the body that goes from your shoulder to your hand\".",
       "pairs": [
         {
           "left": "queen",
@@ -7414,7 +7414,7 @@
         },
         {
           "left": "crab",
-          "right": "a sea animal with hard shell and big claws"
+          "right": "a sea animal with a hard shell and big claws"
         },
         {
           "left": "ambulance",
@@ -7725,7 +7725,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"uniform\" means \"the same clothes that all students wear at a school\"; \"cleaner\" means \"a person who makes buildings clean\"; \"science\" means \"the subject about experiments and nature\"; \"farm\" means \"the land and buildings where a farmer works\".",
+      "explanation": "Read each meaning and find the word it describes: \"uniform\" means \"the same clothes that all students wear at a school\"; \"farm\" means \"the land and buildings where people grow food and keep animals\"; \"science\" means \"the subject about experiments and nature\"; \"cleaner\" means \"a person who washes floors and windows in offices or houses\".",
       "pairs": [
         {
           "left": "uniform",
@@ -7733,7 +7733,7 @@
         },
         {
           "left": "farm",
-          "right": "the land and buildings where a farmer works"
+          "right": "the land and buildings where people grow food and keep animals"
         },
         {
           "left": "science",
@@ -7741,7 +7741,7 @@
         },
         {
           "left": "cleaner",
-          "right": "a person who makes buildings clean"
+          "right": "a person who washes floors and windows in offices or houses"
         }
       ]
     },
@@ -7899,11 +7899,11 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"geography\" means \"the subject about countries, rivers and mountains\"; \"career\" means \"the jobs that a person has in life\"; \"studio\" means \"a room where an artist or musician works\"; \"rubber\" means \"a small thing that removes pencil marks\".",
+      "explanation": "Read each meaning and find the word it describes: \"dictionary\" means \"a book that explains the meaning of words\"; \"rubber\" means \"a small thing that removes pencil marks\"; \"geography\" means \"the subject about countries, rivers and mountains\"; \"studio\" means \"a room where an artist or musician works\".",
       "pairs": [
         {
-          "left": "career",
-          "right": "the jobs that a person has in life"
+          "left": "dictionary",
+          "right": "a book that explains the meaning of words"
         },
         {
           "left": "rubber",
@@ -8073,14 +8073,14 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"pudding\" is a dessert or sweet; \"roof\" is a place in a house; \"watch\" is a personal thing; \"Tuesday\" is a day of the week.",
+      "explanation": "\"watch\" is a personal thing; \"kitchen\" is a place in a house; \"pudding\" is a dessert or sweet; \"Tuesday\" is a day of the week.",
       "pairs": [
         {
           "left": "watch",
           "right": "personal thing"
         },
         {
-          "left": "roof",
+          "left": "kitchen",
           "right": "place in a house"
         },
         {
@@ -8247,19 +8247,19 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"overtime\" means \"extra hours that you work after your normal day\"; \"English\" means \"the subject where you learn the language of England\"; \"timetable\" means \"a list that shows the times of your lessons\"; \"farm\" means \"the land and buildings where a farmer works\".",
+      "explanation": "Read each meaning and find the word it describes: \"English\" means \"the subject where you learn the language of England\"; \"exam\" means \"a big test at the end of a course\"; \"farm\" means \"the land and buildings where people grow food and keep animals\"; \"timetable\" means \"a list that shows the times of your lessons\".",
       "pairs": [
         {
           "left": "English",
           "right": "the subject where you learn the language of England"
         },
         {
-          "left": "overtime",
-          "right": "extra hours that you work after your normal day"
+          "left": "exam",
+          "right": "a big test at the end of a course"
         },
         {
           "left": "farm",
-          "right": "the land and buildings where a farmer works"
+          "right": "the land and buildings where people grow food and keep animals"
         },
         {
           "left": "timetable",
@@ -8276,15 +8276,15 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"winter\" means \"the coldest season of the year\"; \"wildlife\" means \"wild animals and plants\"; \"headache\" means \"a pain in your head\"; \"crab\" means \"a sea animal with hard shell and big claws\".",
+      "explanation": "Read each meaning and find the word it describes: \"wildlife\" means \"animals and plants that live free in nature\"; \"crab\" means \"a sea animal with a hard shell and big claws\"; \"headache\" means \"a pain in your head\"; \"winter\" means \"the coldest season of the year\".",
       "pairs": [
         {
           "left": "wildlife",
-          "right": "wild animals and plants"
+          "right": "animals and plants that live free in nature"
         },
         {
           "left": "crab",
-          "right": "a sea animal with hard shell and big claws"
+          "right": "a sea animal with a hard shell and big claws"
         },
         {
           "left": "headache",
@@ -8479,15 +8479,15 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"pencil case\" means \"a small bag for pens and pencils\"; \"bus driver\" means \"a person who drives a bus\"; \"farm\" means \"the land and buildings where a farmer works\"; \"interview\" means \"a talk where a company asks you questions about a job\".",
+      "explanation": "Read each meaning and find the word it describes: \"bus driver\" means \"a person who takes passengers around the town in a big vehicle\"; \"farm\" means \"the land and buildings where people grow food and keep animals\"; \"pencil case\" means \"a small bag for pens and pencils\"; \"interview\" means \"a talk where a company asks you questions about a job\".",
       "pairs": [
         {
           "left": "bus driver",
-          "right": "a person who drives a bus"
+          "right": "a person who takes passengers around the town in a big vehicle"
         },
         {
           "left": "farm",
-          "right": "the land and buildings where a farmer works"
+          "right": "the land and buildings where people grow food and keep animals"
         },
         {
           "left": "pencil case",
@@ -8566,7 +8566,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"club\" is a word about people or places; \"fly\" is a bird or an insect; \"planet\" is an environment word; \"autumn\" is a season.",
+      "explanation": "\"autumn\" is a season; \"fly\" is a bird or insect; \"club\" is a word about people or places; \"planet\" is an environment word.",
       "pairs": [
         {
           "left": "autumn",
@@ -8574,7 +8574,7 @@
         },
         {
           "left": "fly",
-          "right": "bird or an insect"
+          "right": "bird or insect"
         },
         {
           "left": "club",
@@ -8624,11 +8624,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"England\" means \"the country in the United Kingdom with London as its capital\"; \"straight on\" means \"in a line, without turning\"; \"Irish\" means \"a person from Ireland\"; \"playing cards\" means \"the activity of playing a game with a pack of cards\".",
+      "explanation": "Read each meaning and find the word it describes: \"chess\" means \"a game for two players on a black and white board\"; \"England\" means \"the country in the United Kingdom with London as its capital\"; \"straight on\" means \"in a line, without turning\"; \"Irish\" means \"a person from Ireland\".",
       "pairs": [
         {
-          "left": "playing cards",
-          "right": "the activity of playing a game with a pack of cards"
+          "left": "chess",
+          "right": "a game for two players on a black and white board"
         },
         {
           "left": "England",
@@ -8682,23 +8682,23 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"van\" means \"a small vehicle that carries goods\"; \"Spain\" means \"the country in Europe where people speak Spanish and dance flamenco\"; \"horse riding\" means \"the sport where you ride a horse\"; \"Spanish\" means \"a person from Spain\".",
+      "explanation": "Read each meaning and find the word it describes: \"Mexican\" means \"a person from Mexico\"; \"van\" means \"a vehicle, smaller than a lorry, that carries things\"; \"horse riding\" means \"the sport where you sit on a big animal that runs and jumps\"; \"Spain\" means \"the country in Europe with Madrid as its capital\".",
       "pairs": [
         {
-          "left": "Spanish",
-          "right": "a person from Spain"
+          "left": "Mexican",
+          "right": "a person from Mexico"
         },
         {
           "left": "van",
-          "right": "a small vehicle that carries goods"
+          "right": "a vehicle, smaller than a lorry, that carries things"
         },
         {
           "left": "horse riding",
-          "right": "the sport where you ride a horse"
+          "right": "the sport where you sit on a big animal that runs and jumps"
         },
         {
           "left": "Spain",
-          "right": "the country in Europe where people speak Spanish and dance flamenco"
+          "right": "the country in Europe with Madrid as its capital"
         }
       ]
     },
@@ -8827,11 +8827,11 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"waterfall\" means \"water that falls down from a high place\"; \"storm\" means \"very bad weather with wind and rain\"; \"crab\" means \"a sea animal with hard shell and big claws\"; \"pain\" means \"the feeling when something hurts\".",
+      "explanation": "Read each meaning and find the word it describes: \"crab\" means \"a sea animal with a hard shell and big claws\"; \"storm\" means \"very bad weather with wind and rain\"; \"pain\" means \"the feeling when something hurts\"; \"waterfall\" means \"water that falls down from a high place\".",
       "pairs": [
         {
           "left": "crab",
-          "right": "a sea animal with hard shell and big claws"
+          "right": "a sea animal with a hard shell and big claws"
         },
         {
           "left": "storm",
@@ -8856,7 +8856,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"chemistry\" means \"the science of substances and how they change\"; \"file\" means \"a document that is saved on a computer\"; \"timetable\" means \"a list that shows the times of your lessons\"; \"cook\" means \"a person who prepares meals\".",
+      "explanation": "Read each meaning and find the word it describes: \"cook\" means \"a person who prepares meals\"; \"chemistry\" means \"the science of what things are made of and how they change\"; \"file\" means \"a document that is saved on a computer\"; \"timetable\" means \"a list that shows the times of your lessons\".",
       "pairs": [
         {
           "left": "cook",
@@ -8864,7 +8864,7 @@
         },
         {
           "left": "chemistry",
-          "right": "the science of substances and how they change"
+          "right": "the science of what things are made of and how they change"
         },
         {
           "left": "file",
@@ -8943,14 +8943,14 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"pasta\" is a kind of food; \"blanket\" is a piece of furniture; \"wallet\" is a personal thing; \"Tuesday\" is a day of the week.",
+      "explanation": "\"Tuesday\" is a day of the week; \"wardrobe\" is a piece of furniture; \"wallet\" is a personal thing; \"pasta\" is a kind of food.",
       "pairs": [
         {
           "left": "Tuesday",
           "right": "day of the week"
         },
         {
-          "left": "blanket",
+          "left": "wardrobe",
           "right": "piece of furniture"
         },
         {
@@ -9001,10 +9001,10 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"garden\" is a place in a house; \"ice cream\" is a dessert or sweet; \"October\" is a month; \"brother\" is a family word.",
+      "explanation": "\"living room\" is a place in a house; \"ice cream\" is a dessert or sweet; \"brother\" is a family word; \"October\" is a month.",
       "pairs": [
         {
-          "left": "garden",
+          "left": "living room",
           "right": "place in a house"
         },
         {
@@ -9117,7 +9117,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"phone\" means \"a device that you use to call people\"; \"electrician\" means \"a person who fixes electrical problems in a house\"; \"homework\" means \"work that a teacher gives you to do at home\"; \"globe\" means \"a ball that shows a map of the Earth\".",
+      "explanation": "Read each meaning and find the word it describes: \"phone\" means \"a device that you use to call people\"; \"electrician\" means \"a person who fixes lights and wires in a house\"; \"globe\" means \"a ball that shows a map of the Earth\"; \"homework\" means \"work that a teacher gives you to do at home\".",
       "pairs": [
         {
           "left": "phone",
@@ -9125,7 +9125,7 @@
         },
         {
           "left": "electrician",
-          "right": "a person who fixes electrical problems in a house"
+          "right": "a person who fixes lights and wires in a house"
         },
         {
           "left": "globe",
@@ -9146,11 +9146,11 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"crow\" is a bird or an insect; \"king\" is a word about people or places; \"earth\" is an environment word; \"winter\" is a season.",
+      "explanation": "\"crow\" is a bird or insect; \"earth\" is an environment word; \"winter\" is a season; \"king\" is a word about people or places.",
       "pairs": [
         {
           "left": "crow",
-          "right": "bird or an insect"
+          "right": "bird or insect"
         },
         {
           "left": "earth",
@@ -9175,7 +9175,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"boss\" means \"the person who is in charge at work\"; \"message\" means \"a short text that you send to a friend\"; \"bus driver\" means \"a person who drives a bus\"; \"science\" means \"the subject about experiments and nature\".",
+      "explanation": "Read each meaning and find the word it describes: \"science\" means \"the subject about experiments and nature\"; \"bus driver\" means \"a person who takes passengers around the town in a big vehicle\"; \"boss\" means \"the person who is in charge at work\"; \"message\" means \"a short text that you send to a friend\".",
       "pairs": [
         {
           "left": "science",
@@ -9183,7 +9183,7 @@
         },
         {
           "left": "bus driver",
-          "right": "a person who drives a bus"
+          "right": "a person who takes passengers around the town in a big vehicle"
         },
         {
           "left": "boss",
@@ -9262,7 +9262,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"field\" means \"a large open area of grass or crops\"; \"crocodile\" means \"a big reptile with sharp teeth that lives in rivers\"; \"spring\" means \"the season after winter, when flowers appear\"; \"parrot\" means \"a colourful bird that can copy words\".",
+      "explanation": "Read each meaning and find the word it describes: \"spring\" means \"the season after winter, when flowers appear\"; \"crocodile\" means \"a big animal with a long body and sharp teeth that lives in rivers\"; \"parrot\" means \"a colourful bird that can copy words\"; \"field\" means \"a large open area of grass or crops\".",
       "pairs": [
         {
           "left": "spring",
@@ -9270,7 +9270,7 @@
         },
         {
           "left": "crocodile",
-          "right": "a big reptile with sharp teeth that lives in rivers"
+          "right": "a big animal with a long body and sharp teeth that lives in rivers"
         },
         {
           "left": "parrot",
@@ -9349,7 +9349,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"pen\" means \"a thing with ink that you write with\"; \"pilot\" means \"a person who flies a plane\"; \"lesson\" means \"a period of time when a teacher teaches\"; \"laboratory\" means \"a room where a scientist does experiments\".",
+      "explanation": "Read each meaning and find the word it describes: \"pen\" means \"a thing with ink that you write with\"; \"laboratory\" means \"a room where a scientist does experiments\"; \"pilot\" means \"a person who flies a plane\"; \"lesson\" means \"a time when a teacher teaches a class\".",
       "pairs": [
         {
           "left": "pen",
@@ -9365,7 +9365,7 @@
         },
         {
           "left": "lesson",
-          "right": "a period of time when a teacher teaches"
+          "right": "a time when a teacher teaches a class"
         }
       ]
     },
@@ -9407,11 +9407,11 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"hair\" means \"the thin threads that grow on your head\"; \"warm\" means \"pleasantly hot\"; \"penguin\" means \"a black and white bird that cannot fly and lives in the cold\"; \"leaf\" means \"a flat green part of a tree\".",
+      "explanation": "Read each meaning and find the word it describes: \"warm\" means \"a little hot, in a nice way\"; \"hair\" means \"the thin threads that grow on your head\"; \"leaf\" means \"a flat green part of a tree\"; \"penguin\" means \"a black and white bird that cannot fly and lives in the cold\".",
       "pairs": [
         {
           "left": "warm",
-          "right": "pleasantly hot"
+          "right": "a little hot, in a nice way"
         },
         {
           "left": "hair",
@@ -9494,7 +9494,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"pear\" is a fruit; \"coat\" is a piece of clothing; \"curtains\" is a piece of furniture; \"July\" is a month.",
+      "explanation": "\"coat\" is a piece of clothing; \"July\" is a month; \"bed\" is a piece of furniture; \"pear\" is a fruit.",
       "pairs": [
         {
           "left": "coat",
@@ -9505,7 +9505,7 @@
           "right": "month"
         },
         {
-          "left": "curtains",
+          "left": "bed",
           "right": "piece of furniture"
         },
         {
@@ -9610,7 +9610,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its group.",
-      "explanation": "\"cereal\" is a kind of food; \"attic\" is a place in a house; \"silver\" is a colour; \"ring\" is a personal thing.",
+      "explanation": "\"cereal\" is a kind of food; \"ring\" is a personal thing; \"bedroom\" is a place in a house; \"silver\" is a colour.",
       "pairs": [
         {
           "left": "cereal",
@@ -9621,7 +9621,7 @@
           "right": "personal thing"
         },
         {
-          "left": "attic",
+          "left": "bedroom",
           "right": "place in a house"
         },
         {
@@ -9668,7 +9668,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"stormy\" means \"with strong wind, rain and thunder\"; \"baby\" means \"a very young child\"; \"wolf\" means \"a wild animal like a big dog that howls\"; \"bone\" means \"one of the hard white parts inside your body\".",
+      "explanation": "Read each meaning and find the word it describes: \"stormy\" means \"with strong wind, rain and thunder\"; \"wolf\" means \"a wild animal like a big dog that lives in forests\"; \"bone\" means \"one of the hard white parts inside your body\"; \"baby\" means \"a very young child\".",
       "pairs": [
         {
           "left": "stormy",
@@ -9676,7 +9676,7 @@
         },
         {
           "left": "wolf",
-          "right": "a wild animal like a big dog that howls"
+          "right": "a wild animal like a big dog that lives in forests"
         },
         {
           "left": "bone",
@@ -9755,7 +9755,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Read each meaning and find the word it describes: \"English\" means \"the subject where you learn the language of England\"; \"factory\" means \"a big building where workers make things with machines\"; \"marker\" means \"a thick pen with bright ink\"; \"career\" means \"the jobs that a person has in life\".",
+      "explanation": "Read each meaning and find the word it describes: \"English\" means \"the subject where you learn the language of England\"; \"factory\" means \"a big building where workers make things with machines\"; \"pupil\" means \"a child who goes to school\"; \"marker\" means \"a thick pen with bright ink\".",
       "pairs": [
         {
           "left": "English",
@@ -9766,8 +9766,8 @@
           "right": "a big building where workers make things with machines"
         },
         {
-          "left": "career",
-          "right": "the jobs that a person has in life"
+          "left": "pupil",
+          "right": "a child who goes to school"
         },
         {
           "left": "marker",
