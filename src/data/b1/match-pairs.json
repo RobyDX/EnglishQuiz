@@ -11,7 +11,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "A phrasal verb is a verb + particle with a special meaning.",
+      "explanation": "A phrasal verb is a verb + a particle, and together they often have a new meaning. Example: I asked her to the party, but she turned down the invitation (= refused it).",
       "pairs": [
         {
           "left": "give up",
@@ -40,23 +40,23 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each verb with the word it goes with.",
-      "explanation": "Collocations are words that are normally used together.",
+      "explanation": "Learn which verb goes with each noun: we make a mistake, do homework, take a photo and have a good time. Example: I made a mistake in my homework.",
       "pairs": [
         {
           "left": "make",
-          "right": "a decision"
+          "right": "a mistake"
         },
         {
           "left": "do",
-          "right": "the dishes"
+          "right": "your homework"
         },
         {
           "left": "take",
-          "right": "a break"
+          "right": "a photo"
         },
         {
           "left": "have",
-          "right": "a shower"
+          "right": "a good time"
         }
       ]
     },
@@ -1316,7 +1316,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with a word that has a similar meaning.",
-      "explanation": "Synonyms are words with the same or a similar meaning. Example: The house was enormous, it was really huge.",
+      "explanation": "Synonyms are words with the same or a very similar meaning. Example: The house was enormous; it was really huge.",
       "pairs": [
         {
           "left": "frightened",
@@ -1866,8 +1866,8 @@
       "topics": [
         "phrasal-collocations-idioms"
       ],
-      "prompt": "Match each expression with the food it goes with: containers and amounts.",
-      "explanation": "We use special words for amounts of food. Example: Could you buy a loaf of bread?",
+      "prompt": "Match each expression with the thing it goes with: containers and amounts.",
+      "explanation": "We use special words for containers and amounts: a loaf of bread, a bar of chocolate, a can of cola, a bunch of flowers. Example: Could you buy a loaf of bread?",
       "pairs": [
         {
           "left": "a loaf of",
@@ -2476,7 +2476,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each verb with the words it goes with: in a shop.",
-      "explanation": "These collocations are used in shops. Example: The shirt was broken, so I asked for a refund.",
+      "explanation": "These verb + noun collocations are used in shops. Example: The shirt had a hole in it, so I asked for a refund.",
       "pairs": [
         {
           "left": "ask for",
@@ -2910,8 +2910,8 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each daily routine verb with its object.",
-      "explanation": "These are household chores: for example, \"take out\" goes with \"the rubbish\".",
+      "prompt": "Match each verb with the household job it goes with.",
+      "explanation": "We use fixed verbs for housework: take out the rubbish, set the table, make the bed, do the laundry. Example: Can you set the table while I cook?",
       "pairs": [
         {
           "left": "take out",
@@ -2940,7 +2940,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each verb with the noun it goes with.",
-      "explanation": "These are common health collocations: for example, \"catch\" goes with \"a cold\".",
+      "explanation": "Health collocations use fixed verbs: catch a cold, take medicine, follow a diet, do exercise. Example: You should take this medicine twice a day.",
       "pairs": [
         {
           "left": "catch",
@@ -2969,11 +2969,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each adjective with its opposite.",
-      "explanation": "Opposite adjectives: for example, \"noisy\" goes with \"peaceful\".",
+      "explanation": "Opposite adjectives help you describe places. Example: The city centre is noisy, but our street is quiet.",
       "pairs": [
         {
           "left": "noisy",
-          "right": "peaceful"
+          "right": "quiet"
         },
         {
           "left": "crowded",
@@ -2998,7 +2998,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each transport word with its meaning.",
-      "explanation": "Transport words: for example, \"fare\" goes with \"the price of a journey\".",
+      "explanation": "These words are used with buses and trains. Example: Check the timetable before you leave, because there may be a delay.",
       "pairs": [
         {
           "left": "fare",
@@ -3006,7 +3006,7 @@
         },
         {
           "left": "timetable",
-          "right": "a list of departure times"
+          "right": "a list of times when buses or trains leave"
         },
         {
           "left": "commuter",
@@ -3014,7 +3014,7 @@
         },
         {
           "left": "delay",
-          "right": "a late arrival"
+          "right": "a time when something happens later than planned"
         }
       ]
     },
@@ -3026,20 +3026,20 @@
       "topics": [
         "society-health-environment"
       ],
-      "prompt": "Match each charity with its purpose.",
-      "explanation": "Charities: for example, \"food bank\" goes with \"gives meals to the poor\".",
+      "prompt": "Match each charity service with its purpose.",
+      "explanation": "Many charities help people or animals in different ways. Example: She takes her old clothes to a charity shop.",
       "pairs": [
         {
           "left": "food bank",
-          "right": "gives meals to the poor"
+          "right": "gives free food to people in need"
         },
         {
           "left": "animal shelter",
           "right": "looks after abandoned pets"
         },
         {
-          "left": "Red Cross",
-          "right": "helps in disasters"
+          "left": "charity shop",
+          "right": "sells donated things to raise money"
         },
         {
           "left": "blood bank",
@@ -3056,7 +3056,7 @@
         "everyday-life"
       ],
       "prompt": "Match each feeling with a situation.",
-      "explanation": "Feelings and situations: for example, \"relieved\" goes with \"a problem is solved\".",
+      "explanation": "Adjectives of feeling often describe how a situation makes us feel. Example: I felt proud when my son won the prize.",
       "pairs": [
         {
           "left": "relieved",
@@ -3085,10 +3085,10 @@
         "everyday-life"
       ],
       "prompt": "Match each word about technology at home with its use.",
-      "explanation": "Household technology: for example, \"remote\" goes with \"controls a TV from a distance\".",
+      "explanation": "These are everyday devices at home. Example: The internet is slow, so restart the router.",
       "pairs": [
         {
-          "left": "remote",
+          "left": "remote control",
           "right": "controls a TV from a distance"
         },
         {
@@ -3114,7 +3114,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each traveller with a typical activity.",
-      "explanation": "Types of traveller: for example, \"commuter\" goes with \"travels to work daily\".",
+      "explanation": "Different kinds of travellers travel for different reasons. Example: Backpackers often stay in cheap hostels.",
       "pairs": [
         {
           "left": "commuter",
@@ -3143,7 +3143,7 @@
         "everyday-life"
       ],
       "prompt": "Match each adjective with the thing it describes.",
-      "explanation": "Food adjectives: for example, \"spicy\" goes with \"curry\".",
+      "explanation": "Some adjectives describe the taste or state of food. Example: Don't eat that bread, it's stale (= old and hard).",
       "pairs": [
         {
           "left": "spicy",
@@ -3171,8 +3171,8 @@
       "topics": [
         "travel-places-leisure"
       ],
-      "prompt": "Match each travel problem with a sentence.",
-      "explanation": "Problems and descriptions: for example, \"The hotel is full.\" goes with \"no vacancies\".",
+      "prompt": "Match each sentence with the travel word it describes.",
+      "explanation": "Learn the noun that names a travel problem. Example: The road is closed, so there is a diversion through the village.",
       "pairs": [
         {
           "left": "The hotel is full.",
@@ -3201,7 +3201,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word about law and order with its meaning.",
-      "explanation": "Crime words: for example, \"burglar\" goes with \"thief who enters homes\".",
+      "explanation": "These nouns are about crime and the courts. Example: The burglar got a fine after the trial.",
       "pairs": [
         {
           "left": "burglar",
@@ -3230,7 +3230,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each crime with the person who commits it.",
-      "explanation": "These are words for criminals: for example, \"sets fire to buildings on purpose\" goes with \"arsonist\".",
+      "explanation": "Many nouns for criminals end in -er or -ist. Example: A burglar broke into our house last night.",
       "pairs": [
         {
           "left": "sets fire to buildings on purpose",
@@ -3259,7 +3259,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each type of holiday with what it involves.",
-      "explanation": "Types of holiday: for example, \"safari\" goes with \"watching wild animals\".",
+      "explanation": "Each type of holiday has its own name. Example: We went on a cruise around the Greek islands.",
       "pairs": [
         {
           "left": "safari",
@@ -3288,7 +3288,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "People at home: for example, \"neighbour\" goes with \"a person who lives next door\".",
+      "explanation": "These nouns describe people and their place in a home. Example: The host welcomed the guests at the door.",
       "pairs": [
         {
           "left": "neighbour",
@@ -3317,7 +3317,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each education word with its meaning.",
-      "explanation": "These are words about studying: for example, \"scholarship\" goes with \"money given to study\".",
+      "explanation": "These nouns are used at university. Example: She got a scholarship, so she doesn't pay for her degree.",
       "pairs": [
         {
           "left": "scholarship",
@@ -3346,7 +3346,7 @@
         "everyday-life"
       ],
       "prompt": "Match each kitchen item with its use.",
-      "explanation": "Kitchen objects: for example, \"frying pan\" goes with \"cooks food in oil\".",
+      "explanation": "Kitchen tools are named after what they do. Example: Use the grater for the cheese.",
       "pairs": [
         {
           "left": "frying pan",
@@ -3374,24 +3374,24 @@
       "topics": [
         "work-education-technology"
       ],
-      "prompt": "Match each verb with the thing you do in a job interview.",
-      "explanation": "Job-seeking verbs: for example, \"negotiate\" goes with \"a salary\".",
+      "prompt": "Match each verb with the words it goes with: looking for a job.",
+      "explanation": "These verb + noun collocations are used when you look for a job. Example: Fill in the application form and send it with your CV.",
       "pairs": [
         {
           "left": "negotiate",
           "right": "a salary"
         },
         {
-          "left": "accept",
-          "right": "an offer"
-        },
-        {
-          "left": "submit",
-          "right": "an application"
+          "left": "fill in",
+          "right": "an application form"
         },
         {
           "left": "attend",
           "right": "an interview"
+        },
+        {
+          "left": "write",
+          "right": "a CV"
         }
       ]
     },
@@ -3404,7 +3404,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each natural disaster with its description.",
-      "explanation": "Natural disasters: for example, \"flood\" goes with \"too much water on land\".",
+      "explanation": "Natural disasters are caused by nature, not by people. Example: After weeks without rain, the drought destroyed the crops.",
       "pairs": [
         {
           "left": "flood",
@@ -3433,7 +3433,7 @@
         "everyday-life"
       ],
       "prompt": "Match each cooking verb with its meaning.",
-      "explanation": "These verbs describe cooking: for example, \"bake\" goes with \"cook in an oven\".",
+      "explanation": "Cooking verbs tell us how food is prepared. Example: Bake the cake in the oven for forty minutes.",
       "pairs": [
         {
           "left": "bake",
@@ -3462,7 +3462,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each part of a computer with its function.",
-      "explanation": "These are computer parts: for example, \"keyboard\" goes with \"enters text\".",
+      "explanation": "Each part of a computer has its own job. Example: I saved all my photos on the hard drive.",
       "pairs": [
         {
           "left": "keyboard",
@@ -3491,7 +3491,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites help to build vocabulary: for example, \"safe\" goes with \"dangerous\".",
+      "explanation": "Some opposites add a prefix (healthy → unhealthy, legal → illegal); others are completely different words (safe → dangerous). Example: Smoking is legal here, but selling cigarettes to children is illegal.",
       "pairs": [
         {
           "left": "safe",
@@ -3520,7 +3520,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with the correct definition.",
-      "explanation": "Money abroad: for example, \"receipt\" goes with \"proof of payment\".",
+      "explanation": "These words are useful when you pay abroad. Example: Check the exchange rate before you change your money.",
       "pairs": [
         {
           "left": "receipt",
@@ -3549,7 +3549,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each charity word with its meaning.",
-      "explanation": "These are words used by charities: for example, \"fundraising\" goes with \"collecting money for a cause\".",
+      "explanation": "These nouns are about charity work. Example: Volunteers collected donations for the new shelter.",
       "pairs": [
         {
           "left": "fundraising",
@@ -3578,7 +3578,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each cause with its effect.",
-      "explanation": "Each cause has a typical effect: for example, \"heavy rain\" goes with \"floods\".",
+      "explanation": "We can link a cause and its result with 'cause' or 'lead to'. Example: Heavy rain can cause floods.",
       "pairs": [
         {
           "left": "heavy rain",
@@ -3607,7 +3607,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each hobby with a place or item.",
-      "explanation": "Hobbies and items: for example, \"photography\" goes with \"camera\".",
+      "explanation": "Each hobby needs its own things or places. Example: My father spends hours in the garden planting the flowerbeds.",
       "pairs": [
         {
           "left": "photography",
@@ -3636,7 +3636,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its definition.",
-      "explanation": "Travel definitions: for example, \"itinerary\" goes with \"a plan of a journey\".",
+      "explanation": "These nouns are useful when you travel. Example: We had to open our bags at customs.",
       "pairs": [
         {
           "left": "itinerary",
@@ -3665,7 +3665,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each news word with its meaning.",
-      "explanation": "These are media words: for example, \"rumour\" goes with \"a story that may not be true\".",
+      "explanation": "These words are used in news and the media. Example: The headline said the president was ill, but it was only a rumour.",
       "pairs": [
         {
           "left": "rumour",
@@ -3694,7 +3694,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place in a city with its purpose.",
-      "explanation": "These are city places: for example, \"gallery\" goes with \"look at paintings\".",
+      "explanation": "We often say what you do in a place with 'go to the ... to ...'. Example: We went to the theatre to see a play.",
       "pairs": [
         {
           "left": "gallery",
@@ -3723,7 +3723,7 @@
         "everyday-life"
       ],
       "prompt": "Match each description with a person.",
-      "explanation": "People in daily life: for example, \"someone who rents out a house\" goes with \"landlord\".",
+      "explanation": "These nouns describe people around your home. Example: My flatmate and I pay rent to the landlord.",
       "pairs": [
         {
           "left": "someone who rents out a house",
@@ -3752,23 +3752,23 @@
         "everyday-life"
       ],
       "prompt": "Match each leisure word with its meaning.",
-      "explanation": "These are leisure words: for example, \"fan\" goes with \"a person who loves something\".",
+      "explanation": "These nouns are about free time and the people who enjoy it. Example: He is a member of a tennis club and a big fan of the sport.",
       "pairs": [
         {
           "left": "fan",
-          "right": "a person who loves something"
+          "right": "a person who loves a team, star or activity"
         },
         {
           "left": "hobby",
-          "right": "an activity done for pleasure"
+          "right": "an activity you do for pleasure"
         },
         {
           "left": "spectator",
-          "right": "a person who watches"
+          "right": "a person who watches a sports event"
         },
         {
-          "left": "pastime",
-          "right": "a way of spending free time"
+          "left": "member",
+          "right": "a person who belongs to a club or group"
         }
       ]
     },
@@ -3781,11 +3781,11 @@
         "everyday-life"
       ],
       "prompt": "Match each adjective with a description of a person.",
-      "explanation": "Character adjectives: for example, \"cheerful\" goes with \"always happy\".",
+      "explanation": "Character adjectives describe how a person usually behaves. Example: She is very generous; she always shares her food.",
       "pairs": [
         {
           "left": "cheerful",
-          "right": "always happy"
+          "right": "happy and positive"
         },
         {
           "left": "generous",
@@ -3810,7 +3810,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its category.",
-      "explanation": "Words belong to categories: for example, \"theft\" goes with \"crime\".",
+      "explanation": "Grouping words into categories helps you remember them. Example: Flu is an illness, and theft is a crime.",
       "pairs": [
         {
           "left": "theft",
@@ -3821,8 +3821,8 @@
           "right": "natural disaster"
         },
         {
-          "left": "drought",
-          "right": "weather problem"
+          "left": "fog",
+          "right": "weather"
         },
         {
           "left": "flu",
@@ -3839,7 +3839,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its definition.",
-      "explanation": "Work words: for example, \"trainee\" goes with \"a person learning a job\".",
+      "explanation": "These nouns describe people at work; -er is the person who gives work and -ee the person who receives it. Example: The employer hired three new employees.",
       "pairs": [
         {
           "left": "trainee",
@@ -3868,7 +3868,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each work word with its meaning.",
-      "explanation": "These are words about employment: for example, \"redundancy\" goes with \"losing your job because it is no longer needed\".",
+      "explanation": "These nouns are about jobs and pay. Example: After two years she got a promotion and a higher salary.",
       "pairs": [
         {
           "left": "redundancy",
@@ -3897,7 +3897,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each social event with its purpose.",
-      "explanation": "Events have different purposes: for example, \"demonstration\" goes with \"to protest publicly\".",
+      "explanation": "These events have different aims. Example: Thousands of people joined a demonstration against the new law.",
       "pairs": [
         {
           "left": "demonstration",
@@ -3913,7 +3913,7 @@
         },
         {
           "left": "campaign",
-          "right": "to promote a cause"
+          "right": "to get support for an idea over a period of time"
         }
       ]
     },
@@ -3926,7 +3926,7 @@
         "everyday-life"
       ],
       "prompt": "Match each relationship word with its meaning.",
-      "explanation": "Relationship words: for example, \"acquaintance\" goes with \"person you know slightly\".",
+      "explanation": "These nouns describe people in our lives. Example: He is not a close friend, just an acquaintance from work.",
       "pairs": [
         {
           "left": "acquaintance",
@@ -3955,7 +3955,7 @@
         "everyday-life"
       ],
       "prompt": "Match each leisure activity with its place.",
-      "explanation": "Leisure and places: for example, \"bowling\" goes with \"alley\".",
+      "explanation": "Many sports have a special place with its own name. Example: We went to the ice rink to go skating.",
       "pairs": [
         {
           "left": "bowling",
@@ -3970,8 +3970,8 @@
           "right": "pool"
         },
         {
-          "left": "jogging",
-          "right": "park"
+          "left": "running",
+          "right": "track"
         }
       ]
     },
@@ -3984,23 +3984,23 @@
         "society-health-environment"
       ],
       "prompt": "Match each charity activity with its purpose.",
-      "explanation": "Charity activities: for example, \"donating\" goes with \"giving goods\".",
+      "explanation": "These -ing nouns describe ways of helping a charity. Example: She does volunteering at the hospital every Saturday.",
       "pairs": [
         {
           "left": "donating",
-          "right": "giving goods"
+          "right": "giving money or things you own"
         },
         {
           "left": "volunteering",
-          "right": "giving time"
+          "right": "giving your time for free"
         },
         {
           "left": "campaigning",
-          "right": "raising awareness"
+          "right": "telling people about a problem to change things"
         },
         {
           "left": "fundraising",
-          "right": "collecting money"
+          "right": "organising events to collect money"
         }
       ]
     },
@@ -4013,7 +4013,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposite adjectives: for example, \"polite\" goes with \"rude\".",
+      "explanation": "Some character adjectives have opposites that are different words, not prefixes. Example: He is generous, but his brother is mean with money.",
       "pairs": [
         {
           "left": "polite",
@@ -4041,12 +4041,12 @@
       "topics": [
         "society-health-environment"
       ],
-      "prompt": "Match each environmental problem with its cause.",
-      "explanation": "Causes of problems: for example, \"deforestation\" goes with \"cutting down trees\".",
+      "prompt": "Match each environmental problem with its main cause.",
+      "explanation": "Use 'is caused by' to link an environmental problem and its cause. Example: Smog is caused by car emissions.",
       "pairs": [
         {
           "left": "deforestation",
-          "right": "cutting down trees"
+          "right": "the need for wood and farmland"
         },
         {
           "left": "litter",
@@ -4070,12 +4070,12 @@
       "topics": [
         "work-education-technology"
       ],
-      "prompt": "Match each skill with the situation.",
-      "explanation": "Work skills: for example, \"problem solving\" goes with \"finding solutions\".",
+      "prompt": "Match each skill with what it helps you do.",
+      "explanation": "Employers look for these skills. Example: Good time management helps you meet deadlines.",
       "pairs": [
         {
           "left": "problem solving",
-          "right": "finding solutions"
+          "right": "fixing things when they go wrong"
         },
         {
           "left": "time management",
@@ -4083,11 +4083,11 @@
         },
         {
           "left": "teamwork",
-          "right": "working with colleagues"
+          "right": "working well with colleagues"
         },
         {
           "left": "communication",
-          "right": "explaining ideas"
+          "right": "explaining ideas clearly"
         }
       ]
     },
@@ -4100,7 +4100,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each sign with its meaning.",
-      "explanation": "These are signs in public places: for example, \"Fragile\" goes with \"handle with care\".",
+      "explanation": "Signs use short words or phrases. Example: The sign on the box said 'Fragile', so we carried it carefully.",
       "pairs": [
         {
           "left": "Fragile",
@@ -4129,10 +4129,10 @@
         "everyday-life"
       ],
       "prompt": "Match each piece of clothing with where it is worn.",
-      "explanation": "Clothes and body parts: for example, \"boots\" goes with \"feet\".",
+      "explanation": "We say what part of the body a thing is worn on. Example: She wore a silver bracelet on her wrist.",
       "pairs": [
         {
-          "left": "boots",
+          "left": "slippers",
           "right": "feet"
         },
         {
@@ -4144,8 +4144,8 @@
           "right": "waist"
         },
         {
-          "left": "gloves",
-          "right": "hands"
+          "left": "bracelet",
+          "right": "wrist"
         }
       ]
     },
@@ -4158,7 +4158,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each work word with its definition.",
-      "explanation": "Work vocabulary: for example, \"overtime\" goes with \"extra working hours\".",
+      "explanation": "These are common words about working life. Example: She was unhappy, so she decided to resign.",
       "pairs": [
         {
           "left": "overtime",
@@ -4187,7 +4187,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each sport with where it is played.",
-      "explanation": "Sports have special places: for example, \"golf\" goes with \"course\".",
+      "explanation": "Each sport uses a special word for its place: a golf course, a tennis court, a ski slope, a boxing ring. Example: The players walked onto the court.",
       "pairs": [
         {
           "left": "golf",
@@ -4215,24 +4215,24 @@
       "topics": [
         "society-health-environment"
       ],
-      "prompt": "Match each verb with the thing it protects.",
-      "explanation": "These verbs relate to protecting nature.",
+      "prompt": "Match each verb with the words it goes with: protecting nature.",
+      "explanation": "These verb + noun collocations describe ways of helping the planet. Example: Turn off the lights when you leave a room.",
       "pairs": [
         {
           "left": "reduce",
-          "right": "waste"
+          "right": "your carbon footprint"
         },
         {
-          "left": "conserve",
-          "right": "energy"
+          "left": "recycle",
+          "right": "glass bottles"
         },
         {
-          "left": "protect",
-          "right": "the environment"
+          "left": "plant",
+          "right": "trees"
         },
         {
-          "left": "preserve",
-          "right": "wildlife"
+          "left": "turn off",
+          "right": "the lights"
         }
       ]
     },
@@ -4245,7 +4245,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each region with its feature.",
-      "explanation": "Regions and climate: for example, \"polar region\" goes with \"freezing\".",
+      "explanation": "Different regions have different climates. Example: It hardly ever rains in the desert.",
       "pairs": [
         {
           "left": "polar region",
@@ -4274,7 +4274,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each technology word with its meaning.",
-      "explanation": "These are computer words: for example, \"browser\" goes with \"a program for using websites\".",
+      "explanation": "These are common computer words. Example: Download the update before you open the program.",
       "pairs": [
         {
           "left": "browser",
@@ -4303,7 +4303,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each computer word with its meaning.",
-      "explanation": "Computer words: for example, \"virus\" goes with \"harmful program\".",
+      "explanation": "These words name things you see on a computer. Example: Click on the icon to open the file.",
       "pairs": [
         {
           "left": "virus",
@@ -4332,7 +4332,7 @@
         "everyday-life"
       ],
       "prompt": "Match each relative with the definition.",
-      "explanation": "Family words: for example, \"grandchild\" goes with \"your child's child\".",
+      "explanation": "The prefix step- means family through a new marriage, and in-law means family through your own marriage. Example: My stepfather is my mother's new husband.",
       "pairs": [
         {
           "left": "grandchild",
@@ -4340,15 +4340,15 @@
         },
         {
           "left": "stepfather",
-          "right": "mother's new husband"
+          "right": "your mother's new husband"
         },
         {
           "left": "niece",
-          "right": "your brother's daughter"
+          "right": "your brother's or sister's daughter"
         },
         {
           "left": "in-law",
-          "right": "family by marriage"
+          "right": "a relative by marriage"
         }
       ]
     },
@@ -4361,7 +4361,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word about money with its meaning.",
-      "explanation": "These are money words: for example, \"income\" goes with \"money you earn\".",
+      "explanation": "These nouns help you talk about personal money. Example: I make a budget every month so I don't get into debt.",
       "pairs": [
         {
           "left": "income",
@@ -4390,7 +4390,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each noun with the adjective that often goes with it.",
-      "explanation": "Common collocations: for example, \"scenery\" goes with \"breathtaking\".",
+      "explanation": "Some adjectives and nouns often go together. Example: The view from the hotel was breathtaking.",
       "pairs": [
         {
           "left": "scenery",
@@ -4402,7 +4402,7 @@
         },
         {
           "left": "service",
-          "right": "excellent"
+          "right": "friendly"
         },
         {
           "left": "crowd",
@@ -4419,7 +4419,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each medical word with its meaning.",
-      "explanation": "Medical vocabulary: for example, \"allergy\" goes with \"a bad reaction to something\".",
+      "explanation": "These words are used by doctors. Example: I have an allergy to nuts, so I need a special prescription.",
       "pairs": [
         {
           "left": "allergy",
@@ -4448,7 +4448,7 @@
         "everyday-life"
       ],
       "prompt": "Match each family word with its meaning.",
-      "explanation": "These are family words: for example, \"in-laws\" goes with \"your husband's or wife's family\".",
+      "explanation": "These nouns describe family relationships. Example: I have two siblings, a brother and a sister.",
       "pairs": [
         {
           "left": "in-laws",
@@ -4477,7 +4477,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each holiday word with its meaning.",
-      "explanation": "Holiday booking terms: for example, \"half board\" goes with \"breakfast and dinner included\".",
+      "explanation": "Hotels use these terms to say which meals are included. Example: We chose half board, so breakfast and dinner were included.",
       "pairs": [
         {
           "left": "half board",
@@ -4506,7 +4506,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each internet word with its function.",
-      "explanation": "Internet words: for example, \"username\" goes with \"name for logging in\".",
+      "explanation": "These words are used when you go online. Example: I opened the attachment in her email.",
       "pairs": [
         {
           "left": "username",
@@ -4535,7 +4535,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with what the person does.",
-      "explanation": "These are professions: for example, \"accountant\" goes with \"manages financial records\".",
+      "explanation": "Jobs are often described with 'a person who ...'. Example: An interpreter translates what people say into another language.",
       "pairs": [
         {
           "left": "accountant",
@@ -4564,7 +4564,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each health word with its meaning.",
-      "explanation": "Health words: for example, \"recovery\" goes with \"getting better\".",
+      "explanation": "These nouns describe the steps of being ill and getting better. Example: The doctor made a diagnosis and started the treatment.",
       "pairs": [
         {
           "left": "recovery",
@@ -4593,7 +4593,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each leisure activity with the equipment.",
-      "explanation": "Equipment for activities: for example, \"fishing\" goes with \"rod\".",
+      "explanation": "Each activity needs special equipment. Example: Don't forget your helmet when you go cycling.",
       "pairs": [
         {
           "left": "fishing",
@@ -4622,11 +4622,11 @@
         "society-health-environment"
       ],
       "prompt": "Match each legal word with its meaning.",
-      "explanation": "These are words about the law: for example, \"sentence\" goes with \"punishment given by a judge\".",
+      "explanation": "These nouns are used in courts. Example: The judge gave him a sentence of two years in prison.",
       "pairs": [
         {
           "left": "sentence",
-          "right": "punishment given by a judge"
+          "right": "the punishment a judge gives after a trial"
         },
         {
           "left": "witness",
@@ -4651,7 +4651,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each verb with the noun it combines with.",
-      "explanation": "Airport and travel collocations: for example, \"pay\" goes with \"a fare\".",
+      "explanation": "These verb + noun collocations are used at airports and stations. Example: Passengers can now board the plane.",
       "pairs": [
         {
           "left": "pay",
@@ -4680,7 +4680,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each type of weather with the clothes you need.",
-      "explanation": "Weather and clothing: for example, \"snow\" goes with \"boots\".",
+      "explanation": "We choose clothes to protect us from the weather. Example: It's raining, so take your raincoat.",
       "pairs": [
         {
           "left": "snow",
@@ -4709,7 +4709,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each exam word with its meaning.",
-      "explanation": "These are words about exams: for example, \"revise\" goes with \"study again\".",
+      "explanation": "These verbs are about exams. Example: I failed the test, so I have to resit it in June.",
       "pairs": [
         {
           "left": "revise",
@@ -4738,7 +4738,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Travel phrasal verbs: for example, \"check in\" goes with \"register on arrival\".",
+      "explanation": "These phrasal verbs are used for travel. Example: We set off early to avoid the traffic.",
       "pairs": [
         {
           "left": "check in",
@@ -4767,7 +4767,7 @@
         "everyday-life"
       ],
       "prompt": "Match each verb with its object.",
-      "explanation": "Household collocations: for example, \"set\" goes with \"the alarm\".",
+      "explanation": "These verb + noun collocations describe small jobs at home. Example: Can you lay the table for dinner?",
       "pairs": [
         {
           "left": "set",
@@ -4796,7 +4796,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each means of transport with its feature.",
-      "explanation": "These are means of transport: for example, \"submarine\" goes with \"travels under water\".",
+      "explanation": "Each means of transport has a typical feature. Example: A tram runs on tracks through the city.",
       "pairs": [
         {
           "left": "submarine",
@@ -4825,7 +4825,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each type of accommodation with its description.",
-      "explanation": "These are places to stay: for example, \"resort\" goes with \"a holiday place with many facilities\".",
+      "explanation": "These nouns name places to stay. Example: We stayed in a hostel because it was cheap.",
       "pairs": [
         {
           "left": "resort",
@@ -4854,7 +4854,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each sign with its meaning.",
-      "explanation": "Public signs: for example, \"Out of service\" goes with \"not working\".",
+      "explanation": "Public signs use short phrases. Example: The lift was out of service, so we took the stairs.",
       "pairs": [
         {
           "left": "Out of service",
@@ -4883,7 +4883,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each adjective with the type of worker.",
-      "explanation": "These adjectives describe employees: for example, \"ambitious\" goes with \"wants to succeed\".",
+      "explanation": "Employers often use these adjectives to describe good workers. Example: She is very punctual; she is never late.",
       "pairs": [
         {
           "left": "ambitious",
@@ -4912,7 +4912,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place with its description.",
-      "explanation": "Geography words: for example, \"mountain\" goes with \"very high land\".",
+      "explanation": "These nouns describe the shape of the land. Example: We walked along the coast and looked at the sea.",
       "pairs": [
         {
           "left": "mountain",
@@ -4941,7 +4941,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word about the environment with its meaning.",
-      "explanation": "These are environmental terms: for example, \"recycling\" goes with \"using materials again\".",
+      "explanation": "These nouns are about the environment. Example: Many animals are in danger of extinction.",
       "pairs": [
         {
           "left": "recycling",
@@ -4969,24 +4969,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each household task with the correct verb.",
-      "explanation": "Household verbs: for example, \"hang\" goes with \"the washing\".",
+      "prompt": "Match each verb with the household job it goes with: after dinner and on wash day.",
+      "explanation": "Household jobs use fixed verbs: hang out the washing, load the dishwasher, empty the bin, change the sheets. Example: Please load the dishwasher after dinner.",
       "pairs": [
         {
-          "left": "hang",
+          "left": "hang out",
           "right": "the washing"
         },
         {
-          "left": "take out",
-          "right": "the rubbish"
+          "left": "load",
+          "right": "the dishwasher"
         },
         {
-          "left": "make",
-          "right": "the bed"
+          "left": "empty",
+          "right": "the bin"
         },
         {
-          "left": "do",
-          "right": "the dishes"
+          "left": "change",
+          "right": "the sheets"
         }
       ]
     },
@@ -4999,7 +4999,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each social media term with its meaning.",
-      "explanation": "These are social media terms: for example, \"trend\" goes with \"what many people are talking about\".",
+      "explanation": "These words are used on social media. Example: She tagged me in a photo of the party.",
       "pairs": [
         {
           "left": "trend",
@@ -5028,7 +5028,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each person with the place.",
-      "explanation": "People are linked with places: for example, \"trainee\" goes with \"workplace\".",
+      "explanation": "Different people are linked with different places. Example: Pupils go to primary school, but undergraduates study at university.",
       "pairs": [
         {
           "left": "trainee",
@@ -5057,7 +5057,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each verb with the thing you do on holiday.",
-      "explanation": "Holiday verbs: for example, \"explore\" goes with \"a city\".",
+      "explanation": "These verb + noun collocations are useful on holiday. Example: We rented a car to explore the island.",
       "pairs": [
         {
           "left": "explore",
@@ -5086,7 +5086,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each type of energy with its source.",
-      "explanation": "These are sources of energy: for example, \"solar\" goes with \"the sun\".",
+      "explanation": "Energy sources have special adjectives: solar (the sun), hydroelectric (water). Example: Solar panels turn sunlight into electricity.",
       "pairs": [
         {
           "left": "solar",
@@ -5102,7 +5102,7 @@
         },
         {
           "left": "nuclear",
-          "right": "atoms"
+          "right": "splitting atoms"
         }
       ]
     },
@@ -5115,7 +5115,7 @@
         "everyday-life"
       ],
       "prompt": "Match each description with a relationship.",
-      "explanation": "These are relationships: for example, \"someone you work with\" goes with \"colleague\".",
+      "explanation": "These nouns describe the people in our lives. Example: My neighbour waters my plants when I'm away.",
       "pairs": [
         {
           "left": "someone you work with",
@@ -5126,7 +5126,7 @@
           "right": "old friend"
         },
         {
-          "left": "someone you date",
+          "left": "someone you have a romantic relationship with",
           "right": "partner"
         },
         {
@@ -5144,7 +5144,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each part of the body with a problem.",
-      "explanation": "Body parts can suffer different problems.",
+      "explanation": "We often use 'ache', 'pain' and 'sore' for health problems. Example: I've got a sore throat, so it hurts when I swallow.",
       "pairs": [
         {
           "left": "ankle",
@@ -5173,7 +5173,7 @@
         "everyday-life"
       ],
       "prompt": "Match each household problem with the person who fixes it.",
-      "explanation": "Problems and workers: for example, \"broken light\" goes with \"electrician\".",
+      "explanation": "We call a different worker for each problem at home. Example: The pipe is leaking, so we need a plumber.",
       "pairs": [
         {
           "left": "broken light",
@@ -5188,8 +5188,8 @@
           "right": "builder"
         },
         {
-          "left": "broken boiler",
-          "right": "heating engineer"
+          "left": "broken lock",
+          "right": "locksmith"
         }
       ]
     },
@@ -5202,7 +5202,7 @@
         "everyday-life"
       ],
       "prompt": "Match each person with the place where they work or live.",
-      "explanation": "People are linked with places: for example, \"passenger\" goes with \"train\".",
+      "explanation": "We use special nouns for people in places. Example: The hotel guests had breakfast on the terrace.",
       "pairs": [
         {
           "left": "passenger",
@@ -5231,7 +5231,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each health problem with its description.",
-      "explanation": "These are common health problems: for example, \"fever\" goes with \"a high body temperature\".",
+      "explanation": "These nouns name common health problems. Example: I have a fever, so I'm staying in bed.",
       "pairs": [
         {
           "left": "fever",
@@ -5260,7 +5260,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each building with its function.",
-      "explanation": "Buildings have functions: for example, \"castle\" goes with \"defends a place\".",
+      "explanation": "We can describe what a building is for. Example: The lighthouse guides ships at night.",
       "pairs": [
         {
           "left": "castle",
@@ -5276,7 +5276,7 @@
         },
         {
           "left": "windmill",
-          "right": "uses wind"
+          "right": "uses wind power to grind grain"
         }
       ]
     },
@@ -5289,7 +5289,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each adjective with the person it describes.",
-      "explanation": "These adjectives describe character: for example, \"selfish\" goes with \"thinks only of themselves\".",
+      "explanation": "Character adjectives can describe how someone treats other people. Example: My teacher was very sympathetic when I was ill.",
       "pairs": [
         {
           "left": "selfish",
@@ -5318,7 +5318,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each school word with its definition.",
-      "explanation": "Education words: for example, \"assignment\" goes with \"homework task\".",
+      "explanation": "These nouns are about school and university. Example: The assignment is due at the end of the semester.",
       "pairs": [
         {
           "left": "assignment",
@@ -5347,7 +5347,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its definition.",
-      "explanation": "Work vocabulary: for example, \"invoice\" goes with \"bill for services\".",
+      "explanation": "These nouns are about money and work. Example: Please send the invoice by Friday.",
       "pairs": [
         {
           "left": "invoice",
@@ -5376,7 +5376,7 @@
         "everyday-life"
       ],
       "prompt": "Match each adjective with a thing it describes well.",
-      "explanation": "These adjectives describe food: for example, \"crispy\" goes with \"fried potatoes\".",
+      "explanation": "Adjectives can describe how food feels or tastes. Example: These chips are lovely and crispy.",
       "pairs": [
         {
           "left": "crispy",
@@ -5405,23 +5405,23 @@
         "work-education-technology"
       ],
       "prompt": "Match each form of communication with its feature.",
-      "explanation": "These are communication types: for example, \"text message\" goes with \"short note on a phone\".",
+      "explanation": "We use different ways to communicate. Example: He didn't answer, so I left a voicemail.",
       "pairs": [
         {
           "left": "text message",
-          "right": "short note on a phone"
+          "right": "a short note sent from a phone"
         },
         {
           "left": "email",
-          "right": "written message"
+          "right": "a message sent to an inbox, often with files"
         },
         {
           "left": "voicemail",
-          "right": "recorded message"
+          "right": "a recorded message"
         },
         {
           "left": "video call",
-          "right": "face-to-face by screen"
+          "right": "face-to-face talk by screen"
         }
       ]
     },
@@ -5434,7 +5434,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each food-related word with its meaning.",
-      "explanation": "Food and health: for example, \"allergy\" goes with \"a bad reaction to a food\".",
+      "explanation": "These nouns are about food and health. Example: She is a vegetarian, so she doesn't eat meat.",
       "pairs": [
         {
           "left": "allergy",
@@ -5463,7 +5463,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each part of education with its level.",
-      "explanation": "Education levels: for example, \"evening class\" goes with \"adults after work\".",
+      "explanation": "These nouns name places of education for different ages. Example: My mum goes to an evening class after work.",
       "pairs": [
         {
           "left": "evening class",
@@ -5479,7 +5479,7 @@
         },
         {
           "left": "university",
-          "right": "adults"
+          "right": "students studying for a degree"
         }
       ]
     },
@@ -5492,7 +5492,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "These are opposite pairs: for example, \"employ\" goes with \"dismiss\".",
+      "explanation": "These opposites are about work. Example: It's a temporary job, but I hope it becomes permanent.",
       "pairs": [
         {
           "left": "employ",
@@ -5503,8 +5503,8 @@
           "right": "temporary"
         },
         {
-          "left": "hire",
-          "right": "fire"
+          "left": "skilled",
+          "right": "unskilled"
         },
         {
           "left": "full-time",
@@ -5521,23 +5521,23 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place in a town with what you can do there.",
-      "explanation": "Places have purposes: for example, \"market\" goes with \"buy fresh food\".",
+      "explanation": "We often say what you can do in a place with 'You can ... there'. Example: You can borrow books at the library.",
       "pairs": [
         {
-          "left": "market",
-          "right": "buy fresh food"
+          "left": "library",
+          "right": "borrow books"
         },
         {
-          "left": "museum",
-          "right": "see exhibitions"
+          "left": "post office",
+          "right": "send a parcel"
         },
         {
-          "left": "theatre",
-          "right": "see a play"
+          "left": "chemist's",
+          "right": "buy medicine"
         },
         {
-          "left": "stadium",
-          "right": "watch a match"
+          "left": "bank",
+          "right": "open an account"
         }
       ]
     },
@@ -5550,11 +5550,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each adjective with a holiday description.",
-      "explanation": "These adjectives describe places: for example, \"touristy\" goes with \"full of tourist attractions\".",
+      "explanation": "These adjectives describe holiday places. Example: The village was so picturesque that we took lots of photos.",
       "pairs": [
         {
           "left": "touristy",
-          "right": "full of tourist attractions"
+          "right": "full of tourists and shops for them"
         },
         {
           "left": "peaceful",
@@ -5579,7 +5579,7 @@
         "everyday-life"
       ],
       "prompt": "Match each piece of furniture with its room.",
-      "explanation": "Furniture and rooms: for example, \"cooker\" goes with \"kitchen\".",
+      "explanation": "Furniture and appliances belong to different rooms. Example: We keep our clothes in a wardrobe in the bedroom.",
       "pairs": [
         {
           "left": "cooker",
@@ -5608,7 +5608,7 @@
         "everyday-life"
       ],
       "prompt": "Match each clothing item with an occasion.",
-      "explanation": "Clothes and events: for example, \"swimsuit\" goes with \"beach\".",
+      "explanation": "We wear different clothes for different occasions. Example: Wear a suit to your job interview.",
       "pairs": [
         {
           "left": "swimsuit",
@@ -5637,7 +5637,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each outdoor activity with the equipment.",
-      "explanation": "Equipment for sports: for example, \"climbing\" goes with \"a rope\".",
+      "explanation": "Each outdoor activity needs special equipment. Example: Always wear a life jacket when you go sailing.",
       "pairs": [
         {
           "left": "climbing",
@@ -5653,7 +5653,7 @@
         },
         {
           "left": "sailing",
-          "right": "a boat"
+          "right": "a life jacket"
         }
       ]
     },
@@ -5666,7 +5666,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word about clothes with its meaning.",
-      "explanation": "These describe clothes: for example, \"casual\" goes with \"relaxed, not formal\".",
+      "explanation": "These adjectives describe clothes and how they fit. Example: These jeans are too tight; I need a bigger size.",
       "pairs": [
         {
           "left": "casual",
@@ -5695,19 +5695,19 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each holiday problem with a possible solution.",
-      "explanation": "Problems have solutions: for example, \"missed flight\" goes with \"book another one\".",
+      "explanation": "We can suggest solutions with 'You should ...'. Example: If you lose your passport, you should go to the embassy.",
       "pairs": [
         {
           "left": "missed flight",
           "right": "book another one"
         },
         {
-          "left": "no signal",
-          "right": "ask for a map"
+          "left": "no phone signal",
+          "right": "find free Wi-Fi in a café"
         },
         {
           "left": "sunburn",
-          "right": "use cream"
+          "right": "put on after-sun cream"
         },
         {
           "left": "lost passport",
@@ -5724,7 +5724,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each building with its function.",
-      "explanation": "Buildings and functions: for example, \"airport\" goes with \"planes take off and land\".",
+      "explanation": "We can describe a building by what happens there. Example: The embassy helped me get a new passport.",
       "pairs": [
         {
           "left": "airport",
@@ -5753,11 +5753,11 @@
         "work-education-technology"
       ],
       "prompt": "Match each verb with its object at work.",
-      "explanation": "These are work collocations: for example, \"hold\" goes with \"an interview\".",
+      "explanation": "These verb + noun collocations are used at work. Example: I have to meet a deadline today.",
       "pairs": [
         {
           "left": "hold",
-          "right": "an interview"
+          "right": "a meeting"
         },
         {
           "left": "meet",
@@ -5768,8 +5768,8 @@
           "right": "a business"
         },
         {
-          "left": "attend",
-          "right": "a meeting"
+          "left": "apply for",
+          "right": "a job"
         }
       ]
     },
@@ -5781,24 +5781,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each hobby with a typical item.",
-      "explanation": "Hobbies and equipment: for example, \"photography\" goes with \"camera\".",
+      "prompt": "Match each hobby with the thing you need for it.",
+      "explanation": "Each hobby has its own tools. Example: My grandmother does sewing with a needle and thread.",
       "pairs": [
         {
-          "left": "photography",
-          "right": "camera"
+          "left": "baking",
+          "right": "an oven"
         },
         {
-          "left": "fishing",
-          "right": "rod"
+          "left": "painting",
+          "right": "a brush"
         },
         {
-          "left": "knitting",
-          "right": "wool"
+          "left": "hiking",
+          "right": "walking boots"
         },
         {
-          "left": "gardening",
-          "right": "spade"
+          "left": "sewing",
+          "right": "a needle"
         }
       ]
     },
@@ -5810,24 +5810,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each feeling with a situation.",
-      "explanation": "Feelings match situations: for example, \"relieved\" goes with \"a worry has ended\".",
+      "prompt": "Match each feeling with the situation that causes it.",
+      "explanation": "Feelings are often caused by a situation. Example: I felt homesick during my first month abroad.",
       "pairs": [
         {
-          "left": "relieved",
-          "right": "a worry has ended"
+          "left": "bored",
+          "right": "nothing interesting happens all day"
         },
         {
-          "left": "embarrassed",
-          "right": "you trip in front of everyone"
+          "left": "confused",
+          "right": "the instructions are hard to understand"
         },
         {
-          "left": "nervous",
-          "right": "an exam is about to start"
+          "left": "grateful",
+          "right": "someone helps you a lot"
         },
         {
-          "left": "jealous",
-          "right": "a friend has something you want"
+          "left": "homesick",
+          "right": "you miss your family while abroad"
         }
       ]
     },
@@ -5840,7 +5840,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each geographical term with its meaning.",
-      "explanation": "Geography terms: for example, \"glacier\" goes with \"a large mass of ice\".",
+      "explanation": "These nouns describe natural features. Example: The town is on a peninsula, so there is sea on three sides.",
       "pairs": [
         {
           "left": "glacier",
@@ -5869,7 +5869,7 @@
         "everyday-life"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "These are everyday phrases: for example, \"in a hurry\" goes with \"needing to be quick\".",
+      "explanation": "These fixed phrases start with a preposition. Example: Sorry, I broke your cup by accident.",
       "pairs": [
         {
           "left": "in a hurry",
@@ -5898,7 +5898,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each profession with its workplace.",
-      "explanation": "Work and place: for example, \"engineer\" goes with \"factory\".",
+      "explanation": "Many jobs have a typical workplace. Example: The pilot sits in the cockpit.",
       "pairs": [
         {
           "left": "engineer",
@@ -5926,24 +5926,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each person with what they do.",
-      "explanation": "These are housing words: for example, \"neighbour\" goes with \"lives next door\".",
+      "prompt": "Match each person with what they do: housing.",
+      "explanation": "These nouns describe people and housing. Example: We found our flat through an estate agent.",
       "pairs": [
         {
-          "left": "neighbour",
-          "right": "lives next door"
+          "left": "estate agent",
+          "right": "helps people buy or rent homes"
         },
         {
-          "left": "housemate",
-          "right": "shares a house"
+          "left": "caretaker",
+          "right": "looks after a building and fixes small problems"
         },
         {
-          "left": "landlord",
-          "right": "rents out a flat"
+          "left": "lodger",
+          "right": "rents a room in someone's house"
         },
         {
-          "left": "tenant",
-          "right": "lives in a rented flat"
+          "left": "homeowner",
+          "right": "owns the house they live in"
         }
       ]
     },
@@ -5956,7 +5956,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each device with its function.",
-      "explanation": "These are devices at work: for example, \"USB stick\" goes with \"stores files\".",
+      "explanation": "These devices are common in offices. Example: Use the projector to show the slides on the wall.",
       "pairs": [
         {
           "left": "USB stick",
@@ -5985,7 +5985,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each ticket type with its description.",
-      "explanation": "Types of ticket: for example, \"season\" goes with \"valid for a long period\".",
+      "explanation": "There are different kinds of tickets. Example: I bought a return ticket because I'm coming back tonight.",
       "pairs": [
         {
           "left": "season",
@@ -6014,7 +6014,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its description of weather.",
-      "explanation": "These are weather words: for example, \"frost\" goes with \"ice on the ground\".",
+      "explanation": "These nouns describe light or cold weather. Example: There was frost on the car this morning.",
       "pairs": [
         {
           "left": "frost",
@@ -6043,7 +6043,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each skill with the person who needs it.",
-      "explanation": "Work skills: for example, \"creativity\" goes with \"designer\".",
+      "explanation": "Different jobs need different skills. Example: Nurses need empathy to understand their patients.",
       "pairs": [
         {
           "left": "creativity",
@@ -6071,24 +6071,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each phrase with its meaning.",
-      "explanation": "Everyday phrases: for example, \"on time\" goes with \"punctual\".",
+      "prompt": "Match each time phrase with its meaning.",
+      "explanation": "These fixed phrases are about time. 'On time' means at the planned time, and 'in time' means early enough. Example: We got to the station in time to buy a coffee.",
       "pairs": [
         {
           "left": "on time",
-          "right": "punctual"
+          "right": "at the planned time"
         },
         {
-          "left": "by accident",
-          "right": "not on purpose"
+          "left": "in time",
+          "right": "early enough to do something"
         },
         {
-          "left": "out of order",
-          "right": "not working"
+          "left": "at last",
+          "right": "after a long wait"
         },
         {
-          "left": "in a hurry",
-          "right": "needing to be quick"
+          "left": "for good",
+          "right": "forever"
         }
       ]
     },
@@ -6101,19 +6101,19 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Travel terms: for example, \"excursion\" goes with \"a short organised trip\".",
+      "explanation": "These nouns are useful when you plan a trip. Example: We read the guidebook before our excursion.",
       "pairs": [
         {
           "left": "excursion",
           "right": "a short organised trip"
         },
         {
-          "left": "souvenir",
-          "right": "an object that reminds you of a place"
+          "left": "brochure",
+          "right": "a small magazine with pictures that advertises holidays"
         },
         {
-          "left": "itinerary",
-          "right": "a plan of a journey"
+          "left": "guidebook",
+          "right": "a book with information about a place for tourists"
         },
         {
           "left": "fare",
@@ -6129,8 +6129,8 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each verb with its object.",
-      "explanation": "Chores and pets: for example, \"feed\" goes with \"the cat\".",
+      "prompt": "Match each verb with the thing it goes with: pets and chores.",
+      "explanation": "These verb + noun collocations describe looking after pets and the home. Example: I walk the dog every morning.",
       "pairs": [
         {
           "left": "feed",
@@ -6159,7 +6159,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Travel phrases: for example, \"sightseeing\" goes with \"visiting famous places\".",
+      "explanation": "These phrases are useful when you talk about travel. Example: I had terrible jet lag after the flight to Tokyo.",
       "pairs": [
         {
           "left": "sightseeing",
@@ -6187,24 +6187,24 @@
       "topics": [
         "travel-places-leisure"
       ],
-      "prompt": "Match each collocation.",
-      "explanation": "Travel collocations: for example, \"pack\" goes with \"a suitcase\".",
+      "prompt": "Match each verb with the words it goes with: on a trip.",
+      "explanation": "These verb + noun collocations are useful when you travel. Example: We went on a guided tour of the old town.",
       "pairs": [
         {
           "left": "pack",
           "right": "a suitcase"
         },
         {
-          "left": "catch",
-          "right": "a plane"
-        },
-        {
-          "left": "miss",
-          "right": "the train"
+          "left": "get",
+          "right": "lost"
         },
         {
           "left": "book",
-          "right": "a flight"
+          "right": "a hotel room"
+        },
+        {
+          "left": "go on",
+          "right": "a guided tour"
         }
       ]
     },
@@ -6217,7 +6217,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "People at work: for example, \"manager\" goes with \"a person in charge\".",
+      "explanation": "These nouns describe people a business works with. Example: Our supplier delivers fresh fruit every morning.",
       "pairs": [
         {
           "left": "manager",
@@ -6246,7 +6246,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each crime with the action.",
-      "explanation": "Crimes: for example, \"shoplifting\" goes with \"stealing from shops\".",
+      "explanation": "These nouns name crimes. Example: He was arrested for shoplifting.",
       "pairs": [
         {
           "left": "shoplifting",
@@ -6275,7 +6275,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "These phrasal verbs are about health: for example, \"pass out\" goes with \"faint\".",
+      "explanation": "These phrasal verbs are about health. Example: It took me two weeks to get over the flu.",
       "pairs": [
         {
           "left": "pass out",
@@ -6304,7 +6304,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each tourist with a typical interest.",
-      "explanation": "People have interests: for example, \"foodie\" goes with \"local restaurants\".",
+      "explanation": "Different tourists look for different things. Example: As a foodie, she always tries the local restaurants.",
       "pairs": [
         {
           "left": "foodie",
@@ -6332,13 +6332,9 @@
       "topics": [
         "travel-places-leisure"
       ],
-      "prompt": "Match each noun with its verb.",
-      "explanation": "Common travel collocations: for example, \"miss\" goes with \"a flight\".",
+      "prompt": "Match each verb with the words it goes with: getting around.",
+      "explanation": "These verb + noun collocations are useful when you get around a city. Example: Change trains at the next station.",
       "pairs": [
-        {
-          "left": "miss",
-          "right": "a flight"
-        },
         {
           "left": "catch",
           "right": "a bus"
@@ -6350,6 +6346,10 @@
         {
           "left": "ask",
           "right": "for directions"
+        },
+        {
+          "left": "change",
+          "right": "trains"
         }
       ]
     },
@@ -6361,24 +6361,24 @@
       "topics": [
         "society-health-environment"
       ],
-      "prompt": "Match each word with its meaning.",
-      "explanation": "Society terms: for example, \"donation\" goes with \"a gift to a charity\".",
+      "prompt": "Match each society word with its meaning.",
+      "explanation": "These nouns are about society and community life. Example: Over a thousand people signed the petition.",
       "pairs": [
         {
-          "left": "donation",
-          "right": "a gift to a charity"
+          "left": "charity",
+          "right": "an organisation that helps people in need"
         },
         {
-          "left": "pollution",
-          "right": "harmful substances in the environment"
+          "left": "community",
+          "right": "the people who live in the same area"
         },
         {
-          "left": "recycling",
-          "right": "using materials again"
+          "left": "protest",
+          "right": "a public action to show disagreement"
         },
         {
-          "left": "volunteer",
-          "right": "a person who works without pay"
+          "left": "petition",
+          "right": "a document many people sign to ask for change"
         }
       ]
     },
@@ -6390,8 +6390,8 @@
       "topics": [
         "society-health-environment"
       ],
-      "prompt": "Match each noun with its adjective.",
-      "explanation": "Common collocations: for example, \"serious\" goes with \"illness\".",
+      "prompt": "Match each adjective with the noun it often goes with.",
+      "explanation": "Some adjectives and nouns often go together. Example: There was heavy traffic on the way to work.",
       "pairs": [
         {
           "left": "serious",
@@ -6420,7 +6420,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each skill with the job that needs it.",
-      "explanation": "Jobs require skills: for example, \"programming\" goes with \"software developer\".",
+      "explanation": "Different jobs need special skills. Example: A lifeguard needs to know first aid.",
       "pairs": [
         {
           "left": "programming",
@@ -6448,24 +6448,24 @@
       "topics": [
         "work-education-technology"
       ],
-      "prompt": "Match each workplace noun with its meaning.",
-      "explanation": "These are people at work: for example, \"employee\" goes with \"a person who is paid to work\".",
+      "prompt": "Match each workplace job with its meaning.",
+      "explanation": "These nouns name people who work in an office building. Example: The receptionist asked me to wait.",
       "pairs": [
         {
-          "left": "employee",
-          "right": "a person who is paid to work"
+          "left": "receptionist",
+          "right": "a person who welcomes visitors at the front desk"
         },
         {
-          "left": "employer",
-          "right": "a person or company that gives jobs"
+          "left": "intern",
+          "right": "a student who works for a short time to get experience"
         },
         {
-          "left": "colleague",
-          "right": "a person you work with"
+          "left": "security guard",
+          "right": "a person who protects a building"
         },
         {
-          "left": "client",
-          "right": "a person who pays for a service"
+          "left": "cleaner",
+          "right": "a person who keeps the offices clean"
         }
       ]
     },
@@ -6478,7 +6478,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each school subject with a topic.",
-      "explanation": "These are school subjects: for example, \"chemistry\" goes with \"acids and metals\".",
+      "explanation": "School subjects cover different topics. Example: In geography we are studying rivers.",
       "pairs": [
         {
           "left": "chemistry",
@@ -6507,7 +6507,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each device with its use.",
-      "explanation": "Devices at work: for example, \"microphone\" goes with \"records sound\".",
+      "explanation": "These devices are used with computers. Example: Turn on your webcam so we can see you.",
       "pairs": [
         {
           "left": "microphone",
@@ -6518,12 +6518,12 @@
           "right": "shows your face online"
         },
         {
-          "left": "charger",
-          "right": "gives power"
+          "left": "speaker",
+          "right": "plays sound out loud"
         },
         {
-          "left": "memory stick",
-          "right": "saves files"
+          "left": "printer",
+          "right": "makes paper copies"
         }
       ]
     },
@@ -6536,23 +6536,23 @@
         "work-education-technology"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "These phrasal verbs appear in work and school.",
+      "explanation": "These phrasal verbs are common at work and school. Example: The scientists carried out an experiment.",
       "pairs": [
         {
           "left": "set up",
-          "right": "establish"
+          "right": "start a company or organisation"
         },
         {
           "left": "carry out",
-          "right": "perform"
+          "right": "do a task, test or plan"
         },
         {
           "left": "take on",
-          "right": "accept a job"
+          "right": "accept extra work or responsibility"
         },
         {
           "left": "hand in",
-          "right": "give to a teacher"
+          "right": "give work to a teacher"
         }
       ]
     },
@@ -6565,7 +6565,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each means of transport with its feature.",
-      "explanation": "These are ways of travelling: for example, \"taxi\" goes with \"a car you hire with a driver\".",
+      "explanation": "Each means of transport has a typical feature. Example: We took the ferry to the island.",
       "pairs": [
         {
           "left": "taxi",
@@ -6593,24 +6593,24 @@
       "topics": [
         "society-health-environment"
       ],
-      "prompt": "Match each condition with the specialist who treats it.",
-      "explanation": "Specialists treat specific conditions: for example, \"toothache\" goes with \"dentist\".",
+      "prompt": "Match each problem with the person who helps you.",
+      "explanation": "We go to different specialists for different problems. Example: I can't see the board well, so I'm going to the optician.",
       "pairs": [
         {
           "left": "toothache",
           "right": "dentist"
         },
         {
-          "left": "broken bone",
-          "right": "orthopaedic surgeon"
-        },
-        {
-          "left": "eye infection",
+          "left": "poor eyesight",
           "right": "optician"
         },
         {
-          "left": "skin problem",
-          "right": "dermatologist"
+          "left": "sore muscles after an injury",
+          "right": "physiotherapist"
+        },
+        {
+          "left": "a sick pet",
+          "right": "vet"
         }
       ]
     },
@@ -6623,7 +6623,7 @@
         "everyday-life"
       ],
       "prompt": "Match each polite phrase with its situation.",
-      "explanation": "Polite phrases: for example, \"Cheers!\" goes with \"raising a glass\".",
+      "explanation": "We use fixed phrases in social situations. Example: 'I passed my driving test!' 'Congratulations!'",
       "pairs": [
         {
           "left": "Cheers!",
@@ -6652,7 +6652,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word about food and health with its meaning.",
-      "explanation": "These are nutrition words: for example, \"fibre\" goes with \"a part of food that helps digestion\".",
+      "explanation": "These nouns describe what is in our food. Example: Brown bread has more fibre than white bread.",
       "pairs": [
         {
           "left": "fibre",
@@ -6667,8 +6667,8 @@
           "right": "a substance that builds muscle"
         },
         {
-          "left": "vitamin",
-          "right": "a substance needed in small amounts"
+          "left": "fat",
+          "right": "a substance in butter and oil that gives energy"
         }
       ]
     },
@@ -6681,23 +6681,23 @@
         "everyday-life"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "These phrasal verbs are used in daily life.",
+      "explanation": "Some phrasal verbs have three parts: verb + adverb + preposition. Example: I can't put up with this noise any longer.",
       "pairs": [
         {
           "left": "put up with",
           "right": "tolerate"
         },
         {
-          "left": "look forward to",
-          "right": "expect with pleasure"
+          "left": "come up with",
+          "right": "think of an idea or plan"
         },
         {
-          "left": "run out of",
-          "right": "have no more"
+          "left": "get rid of",
+          "right": "throw away something you don't want"
         },
         {
           "left": "get along with",
-          "right": "have a good relationship"
+          "right": "have a good relationship with"
         }
       ]
     },
@@ -6710,7 +6710,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each social problem with a typical consequence.",
-      "explanation": "Social problems have consequences: for example, \"pollution\" goes with \"poor air quality\".",
+      "explanation": "Social problems often have serious results. Example: Unemployment means many families have a lack of income.",
       "pairs": [
         {
           "left": "pollution",
@@ -6739,23 +6739,23 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each travel word with its meaning.",
-      "explanation": "These are words used when travelling: for example, \"luggage\" goes with \"bags and suitcases\".",
+      "explanation": "These words are useful at the airport. Example: Our plane leaves from gate 12.",
       "pairs": [
         {
-          "left": "luggage",
-          "right": "bags and suitcases"
+          "left": "arrivals",
+          "right": "the part of an airport where passengers come in"
         },
         {
-          "left": "customs",
-          "right": "the place where goods are checked"
+          "left": "gate",
+          "right": "the place where you get on the plane"
         },
         {
-          "left": "passport",
-          "right": "an official travel document"
+          "left": "aisle seat",
+          "right": "a seat next to the passage on a plane"
         },
         {
-          "left": "departure",
-          "right": "the time a vehicle leaves"
+          "left": "hand luggage",
+          "right": "a small bag you can take on the plane"
         }
       ]
     },
@@ -6767,24 +6767,24 @@
       "topics": [
         "travel-places-leisure"
       ],
-      "prompt": "Match each verb with its object.",
-      "explanation": "Travel collocations: for example, \"rent\" goes with \"a car\".",
+      "prompt": "Match each verb with the words it goes with: things to do on holiday.",
+      "explanation": "These verb + noun collocations are useful on holiday. Example: We hired a bike to see the town.",
       "pairs": [
         {
-          "left": "rent",
-          "right": "a car"
+          "left": "hire",
+          "right": "a bike"
         },
         {
           "left": "reserve",
           "right": "a table"
         },
         {
-          "left": "pack",
-          "right": "a suitcase"
+          "left": "try",
+          "right": "the local food"
         },
         {
-          "left": "explore",
-          "right": "a city"
+          "left": "buy",
+          "right": "souvenirs"
         }
       ]
     },
@@ -6797,7 +6797,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Work phrases: for example, \"on the job\" goes with \"while working\".",
+      "explanation": "These phrases are used at work. Example: The project is behind schedule, so we must work faster.",
       "pairs": [
         {
           "left": "on the job",
@@ -6826,23 +6826,23 @@
         "everyday-life"
       ],
       "prompt": "Match each polite expression with its situation.",
-      "explanation": "These are everyday expressions: for example, \"I'm sorry\" goes with \"to apologise\".",
+      "explanation": "We use fixed expressions in everyday situations. Example: 'Atishoo!' 'Bless you!'",
       "pairs": [
-        {
-          "left": "I'm sorry",
-          "right": "to apologise"
-        },
         {
           "left": "Pardon?",
           "right": "when you did not hear"
         },
         {
-          "left": "Cheers",
-          "right": "when you drink with others"
+          "left": "Excuse me",
+          "right": "to get someone's attention"
         },
         {
-          "left": "Excuse me",
-          "right": "to get attention"
+          "left": "Bless you!",
+          "right": "when someone sneezes"
+        },
+        {
+          "left": "Help yourself",
+          "right": "to offer food to a guest"
         }
       ]
     },
@@ -6855,7 +6855,7 @@
         "everyday-life"
       ],
       "prompt": "Match each household object with its use.",
-      "explanation": "These are household appliances: for example, \"vacuum cleaner\" goes with \"cleans carpets\".",
+      "explanation": "Household appliances are named after what they do. Example: I use the iron to remove creases from my shirts.",
       "pairs": [
         {
           "left": "vacuum cleaner",
@@ -6866,8 +6866,8 @@
           "right": "removes creases from clothes"
         },
         {
-          "left": "kettle",
-          "right": "boils water"
+          "left": "dishwasher",
+          "right": "washes plates and cups"
         },
         {
           "left": "toaster",
@@ -6883,8 +6883,8 @@
       "topics": [
         "society-health-environment"
       ],
-      "prompt": "Match each person with their job in a hospital.",
-      "explanation": "These people work in health care: for example, \"midwife\" goes with \"helps women give birth\".",
+      "prompt": "Match each health worker with what they do.",
+      "explanation": "These people work in health care. Example: The paramedics arrived five minutes after the accident.",
       "pairs": [
         {
           "left": "midwife",
@@ -6913,23 +6913,23 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each sign with its meaning.",
-      "explanation": "Signs in public places: for example, \"Keep off the grass\" goes with \"do not walk on the lawn\".",
+      "explanation": "Public signs use short phrases. Example: The sign said 'Staff only', so we did not go in.",
       "pairs": [
         {
           "left": "Keep off the grass",
           "right": "do not walk on the lawn"
         },
         {
-          "left": "Way out",
-          "right": "exit"
-        },
-        {
           "left": "Mind the gap",
           "right": "be careful at the platform edge"
         },
         {
-          "left": "No entry",
-          "right": "you cannot go in"
+          "left": "No parking",
+          "right": "you must not leave your car here"
+        },
+        {
+          "left": "Staff only",
+          "right": "only workers can go in"
         }
       ]
     },
@@ -6942,7 +6942,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each internet word with its meaning.",
-      "explanation": "These are internet words: for example, \"hacker\" goes with \"a person who breaks into computers\".",
+      "explanation": "These nouns are used online. Example: My inbox is full of spam.",
       "pairs": [
         {
           "left": "hacker",
@@ -6971,23 +6971,23 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place with what it offers.",
-      "explanation": "Places offer different things: for example, \"harbour\" goes with \"boats\".",
+      "explanation": "Places in a town offer different things to see or do. Example: We went to the aquarium to see the sharks.",
       "pairs": [
         {
           "left": "harbour",
           "right": "boats"
         },
         {
-          "left": "zoo",
-          "right": "animals"
+          "left": "aquarium",
+          "right": "sea creatures"
         },
         {
-          "left": "gallery",
-          "right": "paintings"
+          "left": "concert hall",
+          "right": "live music"
         },
         {
-          "left": "stadium",
-          "right": "sports matches"
+          "left": "funfair",
+          "right": "rides and games"
         }
       ]
     },
@@ -7000,7 +7000,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each job with the tool they use.",
-      "explanation": "Jobs and tools: for example, \"painter\" goes with \"brush\".",
+      "explanation": "Each job has its own tools. Example: The carpenter cut the wood with a saw.",
       "pairs": [
         {
           "left": "painter",
@@ -7029,23 +7029,23 @@
         "everyday-life"
       ],
       "prompt": "Match each leisure activity with the place.",
-      "explanation": "These are outdoor activities: for example, \"sailing\" goes with \"sea\".",
+      "explanation": "Outdoor activities need the right place. Example: The waves are big today, so it's perfect for surfing.",
       "pairs": [
         {
           "left": "sailing",
-          "right": "sea"
+          "right": "a lake"
         },
         {
           "left": "hiking",
-          "right": "mountains"
+          "right": "mountain paths"
         },
         {
-          "left": "camping",
-          "right": "campsite"
+          "left": "surfing",
+          "right": "big waves"
         },
         {
           "left": "skiing",
-          "right": "snow"
+          "right": "snowy slopes"
         }
       ]
     },
@@ -7058,7 +7058,7 @@
         "everyday-life"
       ],
       "prompt": "Match each time expression with its meaning.",
-      "explanation": "Time expressions: for example, \"in a minute\" goes with \"very soon\".",
+      "explanation": "These time expressions say how often or how soon something happens. Example: I go to the cinema once in a blue moon.",
       "pairs": [
         {
           "left": "in a minute",
@@ -7087,7 +7087,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each tourist attraction with a feature.",
-      "explanation": "Attractions and features: for example, \"museum\" goes with \"exhibits\".",
+      "explanation": "Tourist attractions have typical features. Example: The castle has tall towers and thick walls.",
       "pairs": [
         {
           "left": "museum",
@@ -7116,23 +7116,23 @@
         "everyday-life"
       ],
       "prompt": "Match each word about shopping with its meaning.",
-      "explanation": "These are shopping words: for example, \"receipt\" goes with \"proof of payment\".",
+      "explanation": "These nouns are useful in shops. Example: Try the jeans on in the changing room before you pay at the checkout.",
       "pairs": [
         {
-          "left": "receipt",
-          "right": "proof of payment"
+          "left": "sale",
+          "right": "a time when shops sell things cheaply"
         },
         {
-          "left": "bargain",
-          "right": "something bought cheaply"
+          "left": "checkout",
+          "right": "the place where you pay in a supermarket"
         },
         {
-          "left": "refund",
-          "right": "money given back"
+          "left": "changing room",
+          "right": "where you try on clothes"
         },
         {
-          "left": "discount",
-          "right": "a reduction in price"
+          "left": "price tag",
+          "right": "a small label that shows the cost"
         }
       ]
     },
@@ -7144,24 +7144,24 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each opposite.",
-      "explanation": "These pairs are opposites: for example, \"ancient\" goes with \"modern\".",
+      "prompt": "Match each word with its opposite.",
+      "explanation": "Some opposites use a different word and some use a prefix or suffix (im-, -less). Example: Be careful with that knife; don't be careless.",
       "pairs": [
         {
-          "left": "ancient",
-          "right": "modern"
+          "left": "heavy",
+          "right": "light"
         },
         {
-          "left": "cheap",
-          "right": "expensive"
+          "left": "early",
+          "right": "late"
         },
         {
-          "left": "tidy",
-          "right": "messy"
+          "left": "patient",
+          "right": "impatient"
         },
         {
-          "left": "polite",
-          "right": "rude"
+          "left": "careful",
+          "right": "careless"
         }
       ]
     },
@@ -7174,7 +7174,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Airport words: for example, \"check-in\" goes with \"registering at an airport or hotel\".",
+      "explanation": "These words are used at the airport. Example: Show your boarding pass at the gate.",
       "pairs": [
         {
           "left": "check-in",
@@ -7203,7 +7203,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each adjective with a place.",
-      "explanation": "Adjectives for places: for example, \"peaceful\" goes with \"a quiet village\".",
+      "explanation": "These adjectives describe places. Example: The market was bustling with people.",
       "pairs": [
         {
           "left": "peaceful",
@@ -7232,7 +7232,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each verb with the thing you do on holiday.",
-      "explanation": "These are holiday activities: for example, \"sunbathe\" goes with \"lie in the sun\".",
+      "explanation": "These verbs describe holiday activities. Example: We snorkelled in the clear water and saw lots of fish.",
       "pairs": [
         {
           "left": "sunbathe",

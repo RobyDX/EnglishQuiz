@@ -11,7 +11,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "With the present perfect, 'already' goes between have and the past participle.",
+      "explanation": "'Already' usually goes between have and the past participle (I have already finished), but it can also go at the end (I have finished my homework already).",
       "word": "already",
       "tokens": [
         "I",
@@ -21,7 +21,8 @@
         "homework"
       ],
       "correctPositions": [
-        2
+        2,
+        5
       ]
     },
     {
@@ -33,7 +34,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "With the verb 'be', the adverb goes after it: she is usually at home.",
+      "explanation": "'Usually' normally goes after the verb 'be' (she is usually at home), but it can also start the sentence: Usually she is at home on Sundays.",
       "word": "usually",
       "tokens": [
         "She",
@@ -44,6 +45,7 @@
         "Sundays"
       ],
       "correctPositions": [
+        0,
         2
       ]
     },
@@ -3242,7 +3244,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Give up\" means to stop trying.",
+      "explanation": "'Give up' (stop) is followed by the -ing form, and 'up' goes straight after the verb: we gave up trying.",
       "word": "up",
       "tokens": [
         "We",
@@ -3265,7 +3267,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Find out\" means to discover.",
+      "explanation": "'Find out' (discover) keeps 'out' right after the verb when a clause follows: they found out that the shop was closed.",
       "word": "out",
       "tokens": [
         "They",
@@ -3289,7 +3291,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Take after\" means to resemble.",
+      "explanation": "'Take after' (look or behave like a parent) cannot be separated: she takes after her mother.",
       "word": "after",
       "tokens": [
         "She",
@@ -3310,7 +3312,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Each\" is followed by a singular noun.",
+      "explanation": "'Each' goes before a singular noun: they gave each child a book.",
       "word": "each",
       "tokens": [
         "They",
@@ -3332,7 +3334,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Most\" forms the superlative of long adjectives.",
+      "explanation": "Long adjectives form the superlative with 'the most' + adjective: the most beautiful girl here.",
       "word": "most",
       "tokens": [
         "She",
@@ -3355,17 +3357,19 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Pick up\" means to collect someone.",
+      "explanation": "With a noun object, 'up' can go before or after the noun: I'll pick up the kids / I'll pick the kids up after school.",
       "word": "up",
       "tokens": [
         "I'll",
         "pick",
-        "you",
-        "at",
-        "six"
+        "the",
+        "kids",
+        "after",
+        "school"
       ],
       "correctPositions": [
-        3
+        2,
+        4
       ]
     },
     {
@@ -3377,7 +3381,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Anything\" is used after a negative verb.",
+      "explanation": "In negative sentences use 'anything' as the object, after the verb: I didn't hear anything.",
       "word": "anything",
       "tokens": [
         "I",
@@ -3399,7 +3403,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The article goes before the adjectives.",
+      "explanation": "The article goes before all the adjectives, not between them: she wore a long blue dress.",
       "word": "a",
       "tokens": [
         "She",
@@ -3412,7 +3416,7 @@
         "party"
       ],
       "correctPositions": [
-        3
+        2
       ]
     },
     {
@@ -3424,7 +3428,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Much\" is used in negatives with uncountable nouns.",
+      "explanation": "In negative sentences, 'much' goes before uncountable nouns: there isn't much traffic.",
       "word": "much",
       "tokens": [
         "There",
@@ -3445,7 +3449,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"listen to\".",
+      "explanation": "'Listen' needs 'to' before its object: listen to the teacher.",
       "word": "to",
       "tokens": [
         "Listen",
@@ -3465,7 +3469,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Much\" is used with uncountable nouns in negatives.",
+      "explanation": "In negative sentences, 'much' goes before uncountable nouns like homework: I don't have much homework.",
       "word": "much",
       "tokens": [
         "I",
@@ -3487,7 +3491,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"What a\" is used in exclamations with singular nouns.",
+      "explanation": "Exclamations with a singular countable noun use 'What a + adjective + noun': What a nice surprise!",
       "word": "a",
       "tokens": [
         "What",
@@ -3507,7 +3511,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Ourselves\" is a reflexive pronoun.",
+      "explanation": "'Enjoy yourself' means have a good time; with 'we' the reflexive pronoun is 'ourselves': we enjoyed ourselves.",
       "word": "ourselves",
       "tokens": [
         "We",
@@ -3529,7 +3533,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Who\" introduces a relative clause for people.",
+      "explanation": "'Who' starts a relative clause about a person and goes straight after the noun: the woman who lives next door.",
       "word": "who",
       "tokens": [
         "The",
@@ -3554,7 +3558,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"More\" forms the comparative of long adjectives.",
+      "explanation": "Long adjectives form the comparative with 'more' + adjective + 'than': more intelligent than me.",
       "word": "more",
       "tokens": [
         "He",
@@ -3576,7 +3580,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The collocation is \"take a photo\".",
+      "explanation": "We 'take' a photo (not make or do): I'd like to take a photo of you.",
       "word": "take",
       "tokens": [
         "I'd",
@@ -3600,16 +3604,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Very\" goes before an adjective.",
-      "word": "very",
+      "explanation": "With extreme adjectives like 'amazing' or 'terrible' we use 'absolutely', not 'very', and it goes before the adjective: absolutely amazing.",
+      "word": "absolutely",
       "tokens": [
         "The",
-        "film",
+        "view",
+        "from",
+        "the",
+        "top",
         "was",
-        "good"
+        "amazing"
       ],
       "correctPositions": [
-        3
+        6
       ]
     },
     {
@@ -3621,7 +3628,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Just\" goes between \"has\" and the participle.",
+      "explanation": "'Just' (a moment ago) goes between has/have and the past participle: she has just left.",
       "word": "just",
       "tokens": [
         "She",
@@ -3641,7 +3648,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go after \"be\".",
+      "explanation": "With the verb 'be', adverbs of frequency go after it: he is always polite.",
       "word": "always",
       "tokens": [
         "He",
@@ -3663,7 +3670,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Either of\" is used with negatives for two things.",
+      "explanation": "'Either of' + plural noun is used in negative sentences about two things: I don't like either of these shirts.",
       "word": "either",
       "tokens": [
         "I",
@@ -3686,7 +3693,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Out of\" shows leaving a place.",
+      "explanation": "'Out of' shows movement from inside a place: she ran out of the house.",
       "word": "out",
       "tokens": [
         "She",
@@ -3708,7 +3715,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"thank you for\".",
+      "explanation": "'Thank you' is followed by 'for' + the reason: thank you for your help.",
       "word": "for",
       "tokens": [
         "Thank",
@@ -3729,14 +3736,14 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb.",
+      "explanation": "Adverbs of frequency like 'often' go before the main verb: they often go swimming after work.",
       "word": "often",
       "tokens": [
         "They",
         "go",
-        "to",
-        "the",
-        "cinema"
+        "swimming",
+        "after",
+        "work"
       ],
       "correctPositions": [
         1
@@ -3751,7 +3758,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"talk about\".",
+      "explanation": "'Talk' needs 'about' before the topic: we talked about the problem.",
       "word": "about",
       "tokens": [
         "We",
@@ -3772,7 +3779,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"afraid of\".",
+      "explanation": "The adjective 'afraid' is followed by 'of': she is afraid of the dark.",
       "word": "of",
       "tokens": [
         "She",
@@ -3794,7 +3801,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"One\" replaces a noun already mentioned.",
+      "explanation": "'One' replaces a singular countable noun we already know, after the adjective: a bigger one.",
       "word": "one",
       "tokens": [
         "I'd",
@@ -3815,7 +3822,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Too\" goes before the adjective.",
+      "explanation": "'Too' + adjective means more than is possible or wanted: too heavy for me to lift.",
       "word": "too",
       "tokens": [
         "The",
@@ -3840,7 +3847,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Yet\" goes at the end of a question.",
+      "explanation": "In present perfect questions, 'yet' goes at the end: Has the post arrived yet?",
       "word": "yet",
       "tokens": [
         "Has",
@@ -3861,7 +3868,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A superlative needs \"the\".",
+      "explanation": "Superlatives need 'the' before them: the best restaurant in town.",
       "word": "the",
       "tokens": [
         "This",
@@ -3884,7 +3891,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Interesting\" begins with a vowel sound.",
+      "explanation": "Use 'an' before a word that starts with a vowel sound: an interesting film.",
       "word": "an",
       "tokens": [
         "It",
@@ -3905,8 +3912,8 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The collocation is \"have a great time\".",
-      "word": "have",
+      "explanation": "We use 'have' with 'a good/great time' to mean enjoy ourselves; the past is 'had': we had a great time at the festival.",
+      "word": "had",
       "tokens": [
         "We",
         "a",
@@ -3929,7 +3936,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Still\" goes after \"be\".",
+      "explanation": "In the present continuous, 'still' goes after 'be': she is still waiting.",
       "word": "still",
       "tokens": [
         "She",
@@ -3952,7 +3959,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The collocation is \"spend holidays\".",
+      "explanation": "We 'spend' time (holidays, a weekend) somewhere: I want to spend my holidays in Spain.",
       "word": "spend",
       "tokens": [
         "I",
@@ -3976,7 +3983,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The collocation is \"do the washing-up\".",
+      "explanation": "We use 'do' with household jobs: do the washing-up, do the cleaning.",
       "word": "do",
       "tokens": [
         "I",
@@ -3998,7 +4005,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"How many\" asks about a number of countable things.",
+      "explanation": "'How many' + plural noun asks about a number: How many people came?",
       "word": "many",
       "tokens": [
         "How",
@@ -4021,7 +4028,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"in the country\" for rural areas in general.",
+      "explanation": "'The country' (with 'the') means the countryside, not the city: they live in the country.",
       "word": "the",
       "tokens": [
         "They",
@@ -4045,7 +4052,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Between\" is used for two things.",
+      "explanation": "'Between' goes before two people or places joined by 'and': between the school and the post office.",
       "word": "between",
       "tokens": [
         "The",
@@ -4071,7 +4078,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Turn down\" means to refuse.",
+      "explanation": "'Turn down' (refuse) can go before or after a noun object: they turned down my offer / turned my offer down.",
       "word": "down",
       "tokens": [
         "They",
@@ -4093,7 +4100,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"More\" forms the comparative of long adjectives.",
+      "explanation": "Long adjectives form the comparative with 'more' + adjective + 'than': more interesting than the film.",
       "word": "more",
       "tokens": [
         "This",
@@ -4117,17 +4124,19 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Run out of\" means to have none left.",
+      "explanation": "'Run out of' (have none left) keeps its words together: 'out' goes between 'run' and 'of': the printer has run out of paper.",
       "word": "out",
       "tokens": [
-        "We",
-        "ran",
+        "The",
+        "printer",
+        "has",
+        "run",
         "of",
-        "coffee",
-        "yesterday"
+        "paper",
+        "again"
       ],
       "correctPositions": [
-        2
+        4
       ]
     },
     {
@@ -4139,7 +4148,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"go to the cinema\".",
+      "explanation": "We say 'go to the cinema', with 'the': we went to the cinema last night.",
       "word": "the",
       "tokens": [
         "We",
@@ -4162,7 +4171,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Since\" is used with a point in time.",
+      "explanation": "'Since' goes before the point in time when something started: I've lived here since 2020.",
       "word": "since",
       "tokens": [
         "I've",
@@ -4171,7 +4180,7 @@
         "2020"
       ],
       "correctPositions": [
-        4
+        3
       ]
     },
     {
@@ -4183,7 +4192,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Nothing\" means not anything.",
+      "explanation": "'Nothing' means 'not anything' and is used with a positive verb: there is nothing on TV.",
       "word": "nothing",
       "tokens": [
         "There",
@@ -4205,7 +4214,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Extremely\" goes before an adjective.",
+      "explanation": "Strong adverbs like 'extremely' go before the adjective: extremely difficult.",
       "word": "extremely",
       "tokens": [
         "The",
@@ -4226,7 +4235,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"With\" shows who she shares a home with.",
+      "explanation": "'Live with' + person means share a home with them: she lives with her grandparents.",
       "word": "with",
       "tokens": [
         "She",
@@ -4247,7 +4256,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"By\" introduces the author.",
+      "explanation": "In the passive, 'by' comes after the past participle and before the person who did the action: written by a Spanish author.",
       "word": "by",
       "tokens": [
         "The",
@@ -4259,7 +4268,7 @@
         "author"
       ],
       "correctPositions": [
-        3
+        4
       ]
     },
     {
@@ -4271,7 +4280,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Such a\" adds emphasis.",
+      "explanation": "'Such' goes before 'a + adjective + noun' for emphasis: it was such a lovely evening.",
       "word": "such",
       "tokens": [
         "It",
@@ -4293,7 +4302,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Any\" is used after a negative verb.",
+      "explanation": "'Any' goes directly before the noun in negative sentences: we haven't got any eggs left.",
       "word": "any",
       "tokens": [
         "We",
@@ -4306,7 +4315,7 @@
         "fridge"
       ],
       "correctPositions": [
-        4
+        3
       ]
     },
     {
@@ -4318,7 +4327,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Always\" with the continuous goes after \"is\".",
+      "explanation": "With the present continuous, 'always' goes after 'is' to show an annoying habit: he is always complaining.",
       "word": "always",
       "tokens": [
         "He",
@@ -4340,7 +4349,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Each of\" is followed by a plural pronoun.",
+      "explanation": "'Each of' is followed by a plural pronoun like 'us' or 'them': they gave each of us a prize.",
       "word": "each",
       "tokens": [
         "They",
@@ -4363,7 +4372,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Who\" introduces a relative clause for people.",
+      "explanation": "'Who' starts a relative clause about a person and goes straight after the noun: the man who called you.",
       "word": "who",
       "tokens": [
         "The",
@@ -4387,16 +4396,19 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Take off\" is used for planes.",
+      "explanation": "With a noun object, 'off' can go before or after the noun: take off your shoes / take your shoes off.",
       "word": "off",
       "tokens": [
-        "The",
-        "plane",
-        "took",
-        "at",
-        "six"
+        "Take",
+        "your",
+        "shoes",
+        "before",
+        "you",
+        "come",
+        "in"
       ],
       "correctPositions": [
+        1,
         3
       ]
     },
@@ -4409,7 +4421,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A manner adverb can go after the verb.",
+      "explanation": "A manner adverb can go before the main verb or after the object, but never between the verb and its object: he carefully opened the box / he opened the box carefully.",
       "word": "carefully",
       "tokens": [
         "He",
@@ -4418,7 +4430,7 @@
         "box"
       ],
       "correctPositions": [
-        2,
+        1,
         4
       ]
     },
@@ -4431,7 +4443,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Some\" is used in requests and offers with uncountable nouns.",
+      "explanation": "We use 'some' with uncountable nouns in requests and offers: Can I have some water?",
       "word": "some",
       "tokens": [
         "Can",
@@ -4452,7 +4464,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Never\" goes between \"have\" and the participle.",
+      "explanation": "'Never' goes between have and the past participle: I have never been to Japan.",
       "word": "never",
       "tokens": [
         "I",
@@ -4474,7 +4486,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Already\" goes between \"have\" and the participle.",
+      "explanation": "'Already' usually goes between have and the past participle (I have already seen it), but it can also go at the end: I have seen that film already.",
       "word": "already",
       "tokens": [
         "I",
@@ -4484,7 +4496,8 @@
         "film"
       ],
       "correctPositions": [
-        2
+        2,
+        5
       ]
     },
     {
@@ -4496,7 +4509,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hold on\" means to wait.",
+      "explanation": "'Hold on' (wait) has no object, so 'on' goes right after 'hold': hold on a second.",
       "word": "on",
       "tokens": [
         "Hold",
@@ -4516,7 +4529,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Opposite\" means facing.",
+      "explanation": "'Opposite' (facing) goes directly before the place: the cinema is opposite the station.",
       "word": "opposite",
       "tokens": [
         "The",
@@ -4538,7 +4551,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Until\" shows the end of a period.",
+      "explanation": "'Until' shows when something ends and goes before the time: I'll wait until six o'clock.",
       "word": "until",
       "tokens": [
         "I'll",
@@ -4559,7 +4572,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Mine\" is a possessive pronoun.",
+      "explanation": "A possessive pronoun like 'mine' stands alone without a noun: that bag is mine.",
       "word": "mine",
       "tokens": [
         "That",
@@ -4579,15 +4592,20 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A job takes \"a\".",
+      "explanation": "After 'work as' we use 'a/an' before a singular job: she works as a nurse.",
       "word": "a",
       "tokens": [
-        "He",
-        "is",
-        "doctor"
+        "She",
+        "works",
+        "as",
+        "nurse",
+        "in",
+        "a",
+        "big",
+        "hospital"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -4599,7 +4617,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The fixed expression is \"on holiday\".",
+      "explanation": "The fixed expression is 'on holiday' (not in holiday): she is on holiday this week.",
       "word": "on",
       "tokens": [
         "She",
@@ -4621,7 +4639,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Proud of\" is the fixed combination.",
+      "explanation": "The adjective 'proud' is followed by 'of': I'm very proud of my daughter.",
       "word": "of",
       "tokens": [
         "I'm",
@@ -4643,7 +4661,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Much\" can strengthen a comparative.",
+      "explanation": "'Much' goes before a comparative to make it stronger: much taller than me.",
       "word": "much",
       "tokens": [
         "He",
@@ -4665,7 +4683,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The first\" is a fixed phrase.",
+      "explanation": "Ordinal numbers like 'first' need 'the': on the first day of school.",
       "word": "the",
       "tokens": [
         "We",
@@ -4689,7 +4707,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"To\" shows direction.",
+      "explanation": "Use 'to' after 'go' for a destination: I'm going to the dentist.",
       "word": "to",
       "tokens": [
         "I'm",
@@ -4711,7 +4729,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"look forward to\".",
+      "explanation": "'Look forward to' always includes 'to' before the object: I'm looking forward to the holidays.",
       "word": "to",
       "tokens": [
         "I'm",
@@ -4733,16 +4751,22 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Mine\" is a possessive pronoun.",
+      "explanation": "A possessive pronoun like 'mine' replaces 'my + noun' and can end the sentence: I thought it was mine (= my umbrella).",
       "word": "mine",
       "tokens": [
-        "This",
+        "I",
+        "took",
+        "the",
+        "wrong",
         "umbrella",
-        "is",
-        "not"
+        "because",
+        "I",
+        "thought",
+        "it",
+        "was"
       ],
       "correctPositions": [
-        4
+        10
       ]
     },
     {
@@ -4754,12 +4778,14 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"What a\" is used in exclamations.",
+      "explanation": "In exclamations with a singular countable noun we use 'What a + adjective + noun': What a beautiful day it is!",
       "word": "a",
       "tokens": [
         "What",
-        "big",
-        "surprise"
+        "beautiful",
+        "day",
+        "it",
+        "is"
       ],
       "correctPositions": [
         1
@@ -4774,7 +4800,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Work out\" means to find the answer.",
+      "explanation": "'Work out' (understand or solve) keeps 'out' right after the verb before a question word: work out what it means.",
       "word": "out",
       "tokens": [
         "Can",
@@ -4797,7 +4823,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Both of\" is used for two things.",
+      "explanation": "'Both of' + 'the' + plural noun refers to two things together: I like both of the pictures.",
       "word": "both",
       "tokens": [
         "I",
@@ -4819,17 +4845,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Themselves\" is a reflexive pronoun.",
+      "explanation": "We use a reflexive pronoun when the object is the same as the subject: they looked at themselves in the mirror.",
       "word": "themselves",
       "tokens": [
         "They",
-        "enjoyed",
+        "looked",
         "at",
+        "in",
         "the",
-        "beach"
+        "mirror"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -4841,7 +4868,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"in\" with years.",
+      "explanation": "We use 'in' with years: we met in 2015.",
       "word": "in",
       "tokens": [
         "We",
@@ -4861,7 +4888,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "'Whose' + noun shows possession in a relative clause: the girl whose bike was stolen (= her bike).",
       "word": "whose",
       "tokens": [
         "The",
@@ -4885,7 +4912,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"the news\".",
+      "explanation": "We always say 'the news' with 'the': I watched the news on TV.",
       "word": "the",
       "tokens": [
         "I",
@@ -4907,7 +4934,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"interested in\".",
+      "explanation": "The adjective 'interested' is followed by 'in': he is interested in politics.",
       "word": "in",
       "tokens": [
         "He",
@@ -4928,15 +4955,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Just\" goes between \"have\" and the participle.",
+      "explanation": "'Just' (a very short time ago) goes between have ('ve) and the past participle: I've just missed the bus.",
       "word": "just",
       "tokens": [
-        "They",
-        "have",
-        "arrived"
+        "I've",
+        "missed",
+        "the",
+        "bus,",
+        "so",
+        "I'll",
+        "be",
+        "late"
       ],
       "correctPositions": [
-        2
+        1
       ]
     },
     {
@@ -4948,7 +4980,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Something\" is used in offers.",
+      "explanation": "'Something' can go straight after 'like' (something to eat) or at the end (like to eat something); both are correct.",
       "word": "something",
       "tokens": [
         "Would",
@@ -4971,20 +5003,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "'Whose' + noun shows possession in a relative clause: the woman whose son plays in our team (= her son).",
       "word": "whose",
       "tokens": [
-        "The",
-        "man",
-        "car",
-        "was",
-        "stolen",
-        "called",
+        "That's",
         "the",
-        "police"
+        "woman",
+        "son",
+        "plays",
+        "in",
+        "our",
+        "team"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -4996,7 +5028,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Each other\" is a reciprocal pronoun.",
+      "explanation": "'Each other' shows that two people do the same thing to one another: they helped each other.",
       "word": "other",
       "tokens": [
         "They",
@@ -5018,7 +5050,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"agree with\" a person.",
+      "explanation": "We 'agree with' a person: I agree with you.",
       "word": "with",
       "tokens": [
         "I",
@@ -5038,7 +5070,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Really\" goes before the main verb.",
+      "explanation": "'Really' for emphasis goes before the main verb: I really enjoyed the concert.",
       "word": "really",
       "tokens": [
         "I",
@@ -5059,8 +5091,8 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" refers to a specific, known place.",
-      "word": "the",
+      "explanation": "'Is there a...?' asks if something exists, so we use 'a', not 'the': Is there a bank near here?",
+      "word": "a",
       "tokens": [
         "Is",
         "there",
@@ -5081,13 +5113,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Very\" goes before the adjective.",
-      "word": "very",
+      "explanation": "'Quite' (fairly) goes before an adjective: the exam was quite hard.",
+      "word": "quite",
       "tokens": [
-        "This",
-        "soup",
-        "is",
-        "delicious"
+        "The",
+        "exam",
+        "was",
+        "hard,",
+        "but",
+        "I",
+        "passed"
       ],
       "correctPositions": [
         3
@@ -5102,7 +5137,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A manner adverb can go after the verb.",
+      "explanation": "A manner adverb can go before the verb, after the verb, or at the end of the clause: she slowly walked / she walked slowly down the stairs / she walked down the stairs slowly.",
       "word": "slowly",
       "tokens": [
         "She",
@@ -5112,6 +5147,7 @@
         "stairs"
       ],
       "correctPositions": [
+        1,
         2,
         5
       ]
@@ -5125,7 +5161,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Tell someone to + verb\".",
+      "explanation": "'Tell someone to + base verb' gives an instruction: he told me to stay at home.",
       "word": "to",
       "tokens": [
         "He",
@@ -5148,7 +5184,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Himself\" is a reflexive pronoun.",
+      "explanation": "'Teach yourself' means learn without a teacher; with 'he' use 'himself': he taught himself to play the guitar.",
       "word": "himself",
       "tokens": [
         "He",
@@ -5171,7 +5207,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"As ... as\" needs a second \"as\".",
+      "explanation": "In comparisons of equality the adjective goes between two 'as': he is as tall as his father.",
       "word": "as",
       "tokens": [
         "He",
@@ -5182,7 +5218,7 @@
         "father"
       ],
       "correctPositions": [
-        3
+        4
       ]
     },
     {
@@ -5194,18 +5230,19 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Turn down\" lowers the volume.",
-      "word": "down",
+      "explanation": "With a noun object, 'off' can go before or after the noun: switch off the lights / switch the lights off.",
+      "word": "off",
       "tokens": [
-        "Could",
-        "you",
-        "turn",
+        "Don't",
+        "forget",
+        "to",
+        "switch",
         "the",
-        "music"
+        "lights"
       ],
       "correctPositions": [
-        3,
-        5
+        4,
+        6
       ]
     },
     {
@@ -5217,7 +5254,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The fixed expression is \"at work\".",
+      "explanation": "The fixed expression is 'at work' (not in work): they are at work today.",
       "word": "at",
       "tokens": [
         "They",
@@ -5238,7 +5275,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"So ... that\" expresses a result.",
+      "explanation": "'So + adjective + that' shows a result: the test was so easy that everyone passed.",
       "word": "so",
       "tokens": [
         "The",
@@ -5262,7 +5299,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A lot of\" is a fixed phrase.",
+      "explanation": "'A lot of' always includes 'a': he has a lot of friends.",
       "word": "a",
       "tokens": [
         "He",
@@ -5284,7 +5321,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"By\" introduces the doer.",
+      "explanation": "In the passive, 'by' introduces the person who did the action: written by our manager.",
       "word": "by",
       "tokens": [
         "The",
@@ -5307,18 +5344,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A manner adverb can go after the verb.",
-      "word": "slowly",
+      "explanation": "A manner adverb goes before the main verb or after the object, never between the verb and its object: she quietly closed the door / she closed the door quietly.",
+      "word": "quietly",
       "tokens": [
-        "He",
-        "walked",
-        "along",
+        "She",
+        "closed",
         "the",
-        "road"
+        "door"
       ],
       "correctPositions": [
-        2,
-        5
+        1,
+        4
       ]
     },
     {
@@ -5330,7 +5366,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Good at\" is used for skills.",
+      "explanation": "The adjective 'good' is followed by 'at' for skills: he is very good at chess.",
       "word": "at",
       "tokens": [
         "He",
@@ -5352,14 +5388,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go after \"be\".",
+      "explanation": "With the verb 'be', adverbs of frequency go after it: she is always tired after her night shift.",
       "word": "always",
       "tokens": [
         "She",
         "is",
-        "late",
-        "for",
-        "class"
+        "tired",
+        "after",
+        "her",
+        "night",
+        "shift"
       ],
       "correctPositions": [
         2
@@ -5374,7 +5412,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The only\" is a fixed phrase.",
+      "explanation": "'Only' before a noun needs 'the' when it means there is just one: she is the only child.",
       "word": "the",
       "tokens": [
         "She",
@@ -5398,7 +5436,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A lot of\" is a fixed phrase.",
+      "explanation": "'A lot of' always includes 'a': there was a lot of noise.",
       "word": "a",
       "tokens": [
         "There",
@@ -5421,18 +5459,19 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Each\" is followed by a singular noun.",
-      "word": "each",
+      "explanation": "'Each' goes before a singular noun and takes a singular verb: each room in the hotel has a balcony.",
+      "word": "Each",
       "tokens": [
-        "The",
-        "teacher",
-        "gave",
-        "student",
+        "room",
+        "in",
+        "the",
+        "hotel",
+        "has",
         "a",
-        "book"
+        "balcony"
       ],
       "correctPositions": [
-        3
+        0
       ]
     },
     {
@@ -5444,7 +5483,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"on\" with days.",
+      "explanation": "We use 'on' with days of the week: I'll see you on Saturday.",
       "word": "on",
       "tokens": [
         "I'll",
@@ -5465,13 +5504,16 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Superlatives take \"the\".",
+      "explanation": "Superlatives normally need 'the' before them: Everest is the highest mountain in the world.",
       "word": "the",
       "tokens": [
         "Everest",
         "is",
         "highest",
-        "mountain"
+        "mountain",
+        "in",
+        "the",
+        "world"
       ],
       "correctPositions": [
         2
@@ -5486,7 +5528,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A\" goes before the whole adjective phrase.",
+      "explanation": "'A' goes before the whole phrase adverb + adjective + noun: she has a very big house.",
       "word": "a",
       "tokens": [
         "She",
@@ -5508,14 +5550,14 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The article goes before the adjective phrase \"very good\".",
+      "explanation": "'A' goes before the whole phrase adverb + adjective + noun: it was a really exciting match.",
       "word": "a",
       "tokens": [
-        "He",
-        "is",
-        "very",
-        "good",
-        "teacher"
+        "It",
+        "was",
+        "really",
+        "exciting",
+        "match"
       ],
       "correctPositions": [
         2
@@ -5530,7 +5572,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Yet\" can go at the end of a negative sentence.",
+      "explanation": "In negative present perfect sentences, 'yet' goes at the end: he hasn't called me yet.",
       "word": "yet",
       "tokens": [
         "He",
@@ -5551,7 +5593,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Call off\" means to cancel.",
+      "explanation": "'Call off' (cancel) can go before or after a noun object: they called off the party / called the party off.",
       "word": "off",
       "tokens": [
         "They",
@@ -5573,7 +5615,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Speak up\" means to speak louder.",
+      "explanation": "'Speak up' (speak more loudly) has no object, so 'up' goes straight after 'speak': the teacher told us to speak up.",
       "word": "up",
       "tokens": [
         "The",
@@ -5584,7 +5626,7 @@
         "speak"
       ],
       "correctPositions": [
-        5
+        6
       ]
     },
     {
@@ -5596,7 +5638,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"With\" introduces an instrument.",
+      "explanation": "'With' introduces the tool we use: he cut the bread with a knife.",
       "word": "with",
       "tokens": [
         "He",
@@ -5619,7 +5661,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"For\" is used with a period of time.",
+      "explanation": "'For' goes before a period of time: she has been learning Italian for six months.",
       "word": "for",
       "tokens": [
         "She",
@@ -5643,14 +5685,18 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Bump into\" means to meet by chance.",
+      "explanation": "'Bump into' (meet by chance) cannot be separated: 'into' goes straight after the verb: I bumped into my old teacher.",
       "word": "into",
       "tokens": [
         "I",
         "bumped",
-        "an",
+        "my",
         "old",
-        "friend"
+        "teacher",
+        "at",
+        "the",
+        "station",
+        "yesterday"
       ],
       "correctPositions": [
         2
@@ -5665,7 +5711,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Borrow\" means to take temporarily.",
+      "explanation": "'Borrow' means take something for a short time: Can I borrow your dictionary? ('Lend' means give.)",
       "word": "borrow",
       "tokens": [
         "Can",
@@ -5686,7 +5732,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"on\" with days.",
+      "explanation": "We use 'on' with days, also with day + part of day: on Friday morning.",
       "word": "on",
       "tokens": [
         "She",
@@ -5708,7 +5754,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Something\" is used in positive sentences.",
+      "explanation": "'Something' is used in positive sentences and goes after the verb as the object: I need to tell you something.",
       "word": "something",
       "tokens": [
         "I",
@@ -5730,7 +5776,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Enough\" goes after an adjective.",
+      "explanation": "'Enough' goes after an adjective: tall enough to reach.",
       "word": "enough",
       "tokens": [
         "I'm",
@@ -5754,7 +5800,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"During\" is followed by a noun.",
+      "explanation": "'During' + noun says when something happened: during the film.",
       "word": "during",
       "tokens": [
         "I",
@@ -5776,7 +5822,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Architect\" begins with a vowel sound, so \"an\" is needed.",
+      "explanation": "Use 'an' before a word that starts with a vowel sound: an architect.",
       "word": "an",
       "tokens": [
         "My",
@@ -5799,15 +5845,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Idea\" begins with a vowel sound, so we need \"an\".",
+      "explanation": "Use 'an' before a word that starts with a vowel sound: that's an excellent idea.",
       "word": "an",
       "tokens": [
-        "She",
-        "has",
+        "That's",
+        "excellent",
         "idea"
       ],
       "correctPositions": [
-        2
+        1
       ]
     },
     {
@@ -5819,7 +5865,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Already\" goes between \"have\" and the participle.",
+      "explanation": "'Already' usually goes between have and the past participle (they have already finished), but it can also go at the end: they have finished the exam already.",
       "word": "already",
       "tokens": [
         "They",
@@ -5829,7 +5875,8 @@
         "exam"
       ],
       "correctPositions": [
-        2
+        2,
+        5
       ]
     },
     {
@@ -5841,7 +5888,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"So ... that\" expresses a result.",
+      "explanation": "'So + adjective + that' shows a result: it was so cold that we stayed inside.",
       "word": "so",
       "tokens": [
         "It",
@@ -5865,7 +5912,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The north\" is a fixed expression.",
+      "explanation": "We use 'the' with compass areas: in the north of the country.",
       "word": "the",
       "tokens": [
         "He",
@@ -5889,19 +5936,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"More\" forms the comparative of long adjectives.",
+      "explanation": "Long adjectives form the comparative with 'more' before the adjective: more relaxing than driving.",
       "word": "more",
       "tokens": [
-        "This",
-        "book",
+        "Travelling",
+        "by",
+        "train",
         "is",
-        "interesting",
+        "relaxing",
         "than",
-        "that",
-        "one"
+        "driving"
       ],
       "correctPositions": [
-        3
+        4
       ]
     },
     {
@@ -5913,7 +5960,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"For\" is used with a period of time.",
+      "explanation": "'For' goes before a period of time: I've lived here for two years.",
       "word": "for",
       "tokens": [
         "I've",
@@ -5923,7 +5970,7 @@
         "years"
       ],
       "correctPositions": [
-        4
+        3
       ]
     },
     {
@@ -5935,7 +5982,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A bit of\" is a fixed phrase.",
+      "explanation": "'A bit of' (a small amount of) always includes 'a': a bit of cake.",
       "word": "a",
       "tokens": [
         "Can",
@@ -5958,7 +6005,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Another\" means one more.",
+      "explanation": "'Another' (one more) goes before a singular noun: another cup of tea.",
       "word": "another",
       "tokens": [
         "Can",
@@ -5981,7 +6028,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Look after\" means to take care of.",
+      "explanation": "'Look after' (take care of) cannot be separated: she looks after her little brother.",
       "word": "after",
       "tokens": [
         "She",
@@ -6003,7 +6050,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The way\" refers to a specific route.",
+      "explanation": "'The way to' + place asks for a specific route: Is this the way to the beach?",
       "word": "the",
       "tokens": [
         "Is",
@@ -6026,7 +6073,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Enough\" goes before a noun.",
+      "explanation": "'Enough' goes before a noun: enough money.",
       "word": "enough",
       "tokens": [
         "Do",
@@ -6047,7 +6094,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"go to the library\".",
+      "explanation": "We usually say 'the library' for the public building we go to: I went to the library.",
       "word": "the",
       "tokens": [
         "I",
@@ -6070,7 +6117,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Nobody\" is a negative pronoun.",
+      "explanation": "'Nobody' (no person) can be the subject and takes a positive, singular verb: nobody knows the answer.",
       "word": "Nobody",
       "tokens": [
         "knows",
@@ -6090,7 +6137,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Any\" is used in negative sentences.",
+      "explanation": "In negative sentences, 'any' goes before the noun: we don't have any milk.",
       "word": "any",
       "tokens": [
         "We",
@@ -6111,7 +6158,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"in\" with months.",
+      "explanation": "We use 'in' with months: in January.",
       "word": "in",
       "tokens": [
         "It",
@@ -6132,14 +6179,16 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Himself\" is a reflexive pronoun.",
+      "explanation": "When the subject and object are the same person, use a reflexive pronoun after the verb: he hurt himself.",
       "word": "himself",
       "tokens": [
         "He",
-        "taught",
-        "to",
-        "play",
-        "chess"
+        "hurt",
+        "while",
+        "he",
+        "was",
+        "playing",
+        "football"
       ],
       "correctPositions": [
         2
@@ -6154,7 +6203,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"About\" introduces the topic.",
+      "explanation": "In questions about the topic, 'about' goes at the end: What is this book about?",
       "word": "about",
       "tokens": [
         "What",
@@ -6175,7 +6224,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Anyone\" is used in questions.",
+      "explanation": "In questions, 'anyone' means any person: Does anyone here speak Chinese?",
       "word": "anyone",
       "tokens": [
         "Does",
@@ -6196,7 +6245,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hardly\" means almost not.",
+      "explanation": "'Hardly' (almost not) goes after a modal like 'can' and before the main verb: I can hardly see.",
       "word": "hardly",
       "tokens": [
         "I",
@@ -6220,7 +6269,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Put up with\" means to tolerate.",
+      "explanation": "'Put up with' (accept something unpleasant) has three parts in this order: put up with this noise.",
       "word": "with",
       "tokens": [
         "I",
@@ -6243,7 +6292,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"During\" is followed by a noun.",
+      "explanation": "'During' + noun says when something happened: during the night.",
       "word": "during",
       "tokens": [
         "I",
@@ -6267,7 +6316,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"As ... as\" needs a second \"as\".",
+      "explanation": "In comparisons of equality the adjective goes between two 'as': she is as old as her brother.",
       "word": "as",
       "tokens": [
         "She",
@@ -6290,7 +6339,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Where\" introduces a relative clause about a place.",
+      "explanation": "'Where' starts a relative clause about a place: the town where I was born.",
       "word": "where",
       "tokens": [
         "This",
@@ -6314,7 +6363,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On TV\" is the fixed expression.",
+      "explanation": "The fixed expression is 'on TV': there's a good film on TV tonight.",
       "word": "on",
       "tokens": [
         "There's",
@@ -6337,18 +6386,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"As ... as\" needs a second \"as\".",
+      "explanation": "'Not as + adjective + as' compares two things; the second 'as' goes before the thing compared: not as expensive as my old one.",
       "word": "as",
       "tokens": [
-        "She",
-        "is",
+        "My",
+        "new",
+        "phone",
+        "isn't",
         "as",
-        "clever",
-        "her",
-        "brother"
+        "expensive",
+        "my",
+        "old",
+        "one"
       ],
       "correctPositions": [
-        4
+        6
       ]
     },
     {
@@ -6360,7 +6412,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In the cinema\" shows position inside.",
+      "explanation": "'In' shows a position inside a building: he fell asleep in the cinema.",
       "word": "in",
       "tokens": [
         "He",
@@ -6382,7 +6434,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Amazing\" begins with a vowel sound.",
+      "explanation": "Use 'an' before a word that starts with a vowel sound: an amazing story.",
       "word": "an",
       "tokens": [
         "He",
@@ -6404,7 +6456,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Every morning\" expresses a regular habit.",
+      "explanation": "'Every' + singular noun shows a regular habit: every morning.",
       "word": "every",
       "tokens": [
         "He",
@@ -6425,7 +6477,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"look at\".",
+      "explanation": "'Look' needs 'at' before its object: look at this photo.",
       "word": "at",
       "tokens": [
         "Look",
@@ -6445,7 +6497,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Honest\" begins with a vowel sound.",
+      "explanation": "Use 'an' before a vowel sound; the 'h' in 'honest' is silent: an honest man.",
       "word": "an",
       "tokens": [
         "He",
@@ -6466,7 +6518,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"in\" with years.",
+      "explanation": "We use 'in' with years: I was born in 1990.",
       "word": "in",
       "tokens": [
         "I",
@@ -6487,7 +6539,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Such a\" is followed by a noun phrase.",
+      "explanation": "'Such a + adjective + noun + that' shows a result: such a cold day that we stayed inside.",
       "word": "such",
       "tokens": [
         "It",
@@ -6513,7 +6565,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Since\" is used with a point in time.",
+      "explanation": "'Since' goes before the point in time when something started: since 2010.",
       "word": "since",
       "tokens": [
         "I",
@@ -6535,7 +6587,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The collocation is \"make a cake\".",
+      "explanation": "We 'make' things like cakes and meals: she likes to make a cake.",
       "word": "make",
       "tokens": [
         "She",
@@ -6559,17 +6611,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Yet\" goes at the end of a question.",
+      "explanation": "In present perfect questions, 'yet' goes at the end: Have you paid the electricity bill yet?",
       "word": "yet",
       "tokens": [
         "Have",
         "you",
-        "finished",
-        "your",
-        "homework"
+        "paid",
+        "the",
+        "electricity",
+        "bill"
       ],
       "correctPositions": [
-        5
+        6
       ]
     },
     {
@@ -6581,7 +6634,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"the\" with musical instruments.",
+      "explanation": "We use 'the' with musical instruments after 'play': she plays the piano.",
       "word": "the",
       "tokens": [
         "She",
@@ -6603,7 +6656,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In British English \"in hospital\" is used for patients.",
+      "explanation": "In British English we say 'in hospital' (no article) for a patient: he is in hospital.",
       "word": "in",
       "tokens": [
         "He",
@@ -6626,17 +6679,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Each\" is followed by a singular noun.",
+      "explanation": "'Each' can follow a plural subject (the tickets each cost) or come after a price at the end: they cost ten pounds each.",
       "word": "each",
       "tokens": [
-        "We",
-        "gave",
-        "person",
-        "a",
-        "ticket"
+        "The",
+        "tickets",
+        "cost",
+        "ten",
+        "pounds"
       ],
       "correctPositions": [
-        2
+        2,
+        5
       ]
     },
     {
@@ -6648,18 +6702,19 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"For\" is used with a length of time.",
+      "explanation": "'For' goes before a period of time: they have been married for thirty years.",
       "word": "for",
       "tokens": [
-        "I",
+        "My",
+        "parents",
         "have",
-        "known",
-        "her",
-        "ten",
+        "been",
+        "married",
+        "thirty",
         "years"
       ],
       "correctPositions": [
-        4
+        5
       ]
     },
     {
@@ -6671,7 +6726,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hardly\" goes between \"have\" and the participle.",
+      "explanation": "'Hardly' (almost not) goes between have and the past participle: I have hardly seen him lately.",
       "word": "hardly",
       "tokens": [
         "I",
@@ -6693,14 +6748,15 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Never\" goes between \"have\" and the participle.",
+      "explanation": "'Never' goes between have and the past participle: they have never eaten Indian food before.",
       "word": "never",
       "tokens": [
         "They",
         "have",
-        "been",
-        "to",
-        "Japan"
+        "eaten",
+        "Indian",
+        "food",
+        "before"
       ],
       "correctPositions": [
         2
@@ -6715,7 +6771,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Which\" introduces a relative clause for things.",
+      "explanation": "'Which' starts a relative clause about a thing, straight after the noun: the car which I bought.",
       "word": "which",
       "tokens": [
         "The",
@@ -6738,7 +6794,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Most\" forms the superlative of long adjectives.",
+      "explanation": "Long adjectives form the superlative with 'the most' + adjective: the most successful.",
       "word": "most",
       "tokens": [
         "He",
@@ -6762,7 +6818,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Than\" follows a comparative.",
+      "explanation": "'Than' follows a comparative adjective: taller than her sister.",
       "word": "than",
       "tokens": [
         "She",
@@ -6784,7 +6840,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Too\" goes before an adjective.",
+      "explanation": "'Too' + adjective means more than is good or possible: it's too late to call him.",
       "word": "too",
       "tokens": [
         "It's",
@@ -6807,7 +6863,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Most\" forms the superlative of long adjectives.",
+      "explanation": "Long adjectives form the superlative with 'the most' + adjective: the most talented player.",
       "word": "most",
       "tokens": [
         "She",
@@ -6829,7 +6885,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"the\" with musical instruments.",
+      "explanation": "We use 'the' with musical instruments after 'play': I play the guitar.",
       "word": "the",
       "tokens": [
         "I",
@@ -6852,7 +6908,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"depend on\".",
+      "explanation": "The verb 'depend' is followed by 'on': it depends on the weather.",
       "word": "on",
       "tokens": [
         "It",
@@ -6873,7 +6929,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"at\" with clock times.",
+      "explanation": "We use 'at' with clock times: at nine o'clock.",
       "word": "at",
       "tokens": [
         "The",
@@ -6895,7 +6951,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Quite\" goes before \"a\" with an adjective.",
+      "explanation": "'Quite' usually goes before 'a' (quite a good film), but 'a quite good film' is also possible.",
       "word": "quite",
       "tokens": [
         "It",
@@ -6918,7 +6974,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"at\" with clock times.",
+      "explanation": "We use 'at' with clock times: the shop closes at six o'clock.",
       "word": "at",
       "tokens": [
         "The",
@@ -6940,7 +6996,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"wait for\".",
+      "explanation": "The verb 'wait' is followed by 'for' + the person or thing: I'm waiting for the bus.",
       "word": "for",
       "tokens": [
         "I'm",
@@ -6961,16 +7017,17 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"on\" with days.",
+      "explanation": "We use 'on' with days, also in the plural for regular events: closed on Mondays.",
       "word": "on",
       "tokens": [
-        "I'll",
-        "see",
-        "you",
-        "Monday"
+        "The",
+        "museum",
+        "is",
+        "closed",
+        "Mondays"
       ],
       "correctPositions": [
-        3
+        4
       ]
     },
     {
@@ -6982,7 +7039,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Across\" is used for crossing.",
+      "explanation": "'Across' means from one side to the other of a flat area or a bridge: we walked across the bridge.",
       "word": "across",
       "tokens": [
         "We",
@@ -7003,15 +7060,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Which\" introduces a relative clause for things.",
+      "explanation": "'Which' starts a relative clause about a thing, straight after the noun: the bus which goes to the airport.",
       "word": "which",
       "tokens": [
         "The",
-        "book",
-        "I",
-        "bought",
-        "is",
-        "excellent"
+        "bus",
+        "goes",
+        "to",
+        "the",
+        "airport",
+        "leaves",
+        "every",
+        "hour"
       ],
       "correctPositions": [
         2
@@ -7026,14 +7086,17 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Such a\" adds emphasis.",
+      "explanation": "'Such' goes before (adjective +) noun, and 'that' introduces the result: they are such nice people that everyone likes them.",
       "word": "such",
       "tokens": [
-        "It",
-        "was",
-        "a",
-        "lovely",
-        "day"
+        "They",
+        "are",
+        "nice",
+        "people",
+        "that",
+        "everyone",
+        "likes",
+        "them"
       ],
       "correctPositions": [
         2
@@ -7048,7 +7111,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Enough\" goes after an adjective.",
+      "explanation": "'Enough' goes after an adjective: old enough to drive.",
       "word": "enough",
       "tokens": [
         "She",
@@ -7070,7 +7133,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Probably\" goes after \"will\".",
+      "explanation": "'Probably' goes after 'will' and before the main verb: she will probably be late.",
       "word": "probably",
       "tokens": [
         "She",
@@ -7091,7 +7154,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Lend\" means to give temporarily.",
+      "explanation": "'Lend' means give something for a short time: Could you lend me your car? ('Borrow' means take.)",
       "word": "lend",
       "tokens": [
         "Could",
@@ -7113,7 +7176,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb.",
+      "explanation": "'Usually' normally goes before the main verb (I usually get up at seven), but it can also start the sentence: Usually I get up at seven.",
       "word": "usually",
       "tokens": [
         "I",
@@ -7123,6 +7186,7 @@
         "seven"
       ],
       "correctPositions": [
+        0,
         1
       ]
     },
@@ -7135,7 +7199,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"At home\" is a fixed expression.",
+      "explanation": "The fixed expression is 'at home' (no article): we stayed at home all weekend.",
       "word": "at",
       "tokens": [
         "We",
@@ -7157,18 +7221,20 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hurry up\" means to go faster.",
+      "explanation": "With a noun object, 'up' can go before or after the noun: turn up the heating / turn the heating up.",
       "word": "up",
       "tokens": [
-        "Please",
-        "hurry",
-        "or",
-        "we'll",
-        "be",
-        "late"
+        "Can",
+        "you",
+        "turn",
+        "the",
+        "heating",
+        "a",
+        "bit"
       ],
       "correctPositions": [
-        2
+        3,
+        5
       ]
     },
     {
@@ -7180,7 +7246,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Many\" is used in negatives with plural nouns.",
+      "explanation": "In negative sentences, 'many' goes before plural countable nouns: there weren't many people.",
       "word": "many",
       "tokens": [
         "There",
@@ -7203,15 +7269,17 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"good at\".",
+      "explanation": "'Good at' and 'bad at' are followed by a noun or -ing form: she's really bad at remembering names.",
       "word": "at",
       "tokens": [
-        "I'm",
-        "good",
-        "chess"
+        "She's",
+        "really",
+        "bad",
+        "remembering",
+        "names"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -7223,7 +7291,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"By\" shows a deadline.",
+      "explanation": "'By' + time means 'not later than': please call me by five o'clock.",
       "word": "by",
       "tokens": [
         "Please",
@@ -7245,7 +7313,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Than\" follows a comparative.",
+      "explanation": "'Than' follows a comparative adjective: more independent than dogs.",
       "word": "than",
       "tokens": [
         "Cats",
@@ -7267,7 +7335,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Ever\" goes between the subject and the participle.",
+      "explanation": "In present perfect questions, 'ever' goes between the subject and the past participle: Have you ever been abroad?",
       "word": "ever",
       "tokens": [
         "Have",
@@ -7288,7 +7356,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Already\" goes between \"has\" and the participle.",
+      "explanation": "'Already' goes between has and the past participle (the train has already left) or at the end (the train has left already), not before 'has'.",
       "word": "already",
       "tokens": [
         "The",
@@ -7297,7 +7365,8 @@
         "left"
       ],
       "correctPositions": [
-        2
+        3,
+        4
       ]
     },
     {
@@ -7309,7 +7378,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Since\" is used with a point in time.",
+      "explanation": "'Since' goes before the point in time when something started: since September.",
       "word": "since",
       "tokens": [
         "She",
@@ -7332,7 +7401,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A hand\" is part of the phrase \"give a hand\".",
+      "explanation": "'Give someone a hand' means help them, and needs 'a': Can you give me a hand?",
       "word": "a",
       "tokens": [
         "Can",
@@ -7354,17 +7423,17 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"at\" with clock times.",
+      "explanation": "We use 'at' with exact times of day such as midday, midnight or clock times: at midday.",
       "word": "at",
       "tokens": [
-        "The",
-        "film",
-        "starts",
-        "eight",
-        "o'clock"
+        "We",
+        "usually",
+        "have",
+        "lunch",
+        "midday"
       ],
       "correctPositions": [
-        3
+        4
       ]
     },
     {
@@ -7376,7 +7445,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Really\" can go before the main verb.",
+      "explanation": "'Really' for emphasis goes before the main verb: I really want to see that film.",
       "word": "really",
       "tokens": [
         "I",
@@ -7399,7 +7468,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Between\" is used for two things.",
+      "explanation": "'Between' goes before the two places it connects: the post office is between the bank and the school.",
       "word": "between",
       "tokens": [
         "The",
@@ -7413,7 +7482,7 @@
         "school"
       ],
       "correctPositions": [
-        3
+        4
       ]
     },
     {
@@ -7425,7 +7494,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"An\" is used before a vowel sound.",
+      "explanation": "Use 'an' before a word that starts with a vowel sound: an umbrella.",
       "word": "an",
       "tokens": [
         "I",
@@ -7445,7 +7514,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Into\" shows movement to the inside.",
+      "explanation": "'Into' shows movement from outside to inside: he walked into the room.",
       "word": "into",
       "tokens": [
         "He",
@@ -7466,7 +7535,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The film\" refers to a specific film.",
+      "explanation": "Use 'the' for a specific thing both people know: the film you recommended.",
       "word": "the",
       "tokens": [
         "We",
@@ -7488,7 +7557,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Herself\" emphasises that she did it alone.",
+      "explanation": "An emphatic 'herself' (she did it with no help) can go after the subject or at the end: she herself made the cake / she made the cake herself.",
       "word": "herself",
       "tokens": [
         "She",
@@ -7510,7 +7579,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Anyone\" is used after a negative verb.",
+      "explanation": "In negative sentences use 'anyone' as the object: I didn't see anyone.",
       "word": "anyone",
       "tokens": [
         "I",
@@ -7533,7 +7602,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The other\" is the second of two.",
+      "explanation": "'The other' refers to the second of two: one is a teacher and the other is a doctor.",
       "word": "other",
       "tokens": [
         "I",
@@ -7563,7 +7632,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Some\" is used with uncountable nouns in requests.",
+      "explanation": "'Advice' is uncountable, so we use 'some' (not 'an'): some advice.",
       "word": "some",
       "tokens": [
         "Could",
@@ -7588,7 +7657,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Through\" is used for tunnels.",
+      "explanation": "'Through' means from one end to the other of something closed, like a tunnel: we drove through the tunnel.",
       "word": "through",
       "tokens": [
         "We",
@@ -7609,7 +7678,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Too\" goes before an adjective.",
+      "explanation": "'Too' + adjective + to-infinitive means it is not possible: it's too hot to go out.",
       "word": "too",
       "tokens": [
         "It's",
@@ -7631,7 +7700,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"By\" introduces the doer.",
+      "explanation": "In the passive, 'by' introduces the person who did the action: taken by my sister.",
       "word": "by",
       "tokens": [
         "The",
@@ -7654,7 +7723,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On the bus\" is the fixed expression.",
+      "explanation": "We travel 'on the bus' (on a bus, on a train): I saw him on the bus.",
       "word": "the",
       "tokens": [
         "I",
@@ -7676,7 +7745,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Enough\" goes after the adjective.",
+      "explanation": "'Enough' goes after an adjective: warm enough.",
       "word": "enough",
       "tokens": [
         "The",
@@ -7699,20 +7768,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A manner adverb can go after the verb.",
-      "word": "slowly",
+      "explanation": "A manner adverb goes after an intransitive verb like 'speak': please speak clearly.",
+      "word": "clearly",
       "tokens": [
-        "The",
-        "old",
-        "man",
-        "walked",
-        "to",
-        "the",
-        "bus",
-        "stop"
+        "Please",
+        "speak",
+        "so",
+        "everyone",
+        "can",
+        "hear",
+        "you"
       ],
       "correctPositions": [
-        4
+        2
       ]
     },
     {
@@ -7724,7 +7792,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We say \"come from\" a place.",
+      "explanation": "'Come from' + place tells someone's origin: she comes from Brazil.",
       "word": "from",
       "tokens": [
         "She",
@@ -7744,7 +7812,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Neither\" is used for two people.",
+      "explanation": "'Neither of' + plural pronoun means 'not one and not the other' of two: neither of them was at home.",
       "word": "Neither",
       "tokens": [
         "of",

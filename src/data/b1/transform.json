@@ -11,13 +11,18 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Use the present perfect (continuous) with 'for' + a period of time.",
+      "explanation": "Use the present perfect continuous + 'for' + a period of time for an action that started in the past and is still going on: She has been working here for two years.",
       "original": "I started learning English five years ago.",
       "keyword": "FOR",
       "template": "I have been learning English ___.",
       "solutions": [
-        "for five years"
-      ]
+        "for five years",
+        "for 5 years"
+      ],
+      "wrongReasons": {
+        "since five years": "'Since' needs a point in time (since 2020); with a period like 'five years' use 'for'.",
+        "for five years ago": "Do not use 'ago' with 'for'; say 'for five years'."
+      }
     },
     {
       "id": "b1-tr-002",
@@ -28,13 +33,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Passive in the present: is/are + past participle.",
+      "explanation": "Present simple passive: am/is/are + past participle, used when the action is more important than who does it: Italian is spoken in Switzerland too.",
       "original": "People speak English all over the world.",
       "keyword": "SPOKEN",
       "template": "English ___ all over the world.",
       "solutions": [
         "is spoken"
-      ]
+      ],
+      "wrongReasons": {
+        "is speaking": "'Is speaking' is active, as if English were talking; use the passive 'is spoken'.",
+        "is spoke": "Use the past participle 'spoken', not the past simple 'spoke'."
+      }
     },
     {
       "id": "b1-tr-003",
@@ -137,7 +146,8 @@
       "solutions": [
         "should see",
         "should go to",
-        "should visit"
+        "should visit",
+        "should go and see"
       ],
       "wrongReasons": {
         "should to see": "Do not use 'to' after 'should'.",
@@ -237,13 +247,12 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "'Carry on' means continue; it is followed by -ing: Carry on working.",
+      "explanation": "'Carry on' means continue, and the next verb takes the -ing form: Carry on working, please.",
       "original": "Please don't stop. Continue reading.",
       "keyword": "CARRY",
       "template": "Please ___ reading.",
       "solutions": [
-        "carry on",
-        "carry on with"
+        "carry on"
       ],
       "wrongReasons": {
         "carry": "You need the particle 'on': 'carry on'.",
@@ -280,14 +289,13 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "'Not difficult' is the opposite of 'easy'; use 'for' + person: This test is not hard for him.",
-      "original": "This exercise is very easy for me.",
+      "explanation": "'Not difficult' means the same as 'easy'; after 'difficult' use 'for' + person: This test is not hard for him.",
+      "original": "This exercise is easy for me.",
       "keyword": "DIFFICULT",
       "template": "This exercise is not ___ me.",
       "solutions": [
         "difficult for",
-        "at all difficult for",
-        "difficult at all for"
+        "at all difficult for"
       ],
       "wrongReasons": {
         "difficult to": "Use 'for me', not 'to me', after 'difficult'.",
@@ -355,7 +363,8 @@
       "keyword": "IF",
       "template": "Ice melts ___ it.",
       "solutions": [
-        "if you heat"
+        "if you heat",
+        "if you warm"
       ],
       "wrongReasons": {
         "if you will heat": "Do not use 'will' after 'if'; use the present simple.",
@@ -401,7 +410,8 @@
       ],
       "wrongReasons": {
         "has to": "'All visitors' is plural, so use 'have to'.",
-        "have": "You need 'to' after 'have' here: 'have to sign in'."
+        "have": "You need 'to' after 'have' here: 'have to sign in'.",
+        "must": "Use the word given, HAVE: 'have to sign in'."
       }
     },
     {
@@ -657,7 +667,9 @@
       "template": "You ___ bring food; there will be lunch.",
       "solutions": [
         "don't have to",
-        "don't need to"
+        "don't need to",
+        "do not have to",
+        "do not need to"
       ],
       "wrongReasons": {
         "mustn't": "'Mustn't' means it is not allowed; here it is just not necessary.",
@@ -784,7 +796,8 @@
       "keyword": "ALTHOUGH",
       "template": "He failed the test ___ hard.",
       "solutions": [
-        "although he studied"
+        "although he studied",
+        "although he had studied"
       ],
       "wrongReasons": {
         "although studied": "You need a subject: 'although he studied'.",
@@ -822,7 +835,7 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "Use 'already' with the present perfect for something done sooner than expected: She has already left.",
-      "original": "I finished my homework earlier today.",
+      "original": "I finished my homework earlier than I expected.",
       "keyword": "ALREADY",
       "template": "I ___ my homework.",
       "solutions": [
@@ -1242,7 +1255,10 @@
       "solutions": [
         "will call",
         "will phone",
-        "will ring"
+        "will ring",
+        "'ll call",
+        "'ll phone",
+        "'ll ring"
       ],
       "wrongReasons": {
         "will to call": "Do not use 'to' after 'will'.",
@@ -1388,18 +1404,16 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Zero conditional for scientific facts: if + present simple, present simple. If you mix red and yellow, you get orange.",
-      "original": "Water boils at 100 degrees Celsius.",
+      "explanation": "Zero conditional for things that are always true: if + present simple, present simple: If you press this button, the light comes on.",
+      "original": "Mixing blue and yellow paint gives you green.",
       "keyword": "IF",
-      "template": "Water boils ___ to 100 degrees Celsius.",
+      "template": "You get green ___ blue and yellow paint.",
       "solutions": [
-        "if you heat it",
-        "if it is heated",
-        "if it's heated"
+        "if you mix"
       ],
       "wrongReasons": {
-        "if you will heat it": "No 'will' after 'if' in a zero conditional.",
-        "if you heat": "You need an object: 'heat it'."
+        "if you will mix": "No 'will' after 'if' in a zero conditional; use 'if you mix'.",
+        "if you mixed": "This is always true, so use the present simple: 'if you mix'."
       }
     },
     {
@@ -1628,7 +1642,7 @@
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
       "explanation": "'Still' + past continuous shows an action had not finished: They were still talking when I left.",
-      "original": "The guests arrived in the middle of our cleaning.",
+      "original": "We hadn't finished cleaning the house when the guests arrived.",
       "keyword": "STILL",
       "template": "We ___ when the guests arrived.",
       "solutions": [
@@ -1654,7 +1668,8 @@
       "template": "You'll get an electric shock if you ___.",
       "solutions": [
         "touch that wire",
-        "touch the wire"
+        "touch the wire",
+        "touch it"
       ],
       "wrongReasons": {
         "will touch that wire": "Do not use 'will' after 'if'.",
@@ -1760,10 +1775,12 @@
       "template": "I ___ sunny tomorrow.",
       "solutions": [
         "think it will be",
-        "think it'll be"
+        "think it'll be",
+        "think it is going to be",
+        "think it's going to be"
       ],
       "wrongReasons": {
-        "think it is going be": "You need 'to': 'going to be'; and the simplest answer is 'think it will be'.",
+        "think it is going be": "You need 'to' after 'going': 'it is going to be' (or simply 'it will be').",
         "think it will sunny": "You need the verb 'be': 'it will be sunny'."
       }
     },
@@ -1867,7 +1884,9 @@
       "template": "I ___ March.",
       "solutions": [
         "have had this bike since",
-        "'ve had this bike since"
+        "'ve had this bike since",
+        "have owned this bike since",
+        "'ve owned this bike since"
       ],
       "wrongReasons": {
         "have this bike since": "With 'since' you need the present perfect: 'have had'.",
@@ -1933,11 +1952,12 @@
       "keyword": "STOLEN",
       "template": "My phone ___ on the train.",
       "solutions": [
-        "was stolen"
+        "was stolen",
+        "has been stolen"
       ],
       "wrongReasons": {
         "was stole": "Use the past participle 'stolen', not 'stole'.",
-        "has stole": "Use 'was stolen'; 'stole' is not a past participle."
+        "has stole": "'Stole' is the past simple; the passive needs the past participle: 'was stolen'."
       }
     },
     {
@@ -2131,7 +2151,7 @@
       ],
       "wrongReasons": {
         "didn't go": "With 'for a long time' up to now, use the present perfect: 'haven't been'.",
-        "haven't gone": "'Been to' is the usual form for visits; 'haven't gone' sounds unnatural here."
+        "haven't gone": "Use the word given, BEEN: 'haven't been to' is the usual form for visits."
       }
     },
     {
@@ -2544,7 +2564,7 @@
       ],
       "wrongReasons": {
         "i will carrying": "After 'will' use the base form 'carry'.",
-        "i am going to carry": "For quick offers made at the moment of speaking, use 'will', not 'going to'."
+        "i am going to carry": "For an offer you make at the moment of speaking, use 'will': 'I'll carry'."
       }
     },
     {
@@ -2689,7 +2709,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "'Unless' + present simple = 'if ... not': The plant will die unless you water it.",
+      "explanation": "'Unless' + present simple means 'if ... not': The cake will burn unless you take it out now.",
       "original": "Keep the milk in the fridge or it will go bad.",
       "keyword": "UNLESS",
       "template": "The milk will go bad ___ it in the fridge.",
@@ -2935,14 +2955,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A relative clause can replace a simple sentence.",
+      "explanation": "'There was nobody who/that' + past verb can replace 'Nobody' + verb: There was nobody who could help us.",
       "original": "Nobody in the room knew the answer.",
       "keyword": "KNEW",
       "template": "There ___ the answer.",
       "solutions": [
         "was nobody who knew",
         "was nobody that knew"
-      ]
+      ],
+      "wrongReasons": {
+        "was nobody knew": "You need 'who' or 'that' before 'knew': 'was nobody who knew'.",
+        "was nobody who know": "The sentence is in the past, so use 'knew'."
+      }
     },
     {
       "id": "b1-tr-137",
@@ -2953,13 +2977,19 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect passive.",
-      "original": "The police have arrested two men.",
+      "explanation": "Present perfect passive: has/have been + past participle, with 'by' for who did it: The road has been repaired by the council.",
+      "original": "The government has closed the old hospital.",
       "keyword": "BEEN",
-      "template": "Two men ___ the police.",
+      "template": "The old hospital ___ the government.",
       "solutions": [
-        "have been arrested by"
-      ]
+        "has been closed by",
+        "'s been closed by"
+      ],
+      "wrongReasons": {
+        "has closed by": "You need 'been' for the passive: 'has been closed by'.",
+        "has been close by": "Use the past participle 'closed'.",
+        "was closed by": "Use the word given, BEEN; the original is in the present perfect."
+      }
     },
     {
       "id": "b1-tr-138",
@@ -2970,13 +3000,19 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The adverb \"well\" replaces \"good at\".",
-      "original": "She is very good at drawing.",
-      "keyword": "DRAWS",
-      "template": "She ___.",
+      "explanation": "'Fast' is both an adjective and an adverb; there is no word 'fastly': She drives fast.",
+      "original": "Tom is a fast runner.",
+      "keyword": "RUNS",
+      "template": "Tom ___.",
       "solutions": [
-        "draws very well"
-      ]
+        "runs fast",
+        "runs very fast",
+        "runs quickly"
+      ],
+      "wrongReasons": {
+        "runs fastly": "There is no word 'fastly'; the adverb is 'fast'.",
+        "runs fastest": "'Fastest' compares him with others; the original only says he is fast."
+      }
     },
     {
       "id": "b1-tr-139",
@@ -2987,13 +3023,18 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Give up\" + gerund.",
-      "original": "She stopped smoking last year.",
+      "explanation": "'Give up' + noun or -ing means stop doing something: She gave up eating meat.",
+      "original": "My dad stopped playing golf two years ago.",
       "keyword": "GAVE",
-      "template": "She ___ last year.",
+      "template": "My dad ___ golf two years ago.",
       "solutions": [
-        "gave up smoking"
-      ]
+        "gave up playing",
+        "gave up"
+      ],
+      "wrongReasons": {
+        "gave up to play": "After 'give up' use the -ing form: 'gave up playing'.",
+        "gave out playing": "'Give out' means hand things to people; 'give up' means stop."
+      }
     },
     {
       "id": "b1-tr-140",
@@ -3004,13 +3045,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The superlative.",
+      "explanation": "Use 'the best' (superlative of 'good') when nobody in the group is as good: He is the best player in the team.",
       "original": "No other student in the class is as good as Maria.",
       "keyword": "BEST",
       "template": "Maria is ___ in the class.",
       "solutions": [
-        "the best student"
-      ]
+        "the best student",
+        "the best",
+        "the best pupil"
+      ],
+      "wrongReasons": {
+        "the better student": "'Better' compares two people; for the whole class use 'the best'.",
+        "the most good student": "'Good' is irregular: good, better, the best."
+      }
     },
     {
       "id": "b1-tr-141",
@@ -3021,13 +3068,19 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't\" expresses impossibility.",
+      "explanation": "Use 'can't' + base form when something is impossible for you: I can't hear you.",
       "original": "It is impossible to read his handwriting.",
       "keyword": "READ",
       "template": "I ___ his handwriting.",
       "solutions": [
-        "can't read"
-      ]
+        "can't read",
+        "cannot read",
+        "can not read"
+      ],
+      "wrongReasons": {
+        "don't read": "This means you choose not to; the original says you are not able to: 'can't read'.",
+        "can't to read": "Do not use 'to' after 'can't'."
+      }
     },
     {
       "id": "b1-tr-142",
@@ -3038,13 +3091,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Too ... to\" expresses insufficiency.",
-      "original": "I haven't got enough money to buy a car.",
+      "explanation": "'Not + adjective + enough' can become 'too' + the opposite adjective + to-infinitive: I'm not old enough = I'm too young.",
+      "original": "I'm not tall enough to reach the top shelf.",
       "keyword": "TOO",
-      "template": "I am ___ a car.",
+      "template": "I am ___ the top shelf.",
       "solutions": [
-        "too poor to buy"
-      ]
+        "too short to reach"
+      ],
+      "wrongReasons": {
+        "too tall to reach": "This means the opposite; the problem is that you are short: 'too short to reach'.",
+        "too short for reach": "Before a verb use 'to': 'too short to reach'."
+      }
     },
     {
       "id": "b1-tr-143",
@@ -3055,13 +3112,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Must have\" + past participle expresses a strong deduction about the past.",
+      "explanation": "Use 'must have' + past participle when you are sure about something in the past: The ground is wet; it must have rained.",
       "original": "I'm sure that he forgot his keys.",
       "keyword": "MUST",
       "template": "He ___ his keys.",
       "solutions": [
-        "must have forgotten"
-      ]
+        "must have forgotten",
+        "must've forgotten"
+      ],
+      "wrongReasons": {
+        "must forget": "For a deduction about the past use 'must have forgotten'.",
+        "must have forgot": "Use the past participle 'forgotten'."
+      }
     },
     {
       "id": "b1-tr-144",
@@ -3072,13 +3134,18 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect shows a present result.",
-      "original": "I lost my keys, and I still don't have them.",
-      "keyword": "LOST",
-      "template": "I ___ my keys.",
+      "explanation": "'Has gone to' means the person went and is still there; 'has been to' means they went and came back: She has gone to the shops (she is not here).",
+      "original": "Tom went to Brazil last month and he is still there.",
+      "keyword": "GONE",
+      "template": "Tom ___ Brazil.",
       "solutions": [
-        "have lost"
-      ]
+        "has gone to",
+        "'s gone to"
+      ],
+      "wrongReasons": {
+        "has been to": "'Has been to' means he came back; he is still there, so use 'has gone to'.",
+        "went to": "Use the word given, GONE, with the present perfect: 'has gone to'."
+      }
     },
     {
       "id": "b1-tr-145",
@@ -3089,13 +3156,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Tell\" takes a person directly.",
-      "original": "I don't know your phone number.",
+      "explanation": "Use 'tell' + person + information: Can you tell me the time?",
+      "original": "What is your phone number?",
       "keyword": "TELL",
       "template": "Can you ___ your phone number?",
       "solutions": [
         "tell me"
-      ]
+      ],
+      "wrongReasons": {
+        "say me": "'Say' does not take a person directly; use 'tell me'.",
+        "tell to me": "'Tell' takes the person directly, without 'to'."
+      }
     },
     {
       "id": "b1-tr-146",
@@ -3106,13 +3177,17 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Was able to\" expresses ability on a particular occasion.",
+      "explanation": "Use 'was/were able to' for something you succeeded in doing on one occasion in the past: He was able to fix the car.",
       "original": "She managed to open the door.",
       "keyword": "ABLE",
       "template": "She ___ open the door.",
       "solutions": [
         "was able to"
-      ]
+      ],
+      "wrongReasons": {
+        "could": "Use the word given, ABLE: 'was able to'.",
+        "was able": "You need 'to' before the verb: 'was able to open'."
+      }
     },
     {
       "id": "b1-tr-147",
@@ -3123,13 +3198,18 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Run out of\" means to have none left.",
-      "original": "I don't have any milk left.",
+      "explanation": "'Run out of' means have no more of something; it is often used in the present perfect: We've run out of coffee.",
+      "original": "There is no petrol left in the car.",
       "keyword": "RUN",
-      "template": "We ___ milk.",
+      "template": "We ___ petrol.",
       "solutions": [
-        "have run out of"
-      ]
+        "have run out of",
+        "'ve run out of"
+      ],
+      "wrongReasons": {
+        "have ran out of": "The past participle of 'run' is 'run', not 'ran'.",
+        "have run out": "You need 'of' before the noun: 'run out of petrol'."
+      }
     },
     {
       "id": "b1-tr-148",
@@ -3140,13 +3220,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Such\" + adjective + uncountable noun.",
+      "explanation": "'Such' + adjective + uncountable noun + 'that' gives a result: It was such good food that we went back.",
       "original": "The weather was so good that we stayed outside.",
       "keyword": "SUCH",
       "template": "It was ___ that we stayed outside.",
       "solutions": [
         "such good weather"
-      ]
+      ],
+      "wrongReasons": {
+        "such a good weather": "'Weather' is uncountable, so do not use 'a'.",
+        "so good weather": "Before an adjective + noun use 'such', not 'so'."
+      }
     },
     {
       "id": "b1-tr-149",
@@ -3157,13 +3241,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Such a\" + adjective + noun.",
+      "explanation": "'Such a/an' + adjective + singular noun + 'that' gives a result: It was such a long film that I fell asleep.",
       "original": "It was a very nice day, so we went swimming.",
       "keyword": "SUCH",
       "template": "It was ___ that we went swimming.",
       "solutions": [
         "such a nice day"
-      ]
+      ],
+      "wrongReasons": {
+        "such nice day": "'Day' is a singular countable noun, so use 'such a nice day'.",
+        "so nice day": "Before an adjective + noun use 'such a', not 'so'."
+      }
     },
     {
       "id": "b1-tr-150",
@@ -3174,13 +3262,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Less ... than\" expresses a lower degree.",
+      "explanation": "'Less + adjective + than' means the same as 'not as + adjective + as': The book is less exciting than the film.",
       "original": "The film wasn't as interesting as I expected.",
       "keyword": "LESS",
       "template": "The film was ___ I expected.",
       "solutions": [
         "less interesting than"
-      ]
+      ],
+      "wrongReasons": {
+        "less interesting as": "After 'less' use 'than', not 'as'.",
+        "more interesting than": "This is the opposite meaning; use 'less interesting than'."
+      }
     },
     {
       "id": "b1-tr-151",
@@ -3191,13 +3283,18 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present continuous expresses an arrangement.",
-      "original": "I have an appointment with the dentist at five tomorrow.",
-      "keyword": "SEEING",
-      "template": "I ___ the dentist at five tomorrow.",
+      "explanation": "Use the present continuous for a future arrangement that is already fixed: We're leaving at six tomorrow.",
+      "original": "My flight to Madrid is booked for Monday morning.",
+      "keyword": "FLYING",
+      "template": "I ___ to Madrid on Monday morning.",
       "solutions": [
-        "am seeing"
-      ]
+        "am flying",
+        "'m flying"
+      ],
+      "wrongReasons": {
+        "fly": "For a fixed arrangement use the present continuous: 'am flying'.",
+        "will flying": "'Will' is followed by the base form; here use 'am flying'."
+      }
     },
     {
       "id": "b1-tr-152",
@@ -3208,13 +3305,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Present passive: is + past participle.",
-      "original": "Somebody cleans the office every night.",
-      "keyword": "CLEANED",
-      "template": "The office ___ every night.",
+      "explanation": "Present simple passive with a plural subject: are + past participle. The doors are locked at night.",
+      "original": "Someone checks the tickets on every train.",
+      "keyword": "CHECKED",
+      "template": "The tickets ___ on every train.",
       "solutions": [
-        "is cleaned"
-      ]
+        "are checked"
+      ],
+      "wrongReasons": {
+        "is checked": "'The tickets' is plural, so use 'are'.",
+        "are check": "Use the past participle 'checked'."
+      }
     },
     {
       "id": "b1-tr-153",
@@ -3225,13 +3326,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Put up with\" means to tolerate.",
+      "explanation": "'Put up with' means accept something unpleasant without complaining: I can't put up with the noise.",
       "original": "I can't tolerate his behaviour.",
       "keyword": "PUT",
       "template": "I can't ___ his behaviour.",
       "solutions": [
         "put up with"
-      ]
+      ],
+      "wrongReasons": {
+        "put up": "You need 'with' before the object: 'put up with'.",
+        "put off": "'Put off' means delay something; 'put up with' means tolerate."
+      }
     },
     {
       "id": "b1-tr-154",
@@ -3242,14 +3347,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"A little\" is used with uncountable nouns.",
+      "explanation": "Use 'a little' with uncountable nouns to mean a small amount: There is a little sugar in the bowl.",
       "original": "There is a small amount of milk left.",
       "keyword": "LITTLE",
       "template": "There is ___ milk left.",
       "solutions": [
         "only a little",
         "a little"
-      ]
+      ],
+      "wrongReasons": {
+        "a few": "'A few' is for countable plurals; 'milk' is uncountable, so use 'a little'.",
+        "little": "'Little' alone sounds negative (almost none); 'a little' means a small amount."
+      }
     },
     {
       "id": "b1-tr-155",
@@ -3260,13 +3369,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Otherwise\" means \"if not\".",
+      "explanation": "'Otherwise' means 'if not' and introduces the result: Hurry up, otherwise we'll be late.",
       "original": "Don't touch it or it will break.",
       "keyword": "OTHERWISE",
       "template": "Don't touch it, ___ break.",
       "solutions": [
-        "otherwise it will"
-      ]
+        "otherwise it will",
+        "otherwise it'll"
+      ],
+      "wrongReasons": {
+        "otherwise it break": "You need 'will' for the future result: 'otherwise it will break'.",
+        "otherwise it won't": "This reverses the meaning; it WILL break if you touch it."
+      }
     },
     {
       "id": "b1-tr-156",
@@ -3277,13 +3391,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The superlative.",
+      "explanation": "Superlative + 'I've ever' + past participle means you have never had anything better: It's the best book I've ever read.",
       "original": "I've never eaten such delicious food.",
       "keyword": "MOST",
       "template": "It's ___ I've ever eaten.",
       "solutions": [
-        "the most delicious food"
-      ]
+        "the most delicious food",
+        "the most delicious meal"
+      ],
+      "wrongReasons": {
+        "the more delicious food": "'More' is the comparative; you need the superlative 'the most delicious'.",
+        "most delicious food": "You need 'the' before a superlative."
+      }
     },
     {
       "id": "b1-tr-157",
@@ -3294,14 +3413,20 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Needn't\" or \"don't need to\" expresses no necessity.",
+      "explanation": "'Needn't' or 'don't need to' + base form means something is not necessary: You needn't bring anything.",
       "original": "It's not necessary for you to wait for me.",
       "keyword": "NEED",
       "template": "You ___ for me.",
       "solutions": [
         "needn't wait",
-        "don't need to wait"
-      ]
+        "don't need to wait",
+        "need not wait",
+        "do not need to wait"
+      ],
+      "wrongReasons": {
+        "needn't to wait": "After 'needn't' use the base form without 'to'.",
+        "mustn't wait": "'Mustn't' means it is not allowed; here it is only not necessary."
+      }
     },
     {
       "id": "b1-tr-158",
@@ -3312,14 +3437,20 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Any\" is used after a negative verb.",
-      "original": "I have no brothers or sisters.",
+      "explanation": "Use 'any' after a negative verb with plural and uncountable nouns: We don't have any bread.",
+      "original": "We have no eggs left.",
       "keyword": "ANY",
-      "template": "I ___ brothers or sisters.",
+      "template": "We ___ eggs left.",
       "solutions": [
         "don't have any",
-        "haven't got any"
-      ]
+        "haven't got any",
+        "do not have any",
+        "have not got any"
+      ],
+      "wrongReasons": {
+        "don't have some": "In negative sentences use 'any', not 'some'.",
+        "haven't any": "Use 'haven't got any' or 'don't have any'."
+      }
     },
     {
       "id": "b1-tr-159",
@@ -3330,13 +3461,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Call off\" means to cancel.",
-      "original": "They cancelled the match.",
+      "explanation": "'Call off' means cancel an event: They called off the meeting.",
+      "original": "The football match won't happen; the organisers have cancelled it.",
       "keyword": "CALLED",
-      "template": "They ___ the match.",
+      "template": "The organisers have ___ the football match.",
       "solutions": [
         "called off"
-      ]
+      ],
+      "wrongReasons": {
+        "called out": "'Call out' means shout; 'call off' means cancel.",
+        "call off": "After 'have' use the past participle 'called'."
+      }
     },
     {
       "id": "b1-tr-160",
@@ -3347,13 +3482,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Had better\" gives strong advice.",
+      "explanation": "'Had better' + base form gives strong advice: You'd better leave now or you'll miss the train.",
       "original": "I think it's a good idea to wear warm clothes.",
       "keyword": "BETTER",
       "template": "You ___ warm clothes.",
       "solutions": [
-        "had better wear"
-      ]
+        "had better wear",
+        "'d better wear"
+      ],
+      "wrongReasons": {
+        "had better to wear": "After 'had better' use the base form without 'to'.",
+        "have better wear": "The expression is always 'had better', even about now."
+      }
     },
     {
       "id": "b1-tr-161",
@@ -3364,13 +3504,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The third conditional uses the past perfect.",
+      "explanation": "Third conditional for an unreal past: if + past perfect, would have + past participle: If I had known, I would have come.",
       "original": "I didn't see him, so I didn't say hello.",
       "keyword": "IF",
       "template": "If I ___, I would have said hello.",
       "solutions": [
-        "had seen him"
-      ]
+        "had seen him",
+        "'d seen him"
+      ],
+      "wrongReasons": {
+        "saw him": "For an unreal past situation use the past perfect: 'had seen him'.",
+        "would have seen him": "Do not use 'would' in the if-clause."
+      }
     },
     {
       "id": "b1-tr-162",
@@ -3381,13 +3526,17 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"If only ... would\" expresses a wish about someone else's behaviour.",
+      "explanation": "'If only' + would expresses a strong wish that someone will change their behaviour: If only you would listen to me!",
       "original": "I want a dog but my parents say no.",
       "keyword": "ONLY",
       "template": "If ___ me have a dog!",
       "solutions": [
         "only my parents would let"
-      ]
+      ],
+      "wrongReasons": {
+        "only my parents let": "To wish that someone will change their decision, use 'would let'.",
+        "only my parents will let": "After 'if only' use 'would', not 'will'."
+      }
     },
     {
       "id": "b1-tr-163",
@@ -3398,13 +3547,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Nobody\" has a negative meaning.",
-      "original": "I didn't need any help from anyone.",
+      "explanation": "'Nobody' + positive verb means 'not anybody': Nobody called me = I didn't get any calls.",
+      "original": "I didn't get any help from anyone.",
       "keyword": "NOBODY",
       "template": "___ me.",
       "solutions": [
         "Nobody helped"
-      ]
+      ],
+      "wrongReasons": {
+        "nobody didn't help": "'Nobody' is already negative; do not add 'didn't'.",
+        "nobody helps": "The original is in the past, so use 'helped'."
+      }
     },
     {
       "id": "b1-tr-164",
@@ -3415,13 +3568,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"As long as\" means \"on condition that\".",
+      "explanation": "'As long as' means 'only if' and is followed by the present simple: You can stay as long as you are quiet.",
       "original": "You can borrow my car on condition that you drive carefully.",
       "keyword": "LONG",
       "template": "You can borrow my car ___ carefully.",
       "solutions": [
-        "as long as you drive"
-      ]
+        "as long as you drive",
+        "so long as you drive"
+      ],
+      "wrongReasons": {
+        "as long as you will drive": "Do not use 'will' after 'as long as'.",
+        "as long you drive": "The expression is 'as long as'."
+      }
     },
     {
       "id": "b1-tr-165",
@@ -3432,13 +3590,19 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Haven't seen ... since\" expresses the same idea.",
+      "explanation": "'Haven't seen ... since' + a point in time means the last time was then: I haven't seen her since Christmas.",
       "original": "I last saw him in March.",
       "keyword": "SEEN",
       "template": "I ___ March.",
       "solutions": [
-        "haven't seen him since"
-      ]
+        "haven't seen him since",
+        "have not seen him since",
+        "'ve not seen him since"
+      ],
+      "wrongReasons": {
+        "didn't see him since": "With 'since' use the present perfect: 'haven't seen'.",
+        "haven't seen him for": "'For' needs a period of time; before 'March' use 'since'."
+      }
     },
     {
       "id": "b1-tr-166",
@@ -3449,13 +3613,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Agree with\" is followed by a person.",
-      "original": "I don't agree with your opinion.",
+      "explanation": "'Agree with' + person means you have the same opinion: I agree with you about the film.",
+      "original": "I have the same opinion as you.",
       "keyword": "AGREE",
       "template": "I ___ you.",
       "solutions": [
-        "don't agree with"
-      ]
+        "agree with"
+      ],
+      "wrongReasons": {
+        "am agree with": "'Agree' is a verb, so do not use 'am': 'I agree with you'.",
+        "agree to": "'Agree to' is for a plan or request; for a person's opinion use 'agree with'."
+      }
     },
     {
       "id": "b1-tr-167",
@@ -3466,13 +3634,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"As ... as\" can express the same comparison in the negative.",
+      "explanation": "'Not as + adjective + as' says one person has less of a quality: I'm not as fast as you.",
       "original": "My brother is taller than me.",
       "keyword": "NOT",
       "template": "I ___ my brother.",
       "solutions": [
-        "am not as tall as"
-      ]
+        "am not as tall as",
+        "'m not as tall as",
+        "am not so tall as"
+      ],
+      "wrongReasons": {
+        "am not as tall than": "Use 'as ... as', not 'as ... than'.",
+        "am not taller than": "Use the word structure 'not as tall as' with the base adjective."
+      }
     },
     {
       "id": "b1-tr-168",
@@ -3483,13 +3657,17 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Advice structure: If I were you, I would ...",
+      "explanation": "'If I were you, I would' + base form is a common way to give advice: If I were you, I would take the job.",
       "original": "You should see a doctor, in my opinion.",
       "keyword": "WERE",
       "template": "If I ___, I would see a doctor.",
       "solutions": [
         "were you"
-      ]
+      ],
+      "wrongReasons": {
+        "was you": "In this fixed advice phrase use 'were': 'If I were you'.",
+        "were him": "You are giving advice to 'you', so say 'If I were you'."
+      }
     },
     {
       "id": "b1-tr-169",
@@ -3500,13 +3678,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Because of\" is followed by a noun.",
+      "explanation": "'Because of' and 'due to' are both followed by a noun: The road is closed because of the snow.",
       "original": "The match was cancelled due to the rain.",
       "keyword": "BECAUSE",
       "template": "The match was cancelled ___ the rain.",
       "solutions": [
         "because of"
-      ]
+      ],
+      "wrongReasons": {
+        "because": "Before a noun like 'the rain' use 'because of'.",
+        "because of of": "Write 'of' only once: 'because of'."
+      }
     },
     {
       "id": "b1-tr-170",
@@ -3517,14 +3699,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Must not\" expresses a prohibition.",
-      "original": "It isn't allowed to park here.",
+      "explanation": "'Must not / mustn't' + base form means something is not allowed: You mustn't use your phone here.",
+      "original": "You aren't allowed to park in front of the gate.",
       "keyword": "MUST",
-      "template": "You ___ here.",
+      "template": "You ___ in front of the gate.",
       "solutions": [
         "must not park",
         "mustn't park"
-      ]
+      ],
+      "wrongReasons": {
+        "don't must park": "'Must' does not use 'don't'; say 'must not park'.",
+        "mustn't to park": "Do not use 'to' after 'mustn't'."
+      }
     },
     {
       "id": "b1-tr-171",
@@ -3535,13 +3721,21 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Suggest\" is followed by a gerund.",
+      "explanation": "'Suggest' is followed by the -ing form or 'that' + clause, never by 'to': She suggested having a picnic.",
       "original": "\"Shall we go to the cinema?\" said Tom.",
       "keyword": "SUGGESTED",
       "template": "Tom ___ to the cinema.",
       "solutions": [
-        "suggested going"
-      ]
+        "suggested going",
+        "suggested that they go",
+        "suggested that we go",
+        "suggested we go",
+        "suggested that we should go"
+      ],
+      "wrongReasons": {
+        "suggested to go": "'Suggest' cannot be followed by 'to' + verb; use 'suggested going'.",
+        "suggested us to go": "Do not use 'suggest' + person + to-infinitive; say 'suggested going'."
+      }
     },
     {
       "id": "b1-tr-172",
@@ -3552,13 +3746,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Passive structure: is known to + infinitive.",
+      "explanation": "'Is known to be' is a passive way to say what everybody knows about someone: He is known to be very generous.",
       "original": "Everyone knows that she is a great singer.",
       "keyword": "KNOWN",
       "template": "She ___ a great singer.",
       "solutions": [
         "is known to be"
-      ]
+      ],
+      "wrongReasons": {
+        "is known being": "After 'is known' use the to-infinitive: 'to be'.",
+        "knows to be": "You need the passive 'is known to be'."
+      }
     },
     {
       "id": "b1-tr-173",
@@ -3569,13 +3767,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Run into\" means to meet by chance.",
+      "explanation": "'Run into' someone means meet them by chance: I ran into Ana at the station.",
       "original": "I met my old teacher by chance.",
       "keyword": "RAN",
       "template": "I ___ old teacher.",
       "solutions": [
         "ran into my"
-      ]
+      ],
+      "wrongReasons": {
+        "run into my": "This happened in the past, so use 'ran'.",
+        "ran over my": "'Run over' means hit someone with a car; 'run into' means meet by chance."
+      }
     },
     {
       "id": "b1-tr-174",
@@ -3586,13 +3788,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The comparative with \"than\".",
-      "original": "My sister is eighteen and my brother is sixteen.",
+      "explanation": "Comparative + 'than', with the difference before it: She is three years younger than me.",
+      "original": "My sister was born two years before my brother.",
       "keyword": "OLDER",
       "template": "My sister is ___ my brother.",
       "solutions": [
+        "two years older than",
         "older than"
-      ]
+      ],
+      "wrongReasons": {
+        "two years older that": "After a comparative use 'than', not 'that'.",
+        "two years more old than": "'Old' has the comparative 'older', not 'more old'."
+      }
     },
     {
       "id": "b1-tr-175",
@@ -3603,13 +3810,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Don't have to\" means it is not necessary.",
-      "original": "It's not necessary for you to come early.",
+      "explanation": "'Don't have to' + base form means it is not necessary: You don't have to pay; it's free.",
+      "original": "There's no need for us to buy a ticket; the museum is free.",
       "keyword": "HAVE",
-      "template": "You ___ early.",
+      "template": "We ___ a ticket; the museum is free.",
       "solutions": [
-        "don't have to come"
-      ]
+        "don't have to buy",
+        "do not have to buy"
+      ],
+      "wrongReasons": {
+        "mustn't buy": "'Mustn't' means it is not allowed; here it is only not necessary.",
+        "haven't to buy": "The negative of 'have to' is 'don't have to'."
+      }
     },
     {
       "id": "b1-tr-176",
@@ -3620,13 +3832,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Them\" is an object pronoun.",
-      "original": "I haven't seen my friends for a long time.",
-      "keyword": "THEM",
-      "template": "I haven't seen ___ a long time.",
+      "explanation": "Use 'each other' when two people do the same thing to the other person: We often call each other.",
+      "original": "Tom helps Sara, and Sara helps Tom.",
+      "keyword": "OTHER",
+      "template": "Tom and Sara help ___.",
       "solutions": [
-        "them for"
-      ]
+        "each other",
+        "one another"
+      ],
+      "wrongReasons": {
+        "themselves": "'Themselves' means each person helps himself or herself; you need 'each other'.",
+        "each others": "The phrase is 'each other', without -s."
+      }
     },
     {
       "id": "b1-tr-177",
@@ -3637,13 +3854,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Needn't have\" + past participle means unnecessary action.",
+      "explanation": "'Needn't have' + past participle means someone did something that was not necessary: You needn't have bought flowers.",
       "original": "They didn't need to take a taxi, but they did.",
       "keyword": "NEEDN'T",
       "template": "They ___ a taxi.",
       "solutions": [
-        "needn't have taken"
-      ]
+        "needn't have taken",
+        "need not have taken"
+      ],
+      "wrongReasons": {
+        "didn't need to take": "Use the word given, NEEDN'T; 'didn't need to' also does not show that they took it.",
+        "needn't take": "This is about the past, so use 'needn't have taken'."
+      }
     },
     {
       "id": "b1-tr-178",
@@ -3654,13 +3876,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A negative command becomes \"told someone not to + verb\".",
+      "explanation": "A negative order in reported speech becomes 'told + person + not to' + base form: She told me not to worry.",
       "original": "\"Don't be late,\" the teacher told us.",
       "keyword": "NOT",
       "template": "The teacher told us ___ late.",
       "solutions": [
         "not to be"
-      ]
+      ],
+      "wrongReasons": {
+        "to not be": "Put 'not' before 'to': 'not to be'.",
+        "don't be": "In reported orders use 'not to' + base form."
+      }
     },
     {
       "id": "b1-tr-179",
@@ -3671,13 +3897,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Third conditional: if + past perfect.",
+      "explanation": "Third conditional: if + past perfect, would have + past participle, for an unreal past: If I had left earlier, I wouldn't have missed the bus.",
       "original": "She didn't study, so she failed the exam.",
       "keyword": "HAD",
       "template": "If she ___, she wouldn't have failed the exam.",
       "solutions": [
-        "had studied"
-      ]
+        "had studied",
+        "'d studied"
+      ],
+      "wrongReasons": {
+        "studied": "For an unreal past situation use the past perfect: 'had studied'.",
+        "would have studied": "Do not use 'would' in the if-clause."
+      }
     },
     {
       "id": "b1-tr-180",
@@ -3688,13 +3919,17 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Might\" expresses possibility.",
-      "original": "Perhaps they are on holiday.",
+      "explanation": "'Might' + base form shows a future possibility: It might snow tomorrow.",
+      "original": "Maybe Jack will come to the party, but I'm not sure.",
       "keyword": "MIGHT",
-      "template": "They ___ on holiday.",
+      "template": "Jack ___ to the party.",
       "solutions": [
-        "might be"
-      ]
+        "might come"
+      ],
+      "wrongReasons": {
+        "might comes": "After 'might' use the base form 'come'.",
+        "might to come": "Do not use 'to' after 'might'."
+      }
     },
     {
       "id": "b1-tr-181",
@@ -3705,13 +3940,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Not as ... as\" gives the same comparison.",
+      "explanation": "'Not as + adjective + as' means the same as a comparative with the opposite adjective: smaller than = not as big as.",
       "original": "This house is smaller than ours.",
       "keyword": "BIG",
       "template": "This house is ___ ours.",
       "solutions": [
-        "not as big as"
-      ]
+        "not as big as",
+        "not so big as"
+      ],
+      "wrongReasons": {
+        "not as big than": "Use 'as ... as', not 'as ... than'.",
+        "not as bigger as": "Use the base adjective in 'as ... as': 'as big as'."
+      }
     },
     {
       "id": "b1-tr-182",
@@ -3722,13 +3962,19 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Fixed expression for locations.",
-      "original": "They live at the end of the street.",
-      "keyword": "BOTTOM",
-      "template": "They live ___ the street.",
+      "explanation": "'In front of' is the opposite of 'behind': The car is parked in front of the house.",
+      "original": "My seat in the cinema was behind Tom's seat.",
+      "keyword": "FRONT",
+      "template": "Tom's seat was ___ mine.",
       "solutions": [
-        "at the bottom of"
-      ]
+        "in front of",
+        "just in front of",
+        "directly in front of"
+      ],
+      "wrongReasons": {
+        "in front": "You need 'of' before 'mine': 'in front of mine'.",
+        "in the front of": "'In the front of' means inside the front part of something; here use 'in front of'."
+      }
     },
     {
       "id": "b1-tr-183",
@@ -3739,14 +3985,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The receiver of the information becomes the subject: I was not told.",
+      "explanation": "The person who receives the information becomes the subject of the passive: I wasn't told = Nobody told me.",
       "original": "Nobody told me about the meeting.",
       "keyword": "WAS",
       "template": "I ___ about the meeting.",
       "solutions": [
         "was not told",
         "wasn't told"
-      ]
+      ],
+      "wrongReasons": {
+        "was not said": "'Say' does not take a person as the subject in the passive; use 'was not told'.",
+        "was not tell": "Use the past participle 'told'."
+      }
     },
     {
       "id": "b1-tr-184",
@@ -3757,13 +4007,17 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Might be\" expresses a possibility.",
+      "explanation": "'Might be' means it is possible that something is true now: He might be asleep.",
       "original": "It's possible that she is lost.",
       "keyword": "MIGHT",
       "template": "She ___ lost.",
       "solutions": [
         "might be"
-      ]
+      ],
+      "wrongReasons": {
+        "might is": "After 'might' use the base form 'be'.",
+        "might being": "After 'might' use 'be', not 'being'."
+      }
     },
     {
       "id": "b1-tr-185",
@@ -3774,14 +4028,20 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Any\" is used after a negative verb.",
+      "explanation": "Use 'any' after a negative verb: I haven't got any time.",
       "original": "I have no money in my pocket.",
       "keyword": "ANY",
       "template": "I ___ in my pocket.",
       "solutions": [
         "haven't got any money",
-        "don't have any money"
-      ]
+        "don't have any money",
+        "do not have any money",
+        "have not got any money"
+      ],
+      "wrongReasons": {
+        "don't have some money": "In negative sentences use 'any', not 'some'.",
+        "have any money": "You need a negative verb: 'haven't got any money'."
+      }
     },
     {
       "id": "b1-tr-186",
@@ -3792,13 +4052,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Too\" expresses an excess.",
+      "explanation": "'Too' + adjective + 'for' + person + to-infinitive shows something is more than possible for you: The box is too heavy for me to carry.",
       "original": "It is a very expensive car and I can't afford it.",
       "keyword": "TOO",
       "template": "The car is ___ for me to buy.",
       "solutions": [
         "too expensive"
-      ]
+      ],
+      "wrongReasons": {
+        "very expensive": "'Very' does not show the result; use 'too expensive'.",
+        "too much expensive": "Do not use 'much' between 'too' and an adjective."
+      }
     },
     {
       "id": "b1-tr-187",
@@ -3809,13 +4073,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Tell someone to + verb\".",
-      "original": "He gave me an order to leave.",
+      "explanation": "An order in reported speech: told + person + to + base form: She told me to wait.",
+      "original": "\"Leave the room!\" he said to me.",
       "keyword": "TOLD",
-      "template": "He ___ leave.",
+      "template": "He ___ leave the room.",
       "solutions": [
         "told me to"
-      ]
+      ],
+      "wrongReasons": {
+        "said me to": "'Say' cannot take a person and 'to' + verb; use 'told me to'.",
+        "told to me": "'Tell' takes the person directly: 'told me to'."
+      }
     },
     {
       "id": "b1-tr-188",
@@ -3826,13 +4094,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Reported speech moves the tense back.",
+      "explanation": "In reported speech the present 'am/is' usually moves back to 'was': \"I'm tired,\" he said. → He said he was tired.",
       "original": "\"I'm hungry,\" she said.",
       "keyword": "WAS",
       "template": "She said that she ___.",
       "solutions": [
         "was hungry"
-      ]
+      ],
+      "wrongReasons": {
+        "is hungry": "After 'said', move the tense back: 'was hungry'.",
+        "were hungry": "'She' takes 'was', not 'were'."
+      }
     },
     {
       "id": "b1-tr-189",
@@ -3843,14 +4115,19 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Borrow from\".",
+      "explanation": "'Borrow' means take something for a short time FROM someone; 'lend' means give it TO someone: I borrowed a pen from Ana.",
       "original": "My sister lent me her car.",
       "keyword": "BORROWED",
       "template": "I ___ my sister.",
       "solutions": [
         "borrowed her car from",
-        "borrowed a car from"
-      ]
+        "borrowed a car from",
+        "borrowed the car from"
+      ],
+      "wrongReasons": {
+        "lent her car from": "'Lend' is what your sister did; you 'borrowed' the car from her.",
+        "borrowed her car to": "You borrow something FROM a person, not 'to'."
+      }
     },
     {
       "id": "b1-tr-190",
@@ -3861,13 +4138,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The indirect object can become the subject: He was given a medal.",
+      "explanation": "With verbs like 'give', the person who receives can be the subject of the passive: She was given a prize.",
       "original": "They gave him a medal for his courage.",
       "keyword": "GIVEN",
       "template": "He ___ a medal for his courage.",
       "solutions": [
         "was given"
-      ]
+      ],
+      "wrongReasons": {
+        "was gave": "Use the past participle 'given', not 'gave'.",
+        "is given": "The original is in the past, so use 'was given'."
+      }
     },
     {
       "id": "b1-tr-191",
@@ -3878,13 +4159,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Himself\" emphasises that he did it alone.",
+      "explanation": "Use 'himself' or 'by himself' to say that nobody helped him: He built the shed himself.",
       "original": "He did all the work without any help.",
       "keyword": "HIMSELF",
       "template": "He did all the work ___.",
       "solutions": [
-        "himself"
-      ]
+        "himself",
+        "by himself",
+        "all by himself",
+        "all himself"
+      ],
+      "wrongReasons": {
+        "by his own": "Say 'on his own' or 'by himself', not 'by his own'.",
+        "hisself": "The correct word is 'himself'."
+      }
     },
     {
       "id": "b1-tr-192",
@@ -3895,13 +4183,17 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"May\" expresses a possibility.",
+      "explanation": "'May' + base form shows that something is possible in the future: We may go to Spain this summer.",
       "original": "Perhaps they will arrive late.",
       "keyword": "MAY",
       "template": "They ___ late.",
       "solutions": [
         "may arrive"
-      ]
+      ],
+      "wrongReasons": {
+        "may to arrive": "Do not use 'to' after 'may'.",
+        "may arrives": "After 'may' use the base form 'arrive'."
+      }
     },
     {
       "id": "b1-tr-193",
@@ -3912,13 +4204,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The noun \"cook\" names the person.",
+      "explanation": "The noun 'cook' is the person who cooks; a 'cooker' is the machine in the kitchen: My dad is a great cook.",
       "original": "Maria is good at cooking.",
       "keyword": "COOK",
       "template": "Maria is a very ___.",
       "solutions": [
         "good cook"
-      ]
+      ],
+      "wrongReasons": {
+        "good cooker": "A 'cooker' is a kitchen machine; the person is a 'cook'.",
+        "good cooking": "'Cooking' is the activity; after 'a very good' you need the person: 'cook'."
+      }
     },
     {
       "id": "b1-tr-194",
@@ -3929,13 +4225,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Apologise for\" + gerund.",
+      "explanation": "'Apologise for' + -ing means say sorry for something you did: She apologised for being rude.",
       "original": "He said sorry for breaking the window.",
       "keyword": "APOLOGISED",
       "template": "He ___ the window.",
       "solutions": [
-        "apologised for breaking"
-      ]
+        "apologised for breaking",
+        "apologized for breaking"
+      ],
+      "wrongReasons": {
+        "apologised to break": "After 'apologise for' use the -ing form, not 'to' + verb.",
+        "apologised for break": "After the preposition 'for' use 'breaking'."
+      }
     },
     {
       "id": "b1-tr-195",
@@ -3946,16 +4247,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A reported yes/no question uses \"if\" or \"whether\" and normal word order.",
+      "explanation": "A reported yes/no question uses 'if' + normal word order, with the tense moved back: \"Are you OK?\" → She asked if I was OK.",
       "original": "\"Are you hungry?\" she asked me.",
       "keyword": "IF",
       "template": "She asked me ___ hungry.",
       "solutions": [
         "if I was",
-        "if I were",
-        "whether I was",
-        "whether I were"
-      ]
+        "if I were"
+      ],
+      "wrongReasons": {
+        "if was i": "Use normal word order after 'if': 'if I was'.",
+        "if i am": "After 'asked', move the tense back: 'if I was'."
+      }
     },
     {
       "id": "b1-tr-196",
@@ -3966,13 +4269,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A defining relative clause with \"that\".",
+      "explanation": "'That' can join two sentences about a thing, and the preposition can stay at the end: This is the song that I told you about.",
       "original": "This is the film. I told you about it.",
       "keyword": "THAT",
       "template": "This is the film ___ about.",
       "solutions": [
         "that I told you"
-      ]
+      ],
+      "wrongReasons": {
+        "that i told you it": "Do not repeat 'it'; 'that' replaces it.",
+        "who i told you": "'Who' is for people; for a film use 'that' or 'which'."
+      }
     },
     {
       "id": "b1-tr-197",
@@ -3983,13 +4290,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Since\" is followed by a point in time.",
-      "original": "I have known him for ten years.",
+      "explanation": "'Since' + a point in time with the present perfect: I have lived here since 2018.",
+      "original": "I first met Tom in 2015, and we're still friends.",
       "keyword": "SINCE",
-      "template": "I have known him ___ ten years ago.",
+      "template": "I have known Tom ___.",
       "solutions": [
-        "since"
-      ]
+        "since 2015"
+      ],
+      "wrongReasons": {
+        "for 2015": "'For' needs a period of time; before a year use 'since'.",
+        "since 2015 ago": "Do not use 'ago' with 'since'."
+      }
     },
     {
       "id": "b1-tr-198",
@@ -4000,13 +4311,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Good at\" + gerund.",
+      "explanation": "'Good at' + -ing or a noun describes someone's ability: He is good at painting.",
       "original": "She is a very good swimmer.",
       "keyword": "AT",
       "template": "She ___ swimming.",
       "solutions": [
-        "is very good at"
-      ]
+        "is very good at",
+        "is really good at"
+      ],
+      "wrongReasons": {
+        "is very good in": "We say 'good at', not 'good in'.",
+        "is very good at for": "Use only 'at' after 'good'."
+      }
     },
     {
       "id": "b1-tr-199",
@@ -4017,13 +4333,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A relative clause adds information about a person.",
+      "explanation": "Use 'who' + verb to give more information about a person: I have a cousin who lives in Rome.",
       "original": "I met a woman. She lives in Paris.",
       "keyword": "WHO",
       "template": "I met a woman ___ in Paris.",
       "solutions": [
         "who lives"
-      ]
+      ],
+      "wrongReasons": {
+        "who live": "'A woman' is singular, so use 'lives'.",
+        "which lives": "'Which' is for things; for a woman use 'who'."
+      }
     },
     {
       "id": "b1-tr-200",
@@ -4034,14 +4354,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A reported question uses \"if\" and normal word order.",
+      "explanation": "A reported question with 'if' uses normal word order and moves the tense back: \"Are you ready?\" → He asked if I was ready.",
       "original": "\"Are you coming?\" he asked me.",
       "keyword": "IF",
       "template": "He asked me ___.",
       "solutions": [
         "if I was coming",
         "if I were coming"
-      ]
+      ],
+      "wrongReasons": {
+        "if was i coming": "Use normal word order after 'if': 'if I was coming'.",
+        "if i am coming": "After 'asked', move the tense back: 'if I was coming'."
+      }
     },
     {
       "id": "b1-tr-201",
@@ -4052,14 +4376,18 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Through\" shows movement via an opening.",
+      "explanation": "'Through' shows movement from one side of an opening to the other: The bird flew in through the window.",
       "original": "The thief entered through the window.",
       "keyword": "CLIMBED",
       "template": "The thief ___ the window.",
       "solutions": [
         "climbed through",
         "climbed in through"
-      ]
+      ],
+      "wrongReasons": {
+        "climbed across": "'Across' is for a surface like a road; for an opening use 'through'.",
+        "climbed by": "'By' does not show movement into the house; use 'through'."
+      }
     },
     {
       "id": "b1-tr-202",
@@ -4070,13 +4398,20 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Afford\" means to have enough money.",
-      "original": "I don't have money to buy it.",
+      "explanation": "'Can't afford' + noun or to-infinitive means you don't have enough money for it: I can't afford a new phone.",
+      "original": "The concert tickets are too expensive for us.",
       "keyword": "AFFORD",
-      "template": "I ___ it.",
+      "template": "We ___ the concert tickets.",
       "solutions": [
-        "can't afford"
-      ]
+        "can't afford",
+        "cannot afford",
+        "can't afford to buy",
+        "cannot afford to buy"
+      ],
+      "wrongReasons": {
+        "don't afford": "'Afford' is used with 'can' or 'can't': 'can't afford'.",
+        "can't afford buying": "After 'afford' use the to-infinitive: 'afford to buy'."
+      }
     },
     {
       "id": "b1-tr-203",
@@ -4087,13 +4422,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Present perfect passive: been + past participle.",
+      "explanation": "Present perfect passive questions: Has/Have + subject + been + past participle? Has the letter been sent yet?",
       "original": "Has anyone fixed the computer yet?",
       "keyword": "BEEN",
       "template": "Has the computer ___ yet?",
       "solutions": [
         "been fixed"
-      ]
+      ],
+      "wrongReasons": {
+        "be fixed": "After 'has' you need 'been': 'Has the computer been fixed?'.",
+        "been fix": "Use the past participle 'fixed'."
+      }
     },
     {
       "id": "b1-tr-204",
@@ -4104,13 +4443,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Present continuous passive: is being + past participle.",
+      "explanation": "Present continuous passive: is/are being + past participle, for an action in progress now: The road is being repaired.",
       "original": "They are building a new hospital in our town.",
       "keyword": "BEING",
       "template": "A new hospital ___ in our town.",
       "solutions": [
         "is being built"
-      ]
+      ],
+      "wrongReasons": {
+        "is building": "This is active, as if the hospital were building something; use 'is being built'.",
+        "is being build": "Use the past participle 'built'."
+      }
     },
     {
       "id": "b1-tr-205",
@@ -4121,13 +4464,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Passive reporting structure: is said to + infinitive.",
+      "explanation": "'Is said to' + base form is a passive way to report what people say: The hotel is said to be very good.",
       "original": "People say that the company is in trouble.",
       "keyword": "SAID",
       "template": "The company ___ be in trouble.",
       "solutions": [
         "is said to"
-      ]
+      ],
+      "wrongReasons": {
+        "says to": "You need the passive: 'is said to'.",
+        "is said that": "With 'The company' as the subject, use 'is said to be'."
+      }
     },
     {
       "id": "b1-tr-206",
@@ -4138,13 +4485,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Present continuous passive: is/are being + past participle.",
+      "explanation": "Present continuous passive: is/are being + past participle, for work in progress now: The kitchen is being painted.",
       "original": "They are repairing the road.",
       "keyword": "BEING",
       "template": "The road ___ repaired.",
       "solutions": [
-        "is being"
-      ]
+        "is being",
+        "is currently being"
+      ],
+      "wrongReasons": {
+        "is been": "Use 'being' for the present continuous passive: 'is being repaired'.",
+        "are being": "'The road' is singular, so use 'is'."
+      }
     },
     {
       "id": "b1-tr-207",
@@ -4155,13 +4507,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Promise\" is followed by \"to + verb\".",
+      "explanation": "'Promise' is followed by the to-infinitive: He promised to call me.",
       "original": "She said she would help me.",
       "keyword": "PROMISED",
       "template": "She ___ me.",
       "solutions": [
         "promised to help"
-      ]
+      ],
+      "wrongReasons": {
+        "promised helping": "'Promise' takes 'to' + verb, not the -ing form.",
+        "promised me to help": "Say 'promised to help me', not 'promised me to help'."
+      }
     },
     {
       "id": "b1-tr-208",
@@ -4172,13 +4528,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Should have\" + past participle expresses regret.",
+      "explanation": "'Should have' + past participle expresses regret about the past: I should have left earlier.",
       "original": "I regret that I didn't study more.",
       "keyword": "SHOULD",
       "template": "I ___ more.",
       "solutions": [
-        "should have studied"
-      ]
+        "should have studied",
+        "should've studied"
+      ],
+      "wrongReasons": {
+        "should study": "For a regret about the past use 'should have studied'.",
+        "should have study": "Use the past participle 'studied'."
+      }
     },
     {
       "id": "b1-tr-209",
@@ -4189,13 +4550,17 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The second conditional describes an unreal situation.",
+      "explanation": "Second conditional for an unreal present: if + past simple, would/could + base form: If I had more time, I would learn Chinese.",
       "original": "I don't have a car, so I can't drive you.",
       "keyword": "IF",
       "template": "I could drive you ___ a car.",
       "solutions": [
         "if I had"
-      ]
+      ],
+      "wrongReasons": {
+        "if i have": "This situation is not real, so use the past: 'if I had'.",
+        "if i would have": "Do not use 'would' in the if-clause."
+      }
     },
     {
       "id": "b1-tr-210",
@@ -4206,13 +4571,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Second conditional with \"were\".",
+      "explanation": "Second conditional for an unreal present: if + were/weren't, would + base form: If it weren't so cold, we would swim.",
       "original": "It's raining, so I won't go for a run.",
       "keyword": "WERE",
       "template": "If it ___ raining, I would go for a run.",
       "solutions": [
-        "weren't"
-      ]
+        "weren't",
+        "were not"
+      ],
+      "wrongReasons": {
+        "isn't": "This situation is not real now, so use the past: 'weren't'.",
+        "won't be": "Do not use 'will' in the if-clause."
+      }
     },
     {
       "id": "b1-tr-211",
@@ -4223,13 +4593,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A reported question uses normal word order and the past tense.",
+      "explanation": "A reported 'wh-' question uses normal word order (subject + verb) and moves the tense back: \"Where do you live?\" → She asked where I lived.",
       "original": "\"Where is the station?\" he asked me.",
       "keyword": "WAS",
       "template": "He asked me where ___.",
       "solutions": [
         "the station was"
-      ]
+      ],
+      "wrongReasons": {
+        "was the station": "Use normal word order: 'where the station was'.",
+        "the station is": "After 'asked', move the tense back: 'was'."
+      }
     },
     {
       "id": "b1-tr-212",
@@ -4240,13 +4614,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Give up\" + gerund.",
+      "explanation": "'Give up' + -ing means stop doing a habit: She has given up eating sugar.",
       "original": "He has stopped going to the gym.",
       "keyword": "GIVEN",
       "template": "He ___ to the gym.",
       "solutions": [
-        "has given up going"
-      ]
+        "has given up going",
+        "'s given up going"
+      ],
+      "wrongReasons": {
+        "has given up to go": "After 'give up' use the -ing form: 'going'.",
+        "has gave up going": "Use the past participle 'given' after 'has'."
+      }
     },
     {
       "id": "b1-tr-213",
@@ -4257,13 +4636,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Should\" gives advice.",
-      "original": "I advise you to see a doctor.",
+      "explanation": "Use 'should' + base form to give advice: You should get some sleep.",
+      "original": "I advise you to take an umbrella.",
       "keyword": "SHOULD",
-      "template": "You ___ a doctor.",
+      "template": "You ___ an umbrella.",
       "solutions": [
-        "should see"
-      ]
+        "should take",
+        "should bring"
+      ],
+      "wrongReasons": {
+        "should to take": "Do not use 'to' after 'should'.",
+        "should taking": "After 'should' use the base form 'take'."
+      }
     },
     {
       "id": "b1-tr-214",
@@ -4274,13 +4658,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A relative clause for people.",
-      "original": "I met a woman. She speaks five languages.",
+      "explanation": "Use 'who' + verb to join two sentences about a person: I know a girl who plays the drums.",
+      "original": "I have a neighbour. He repairs old bicycles.",
       "keyword": "WHO",
-      "template": "I met a woman ___ five languages.",
+      "template": "I have a neighbour ___ old bicycles.",
       "solutions": [
-        "who speaks"
-      ]
+        "who repairs"
+      ],
+      "wrongReasons": {
+        "who repair": "'A neighbour' is singular, so use 'repairs'.",
+        "who he repairs": "Do not repeat 'he'; 'who' replaces it."
+      }
     },
     {
       "id": "b1-tr-215",
@@ -4291,13 +4679,17 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "First conditional: present simple.",
+      "explanation": "First conditional: if + present simple, will + base form, even when we talk about the future: If she comes, I'll tell her.",
       "original": "Perhaps he'll call. If he does, I'll tell him.",
       "keyword": "CALLS",
       "template": "If ___, I'll tell him.",
       "solutions": [
         "he calls"
-      ]
+      ],
+      "wrongReasons": {
+        "he will call": "After 'if' use the present simple: 'he calls'.",
+        "he call": "'He' needs the -s form: 'calls'."
+      }
     },
     {
       "id": "b1-tr-216",
@@ -4308,13 +4700,19 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Not all\" expresses a part.",
+      "explanation": "'Not all' + noun means only some of them: Not all the shops are open on Sunday.",
       "original": "Some of the guests arrived late.",
       "keyword": "NOT",
       "template": "___ on time.",
       "solutions": [
-        "Not all the guests arrived"
-      ]
+        "Not all the guests arrived",
+        "Not all of the guests arrived",
+        "Not all guests arrived"
+      ],
+      "wrongReasons": {
+        "not all the guests arrive": "This happened in the past, so use 'arrived'.",
+        "all the guests didn't arrive": "Use the word NOT at the start: 'Not all the guests arrived'."
+      }
     },
     {
       "id": "b1-tr-217",
@@ -4325,13 +4723,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Second conditional with \"were\".",
+      "explanation": "Second conditional for an unreal present: if + past simple, could/would + base form: If I weren't so tired, I would come.",
       "original": "I can't help you because I'm busy.",
       "keyword": "WERE",
       "template": "If I ___ busy, I could help you.",
       "solutions": [
-        "weren't"
-      ]
+        "weren't",
+        "were not"
+      ],
+      "wrongReasons": {
+        "am not": "This is not real now, so use the past: 'weren't'.",
+        "wouldn't be": "Do not use 'would' in the if-clause."
+      }
     },
     {
       "id": "b1-tr-218",
@@ -4342,14 +4745,20 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Unless\" means \"if ... not\": unless you take your keys.",
+      "explanation": "'Unless' + present simple means 'if ... not': You can't drive unless you have a licence.",
       "original": "Don't forget your keys or you won't be able to get in.",
       "keyword": "UNLESS",
       "template": "You won't be able to get in ___ your keys.",
       "solutions": [
         "unless you take",
-        "unless you bring"
-      ]
+        "unless you bring",
+        "unless you have",
+        "unless you've got"
+      ],
+      "wrongReasons": {
+        "unless you don't take": "'Unless' is already negative; use 'unless you take'.",
+        "unless you will take": "Use the present simple after 'unless'."
+      }
     },
     {
       "id": "b1-tr-219",
@@ -4360,13 +4769,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Apologise for\" + gerund.",
+      "explanation": "'Apologise for' + -ing says what you are sorry for: I apologise for being late.",
       "original": "I'm sorry that I woke you up.",
       "keyword": "FOR",
       "template": "I apologise ___ you up.",
       "solutions": [
         "for waking"
-      ]
+      ],
+      "wrongReasons": {
+        "for wake": "After the preposition 'for' use the -ing form: 'waking'.",
+        "to waking": "The verb 'apologise' takes 'for', not 'to'."
+      }
     },
     {
       "id": "b1-tr-220",
@@ -4377,13 +4790,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Not as ... as\" expresses the opposite adjective.",
+      "explanation": "'Not as + adjective + as' can replace a comparative with the opposite adjective: easier than = not as difficult as.",
       "original": "The exam was easier than I had expected.",
       "keyword": "NOT",
       "template": "The exam was ___ I had expected.",
       "solutions": [
-        "not as difficult as"
-      ]
+        "not as difficult as",
+        "not as hard as",
+        "not so difficult as"
+      ],
+      "wrongReasons": {
+        "not as difficult than": "Use 'as ... as', not 'as ... than'.",
+        "not as easy as": "This means the opposite; the exam was easy, so use 'not as difficult as'."
+      }
     },
     {
       "id": "b1-tr-221",
@@ -4394,13 +4813,18 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Apologise for\" is followed by -ing.",
-      "original": "She said sorry for arriving late.",
+      "explanation": "'Apologise for' + -ing says what someone is sorry for: He apologised for forgetting.",
+      "original": "She said sorry for losing my umbrella.",
       "keyword": "APOLOGISED",
-      "template": "She ___ late.",
+      "template": "She ___ my umbrella.",
       "solutions": [
-        "apologised for arriving"
-      ]
+        "apologised for losing",
+        "apologized for losing"
+      ],
+      "wrongReasons": {
+        "apologised to lose": "After 'apologise for' use the -ing form.",
+        "apologised of losing": "The preposition after 'apologise' is 'for'."
+      }
     },
     {
       "id": "b1-tr-222",
@@ -4411,13 +4835,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't stand\" + gerund.",
-      "original": "He doesn't like swimming.",
+      "explanation": "'Can't stand' + -ing means you really don't like something: I can't stand waiting.",
+      "original": "He really hates swimming.",
       "keyword": "STAND",
       "template": "He ___ swimming.",
       "solutions": [
-        "can't stand"
-      ]
+        "can't stand",
+        "cannot stand"
+      ],
+      "wrongReasons": {
+        "can't stand to": "This is incomplete; 'can't stand' is followed directly by 'swimming'.",
+        "doesn't stand": "The expression is 'can't stand'."
+      }
     },
     {
       "id": "b1-tr-223",
@@ -4428,13 +4857,18 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Be married\" is used with the present perfect and \"for\".",
+      "explanation": "'Be married' + present perfect + 'for' says how long a marriage has lasted: They have been married for twenty years.",
       "original": "They got married ten years ago.",
       "keyword": "MARRIED",
       "template": "They ___ ten years.",
       "solutions": [
-        "have been married for"
-      ]
+        "have been married for",
+        "'ve been married for"
+      ],
+      "wrongReasons": {
+        "have married for": "'Marry' is an action; for how long it has lasted use 'have been married'.",
+        "are married for": "The present simple cannot go with 'for ten years' here; use 'have been married'."
+      }
     },
     {
       "id": "b1-tr-224",
@@ -4445,13 +4879,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"So\" + adjective.",
-      "original": "This is a very old photograph.",
+      "explanation": "'So' + adjective + 'that' introduces a result: It was so hot that we stayed inside.",
+      "original": "The photograph is very old, and you can hardly see the faces.",
       "keyword": "SO",
-      "template": "This photograph ___.",
+      "template": "The photograph is ___ you can hardly see the faces.",
       "solutions": [
-        "is so old"
-      ]
+        "so old that"
+      ],
+      "wrongReasons": {
+        "such old that": "Before an adjective alone use 'so', not 'such'.",
+        "too old that": "'Too' is followed by 'to' + verb; for a result clause use 'so old that'."
+      }
     },
     {
       "id": "b1-tr-225",
@@ -4462,13 +4900,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Only child\" is a fixed phrase.",
+      "explanation": "'An only child' is a fixed phrase for someone with no brothers or sisters: As an only child, she had her own room.",
       "original": "I don't have any brothers or sisters.",
       "keyword": "ONLY",
       "template": "I am ___.",
       "solutions": [
         "an only child"
-      ]
+      ],
+      "wrongReasons": {
+        "a only child": "'Only' starts with a vowel sound, so use 'an'.",
+        "the only child": "The fixed phrase is 'an only child'."
+      }
     },
     {
       "id": "b1-tr-226",
@@ -4479,13 +4921,17 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Could\" expresses past ability.",
-      "original": "It was possible for me to read when I was four.",
+      "explanation": "'Could' + base form is the past of 'can' for general ability: He could ride a bike at five.",
+      "original": "My grandmother was able to speak three languages when she was young.",
       "keyword": "COULD",
-      "template": "I ___ when I was four.",
+      "template": "My grandmother ___ three languages when she was young.",
       "solutions": [
-        "could read"
-      ]
+        "could speak"
+      ],
+      "wrongReasons": {
+        "can speak": "This is about the past, so use 'could'.",
+        "could spoke": "After 'could' use the base form 'speak'."
+      }
     },
     {
       "id": "b1-tr-227",
@@ -4496,14 +4942,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present simple becomes the past simple; \"this\" becomes \"that\".",
+      "explanation": "In reported speech the present simple moves back to the past simple, and 'this' often becomes 'that': \"I live here,\" he said. → He said he lived there.",
       "original": "\"I don't like this film,\" said Anna.",
       "keyword": "DID",
       "template": "Anna said she ___ that film.",
       "solutions": [
         "didn't like",
         "did not like"
-      ]
+      ],
+      "wrongReasons": {
+        "doesn't like": "After 'said', move the tense back: 'didn't like'.",
+        "didn't liked": "After 'didn't' use the base form 'like'."
+      }
     },
     {
       "id": "b1-tr-228",
@@ -4514,13 +4964,17 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"May I\" asks for permission politely.",
+      "explanation": "'May I' + base form is a polite way to ask for permission: May I use your phone?",
       "original": "Is it OK if I sit here?",
       "keyword": "MAY",
       "template": "___ here?",
       "solutions": [
         "May I sit"
-      ]
+      ],
+      "wrongReasons": {
+        "may i to sit": "Do not use 'to' after 'may'.",
+        "i may sit": "In a question, put 'may' before 'I'."
+      }
     },
     {
       "id": "b1-tr-229",
@@ -4531,13 +4985,20 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Suggest\" + gerund.",
-      "original": "\"Why don't we go to the cinema?\" said Ann.",
+      "explanation": "'Suggest' + -ing reports an idea for an activity: He suggested taking a taxi.",
+      "original": "\"Why don't we have a picnic?\" said Ann.",
       "keyword": "SUGGESTED",
-      "template": "Ann ___ to the cinema.",
+      "template": "Ann ___ a picnic.",
       "solutions": [
-        "suggested going"
-      ]
+        "suggested having",
+        "suggested that they have",
+        "suggested that they should have",
+        "suggested they have"
+      ],
+      "wrongReasons": {
+        "suggested to have": "'Suggest' is not followed by 'to' + verb.",
+        "suggested have": "After 'suggest' use the -ing form: 'having'."
+      }
     },
     {
       "id": "b1-tr-230",
@@ -4548,13 +5009,17 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Unless\" replaces \"if ... not\".",
-      "original": "If you don't leave now, you'll miss the train.",
+      "explanation": "'Unless' + present simple means 'if ... not': I'll be late unless I leave now.",
+      "original": "If you don't water the plants, they will die.",
       "keyword": "UNLESS",
-      "template": "You'll miss the train ___ now.",
+      "template": "The plants will die ___ them.",
       "solutions": [
-        "unless you leave"
-      ]
+        "unless you water"
+      ],
+      "wrongReasons": {
+        "unless you don't water": "'Unless' already means 'if not'; use 'unless you water'.",
+        "unless you will water": "Use the present simple after 'unless'."
+      }
     },
     {
       "id": "b1-tr-231",
@@ -4565,13 +5030,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Turn down\" means to refuse.",
+      "explanation": "'Turn down' means refuse an offer or invitation: She turned down the invitation.",
       "original": "He refused the job offer.",
       "keyword": "DOWN",
       "template": "He ___ the job offer.",
       "solutions": [
         "turned down"
-      ]
+      ],
+      "wrongReasons": {
+        "turned off": "'Turn off' is for machines or lights; for an offer use 'turn down'.",
+        "turned up": "'Turn up' means arrive or increase; 'turn down' means refuse."
+      }
     },
     {
       "id": "b1-tr-232",
@@ -4582,13 +5051,19 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The comparative with \"than\".",
-      "original": "Tom isn't as old as his sister.",
-      "keyword": "OLDER",
-      "template": "His sister ___ Tom.",
+      "explanation": "'Below' is the opposite of 'above': if A is above B, then B is below A. The kitchen is below my bedroom.",
+      "original": "Our flat is above a small bakery.",
+      "keyword": "BELOW",
+      "template": "There is a small bakery ___ our flat.",
       "solutions": [
-        "is older than"
-      ]
+        "below",
+        "directly below",
+        "just below"
+      ],
+      "wrongReasons": {
+        "above": "This reverses the position; the bakery is under the flat, so use 'below'.",
+        "below of": "Do not add 'of' after 'below'."
+      }
     },
     {
       "id": "b1-tr-233",
@@ -4599,13 +5074,22 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Never ... before\" uses the present perfect.",
+      "explanation": "'This is the first time' + present perfect = 'never' + present perfect + 'before': I have never seen snow before.",
       "original": "This is the first time I have eaten sushi.",
       "keyword": "NEVER",
       "template": "I ___ before.",
       "solutions": [
-        "have never eaten sushi"
-      ]
+        "have never eaten sushi",
+        "'ve never eaten sushi",
+        "have never had sushi",
+        "'ve never had sushi",
+        "have never tried sushi",
+        "'ve never tried sushi"
+      ],
+      "wrongReasons": {
+        "never ate sushi": "For life experience up to now use 'have never eaten'.",
+        "have never ate sushi": "Use the past participle 'eaten'."
+      }
     },
     {
       "id": "b1-tr-234",
@@ -4616,13 +5100,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Borrow\" means to take temporarily.",
-      "original": "He took my pen without asking me.",
+      "explanation": "'Borrow' means take something for a short time and then give it back: Can I borrow your bike?",
+      "original": "He used my pen for a while and then gave it back.",
       "keyword": "BORROWED",
-      "template": "He ___ without asking.",
+      "template": "He ___ for a while.",
       "solutions": [
         "borrowed my pen"
-      ]
+      ],
+      "wrongReasons": {
+        "lent my pen": "'Lend' is what the owner does; he 'borrowed' your pen.",
+        "borrowed me my pen": "'Borrow' does not take a person like this: 'borrowed my pen'."
+      }
     },
     {
       "id": "b1-tr-235",
@@ -4633,13 +5121,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Which\" introduces a clause with commas for things.",
+      "explanation": "', which' adds extra information about a thing: I bought a car, which was very cheap.",
       "original": "She gave me a book, and it was interesting.",
       "keyword": "WHICH",
       "template": "She gave me a book, ___ interesting.",
       "solutions": [
         "which was"
-      ]
+      ],
+      "wrongReasons": {
+        "who was": "'Who' is for people; for a book use 'which'.",
+        "that was": "Use the word given, WHICH; after a comma we use 'which', not 'that'."
+      }
     },
     {
       "id": "b1-tr-236",
@@ -4650,13 +5142,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The comparative with \"than\".",
+      "explanation": "Comparative + 'than' compares two people: He is cleverer than his friend.",
       "original": "She isn't as clever as her brother.",
       "keyword": "CLEVERER",
       "template": "Her brother ___ her.",
       "solutions": [
         "is cleverer than"
-      ]
+      ],
+      "wrongReasons": {
+        "is cleverer that": "After a comparative use 'than', not 'that'.",
+        "is more cleverer than": "Do not use 'more' with 'cleverer'."
+      }
     },
     {
       "id": "b1-tr-237",
@@ -4667,13 +5163,18 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Scared of\" + noun.",
+      "explanation": "'Scared of' means the same as 'afraid of': She is scared of spiders.",
       "original": "Tom is afraid of the dark.",
       "keyword": "SCARED",
       "template": "Tom ___ the dark.",
       "solutions": [
-        "is scared of"
-      ]
+        "is scared of",
+        "'s scared of"
+      ],
+      "wrongReasons": {
+        "is scared from": "'Scared' takes 'of', not 'from'.",
+        "is scaring of": "'Scaring' describes the thing; for the person's feeling use 'scared'."
+      }
     },
     {
       "id": "b1-tr-238",
@@ -4684,13 +5185,20 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Will\" expresses a prediction.",
+      "explanation": "Use 'will' + base form for a prediction about the future: She will be home soon.",
       "original": "He is on his way, and it's not far now.",
       "keyword": "WILL",
       "template": "He ___ soon.",
       "solutions": [
-        "will be here"
-      ]
+        "will be here",
+        "'ll be here",
+        "will arrive",
+        "'ll arrive"
+      ],
+      "wrongReasons": {
+        "will is here": "After 'will' use the base form 'be'.",
+        "will here": "You need the verb 'be': 'will be here'."
+      }
     },
     {
       "id": "b1-tr-239",
@@ -4701,13 +5209,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Where\" for places.",
-      "original": "That is the house. I was born in it.",
+      "explanation": "Use 'where' + subject + verb to add information about a place: This is the café where we met.",
+      "original": "That is the park. I learned to ride a bike there.",
       "keyword": "WHERE",
-      "template": "That is the house ___ born.",
+      "template": "That is the park ___ to ride a bike.",
       "solutions": [
-        "where I was"
-      ]
+        "where I learned",
+        "where I learnt"
+      ],
+      "wrongReasons": {
+        "where i learned there": "Do not repeat 'there'; 'where' already means 'in that place'.",
+        "which i learned": "For a place without a preposition use 'where'."
+      }
     },
     {
       "id": "b1-tr-240",
@@ -4718,13 +5231,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't be\" expresses a negative deduction.",
+      "explanation": "'Can't be' means you are sure something is not true: That can't be Tom; he's in London.",
       "original": "I'm certain that she isn't at home.",
       "keyword": "CAN'T",
       "template": "She ___ at home.",
       "solutions": [
-        "can't be"
-      ]
+        "can't be",
+        "cannot be"
+      ],
+      "wrongReasons": {
+        "mustn't be": "'Mustn't' is for rules; for a negative deduction use 'can't be'.",
+        "can't is": "After 'can't' use the base form 'be'."
+      }
     },
     {
       "id": "b1-tr-241",
@@ -4735,13 +5253,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Set off\" means to start a journey.",
+      "explanation": "'Set off' means start a journey: We set off early to avoid the traffic.",
       "original": "We started our journey at six.",
       "keyword": "SET",
       "template": "We ___ at six.",
       "solutions": [
         "set off"
-      ]
+      ],
+      "wrongReasons": {
+        "set up": "'Set up' means start a business or prepare equipment; for a journey use 'set off'.",
+        "setted off": "'Set' is irregular: set, set, set."
+      }
     },
     {
       "id": "b1-tr-242",
@@ -4752,13 +5274,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Enough\" after the adverb.",
+      "explanation": "'Enough' goes after an adjective or adverb, followed by 'for' + person + to-infinitive: He didn't run fast enough to win.",
       "original": "She didn't speak clearly, so I couldn't understand her.",
       "keyword": "ENOUGH",
       "template": "She didn't speak ___ understand her.",
       "solutions": [
         "clearly enough for me to"
-      ]
+      ],
+      "wrongReasons": {
+        "enough clearly for me to": "'Enough' goes after the adverb: 'clearly enough'.",
+        "clear enough for me to": "To describe how she spoke use the adverb 'clearly'."
+      }
     },
     {
       "id": "b1-tr-243",
@@ -4769,13 +5295,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Present perfect passive: have been + past participle.",
+      "explanation": "Present perfect passive: have/has been + past participle: All the cakes have been eaten.",
       "original": "They have sold all the tickets.",
       "keyword": "BEEN",
       "template": "All the tickets ___ sold.",
       "solutions": [
-        "have been"
-      ]
+        "have been",
+        "'ve been"
+      ],
+      "wrongReasons": {
+        "has been": "'All the tickets' is plural, so use 'have been'.",
+        "have": "You need 'been' for the passive: 'have been sold'."
+      }
     },
     {
       "id": "b1-tr-244",
@@ -4786,14 +5317,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A present regret uses \"wish + past simple\".",
+      "explanation": "'Wish' + past simple expresses regret about the present: I wish I had more money.",
       "original": "It's a shame I'm so tired.",
       "keyword": "WISH",
       "template": "I ___ so tired.",
       "solutions": [
         "wish I weren't",
         "wish I wasn't"
-      ]
+      ],
+      "wrongReasons": {
+        "wish i am not": "After 'wish' move the tense back: 'wish I weren't'.",
+        "wish i won't be": "Use the past after 'wish', not 'will'."
+      }
     },
     {
       "id": "b1-tr-245",
@@ -4804,13 +5339,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Every\" is followed by a singular noun.",
+      "explanation": "'Every' + singular noun + singular verb means all of them: Every child gets a present.",
       "original": "All the students passed the exam.",
       "keyword": "EVERY",
       "template": "___ the exam.",
       "solutions": [
-        "Every student passed"
-      ]
+        "Every student passed",
+        "Every single student passed"
+      ],
+      "wrongReasons": {
+        "every students passed": "'Every' is followed by a singular noun: 'student'.",
+        "every of the students passed": "Say 'every student' or 'every one of the students'."
+      }
     },
     {
       "id": "b1-tr-246",
@@ -4821,13 +5361,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "'Whose' + noun shows possession in a relative clause: I have a friend whose father is a doctor.",
       "original": "Ann has a brother. His wife is a singer.",
       "keyword": "WHOSE",
       "template": "Ann has a brother ___ a singer.",
       "solutions": [
         "whose wife is"
-      ]
+      ],
+      "wrongReasons": {
+        "who's wife is": "'Who's' means 'who is'; for possession write 'whose'.",
+        "whose his wife is": "Do not add 'his'; 'whose' already shows possession."
+      }
     },
     {
       "id": "b1-tr-247",
@@ -4838,13 +5382,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Despite\" is followed by a noun.",
+      "explanation": "'Despite' is followed by a noun or -ing form, not by a clause: We played despite the cold.",
       "original": "It was raining, but we went out.",
       "keyword": "DESPITE",
       "template": "We went out ___ the rain.",
       "solutions": [
         "despite"
-      ]
+      ],
+      "wrongReasons": {
+        "despite of": "Say 'despite' or 'in spite of', never 'despite of'.",
+        "despite it was raining": "'Despite' cannot be followed by subject + verb; use the noun 'the rain'."
+      }
     },
     {
       "id": "b1-tr-248",
@@ -4855,13 +5403,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Neither\" expresses the negative for two people.",
+      "explanation": "'Neither of' + plural noun + singular verb means 'not one and not the other': Neither of my parents speaks French.",
       "original": "Both of the girls are tall.",
       "keyword": "NEITHER",
       "template": "___ short.",
       "solutions": [
         "Neither of the girls is"
-      ]
+      ],
+      "wrongReasons": {
+        "neither of the girls are": "In careful English 'neither of' takes a singular verb: 'is'.",
+        "neither of the girls isn't": "'Neither' is already negative; do not add 'not'."
+      }
     },
     {
       "id": "b1-tr-249",
@@ -4872,13 +5424,20 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Negative present perfect with \"for\".",
+      "explanation": "Negative present perfect + 'for' + period says how long something has not happened: He hasn't written to me for weeks.",
       "original": "The last time she called me was a month ago.",
       "keyword": "NOT",
       "template": "She ___ a month.",
       "solutions": [
-        "hasn't called me for"
-      ]
+        "hasn't called me for",
+        "has not called me for",
+        "hasn't phoned me for",
+        "has not phoned me for"
+      ],
+      "wrongReasons": {
+        "didn't call me for": "For a period up to now use the present perfect: 'hasn't called'.",
+        "hasn't called me since": "Before a period like 'a month' use 'for'."
+      }
     },
     {
       "id": "b1-tr-250",
@@ -4889,13 +5448,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A regret about the past uses \"wish + past perfect\".",
+      "explanation": "'Wish' + past perfect expresses regret about the past: I wish I had studied harder.",
       "original": "I'm sorry I didn't call you.",
       "keyword": "WISH",
       "template": "I ___ called you.",
       "solutions": [
-        "wish I had"
-      ]
+        "wish I had",
+        "wish I'd"
+      ],
+      "wrongReasons": {
+        "wish i have": "For a past regret use the past perfect: 'wish I had called'.",
+        "wish i would have": "After 'I wish' use 'had' + past participle, not 'would have'."
+      }
     },
     {
       "id": "b1-tr-251",
@@ -4906,13 +5470,17 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Used to\" describes a past state.",
+      "explanation": "'Used to' + base form describes a past situation that is no longer true: She used to have a cat.",
       "original": "We lived in a village when I was a child.",
       "keyword": "USED",
       "template": "We ___ in a village when I was a child.",
       "solutions": [
         "used to live"
-      ]
+      ],
+      "wrongReasons": {
+        "used to living": "After 'used to' for past situations use the base form 'live'.",
+        "use to live": "In positive sentences write 'used to'."
+      }
     },
     {
       "id": "b1-tr-252",
@@ -4923,13 +5491,19 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Apologise for\" + gerund.",
-      "original": "She said sorry because she was late.",
+      "explanation": "'Apologise for' + -ing says what someone is sorry for: They apologised for making so much noise.",
+      "original": "She said sorry because she had forgotten my birthday.",
       "keyword": "APOLOGISED",
-      "template": "She ___ late.",
+      "template": "She ___ my birthday.",
       "solutions": [
-        "apologised for being"
-      ]
+        "apologised for forgetting",
+        "apologized for forgetting",
+        "apologised for having forgotten"
+      ],
+      "wrongReasons": {
+        "apologised for forget": "After the preposition 'for' use 'forgetting'.",
+        "apologised to forget": "'Apologise' takes 'for' + -ing, not 'to' + verb."
+      }
     },
     {
       "id": "b1-tr-253",
@@ -4940,13 +5514,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Where\" refers to a place.",
+      "explanation": "Use 'where' + subject + verb to say what happens in a place: That's the gym where I train.",
       "original": "The shop is in the street. I bought my shoes there.",
       "keyword": "WHERE",
       "template": "The shop is in the street ___ my shoes.",
       "solutions": [
         "where I bought"
-      ]
+      ],
+      "wrongReasons": {
+        "where i bought there": "Do not repeat 'there'; 'where' already means 'in that place'.",
+        "which i bought": "For a place without a preposition use 'where'."
+      }
     },
     {
       "id": "b1-tr-254",
@@ -4957,13 +5535,19 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Himself\" emphasises doing something alone.",
-      "original": "He made the cake without anyone's help.",
-      "keyword": "HIMSELF",
-      "template": "He made the cake ___.",
+      "explanation": "A reflexive pronoun like 'ourselves' or 'by ourselves' shows that nobody helped: They built the house themselves.",
+      "original": "Nobody helped us; we painted the kitchen alone.",
+      "keyword": "OURSELVES",
+      "template": "We painted the kitchen ___.",
       "solutions": [
-        "himself"
-      ]
+        "ourselves",
+        "by ourselves",
+        "all by ourselves"
+      ],
+      "wrongReasons": {
+        "ourself": "With 'we' use the plural 'ourselves'.",
+        "by our own": "Say 'on our own' or 'by ourselves', not 'by our own'."
+      }
     },
     {
       "id": "b1-tr-255",
@@ -4974,13 +5558,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Worry about\" is followed by a noun.",
+      "explanation": "After 'can't stop' use the -ing form, and 'worry' is followed by 'about': I can't stop worrying about money.",
       "original": "I'm very worried about my exam results.",
       "keyword": "WORRYING",
       "template": "I can't stop ___ my exam results.",
       "solutions": [
         "worrying about"
-      ]
+      ],
+      "wrongReasons": {
+        "worrying for": "'Worry' is followed by 'about', not 'for'.",
+        "to worry about": "'Stop to worry' means stop in order to worry; use 'stop worrying'."
+      }
     },
     {
       "id": "b1-tr-256",
@@ -4991,13 +5579,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"No point in\" + gerund.",
+      "explanation": "'There is no point (in)' + -ing means it is useless to do something: There's no point in waiting.",
       "original": "It's a waste of time to argue with him.",
       "keyword": "POINT",
       "template": "There is ___ with him.",
       "solutions": [
-        "no point in arguing"
-      ]
+        "no point in arguing",
+        "no point arguing"
+      ],
+      "wrongReasons": {
+        "no point to argue": "Use 'no point in' + -ing, not 'to' + verb.",
+        "not point in arguing": "Use 'no point', not 'not point'."
+      }
     },
     {
       "id": "b1-tr-257",
@@ -5008,13 +5601,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The passive reporting structure.",
+      "explanation": "'Is said to be' is a passive way to report what people say about someone: She is said to be a brilliant cook.",
       "original": "People say that he is very rich.",
       "keyword": "SAID",
       "template": "He ___ very rich.",
       "solutions": [
         "is said to be"
-      ]
+      ],
+      "wrongReasons": {
+        "is said being": "After 'is said' use the to-infinitive: 'to be'.",
+        "says to be": "You need the passive: 'is said to be'."
+      }
     },
     {
       "id": "b1-tr-258",
@@ -5025,13 +5622,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Prefer X to Y\" is the standard structure.",
+      "explanation": "'Prefer A to B' means you like A more than B: I prefer cats to dogs.",
       "original": "Tom likes football a lot more than basketball.",
       "keyword": "PREFERS",
       "template": "Tom ___ basketball.",
       "solutions": [
         "prefers football to"
-      ]
+      ],
+      "wrongReasons": {
+        "prefers football than": "After 'prefer' use 'to', not 'than'.",
+        "prefers basketball to": "This reverses the meaning; Tom likes football more."
+      }
     },
     {
       "id": "b1-tr-259",
@@ -5042,13 +5643,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Would rather\" + base form.",
+      "explanation": "'Would rather' + base form (no 'to') means prefer: I'd rather walk.",
       "original": "I'd prefer to stay at home tonight.",
       "keyword": "RATHER",
       "template": "I ___ at home tonight.",
       "solutions": [
-        "would rather stay"
-      ]
+        "would rather stay",
+        "'d rather stay"
+      ],
+      "wrongReasons": {
+        "would rather to stay": "Do not use 'to' after 'would rather'.",
+        "would rather staying": "After 'would rather' use the base form 'stay'."
+      }
     },
     {
       "id": "b1-tr-260",
@@ -5059,13 +5665,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The superlative expresses the highest degree.",
+      "explanation": "Superlative + 'I've ever' + past participle means nothing has been better: It's the most interesting city I've ever visited.",
       "original": "I've never seen a more beautiful place.",
       "keyword": "MOST",
       "template": "It is ___ I've ever seen.",
       "solutions": [
         "the most beautiful place"
-      ]
+      ],
+      "wrongReasons": {
+        "the more beautiful place": "Use the superlative 'the most', not the comparative 'more'.",
+        "the most beautifullest place": "Use 'the most beautiful' only."
+      }
     },
     {
       "id": "b1-tr-261",
@@ -5076,13 +5686,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "First conditional: if + present simple.",
-      "original": "Perhaps it will rain, and then we'll stay at home.",
+      "explanation": "First conditional: if + present simple, will + base form, for a possible future situation: If the train is late, I'll call you.",
+      "original": "Maybe the shop will be closed. Then we'll go to the supermarket.",
       "keyword": "IF",
-      "template": "We'll stay at home ___.",
+      "template": "We'll go to the supermarket ___ closed.",
       "solutions": [
-        "if it rains"
-      ]
+        "if the shop is",
+        "if the shop's"
+      ],
+      "wrongReasons": {
+        "if the shop will be": "After 'if' use the present simple: 'if the shop is'.",
+        "if the shop was": "This is a real possibility in the future, so use 'is'."
+      }
     },
     {
       "id": "b1-tr-262",
@@ -5093,13 +5708,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Along\" follows a line.",
+      "explanation": "'Along' means following the length of something like a river or road: We drove along the coast.",
       "original": "I like walking on a path next to the river.",
       "keyword": "ALONG",
       "template": "I like walking ___ the river.",
       "solutions": [
         "along"
-      ]
+      ],
+      "wrongReasons": {
+        "across": "'Across' means from one side to the other; to follow the river use 'along'.",
+        "through": "'Through' is for movement inside something; next to the river use 'along'."
+      }
     },
     {
       "id": "b1-tr-263",
@@ -5110,13 +5729,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Modal passive: must be + past participle.",
+      "explanation": "Modal passive: modal + be + past participle: The rooms must be cleaned every day.",
       "original": "We must finish the work today.",
       "keyword": "BE",
       "template": "The work ___ today.",
       "solutions": [
         "must be finished"
-      ]
+      ],
+      "wrongReasons": {
+        "must be finish": "Use the past participle 'finished'.",
+        "must finished": "You need 'be' for the passive: 'must be finished'."
+      }
     },
     {
       "id": "b1-tr-264",
@@ -5127,13 +5750,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Passive reporting structure for a past event: is believed to have + past participle.",
+      "explanation": "'Is believed to have' + past participle reports what people think about a past event: The thief is believed to have left the country.",
       "original": "People believe that the earthquake killed hundreds.",
       "keyword": "BELIEVED",
       "template": "The earthquake ___ killed hundreds.",
       "solutions": [
         "is believed to have"
-      ]
+      ],
+      "wrongReasons": {
+        "is believed to": "For a past event use 'to have killed': 'is believed to have'.",
+        "believes to have": "You need the passive: 'is believed to have'."
+      }
     },
     {
       "id": "b1-tr-265",
@@ -5144,13 +5771,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Take after\" means to resemble.",
-      "original": "She looks like her mother.",
+      "explanation": "'Take after' means be similar to an older family member: He takes after his father.",
+      "original": "My little sister is very similar to our grandmother in character.",
       "keyword": "AFTER",
-      "template": "She ___ her mother.",
+      "template": "My little sister ___ our grandmother.",
       "solutions": [
         "takes after"
-      ]
+      ],
+      "wrongReasons": {
+        "takes off": "'Take off' means remove clothes or leave the ground; 'take after' means be similar to.",
+        "looks after": "'Look after' means take care of; 'take after' means be similar to."
+      }
     },
     {
       "id": "b1-tr-266",
@@ -5161,13 +5792,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Will\" becomes \"would\" in reported speech.",
+      "explanation": "In reported speech 'will' usually becomes 'would': \"I'll help,\" she said. → She said she would help.",
       "original": "\"I'll be home late,\" he told me.",
       "keyword": "WOULD",
       "template": "He told me he ___ home late.",
       "solutions": [
-        "would be"
-      ]
+        "would be",
+        "'d be"
+      ],
+      "wrongReasons": {
+        "will be": "After 'told me', move 'will' back to 'would'.",
+        "would is": "After 'would' use the base form 'be'."
+      }
     },
     {
       "id": "b1-tr-267",
@@ -5178,13 +5814,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Provided\" means \"on condition that\".",
+      "explanation": "'Provided (that)' + present simple means 'only if': You can borrow it provided you give it back.",
       "original": "You can go out as long as you finish your homework first.",
       "keyword": "PROVIDED",
       "template": "You can go out ___ finish your homework first.",
       "solutions": [
-        "provided you"
-      ]
+        "provided you",
+        "provided that you"
+      ],
+      "wrongReasons": {
+        "provided you will": "Do not use 'will' after 'provided'.",
+        "provide you": "The word is 'provided', not 'provide'."
+      }
     },
     {
       "id": "b1-tr-268",
@@ -5195,14 +5836,18 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Think over\" means to consider carefully.",
+      "explanation": "'Think over' means consider something carefully before deciding: Think it over and call me tomorrow.",
       "original": "Please think about my suggestion.",
       "keyword": "OVER",
-      "template": "Please ___ suggestion.",
+      "template": "Please ___.",
       "solutions": [
-        "think over my",
+        "think over my suggestion",
         "think my suggestion over"
-      ]
+      ],
+      "wrongReasons": {
+        "think about my suggestion": "Use the word given, OVER: 'think over my suggestion'.",
+        "think over it my suggestion": "Do not add 'it' when the object 'my suggestion' is there."
+      }
     },
     {
       "id": "b1-tr-269",
@@ -5213,14 +5858,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The person who receives the action becomes the subject.",
-      "original": "They didn't invite me to the wedding.",
-      "keyword": "INVITED",
-      "template": "I ___ to the wedding.",
+      "explanation": "Negative past passive: wasn't/weren't + past participle: The letters weren't sent on time.",
+      "original": "The company didn't pay the workers last month.",
+      "keyword": "PAID",
+      "template": "The workers ___ last month.",
       "solutions": [
-        "wasn't invited",
-        "was not invited"
-      ]
+        "weren't paid",
+        "were not paid"
+      ],
+      "wrongReasons": {
+        "wasn't paid": "'The workers' is plural, so use 'weren't'.",
+        "didn't paid": "In the passive use 'weren't', not 'didn't'."
+      }
     },
     {
       "id": "b1-tr-270",
@@ -5231,13 +5880,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Too\" expresses excess.",
-      "original": "There isn't enough room for all of us.",
+      "explanation": "'Not big enough' can become 'too' + the opposite adjective: The bag isn't big enough = The bag is too small.",
+      "original": "This room isn't big enough for all of us.",
       "keyword": "TOO",
-      "template": "The room is ___ all of us.",
+      "template": "This room is ___ all of us.",
       "solutions": [
         "too small for"
-      ]
+      ],
+      "wrongReasons": {
+        "very small for": "'Very' does not show the problem; use 'too small for'.",
+        "too much small for": "Do not use 'much' between 'too' and an adjective."
+      }
     },
     {
       "id": "b1-tr-271",
@@ -5248,14 +5901,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Little\" is used with uncountable nouns.",
+      "explanation": "'Little' or 'very little' + uncountable noun means not much: There's very little time left.",
       "original": "He does not have a lot of time.",
       "keyword": "LITTLE",
       "template": "He has ___ time.",
       "solutions": [
         "very little",
         "little"
-      ]
+      ],
+      "wrongReasons": {
+        "few": "'Few' is for countable plurals; 'time' is uncountable, so use 'little'.",
+        "a little": "'A little' sounds positive; to mean 'not a lot' use 'very little'."
+      }
     },
     {
       "id": "b1-tr-272",
@@ -5266,13 +5923,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Past passive: was + past participle.",
+      "explanation": "Past simple passive: was/were + past participle; phrasal verbs keep their preposition: Our car was broken into.",
       "original": "Someone broke into our house last night.",
       "keyword": "BROKEN",
       "template": "Our house ___ into last night.",
       "solutions": [
         "was broken"
-      ]
+      ],
+      "wrongReasons": {
+        "was broke": "Use the past participle 'broken'.",
+        "broke": "You need the passive 'was broken into'."
+      }
     },
     {
       "id": "b1-tr-273",
@@ -5283,13 +5944,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Because of\" is followed by a noun.",
-      "original": "The match was cancelled as it was raining heavily.",
+      "explanation": "'Because of' + noun gives the reason: The trains are late because of the snow.",
+      "original": "The flight was delayed because there was fog.",
       "keyword": "BECAUSE",
-      "template": "The match was cancelled ___ the heavy rain.",
+      "template": "The flight was delayed ___ the fog.",
       "solutions": [
         "because of"
-      ]
+      ],
+      "wrongReasons": {
+        "because": "Before a noun like 'the fog' use 'because of'.",
+        "because of of": "Write 'of' only once."
+      }
     },
     {
       "id": "b1-tr-274",
@@ -5300,13 +5965,20 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Look forward to\" expresses pleasure in anticipation.",
-      "original": "He is expecting the holidays with pleasure.",
+      "explanation": "'Look forward to' + noun or -ing means feel happy about something in the future: I'm looking forward to the weekend.",
+      "original": "He's really excited about the holidays.",
       "keyword": "FORWARD",
       "template": "He ___ the holidays.",
       "solutions": [
-        "is looking forward to"
-      ]
+        "is looking forward to",
+        "'s looking forward to",
+        "is really looking forward to",
+        "'s really looking forward to"
+      ],
+      "wrongReasons": {
+        "is looking forward": "You need 'to' before the noun: 'looking forward to'.",
+        "looks forward the": "The phrase is 'look forward to'."
+      }
     },
     {
       "id": "b1-tr-275",
@@ -5317,13 +5989,18 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect becomes the past perfect.",
+      "explanation": "In reported speech the present perfect becomes the past perfect: \"I've finished,\" she said. → She said she had finished.",
       "original": "\"I have never been to Japan,\" he said.",
       "keyword": "HAD",
       "template": "He said he ___ to Japan.",
       "solutions": [
-        "had never been"
-      ]
+        "had never been",
+        "'d never been"
+      ],
+      "wrongReasons": {
+        "has never been": "After 'said', move the present perfect back to 'had never been'.",
+        "had never gone": "For visits we say 'been to', not 'gone to'."
+      }
     },
     {
       "id": "b1-tr-276",
@@ -5334,13 +6011,17 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "An unreal present uses the second conditional: If + past simple.",
+      "explanation": "Second conditional for an unreal present: If + past simple, would + base form: If I had a garden, I would grow vegetables.",
       "original": "I don't have enough money, so I can't buy the jacket.",
       "keyword": "IF",
       "template": "___ enough money, I would buy the jacket.",
       "solutions": [
         "If I had"
-      ]
+      ],
+      "wrongReasons": {
+        "if i have": "This is not real now, so use the past: 'If I had'.",
+        "if i would have": "Do not use 'would' in the if-clause."
+      }
     },
     {
       "id": "b1-tr-277",
@@ -5351,13 +6032,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The superlative expresses the highest degree.",
+      "explanation": "Use 'the' + superlative when nobody in the group is better: She is the tallest in the family.",
       "original": "Nobody in the class is cleverer than Anna.",
       "keyword": "CLEVEREST",
       "template": "Anna is ___ in the class.",
       "solutions": [
         "the cleverest"
-      ]
+      ],
+      "wrongReasons": {
+        "the most clever": "'Clever' usually forms 'the cleverest'.",
+        "cleverer": "To compare with the whole class use the superlative 'the cleverest'."
+      }
     },
     {
       "id": "b1-tr-278",
@@ -5368,14 +6053,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Third conditional: would have + past participle.",
+      "explanation": "Third conditional result: would/wouldn't have + past participle: If you had called, I would have come.",
       "original": "He drove too fast and had an accident.",
       "keyword": "WOULD",
       "template": "If he hadn't driven so fast, he ___ an accident.",
       "solutions": [
         "wouldn't have had",
         "would not have had"
-      ]
+      ],
+      "wrongReasons": {
+        "wouldn't had": "After 'wouldn't' use 'have had'.",
+        "won't have had": "For an unreal past use 'wouldn't have had'."
+      }
     },
     {
       "id": "b1-tr-279",
@@ -5386,13 +6075,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The noun \"cook\" names the person.",
-      "original": "My mother cooks very well.",
-      "keyword": "COOK",
-      "template": "My mother is a ___.",
+      "explanation": "'Player' is the person who plays an instrument or sport; the instrument comes first: a piano player, a tennis player.",
+      "original": "My aunt plays the guitar brilliantly.",
+      "keyword": "PLAYER",
+      "template": "My aunt is a brilliant ___.",
       "solutions": [
-        "very good cook"
-      ]
+        "guitar player"
+      ],
+      "wrongReasons": {
+        "player of guitar": "Put the instrument before the noun: 'guitar player'.",
+        "guitar playing": "'Playing' is the activity; you need the person: 'player'."
+      }
     },
     {
       "id": "b1-tr-280",
@@ -5403,13 +6096,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Must\" becomes \"had to\" in reported speech.",
+      "explanation": "In reported speech 'must' for obligation often becomes 'had to': \"You must wait,\" he said. → He said we had to wait.",
       "original": "The teacher said, \"You must finish your homework.\"",
       "keyword": "HAD",
       "template": "The teacher said we ___ our homework.",
       "solutions": [
         "had to finish"
-      ]
+      ],
+      "wrongReasons": {
+        "must finished": "After a modal use the base form; and here use 'had to finish'.",
+        "had finish": "You need 'to': 'had to finish'."
+      }
     },
     {
       "id": "b1-tr-281",
@@ -5420,13 +6117,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Shouldn't have\" criticises a past action.",
+      "explanation": "'Shouldn't have' + past participle criticises something in the past: You shouldn't have said that.",
       "original": "It was wrong of you to shout at her.",
       "keyword": "SHOULDN'T",
       "template": "You ___ at her.",
       "solutions": [
-        "shouldn't have shouted"
-      ]
+        "shouldn't have shouted",
+        "should not have shouted"
+      ],
+      "wrongReasons": {
+        "shouldn't shout": "This is about the past, so use 'shouldn't have shouted'.",
+        "shouldn't have shout": "Use the past participle 'shouted'."
+      }
     },
     {
       "id": "b1-tr-282",
@@ -5437,14 +6139,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"No\" is used in a positive structure with a negative meaning.",
+      "explanation": "'No' + noun with a positive verb means 'not any': I had no time = I didn't have any time.",
       "original": "I didn't need any help.",
       "keyword": "NO",
       "template": "I ___ help.",
       "solutions": [
-        "needed no",
-        "had no need of"
-      ]
+        "needed no"
+      ],
+      "wrongReasons": {
+        "didn't need no": "Do not use two negatives; say 'needed no help'.",
+        "needed any": "With a positive verb use 'no' to make it negative."
+      }
     },
     {
       "id": "b1-tr-283",
@@ -5455,13 +6160,19 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "In reported speech \"will\" becomes \"would\".",
+      "explanation": "In reported speech 'will' becomes 'would': \"I'll write,\" he said. → He said he would write.",
       "original": "\"I'll phone you later,\" she said.",
       "keyword": "WOULD",
       "template": "She said she ___ me later.",
       "solutions": [
-        "would phone"
-      ]
+        "would phone",
+        "would call",
+        "'d phone"
+      ],
+      "wrongReasons": {
+        "will phone": "After 'said', move 'will' back to 'would'.",
+        "would phoned": "After 'would' use the base form 'phone'."
+      }
     },
     {
       "id": "b1-tr-284",
@@ -5472,13 +6183,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Lend\" means to give temporarily.",
-      "original": "My brother gave me his old bike.",
-      "keyword": "LENT",
-      "template": "My brother ___ his old bike.",
+      "explanation": "'Lend' + person + thing means give it for a short time: Can you lend me some money?",
+      "original": "Could I use your ladder this weekend? I'll give it back on Monday.",
+      "keyword": "LEND",
+      "template": "Could you ___ your ladder this weekend?",
       "solutions": [
-        "lent me"
-      ]
+        "lend me"
+      ],
+      "wrongReasons": {
+        "borrow me": "'Borrow' is what you do; the owner 'lends'. Say 'lend me'.",
+        "lend to me": "Put the person directly after 'lend': 'lend me your ladder'."
+      }
     },
     {
       "id": "b1-tr-285",
@@ -5489,13 +6204,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Such a\" + adjective + noun.",
+      "explanation": "'Such a/an' + adjective + noun + 'that' introduces a result: It was such a nice day that we went out.",
       "original": "The book was so interesting that I read it in one day.",
       "keyword": "SUCH",
       "template": "It was ___ I read it in one day.",
       "solutions": [
         "such an interesting book that"
-      ]
+      ],
+      "wrongReasons": {
+        "so interesting book that": "Before adjective + noun use 'such a/an', not 'so'.",
+        "such a interesting book that": "'Interesting' starts with a vowel sound, so use 'an'."
+      }
     },
     {
       "id": "b1-tr-286",
@@ -5506,13 +6225,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Be used to\" + gerund.",
-      "original": "I find it hard to get up early.",
+      "explanation": "'Be used to' + -ing means something is normal for you: I'm used to working at night.",
+      "original": "I don't usually get up early, so it's still strange and hard for me.",
       "keyword": "USED",
       "template": "I'm not ___ early.",
       "solutions": [
         "used to getting up"
-      ]
+      ],
+      "wrongReasons": {
+        "used to get up": "In 'be used to', 'to' is a preposition, so use the -ing form: 'getting up'.",
+        "use to getting up": "The expression is 'be used to'."
+      }
     },
     {
       "id": "b1-tr-287",
@@ -5523,13 +6246,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A past regret uses \"wish + past perfect\".",
+      "explanation": "'Wish' + past perfect expresses regret about the past: I wish I had taken a photo.",
       "original": "I regret not saying goodbye.",
       "keyword": "WISH",
       "template": "I ___ goodbye.",
       "solutions": [
-        "wish I had said"
-      ]
+        "wish I had said",
+        "wish I'd said"
+      ],
+      "wrongReasons": {
+        "wish i said": "For a past regret use the past perfect: 'wish I had said'.",
+        "wish i have said": "After 'wish' use 'had', not 'have'."
+      }
     },
     {
       "id": "b1-tr-288",
@@ -5540,13 +6268,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Must have\" expresses a strong deduction about the past.",
+      "explanation": "'Must have been' means you are sure about something in the past: He must have been tired after the trip.",
       "original": "I'm sure she was angry.",
       "keyword": "MUST",
       "template": "She ___ angry.",
       "solutions": [
-        "must have been"
-      ]
+        "must have been",
+        "must've been"
+      ],
+      "wrongReasons": {
+        "must be": "This is about the past, so use 'must have been'.",
+        "must have be": "Use the past participle 'been'."
+      }
     },
     {
       "id": "b1-tr-289",
@@ -5557,13 +6290,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't stand\" + gerund.",
-      "original": "I don't like walking in the rain.",
+      "explanation": "'Can't stand' + -ing means you really don't like doing something: She can't stand cooking.",
+      "original": "Walking in the rain is something I really hate.",
       "keyword": "STAND",
       "template": "I ___ in the rain.",
       "solutions": [
-        "can't stand walking"
-      ]
+        "can't stand walking",
+        "cannot stand walking"
+      ],
+      "wrongReasons": {
+        "can't stand walk": "After 'can't stand' use the -ing form: 'walking'.",
+        "don't stand walking": "The expression is 'can't stand'."
+      }
     },
     {
       "id": "b1-tr-290",
@@ -5574,13 +6312,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Past passive: were + past participle.",
-      "original": "The waiter brought us the menu.",
+      "explanation": "With 'give', the person who receives something can be the subject of the passive: They were given a map.",
+      "original": "The waiter gave us the menu.",
       "keyword": "WERE",
       "template": "We ___ the menu by the waiter.",
       "solutions": [
-        "were brought"
-      ]
+        "were given"
+      ],
+      "wrongReasons": {
+        "was given": "'We' takes 'were', not 'was'.",
+        "were gave": "Use the past participle 'given'."
+      }
     },
     {
       "id": "b1-tr-291",
@@ -5591,13 +6333,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Too ... to\" expresses excess.",
+      "explanation": "'Too' + adjective + to-infinitive means something is more than OK, so it is impossible: The box is too heavy to lift.",
       "original": "The soup was so hot that I couldn't eat it.",
       "keyword": "TOO",
       "template": "The soup was ___ eat.",
       "solutions": [
         "too hot to"
-      ]
+      ],
+      "wrongReasons": {
+        "so hot to": "With 'to' + verb use 'too', not 'so'.",
+        "too hot for": "Before a verb use 'to': 'too hot to eat'."
+      }
     },
     {
       "id": "b1-tr-292",
@@ -5608,13 +6354,18 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Call off\" means to cancel.",
-      "original": "They cancelled the concert.",
+      "explanation": "'Call off' means cancel; the object can go after 'off' or between 'call' and 'off': They called the game off.",
+      "original": "The band cancelled the concert because the singer was ill.",
       "keyword": "CALLED",
-      "template": "They ___ the concert.",
+      "template": "The band ___ because the singer was ill.",
       "solutions": [
-        "called off"
-      ]
+        "called off the concert",
+        "called the concert off"
+      ],
+      "wrongReasons": {
+        "called out the concert": "'Call out' means shout; 'call off' means cancel.",
+        "called off": "You need the object 'the concert'."
+      }
     },
     {
       "id": "b1-tr-293",
@@ -5625,13 +6376,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "First conditional: if + present simple.",
-      "original": "Perhaps it will rain tomorrow, and then we'll stay at home.",
+      "explanation": "First conditional: if + present simple for a possible future situation: If there's time, we'll stop for lunch.",
+      "original": "There may be a lot of traffic. In that case, we'll take the train.",
       "keyword": "IF",
-      "template": "We will stay at home ___ tomorrow.",
+      "template": "We will take the train ___ a lot of traffic.",
       "solutions": [
-        "if it rains"
-      ]
+        "if there is",
+        "if there's"
+      ],
+      "wrongReasons": {
+        "if there will be": "After 'if' use the present simple: 'if there is'.",
+        "if it is": "With 'a lot of traffic' use 'there is', not 'it is'."
+      }
     },
     {
       "id": "b1-tr-294",
@@ -5642,13 +6398,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "'Whose' + noun shows that something belongs to a person: I know a man whose son is a chef.",
       "original": "Paul has a sister. Her husband is a pilot.",
       "keyword": "WHOSE",
       "template": "Paul has a sister ___ a pilot.",
       "solutions": [
         "whose husband is"
-      ]
+      ],
+      "wrongReasons": {
+        "who's husband is": "'Who's' means 'who is'; for possession write 'whose'.",
+        "whose her husband is": "Do not add 'her'; 'whose' already shows possession."
+      }
     },
     {
       "id": "b1-tr-295",
@@ -5659,13 +6419,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Active becomes passive: object + was/were + past participle.",
-      "original": "They built this house in 1950.",
-      "keyword": "BUILT",
-      "template": "This house ___ in 1950.",
+      "explanation": "Past simple passive + 'by' for the person who did it: The song was written by a teenager.",
+      "original": "A famous architect designed this museum.",
+      "keyword": "DESIGNED",
+      "template": "This museum ___ a famous architect.",
       "solutions": [
-        "was built"
-      ]
+        "was designed by"
+      ],
+      "wrongReasons": {
+        "is designed by": "The design happened in the past, so use 'was'.",
+        "designed by": "You need 'was' before the past participle."
+      }
     },
     {
       "id": "b1-tr-296",
@@ -5676,13 +6440,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Otherwise\" means \"if not\".",
+      "explanation": "'Otherwise' means 'if not' and gives the result: Write it down, otherwise you'll forget.",
       "original": "Take a coat, or you'll be cold.",
       "keyword": "OTHERWISE",
       "template": "Take a coat, ___ cold.",
       "solutions": [
-        "otherwise you'll be"
-      ]
+        "otherwise you'll be",
+        "otherwise you will be"
+      ],
+      "wrongReasons": {
+        "otherwise you are": "The cold is a future result, so use 'you'll be'.",
+        "otherwise you won't be": "This reverses the meaning; without a coat you WILL be cold."
+      }
     },
     {
       "id": "b1-tr-297",
@@ -5693,7 +6462,7 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Few\" is used with plural countable nouns.",
+      "explanation": "'Very few' or 'only a few' + plural countable noun means not many: Very few students failed.",
       "original": "There are not many people in the cinema.",
       "keyword": "FEW",
       "template": "There are ___ people in the cinema.",
@@ -5701,7 +6470,11 @@
         "very few",
         "only a few",
         "few"
-      ]
+      ],
+      "wrongReasons": {
+        "very little": "'Little' is for uncountable nouns; 'people' is countable, so use 'few'.",
+        "a lot of few": "Say 'very few' or 'only a few'."
+      }
     },
     {
       "id": "b1-tr-298",
@@ -5712,13 +6485,19 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Present perfect negative with \"for\".",
+      "explanation": "Negative present perfect + 'for' says how long something has not happened: I haven't been swimming for years.",
       "original": "It's a long time since I played tennis.",
       "keyword": "PLAYED",
       "template": "I ___ a long time.",
       "solutions": [
-        "haven't played tennis for"
-      ]
+        "haven't played tennis for",
+        "have not played tennis for",
+        "'ve not played tennis for"
+      ],
+      "wrongReasons": {
+        "didn't play tennis for": "With a period up to now use the present perfect: 'haven't played'.",
+        "haven't played tennis since": "Before a period like 'a long time' use 'for'."
+      }
     },
     {
       "id": "b1-tr-299",
@@ -5729,14 +6508,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Neither\" is used with a negative meaning for two people.",
+      "explanation": "'Neither A nor B' or 'neither of them' + singular verb means 'not A and not B': Neither Tom nor Ann is here.",
       "original": "Mark is not at home and Tom is not at home either.",
       "keyword": "NEITHER",
       "template": "___ at home.",
       "solutions": [
         "Neither Mark nor Tom is",
         "Neither of them is"
-      ]
+      ],
+      "wrongReasons": {
+        "neither mark or tom is": "After 'neither' use 'nor', not 'or'.",
+        "neither mark nor tom isn't": "'Neither' is already negative; do not add 'not'."
+      }
     },
     {
       "id": "b1-tr-300",
@@ -5747,13 +6530,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Everyone\" with a positive meaning.",
+      "explanation": "'Everyone' + positive verb can replace 'nobody' + opposite verb: Nobody spoke = Everyone was silent.",
       "original": "Nobody in the class spoke.",
       "keyword": "EVERYONE",
       "template": "___ silent.",
       "solutions": [
-        "Everyone was"
-      ]
+        "Everyone was",
+        "Everyone in the class was"
+      ],
+      "wrongReasons": {
+        "everyone were": "'Everyone' takes a singular verb: 'was'.",
+        "everyone wasn't": "This changes the meaning; use 'Everyone was silent'."
+      }
     },
     {
       "id": "b1-tr-301",
@@ -5764,13 +6552,18 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Both\" is used for two people.",
+      "explanation": "'Both A and B' + plural verb is used for two people: Both my brother and my sister play tennis.",
       "original": "Maria and Ana both like music.",
       "keyword": "BOTH",
       "template": "___ music.",
       "solutions": [
-        "Both Maria and Ana like"
-      ]
+        "Both Maria and Ana like",
+        "Maria and Ana both like"
+      ],
+      "wrongReasons": {
+        "both maria and ana likes": "Two people need a plural verb: 'like'.",
+        "both maria or ana like": "Use 'both ... and', not 'both ... or'."
+      }
     },
     {
       "id": "b1-tr-302",
@@ -5781,13 +6574,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Set up\" means to establish.",
+      "explanation": "'Set up' means start a business or organisation: She set up her own company at 25.",
       "original": "He started a new company last year.",
       "keyword": "SET",
       "template": "He ___ a new company last year.",
       "solutions": [
         "set up"
-      ]
+      ],
+      "wrongReasons": {
+        "set off": "'Set off' means start a journey; for a company use 'set up'.",
+        "set on": "The phrasal verb for starting a business is 'set up'."
+      }
     },
     {
       "id": "b1-tr-303",
@@ -5798,13 +6595,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Begin\" is a synonym of \"start\".",
-      "original": "The meeting started at nine.",
-      "keyword": "BEGAN",
-      "template": "The meeting ___ o'clock.",
+      "explanation": "'Remind someone to do' means help them not forget; 'remember' is what you do yourself: Remind me to call Mum.",
+      "original": "Please don't let me forget to buy bread.",
+      "keyword": "REMIND",
+      "template": "Please ___ to buy bread.",
       "solutions": [
-        "began at nine"
-      ]
+        "remind me"
+      ],
+      "wrongReasons": {
+        "remember me": "'Remember' is what you do yourself; to help another person, use 'remind me'.",
+        "remind to me": "'Remind' takes the person directly: 'remind me'."
+      }
     },
     {
       "id": "b1-tr-304",
@@ -5815,13 +6616,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"By\" shows a deadline.",
-      "original": "I'll finish my homework before nine o'clock.",
+      "explanation": "'By' + time means not later than that time: Please send it by Friday.",
+      "original": "I'll finish my homework at nine o'clock at the latest.",
       "keyword": "BY",
       "template": "I'll finish my homework ___ nine o'clock.",
       "solutions": [
         "by"
-      ]
+      ],
+      "wrongReasons": {
+        "until": "'Until' means the action continues up to that time; for a deadline use 'by'.",
+        "within": "'Within' needs a period like 'two hours'; before a clock time use 'by'."
+      }
     },
     {
       "id": "b1-tr-305",
@@ -5832,13 +6637,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Such a\" + adjective + noun.",
-      "original": "It was a very cold day, so we stayed indoors.",
+      "explanation": "'Such a/an' + adjective + noun + 'that' gives a result: It was such a long day that I fell asleep at eight.",
+      "original": "The film was so funny that we couldn't stop laughing.",
       "keyword": "SUCH",
-      "template": "It was ___ we stayed indoors.",
+      "template": "It was ___ we couldn't stop laughing.",
       "solutions": [
-        "such a cold day that"
-      ]
+        "such a funny film that"
+      ],
+      "wrongReasons": {
+        "so funny film that": "Before adjective + noun use 'such a', not 'so'.",
+        "such funny film that": "'Film' is singular countable, so use 'such a'."
+      }
     },
     {
       "id": "b1-tr-306",
@@ -5849,13 +6658,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The superlative expresses the highest degree.",
-      "original": "She has never met a kinder person.",
+      "explanation": "Superlative + 'has ever' + past participle means nobody else is better: He is the funniest person I have ever met.",
+      "original": "She has never met anyone kinder than Paul.",
       "keyword": "KINDEST",
-      "template": "She is the ___ she has ever met.",
+      "template": "Paul is the ___ she has ever met.",
       "solutions": [
-        "kindest person"
-      ]
+        "kindest person",
+        "kindest man"
+      ],
+      "wrongReasons": {
+        "most kind person": "'Kind' forms its superlative with -est: 'kindest'.",
+        "kinder person": "After 'the' use the superlative 'kindest'."
+      }
     },
     {
       "id": "b1-tr-307",
@@ -5866,15 +6680,19 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Few\" is used with plural countable nouns.",
-      "original": "There aren't many people in the cinema.",
+      "explanation": "'Few' + plural countable noun means not many: Few people know the answer.",
+      "original": "Not many tourists visit this village in winter.",
       "keyword": "FEW",
-      "template": "There are ___ people in the cinema.",
+      "template": "___ tourists visit this village in winter.",
       "solutions": [
-        "very few",
-        "only a few",
-        "few"
-      ]
+        "Very few",
+        "Only a few",
+        "Few"
+      ],
+      "wrongReasons": {
+        "very little": "'Little' is for uncountable nouns; 'tourists' is countable, so use 'few'.",
+        "a few": "'A few' sounds positive (some); to mean 'not many' use 'very few'."
+      }
     },
     {
       "id": "b1-tr-308",
@@ -5885,13 +6703,21 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Suggest\" is followed by a gerund.",
+      "explanation": "'Suggest' + -ing reports an idea for an activity: She suggested going for a swim.",
       "original": "\"Let's go to the beach,\" said Mark.",
       "keyword": "SUGGESTED",
       "template": "Mark ___ to the beach.",
       "solutions": [
-        "suggested going"
-      ]
+        "suggested going",
+        "suggested that they go",
+        "suggested that we go",
+        "suggested we go",
+        "suggested that we should go"
+      ],
+      "wrongReasons": {
+        "suggested to go": "'Suggest' is not followed by 'to' + verb.",
+        "suggested us going": "Do not put a person between 'suggested' and 'going' here."
+      }
     },
     {
       "id": "b1-tr-309",
@@ -5902,13 +6728,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Because of\" + noun.",
-      "original": "We didn't go out because it was raining.",
+      "explanation": "'Because of' + noun gives a reason: We stayed in because of the storm.",
+      "original": "I couldn't sleep because the neighbours were so noisy.",
       "keyword": "OF",
-      "template": "We didn't go out ___ the rain.",
+      "template": "I couldn't sleep ___ the noise from the neighbours.",
       "solutions": [
         "because of"
-      ]
+      ],
+      "wrongReasons": {
+        "because": "Before a noun use 'because of'.",
+        "of": "Use the word OF in the phrase 'because of'."
+      }
     },
     {
       "id": "b1-tr-310",
@@ -5919,13 +6749,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The noun for the person.",
-      "original": "She works in a school and teaches children.",
-      "keyword": "TEACHER",
-      "template": "She ___ in a school.",
+      "explanation": "Add -er to some verbs to make a noun for the person: manage → manager, teach → teacher.",
+      "original": "Mark is the person who manages the hotel.",
+      "keyword": "MANAGER",
+      "template": "Mark is ___ of the hotel.",
       "solutions": [
-        "is a teacher"
-      ]
+        "the manager"
+      ],
+      "wrongReasons": {
+        "the management": "'Management' is the activity or the group; the person is 'the manager'.",
+        "a manager": "There is only one person in charge, so use 'the manager'."
+      }
     },
     {
       "id": "b1-tr-311",
@@ -5936,13 +6770,19 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Third conditional: would have + past participle, if + past perfect.",
+      "explanation": "Third conditional for an unreal past: would have + past participle, if + past perfect: We would have won if it hadn't rained.",
       "original": "We didn't go to the beach because it was cold.",
       "keyword": "IF",
       "template": "We would have gone to the beach ___ cold.",
       "solutions": [
-        "if it hadn't been"
-      ]
+        "if it hadn't been",
+        "if it had not been",
+        "if it hadn't been so"
+      ],
+      "wrongReasons": {
+        "if it wasn't": "For an unreal past use the past perfect: 'if it hadn't been'.",
+        "if it wouldn't have been": "Do not use 'would' in the if-clause."
+      }
     },
     {
       "id": "b1-tr-312",
@@ -5953,13 +6793,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present continuous passive.",
-      "original": "They are building a new school.",
+      "explanation": "Present continuous passive: is/are being + past participle, for an action in progress: The car is being washed.",
+      "original": "Someone is painting our kitchen at the moment.",
       "keyword": "BEING",
-      "template": "A new school ___.",
+      "template": "Our kitchen ___ at the moment.",
       "solutions": [
-        "is being built"
-      ]
+        "is being painted"
+      ],
+      "wrongReasons": {
+        "is painting": "This is active, as if the kitchen were painting; use 'is being painted'.",
+        "is been painted": "Use 'being' for an action in progress: 'is being painted'."
+      }
     },
     {
       "id": "b1-tr-313",
@@ -5970,14 +6814,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A present regret uses \"wish + past\".",
+      "explanation": "'Wish' + past simple expresses a wish about the present: I wish you were here.",
       "original": "It's a pity she isn't here.",
       "keyword": "WISH",
       "template": "I ___ here.",
       "solutions": [
         "wish she were",
         "wish she was"
-      ]
+      ],
+      "wrongReasons": {
+        "wish she is": "After 'wish' move the tense back: 'were' or 'was'.",
+        "wish she would be": "For a present state use 'wish she were', not 'would be'."
+      }
     },
     {
       "id": "b1-tr-314",
@@ -5988,13 +6836,17 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A present regret uses \"wish + past simple\".",
+      "explanation": "'Wish' + past simple expresses a wish about the present: I wish I lived by the sea.",
       "original": "It's a pity he doesn't live nearby.",
       "keyword": "WISH",
       "template": "I ___ nearby.",
       "solutions": [
         "wish he lived"
-      ]
+      ],
+      "wrongReasons": {
+        "wish he lives": "After 'wish' move the tense back: 'lived'.",
+        "wish he would live": "For a present situation use 'wish he lived'."
+      }
     },
     {
       "id": "b1-tr-315",
@@ -6005,13 +6857,19 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Scared of\" is followed by a gerund.",
-      "original": "I think she is afraid of flying.",
+      "explanation": "'Scared of' + noun or -ing describes fear: She is scared of the dark.",
+      "original": "Spiders frighten my little brother.",
       "keyword": "SCARED",
-      "template": "She is ___ flying.",
+      "template": "My little brother is ___ spiders.",
       "solutions": [
-        "scared of"
-      ]
+        "scared of",
+        "very scared of",
+        "really scared of"
+      ],
+      "wrongReasons": {
+        "scared from": "'Scared' takes 'of', not 'from'.",
+        "scary of": "'Scary' describes the thing that frightens; for the person use 'scared'."
+      }
     },
     {
       "id": "b1-tr-316",
@@ -6022,14 +6880,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Must not\" expresses a prohibition.",
-      "original": "Smoking is not allowed here.",
+      "explanation": "'Must not / mustn't' + base form means something is not allowed: You mustn't touch the paintings.",
+      "original": "Visitors are not allowed to take photos in the museum.",
       "keyword": "MUST",
-      "template": "You ___ here.",
+      "template": "You ___ photos in the museum.",
       "solutions": [
-        "must not smoke",
-        "mustn't smoke"
-      ]
+        "must not take",
+        "mustn't take"
+      ],
+      "wrongReasons": {
+        "don't must take": "'Must' does not use 'don't'; say 'must not take'.",
+        "must take": "This means it is necessary; you need 'must not take'."
+      }
     },
     {
       "id": "b1-tr-317",
@@ -6040,13 +6902,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Both of the\" is followed by a plural noun.",
+      "explanation": "'Both of the' + plural noun means the two of them: Both of the windows are open.",
       "original": "She likes both pictures.",
       "keyword": "OF",
       "template": "She likes ___ pictures.",
       "solutions": [
         "both of the"
-      ]
+      ],
+      "wrongReasons": {
+        "both of": "You need 'the' before the noun: 'both of the pictures'.",
+        "both of a": "Use 'the' with a plural noun: 'both of the'."
+      }
     },
     {
       "id": "b1-tr-318",
@@ -6057,13 +6923,18 @@
         "verb-tenses"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The present perfect continuous links past and present.",
+      "explanation": "Present perfect continuous + 'since' for an activity that started in the past and is still going on: I've been waiting since ten.",
       "original": "I began the book last week and I am still reading it.",
       "keyword": "READING",
       "template": "I ___ the book since last week.",
       "solutions": [
-        "have been reading"
-      ]
+        "have been reading",
+        "'ve been reading"
+      ],
+      "wrongReasons": {
+        "am reading": "With 'since last week' use the present perfect continuous: 'have been reading'.",
+        "have been read": "Use the -ing form: 'have been reading'."
+      }
     },
     {
       "id": "b1-tr-319",
@@ -6074,13 +6945,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Such a\" + adjective + noun.",
+      "explanation": "'Such a/an' + adjective + noun + 'that' gives a result: It was such an easy question that everyone knew the answer.",
       "original": "The test was so easy that everyone passed.",
       "keyword": "SUCH",
       "template": "It was ___ everyone passed.",
       "solutions": [
         "such an easy test that"
-      ]
+      ],
+      "wrongReasons": {
+        "so easy test that": "Before adjective + noun use 'such an', not 'so'.",
+        "such a easy test that": "'Easy' starts with a vowel sound, so use 'an'."
+      }
     },
     {
       "id": "b1-tr-320",
@@ -6091,13 +6966,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The comparative adverb uses \"more\".",
+      "explanation": "Comparative adverbs with two or more syllables use 'more ... than': She speaks more slowly than me.",
       "original": "He doesn't drive as carefully as his wife.",
       "keyword": "MORE",
       "template": "His wife drives ___ he does.",
       "solutions": [
         "more carefully than"
-      ]
+      ],
+      "wrongReasons": {
+        "more careful than": "To describe how she drives, use the adverb 'carefully'.",
+        "carefuller than": "'Carefully' forms its comparative with 'more'."
+      }
     },
     {
       "id": "b1-tr-321",
@@ -6108,13 +6987,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Future passive: will be + past participle.",
+      "explanation": "Future passive: will be + past participle: The results will be announced tomorrow.",
       "original": "The police will question him tomorrow.",
       "keyword": "BE",
       "template": "He ___ questioned by the police tomorrow.",
       "solutions": [
         "will be"
-      ]
+      ],
+      "wrongReasons": {
+        "will": "You need 'be' for the passive: 'will be questioned'.",
+        "is going to": "Use the word given, BE, directly after 'will': 'will be'."
+      }
     },
     {
       "id": "b1-tr-322",
@@ -6125,13 +7008,18 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Give\" with the person as the indirect object.",
+      "explanation": "'Give' + person + thing; the person can come straight after the verb: She gave me some good advice.",
       "original": "I didn't get any advice from my teacher.",
       "keyword": "GIVE",
       "template": "My teacher ___ any advice.",
       "solutions": [
-        "didn't give me"
-      ]
+        "didn't give me",
+        "did not give me"
+      ],
+      "wrongReasons": {
+        "didn't give to me": "Put the person directly after 'give': 'didn't give me any advice'.",
+        "didn't gave me": "After 'didn't' use the base form 'give'."
+      }
     },
     {
       "id": "b1-tr-323",
@@ -6142,13 +7030,17 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Another\" means one more.",
+      "explanation": "'Another' means one more and is followed by a singular noun: Can I have another biscuit?",
       "original": "I want one more cup of tea.",
       "keyword": "ANOTHER",
       "template": "I want ___ tea.",
       "solutions": [
         "another cup of"
-      ]
+      ],
+      "wrongReasons": {
+        "other cup of": "'Other' needs 'an' here: 'another cup of'.",
+        "another cups of": "'Another' is followed by a singular noun: 'cup'."
+      }
     },
     {
       "id": "b1-tr-324",
@@ -6159,13 +7051,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Present passive: is + past participle.",
+      "explanation": "Present simple passive: is/are + past participle, to say what something is for: This knife is used for bread.",
       "original": "We use this room for meetings.",
       "keyword": "USED",
       "template": "This room ___ for meetings.",
       "solutions": [
         "is used"
-      ]
+      ],
+      "wrongReasons": {
+        "is using": "This is active; the room does not use anything, so say 'is used'.",
+        "used": "You need 'is' before the past participle."
+      }
     },
     {
       "id": "b1-tr-325",
@@ -6176,14 +7072,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Find out\" means to discover.",
-      "original": "I'm trying to find the answer.",
+      "explanation": "'Find out' means discover a piece of information: Can you find out where she lives?",
+      "original": "I'm trying to discover what time the museum opens.",
       "keyword": "OUT",
-      "template": "I'm trying to ___ the answer.",
+      "template": "I'm trying to ___ what time the museum opens.",
       "solutions": [
-        "find out",
-        "work out"
-      ]
+        "find out"
+      ],
+      "wrongReasons": {
+        "find": "You need the particle 'out' to mean 'discover information': 'find out'.",
+        "look out": "'Look out' means be careful; 'find out' means discover."
+      }
     },
     {
       "id": "b1-tr-326",
@@ -6194,13 +7093,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Would rather ... than\".",
+      "explanation": "'Would rather' + base form + 'than' + base form means prefer one action to another: I'd rather walk than drive.",
       "original": "I prefer swimming to cycling.",
       "keyword": "RATHER",
-      "template": "I would ___ cycling.",
+      "template": "I would ___ cycle.",
       "solutions": [
         "rather swim than"
-      ]
+      ],
+      "wrongReasons": {
+        "rather swimming than": "After 'would rather' use the base form: 'swim'.",
+        "prefer swim than": "Use the word given: 'would rather swim than'."
+      }
     },
     {
       "id": "b1-tr-327",
@@ -6211,13 +7114,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The adverb describes the verb.",
+      "explanation": "Use an adverb after a verb to say how someone does something: careless → carelessly. She speaks quietly.",
       "original": "He is not a careful driver.",
       "keyword": "CARELESSLY",
       "template": "He ___.",
       "solutions": [
         "drives carelessly"
-      ]
+      ],
+      "wrongReasons": {
+        "drives careless": "After a verb use the adverb 'carelessly'.",
+        "drives carefully": "This is the opposite; he is not careful, so use 'carelessly'."
+      }
     },
     {
       "id": "b1-tr-328",
@@ -6228,13 +7135,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Shouldn't have\" criticises a past action.",
+      "explanation": "'Shouldn't have' + past participle says a past action was a mistake: I shouldn't have eaten so much.",
       "original": "It was a mistake to leave so early.",
       "keyword": "SHOULDN'T",
       "template": "We ___ so early.",
       "solutions": [
-        "shouldn't have left"
-      ]
+        "shouldn't have left",
+        "should not have left"
+      ],
+      "wrongReasons": {
+        "shouldn't leave": "This is about the past, so use 'shouldn't have left'.",
+        "shouldn't have leaved": "'Leave' is irregular: leave, left, left."
+      }
     },
     {
       "id": "b1-tr-329",
@@ -6245,13 +7157,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "Present perfect passive: has/have been + past participle.",
+      "explanation": "Present perfect passive: has/have been + past participle: My bike has been stolen.",
       "original": "Someone has stolen my wallet.",
       "keyword": "BEEN",
       "template": "My wallet ___ stolen.",
       "solutions": [
         "has been"
-      ]
+      ],
+      "wrongReasons": {
+        "was been": "Use 'has been', not 'was been'.",
+        "have been": "'My wallet' is singular, so use 'has been'."
+      }
     },
     {
       "id": "b1-tr-330",
@@ -6262,13 +7178,19 @@
         "articles-determiners"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"The only\" is a fixed combination.",
-      "original": "Tom has no brothers or sisters.",
+      "explanation": "'The only' + noun means there is no other: She is the only girl in the team.",
+      "original": "No other student in my class speaks Japanese.",
       "keyword": "ONLY",
-      "template": "Tom is ___ in his family.",
+      "template": "I am ___ in my class who speaks Japanese.",
       "solutions": [
-        "the only child"
-      ]
+        "the only student",
+        "the only person",
+        "the only one"
+      ],
+      "wrongReasons": {
+        "an only student": "'An only child' is a fixed phrase; here use 'the only student'.",
+        "only student": "You need 'the' before 'only': 'the only student'."
+      }
     },
     {
       "id": "b1-tr-331",
@@ -6279,13 +7201,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "The past passive.",
-      "original": "Someone cleaned the room yesterday.",
-      "keyword": "CLEANED",
-      "template": "The room ___ yesterday.",
+      "explanation": "Past simple passive: was/were + past participle when we don't say who did it: The window was broken last night.",
+      "original": "Someone repaired my bike yesterday.",
+      "keyword": "REPAIRED",
+      "template": "My bike ___ yesterday.",
       "solutions": [
-        "was cleaned"
-      ]
+        "was repaired"
+      ],
+      "wrongReasons": {
+        "is repaired": "'Yesterday' is past, so use 'was'.",
+        "repaired": "You need 'was' before the past participle."
+      }
     },
     {
       "id": "b1-tr-332",
@@ -6296,13 +7222,20 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Apologise for\" is followed by a gerund.",
+      "explanation": "'Apologise for' + -ing reports what someone said sorry for: He apologised for being rude.",
       "original": "\"I'm sorry I'm late,\" said Paula.",
       "keyword": "APOLOGISED",
       "template": "Paula ___ late.",
       "solutions": [
-        "apologised for being"
-      ]
+        "apologised for being",
+        "apologized for being",
+        "apologised for arriving",
+        "apologised for coming"
+      ],
+      "wrongReasons": {
+        "apologised to be": "After 'apologise for' use the -ing form.",
+        "apologised for be": "After the preposition 'for' use 'being'."
+      }
     },
     {
       "id": "b1-tr-333",
@@ -6313,13 +7246,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A polite request becomes \"asked someone to + verb\".",
+      "explanation": "A polite request in reported speech: asked + person + to + base form: She asked me to wait.",
       "original": "\"Please sit down,\" the nurse said to me.",
       "keyword": "ASKED",
       "template": "The nurse ___ down.",
       "solutions": [
         "asked me to sit"
-      ]
+      ],
+      "wrongReasons": {
+        "asked me sit": "You need 'to' before the verb: 'asked me to sit'.",
+        "asked to me to sit": "'Ask' takes the person directly: 'asked me'."
+      }
     },
     {
       "id": "b1-tr-334",
@@ -6330,13 +7267,17 @@
         "prepositions"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Prefer X to Y\".",
-      "original": "I like football more than tennis.",
+      "explanation": "'Prefer A to B' means you like A more than B: She prefers summer to winter.",
+      "original": "I like tea more than coffee.",
       "keyword": "PREFER",
-      "template": "I ___ tennis.",
+      "template": "I ___ coffee.",
       "solutions": [
-        "prefer football to"
-      ]
+        "prefer tea to"
+      ],
+      "wrongReasons": {
+        "prefer tea than": "After 'prefer' use 'to', not 'than'.",
+        "prefer coffee to": "This reverses the meaning; you like tea more."
+      }
     },
     {
       "id": "b1-tr-335",
@@ -6347,13 +7288,18 @@
         "modal-verbs"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"Can't be\" expresses a negative deduction.",
-      "original": "I'm sure he isn't at home.",
+      "explanation": "'Can't be' means you are sure something is not true: That can't be right.",
+      "original": "I'm sure this isn't Tom's bag; his is black.",
       "keyword": "CAN'T",
-      "template": "He ___ at home.",
+      "template": "This ___ Tom's bag; his is black.",
       "solutions": [
-        "can't be"
-      ]
+        "can't be",
+        "cannot be"
+      ],
+      "wrongReasons": {
+        "mustn't be": "'Mustn't' is for rules; for a negative deduction use 'can't be'.",
+        "isn't": "Use the word given, CAN'T, to show you are sure: 'can't be'."
+      }
     },
     {
       "id": "b1-tr-336",
@@ -6364,13 +7310,18 @@
         "conditionals-wishes"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "\"If it hadn't been for\" means \"without\".",
+      "explanation": "'If it hadn't been for' + noun means 'without' in a third conditional: If it hadn't been for the map, we would have got lost.",
       "original": "Without your help, I couldn't have finished.",
       "keyword": "FOR",
       "template": "If it ___ your help, I couldn't have finished.",
       "solutions": [
-        "hadn't been for"
-      ]
+        "hadn't been for",
+        "had not been for"
+      ],
+      "wrongReasons": {
+        "wasn't for": "For a past situation use 'hadn't been for'.",
+        "hadn't been without": "The phrase is 'if it hadn't been for'."
+      }
     },
     {
       "id": "b1-tr-337",
@@ -6381,13 +7332,17 @@
         "passive-reported-speech"
       ],
       "prompt": "Complete the second sentence so that it means the same as the first. Use the word given.",
-      "explanation": "A reported question uses \"if\" and moves \"can\" to \"could\".",
+      "explanation": "In a reported yes/no question use 'if' or 'whether', and 'can' becomes 'could': \"Can you swim?\" → He asked if I could swim.",
       "original": "\"Can you help me?\" she asked him.",
       "keyword": "IF",
       "template": "She asked him ___ help her.",
       "solutions": [
         "if he could"
-      ]
+      ],
+      "wrongReasons": {
+        "if could he": "Use normal word order after 'if': 'if he could'.",
+        "if he can": "After 'asked', move 'can' back to 'could'."
+      }
     }
   ]
 }

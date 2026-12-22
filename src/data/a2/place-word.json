@@ -56,7 +56,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb: we often play.",
+      "explanation": "Adverbs of frequency go before the main verb: We often play tennis. \"Often\" can also start the sentence.",
       "word": "often",
       "tokens": [
         "We",
@@ -66,7 +66,8 @@
         "Sundays"
       ],
       "correctPositions": [
-        1
+        1,
+        0
       ]
     },
     {
@@ -78,13 +79,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Kate always watches a film.",
+      "explanation": "Adverbs of frequency go before the main verb: Kate always watches a film on Friday evenings.",
       "word": "always",
       "tokens": [
         "Kate",
         "watches",
         "a",
-        "film"
+        "film",
+        "on",
+        "Friday",
+        "evenings"
       ],
       "correctPositions": [
         1
@@ -99,12 +103,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Lily rarely finishes work.",
+      "explanation": "Adverbs of frequency go before the main verb: Lily rarely finishes work early.",
       "word": "rarely",
       "tokens": [
         "Lily",
         "finishes",
-        "work"
+        "work",
+        "early"
       ],
       "correctPositions": [
         1
@@ -119,15 +124,14 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Dan usually goes to school by bus.",
+      "explanation": "Adverbs of frequency go before the main verb: Dan usually has cereal for breakfast. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
         "Dan",
-        "goes",
-        "to",
-        "school",
-        "by",
-        "bus"
+        "has",
+        "cereal",
+        "for",
+        "breakfast"
       ],
       "correctPositions": [
         1,
@@ -143,7 +147,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: He must sometimes drive to work.",
+      "explanation": "With a modal verb, the adverb goes after the modal: He must sometimes drive to work. \"Sometimes\" can also go at the start or at the end.",
       "word": "sometimes",
       "tokens": [
         "He",
@@ -167,13 +171,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Mia can usually love chocolate.",
+      "explanation": "With a modal verb, the adverb goes after the modal: Mia can usually find a seat. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
         "Mia",
         "can",
-        "love",
-        "chocolate"
+        "find",
+        "a",
+        "seat",
+        "on",
+        "the",
+        "train"
       ],
       "correctPositions": [
         2,
@@ -189,15 +197,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Sam and I can always run to the shop.",
+      "explanation": "With a modal verb, the adverb goes after the modal: You can always call me after six.",
       "word": "always",
       "tokens": [
-        "Sam and I",
+        "You",
         "can",
-        "run",
-        "to",
-        "the",
-        "shop"
+        "call",
+        "me",
+        "after",
+        "six"
       ],
       "correctPositions": [
         2
@@ -212,7 +220,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Mark rarely washes the car.",
+      "explanation": "Adverbs of frequency go before the main verb: Mark rarely washes the car.",
       "word": "rarely",
       "tokens": [
         "Mark",
@@ -233,7 +241,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Ivan never buys bread.",
+      "explanation": "Adverbs of frequency go before the main verb: Ivan never buys bread.",
       "word": "never",
       "tokens": [
         "Ivan",
@@ -253,15 +261,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Tom and Anna rarely go to school by bus.",
+      "explanation": "Adverbs of frequency go before the main verb: Tom and Anna rarely watch TV.",
       "word": "rarely",
       "tokens": [
         "Tom and Anna",
-        "go",
-        "to",
-        "school",
-        "by",
-        "bus"
+        "watch",
+        "TV",
+        "in",
+        "the",
+        "evening"
       ],
       "correctPositions": [
         1
@@ -276,7 +284,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: My parents often listen to music.",
+      "explanation": "Adverbs of frequency go before the main verb: My parents often listen to music. \"Often\" can also start the sentence.",
       "word": "often",
       "tokens": [
         "My parents",
@@ -298,13 +306,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Paul must never like pizza.",
+      "explanation": "With a modal verb, the adverb goes after the modal: You must never swim alone.",
       "word": "never",
       "tokens": [
-        "Paul",
+        "You",
         "must",
-        "like",
-        "pizza"
+        "swim",
+        "alone",
+        "in",
+        "the",
+        "sea"
       ],
       "correctPositions": [
         2
@@ -319,7 +330,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: I am rarely on time.",
+      "explanation": "With the verb \"be\", the adverb goes after it: I am rarely on time.",
       "word": "rarely",
       "tokens": [
         "I",
@@ -340,18 +351,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Our teacher is sometimes at home.",
+      "explanation": "With the verb \"be\", the adverb goes after it: The bus is sometimes full in the morning. \"Sometimes\" can also go at the start or at the end.",
       "word": "sometimes",
       "tokens": [
-        "Our teacher",
+        "The bus",
         "is",
-        "at",
-        "home"
+        "full",
+        "in",
+        "the",
+        "morning"
       ],
       "correctPositions": [
         2,
         0,
-        4
+        6
       ]
     },
     {
@@ -363,7 +376,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Sam never swims in a pool.",
+      "explanation": "Adverbs of frequency go before the main verb: Sam never swims in a pool.",
       "word": "never",
       "tokens": [
         "Sam",
@@ -385,7 +398,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: He rarely plays football with friends.",
+      "explanation": "Adverbs of frequency go before the main verb: He rarely plays football with friends.",
       "word": "rarely",
       "tokens": [
         "He",
@@ -407,13 +420,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Eva usually rides a bike.",
+      "explanation": "Adverbs of frequency go before the main verb: Eva usually rides her bike to school. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
         "Eva",
         "rides",
-        "a",
-        "bike"
+        "her",
+        "bike",
+        "to",
+        "school"
       ],
       "correctPositions": [
         1,
@@ -429,7 +444,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Ben never sings in a choir.",
+      "explanation": "Adverbs of frequency go before the main verb: Ben never sings in a choir.",
       "word": "never",
       "tokens": [
         "Ben",
@@ -451,13 +466,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Omar sometimes wants some water.",
+      "explanation": "Adverbs of frequency go before the main verb: Omar sometimes forgets his keys. \"Sometimes\" can also go at the start or at the end.",
       "word": "sometimes",
       "tokens": [
         "Omar",
-        "wants",
-        "some",
-        "water"
+        "forgets",
+        "his",
+        "keys"
       ],
       "correctPositions": [
         1,
@@ -474,7 +489,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Lily rarely writes emails.",
+      "explanation": "Adverbs of frequency go before the main verb: Lily rarely writes emails.",
       "word": "rarely",
       "tokens": [
         "Lily",
@@ -494,7 +509,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Ben is often tired.",
+      "explanation": "With the verb \"be\", the adverb goes after it: Ben is often tired. \"Often\" can also start the sentence.",
       "word": "often",
       "tokens": [
         "Ben",
@@ -515,7 +530,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Ben always cooks rice.",
+      "explanation": "Adverbs of frequency go before the main verb: Ben always cooks rice.",
       "word": "always",
       "tokens": [
         "Ben",
@@ -535,15 +550,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Lily must usually jump on the bed.",
+      "explanation": "With a modal verb, the adverb goes after the modal: We can usually park near the station. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
-        "Lily",
-        "must",
-        "jump",
-        "on",
+        "We",
+        "can",
+        "park",
+        "near",
         "the",
-        "bed"
+        "station"
       ],
       "correctPositions": [
         2,
@@ -559,14 +574,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Ben and Lucy never work in a hospital.",
+      "explanation": "Adverbs of frequency go before the main verb: Ben and Lucy never work at weekends.",
       "word": "never",
       "tokens": [
         "Ben and Lucy",
         "work",
-        "in",
-        "a",
-        "hospital"
+        "at",
+        "weekends"
       ],
       "correctPositions": [
         1
@@ -581,7 +595,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Anna is often busy.",
+      "explanation": "With the verb \"be\", the adverb goes after it: Anna is often busy. \"Often\" can also start the sentence.",
       "word": "often",
       "tokens": [
         "Anna",
@@ -602,13 +616,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Rosa often washes the car.",
+      "explanation": "Adverbs of frequency go before the main verb: Rosa often visits her grandmother. \"Often\" can also start the sentence.",
       "word": "often",
       "tokens": [
         "Rosa",
-        "washes",
-        "the",
-        "car"
+        "visits",
+        "her",
+        "grandmother",
+        "on",
+        "Sundays"
       ],
       "correctPositions": [
         1,
@@ -624,7 +640,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Ben and Lucy usually drink milk.",
+      "explanation": "Adverbs of frequency go before the main verb: Ben and Lucy usually drink milk. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
         "Ben and Lucy",
@@ -645,7 +661,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Tom usually waits for the bus.",
+      "explanation": "Adverbs of frequency go before the main verb: Tom usually waits for the bus. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
         "Tom",
@@ -668,20 +684,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Sara should sometimes wait for the bus.",
+      "explanation": "With a modal verb, the adverb goes after the modal: You should sometimes take a break. \"Sometimes\" can also go at the start or at the end.",
       "word": "sometimes",
       "tokens": [
-        "Sara",
+        "You",
         "should",
-        "wait",
-        "for",
-        "the",
-        "bus"
+        "take",
+        "a",
+        "break"
       ],
       "correctPositions": [
         2,
         0,
-        6
+        5
       ]
     },
     {
@@ -693,7 +708,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: You are usually happy.",
+      "explanation": "With the verb \"be\", the adverb goes after it: You are usually happy. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
         "You",
@@ -714,7 +729,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Sara rarely reads a book.",
+      "explanation": "Adverbs of frequency go before the main verb: Sara rarely reads a book.",
       "word": "rarely",
       "tokens": [
         "Sara",
@@ -735,7 +750,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: The girls are always on time.",
+      "explanation": "With the verb \"be\", the adverb goes after it: The girls are always on time.",
       "word": "always",
       "tokens": [
         "The girls",
@@ -756,14 +771,14 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Lily rarely sings in a choir.",
+      "explanation": "Adverbs of frequency go before the main verb: Lily rarely sings in the shower.",
       "word": "rarely",
       "tokens": [
         "Lily",
         "sings",
         "in",
-        "a",
-        "choir"
+        "the",
+        "shower"
       ],
       "correctPositions": [
         1
@@ -778,12 +793,12 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Nina rarely buys bread.",
+      "explanation": "Adverbs of frequency go before the main verb: Nina rarely eats sweets.",
       "word": "rarely",
       "tokens": [
         "Nina",
-        "buys",
-        "bread"
+        "eats",
+        "sweets"
       ],
       "correctPositions": [
         1
@@ -798,15 +813,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Paul should never live near the sea.",
+      "explanation": "With a modal verb, the adverb goes after the modal: You should never leave your bag on the train.",
       "word": "never",
       "tokens": [
-        "Paul",
+        "You",
         "should",
-        "live",
-        "near",
+        "leave",
+        "your",
+        "bag",
+        "on",
         "the",
-        "sea"
+        "train"
       ],
       "correctPositions": [
         2
@@ -821,14 +838,13 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Hugo never needs a new bag.",
+      "explanation": "Adverbs of frequency go before the main verb: Hugo never takes the lift.",
       "word": "never",
       "tokens": [
         "Hugo",
-        "needs",
-        "a",
-        "new",
-        "bag"
+        "takes",
+        "the",
+        "lift"
       ],
       "correctPositions": [
         1
@@ -843,12 +859,14 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: My brother is never happy.",
+      "explanation": "With the verb \"be\", the adverb goes after it: My brother is never angry with me.",
       "word": "never",
       "tokens": [
         "My brother",
         "is",
-        "happy"
+        "angry",
+        "with",
+        "me"
       ],
       "correctPositions": [
         2
@@ -863,14 +881,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Anna must rarely make a cake.",
+      "explanation": "With a modal verb, the adverb goes after the modal: We can rarely see the stars in the city.",
       "word": "rarely",
       "tokens": [
-        "Anna",
-        "must",
-        "make",
-        "a",
-        "cake"
+        "We",
+        "can",
+        "see",
+        "the",
+        "stars",
+        "in",
+        "the",
+        "city"
       ],
       "correctPositions": [
         2
@@ -885,14 +906,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Ravi must never play the guitar.",
+      "explanation": "With a modal verb, the adverb goes after the modal: Children must never play near the road.",
       "word": "never",
       "tokens": [
-        "Ravi",
+        "Children",
         "must",
         "play",
+        "near",
         "the",
-        "guitar"
+        "road"
       ],
       "correctPositions": [
         2
@@ -907,7 +929,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Tom is rarely ready.",
+      "explanation": "With the verb \"be\", the adverb goes after it: Tom is rarely ready.",
       "word": "rarely",
       "tokens": [
         "Tom",
@@ -927,7 +949,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: My sister usually asks questions.",
+      "explanation": "Adverbs of frequency go before the main verb: My sister usually asks questions. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
         "My sister",
@@ -948,16 +970,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: We should usually live in a small town.",
+      "explanation": "With a modal verb, the adverb goes after the modal: I can usually finish my homework before dinner. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
-        "We",
-        "should",
-        "live",
-        "in",
-        "a",
-        "small",
-        "town"
+        "I",
+        "can",
+        "finish",
+        "my",
+        "homework",
+        "before",
+        "dinner"
       ],
       "correctPositions": [
         2,
@@ -973,12 +995,14 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Lily is always happy.",
+      "explanation": "With the verb \"be\", the adverb goes after it: Lily is always hungry after school.",
       "word": "always",
       "tokens": [
         "Lily",
         "is",
-        "happy"
+        "hungry",
+        "after",
+        "school"
       ],
       "correctPositions": [
         2
@@ -993,16 +1017,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Sam must usually sing songs.",
+      "explanation": "Adverbs of frequency go before the main verb: Sam usually takes the train to work. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
         "Sam",
-        "must",
-        "sing",
-        "songs"
+        "takes",
+        "the",
+        "train",
+        "to",
+        "work"
       ],
       "correctPositions": [
-        2,
+        1,
         0
       ]
     },
@@ -1015,13 +1041,12 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: Hugo always drives a bus.",
+      "explanation": "Adverbs of frequency go before the main verb: Hugo always drives carefully.",
       "word": "always",
       "tokens": [
         "Hugo",
         "drives",
-        "a",
-        "bus"
+        "carefully"
       ],
       "correctPositions": [
         1
@@ -1036,7 +1061,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb, but after \"be\" and after modals: My friends are never at home.",
+      "explanation": "With the verb \"be\", the adverb goes after it: My friends are never at home.",
       "word": "never",
       "tokens": [
         "My friends",
@@ -1057,14 +1082,16 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Zoe must not listen to music.",
+      "explanation": "\"Not\" goes after the modal verb: You must not (mustn't) listen to music in class.",
       "word": "not",
       "tokens": [
-        "Zoe",
+        "You",
         "must",
         "listen",
         "to",
-        "music"
+        "music",
+        "in",
+        "class"
       ],
       "correctPositions": [
         2
@@ -1079,13 +1106,14 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Dan can not ask questions.",
+      "explanation": "\"Not\" goes after the modal verb: Dan can not ride a bike. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "Dan",
         "can",
-        "ask",
-        "questions"
+        "ride",
+        "a",
+        "bike"
       ],
       "correctPositions": [
         2
@@ -1100,7 +1128,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Maya can not drive a bus.",
+      "explanation": "\"Not\" goes after the modal verb: Maya can not drive a bus. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "Maya",
@@ -1122,13 +1150,16 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: You should not speak French.",
+      "explanation": "\"Not\" goes after the modal verb: You should not (shouldn't) speak loudly in the library.",
       "word": "not",
       "tokens": [
         "You",
         "should",
         "speak",
-        "French"
+        "loudly",
+        "in",
+        "the",
+        "library"
       ],
       "correctPositions": [
         2
@@ -1143,15 +1174,17 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Zoe should not want a new phone.",
+      "explanation": "\"Not\" goes after the modal verb: Zoe should not (shouldn't) spend all her money on clothes.",
       "word": "not",
       "tokens": [
         "Zoe",
         "should",
-        "want",
-        "a",
-        "new",
-        "phone"
+        "spend",
+        "all",
+        "her",
+        "money",
+        "on",
+        "clothes"
       ],
       "correctPositions": [
         2
@@ -1166,14 +1199,15 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: The children should not know the answer.",
+      "explanation": "\"Not\" goes after the modal verb: The children should not (shouldn't) play near the river.",
       "word": "not",
       "tokens": [
         "The children",
         "should",
-        "know",
+        "play",
+        "near",
         "the",
-        "answer"
+        "river"
       ],
       "correctPositions": [
         2
@@ -1188,14 +1222,14 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Mark must not know the answer.",
+      "explanation": "\"Not\" goes after the modal verb: Mark must not (mustn't) forget his passport.",
       "word": "not",
       "tokens": [
         "Mark",
         "must",
-        "know",
-        "the",
-        "answer"
+        "forget",
+        "his",
+        "passport"
       ],
       "correctPositions": [
         2
@@ -1210,15 +1244,15 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Paul should not want a new phone.",
+      "explanation": "\"Not\" goes after the modal verb: Paul should not (shouldn't) drink so much coffee.",
       "word": "not",
       "tokens": [
         "Paul",
         "should",
-        "want",
-        "a",
-        "new",
-        "phone"
+        "drink",
+        "so",
+        "much",
+        "coffee"
       ],
       "correctPositions": [
         2
@@ -1233,14 +1267,16 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Paul should not call a friend.",
+      "explanation": "\"Not\" goes after the modal verb: Paul should not (shouldn't) call his friend so late.",
       "word": "not",
       "tokens": [
         "Paul",
         "should",
         "call",
-        "a",
-        "friend"
+        "his",
+        "friend",
+        "so",
+        "late"
       ],
       "correctPositions": [
         2
@@ -1255,14 +1291,16 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Ben and Lucy can not help the teacher.",
+      "explanation": "\"Not\" goes after the modal verb: Ben and Lucy can not come today. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "Ben and Lucy",
         "can",
-        "help",
+        "come",
+        "to",
         "the",
-        "teacher"
+        "meeting",
+        "today"
       ],
       "correctPositions": [
         2
@@ -1277,15 +1315,16 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Ivan should not play football with friends.",
+      "explanation": "\"Not\" goes after the modal verb: Ivan should not (shouldn't) play football in the house.",
       "word": "not",
       "tokens": [
         "Ivan",
         "should",
         "play",
         "football",
-        "with",
-        "friends"
+        "in",
+        "the",
+        "house"
       ],
       "correctPositions": [
         2
@@ -1300,13 +1339,16 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Kate should not love music.",
+      "explanation": "\"Not\" goes after the modal verb: Kate should not (shouldn't) go to bed so late.",
       "word": "not",
       "tokens": [
         "Kate",
         "should",
-        "love",
-        "music"
+        "go",
+        "to",
+        "bed",
+        "so",
+        "late"
       ],
       "correctPositions": [
         2
@@ -1321,14 +1363,15 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: My brother must not help the teacher.",
+      "explanation": "\"Not\" goes after the modal verb: My brother must not (mustn't) eat sweets before dinner.",
       "word": "not",
       "tokens": [
         "My brother",
         "must",
-        "help",
-        "the",
-        "teacher"
+        "eat",
+        "sweets",
+        "before",
+        "dinner"
       ],
       "correctPositions": [
         2
@@ -1343,7 +1386,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Sara can not paint pictures.",
+      "explanation": "\"Not\" goes after the modal verb: Sara can not paint pictures. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "Sara",
@@ -1364,14 +1407,16 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: The girls must not walk to work.",
+      "explanation": "\"Not\" goes after the modal verb: The girls must not (mustn't) walk home alone at night.",
       "word": "not",
       "tokens": [
         "The girls",
         "must",
         "walk",
-        "to",
-        "work"
+        "home",
+        "alone",
+        "at",
+        "night"
       ],
       "correctPositions": [
         2
@@ -1386,14 +1431,16 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: You must not eat an apple.",
+      "explanation": "\"Not\" goes after the modal verb: You must not (mustn't) eat food in the classroom.",
       "word": "not",
       "tokens": [
         "You",
         "must",
         "eat",
-        "an",
-        "apple"
+        "food",
+        "in",
+        "the",
+        "classroom"
       ],
       "correctPositions": [
         2
@@ -1408,7 +1455,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: I can not sleep on the sofa.",
+      "explanation": "\"Not\" goes after the modal verb: I can not sleep on the sofa. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "I",
@@ -1431,14 +1478,16 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: My friends should not want some water.",
+      "explanation": "\"Not\" goes after the modal verb: My friends should not (shouldn't) swim after a big meal.",
       "word": "not",
       "tokens": [
         "My friends",
         "should",
-        "want",
-        "some",
-        "water"
+        "swim",
+        "after",
+        "a",
+        "big",
+        "meal"
       ],
       "correctPositions": [
         2
@@ -1453,7 +1502,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: My brother can not swim in the sea.",
+      "explanation": "\"Not\" goes after the modal verb: My brother can not swim in the sea. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "My brother",
@@ -1476,7 +1525,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: My father can not cook rice.",
+      "explanation": "\"Not\" goes after the modal verb: My father can not cook rice. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "My father",
@@ -1497,7 +1546,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: The boys must not sleep on the sofa.",
+      "explanation": "\"Not\" goes after the modal verb: The boys must not (mustn't) sleep on the sofa.",
       "word": "not",
       "tokens": [
         "The boys",
@@ -1520,7 +1569,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Kate can not watch TV.",
+      "explanation": "\"Not\" goes after the modal verb: Kate can not watch TV. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "Kate",
@@ -1541,7 +1590,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: She can not walk in the park.",
+      "explanation": "\"Not\" goes after the modal verb: She can not walk in the park. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "She",
@@ -1564,14 +1613,15 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: The boys can not drive to work.",
+      "explanation": "\"Not\" goes after the modal verb: The boys can not stay out after ten. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "The boys",
         "can",
-        "drive",
-        "to",
-        "work"
+        "stay",
+        "out",
+        "after",
+        "ten"
       ],
       "correctPositions": [
         2
@@ -1586,14 +1636,14 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Maya should not wash the car.",
+      "explanation": "\"Not\" goes after the modal verb: Maya should not (shouldn't) carry heavy bags.",
       "word": "not",
       "tokens": [
         "Maya",
         "should",
-        "wash",
-        "the",
-        "car"
+        "carry",
+        "heavy",
+        "bags"
       ],
       "correctPositions": [
         2
@@ -1608,7 +1658,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: Tom must not drink milk.",
+      "explanation": "\"Not\" goes after the modal verb: Tom must not (mustn't) drink milk.",
       "word": "not",
       "tokens": [
         "Tom",
@@ -1629,15 +1679,14 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"not\" goes after the modal verb: My friends can not need a new bag.",
+      "explanation": "\"Not\" goes after the modal verb: My friends can not find the hotel. We usually write \"cannot\" or \"can't\".",
       "word": "not",
       "tokens": [
         "My friends",
         "can",
-        "need",
-        "a",
-        "new",
-        "bag"
+        "find",
+        "the",
+        "hotel"
       ],
       "correctPositions": [
         2
@@ -1652,7 +1701,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": Maya did not wear a red dress.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: Maya did not (didn't) wear a red dress.",
       "word": "not",
       "tokens": [
         "Maya",
@@ -1675,7 +1724,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": My mother did not know the answer.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: My mother did not (didn't) know the answer.",
       "word": "not",
       "tokens": [
         "My mother",
@@ -1692,20 +1741,19 @@
       "id": "a2-pw-078",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Lily ever ride a horse?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Has Lily ever ridden a horse?",
       "word": "ever",
       "tokens": [
-        "Did",
+        "Has",
         "Lily",
-        "ride",
+        "ridden",
         "a",
-        "horse",
-        "yesterday"
+        "horse"
       ],
       "correctPositions": [
         2
@@ -1715,21 +1763,20 @@
       "id": "a2-pw-079",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Jack ever know the answer?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Have you ever met a famous person?",
       "word": "ever",
       "tokens": [
-        "Did",
-        "Jack",
-        "know",
-        "the",
-        "answer",
-        "last",
-        "year"
+        "Have",
+        "you",
+        "met",
+        "a",
+        "famous",
+        "person"
       ],
       "correctPositions": [
         2
@@ -1739,23 +1786,18 @@
       "id": "a2-pw-080",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did our teacher ever have a big lunch?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Have your parents ever visited London?",
       "word": "ever",
       "tokens": [
-        "Did",
-        "our teacher",
-        "have",
-        "a",
-        "big",
-        "lunch",
-        "two",
-        "days",
-        "ago"
+        "Have",
+        "your parents",
+        "visited",
+        "London"
       ],
       "correctPositions": [
         2
@@ -1770,7 +1812,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": Lily did not watch a film.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: Lily did not (didn't) watch a film.",
       "word": "not",
       "tokens": [
         "Lily",
@@ -1792,13 +1834,13 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": You did not help a friend.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: You did not (didn't) help your friend.",
       "word": "not",
       "tokens": [
         "You",
         "did",
         "help",
-        "a",
+        "your",
         "friend"
       ],
       "correctPositions": [
@@ -1814,7 +1856,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": The boys did not sing a song.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: The boys did not (didn't) sing a song.",
       "word": "not",
       "tokens": [
         "The boys",
@@ -1836,7 +1878,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": Dan did not send a letter.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: Dan did not (didn't) send a letter.",
       "word": "not",
       "tokens": [
         "Dan",
@@ -1853,21 +1895,21 @@
       "id": "a2-pw-085",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Omar ever find a wallet?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Has Omar ever found money in the street?",
       "word": "ever",
       "tokens": [
-        "Did",
+        "Has",
         "Omar",
-        "find",
-        "a",
-        "wallet",
-        "last",
-        "year"
+        "found",
+        "money",
+        "in",
+        "the",
+        "street"
       ],
       "correctPositions": [
         2
@@ -1877,23 +1919,25 @@
       "id": "a2-pw-086",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "past-simple",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Omar ever decide to stay at home?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Did you ever play in the snow when you were a child?",
       "word": "ever",
       "tokens": [
         "Did",
-        "Omar",
-        "decide",
-        "to",
-        "stay",
-        "at",
-        "home",
+        "you",
+        "play",
         "in",
-        "2019"
+        "the",
+        "snow",
+        "when",
+        "you",
+        "were",
+        "a",
+        "child"
       ],
       "correctPositions": [
         2
@@ -1908,14 +1952,16 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": Paul did not know the answer.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: Paul did not (didn't) hear the alarm.",
       "word": "not",
       "tokens": [
         "Paul",
         "did",
-        "know",
+        "hear",
         "the",
-        "answer"
+        "alarm",
+        "this",
+        "morning"
       ],
       "correctPositions": [
         2
@@ -1925,22 +1971,19 @@
       "id": "a2-pw-088",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did he ever think about the problem?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Have you ever tried Japanese food?",
       "word": "ever",
       "tokens": [
-        "Did",
-        "he",
-        "think",
-        "about",
-        "the",
-        "problem",
-        "last",
-        "night"
+        "Have",
+        "you",
+        "tried",
+        "Japanese",
+        "food"
       ],
       "correctPositions": [
         2
@@ -1950,22 +1993,20 @@
       "id": "a2-pw-089",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Emma ever stay at a hotel?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Has Emma ever stayed in a hotel?",
       "word": "ever",
       "tokens": [
-        "Did",
+        "Has",
         "Emma",
-        "stay",
-        "at",
+        "stayed",
+        "in",
         "a",
-        "hotel",
-        "last",
-        "year"
+        "hotel"
       ],
       "correctPositions": [
         2
@@ -1975,21 +2016,19 @@
       "id": "a2-pw-090",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Lily ever send a letter?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Have you ever sent a postcard?",
       "word": "ever",
       "tokens": [
-        "Did",
-        "Lily",
-        "send",
+        "Have",
+        "you",
+        "sent",
         "a",
-        "letter",
-        "last",
-        "year"
+        "postcard"
       ],
       "correctPositions": [
         2
@@ -2004,7 +2043,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": They did not work in a shop.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: They did not (didn't) work in a shop.",
       "word": "not",
       "tokens": [
         "They",
@@ -2022,22 +2061,20 @@
       "id": "a2-pw-092",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Mark ever send a letter?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Has Mark ever been late for work?",
       "word": "ever",
       "tokens": [
-        "Did",
+        "Has",
         "Mark",
-        "send",
-        "a",
-        "letter",
-        "two",
-        "days",
-        "ago"
+        "been",
+        "late",
+        "for",
+        "work"
       ],
       "correctPositions": [
         2
@@ -2047,22 +2084,23 @@
       "id": "a2-pw-093",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "past-simple",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Lucy ever walk to the park?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Did Lucy ever walk to school when she was little?",
       "word": "ever",
       "tokens": [
         "Did",
         "Lucy",
         "walk",
         "to",
-        "the",
-        "park",
-        "in",
-        "2019"
+        "school",
+        "when",
+        "she",
+        "was",
+        "little"
       ],
       "correctPositions": [
         2
@@ -2072,21 +2110,19 @@
       "id": "a2-pw-094",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did the children ever ask a question?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Have the children ever seen the sea?",
       "word": "ever",
       "tokens": [
-        "Did",
+        "Have",
         "the children",
-        "ask",
-        "a",
-        "question",
-        "this",
-        "morning"
+        "seen",
+        "the",
+        "sea"
       ],
       "correctPositions": [
         2
@@ -2096,22 +2132,20 @@
       "id": "a2-pw-095",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Ben ever sit on the sofa?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Have you ever slept in a tent?",
       "word": "ever",
       "tokens": [
-        "Did",
-        "Ben",
-        "sit",
-        "on",
-        "the",
-        "sofa",
+        "Have",
+        "you",
+        "slept",
         "in",
-        "2019"
+        "a",
+        "tent"
       ],
       "correctPositions": [
         2
@@ -2126,7 +2160,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": Tom did not clean the kitchen.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: Tom did not (didn't) clean the kitchen.",
       "word": "not",
       "tokens": [
         "Tom",
@@ -2143,22 +2177,20 @@
       "id": "a2-pw-097",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Anna ever think about the problem?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Has Anna ever cooked dinner for you?",
       "word": "ever",
       "tokens": [
-        "Did",
+        "Has",
         "Anna",
-        "think",
-        "about",
-        "the",
-        "problem",
-        "last",
-        "weekend"
+        "cooked",
+        "dinner",
+        "for",
+        "you"
       ],
       "correctPositions": [
         2
@@ -2168,22 +2200,19 @@
       "id": "a2-pw-098",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did my brother ever arrive at the station?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Has your brother ever missed a train?",
       "word": "ever",
       "tokens": [
-        "Did",
-        "my brother",
-        "arrive",
-        "at",
-        "the",
-        "station",
-        "last",
-        "night"
+        "Has",
+        "your brother",
+        "missed",
+        "a",
+        "train"
       ],
       "correctPositions": [
         2
@@ -2198,14 +2227,14 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": My parents did not build a small house.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: My parents did not (didn't) sell their old house.",
       "word": "not",
       "tokens": [
         "My parents",
         "did",
-        "build",
-        "a",
-        "small",
+        "sell",
+        "their",
+        "old",
         "house"
       ],
       "correctPositions": [
@@ -2216,22 +2245,19 @@
       "id": "a2-pw-100",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Ben and Lucy ever drink orange juice?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Have Ben and Lucy ever eaten Indian food?",
       "word": "ever",
       "tokens": [
-        "Did",
+        "Have",
         "Ben and Lucy",
-        "drink",
-        "orange",
-        "juice",
-        "two",
-        "days",
-        "ago"
+        "eaten",
+        "Indian",
+        "food"
       ],
       "correctPositions": [
         2
@@ -2241,21 +2267,19 @@
       "id": "a2-pw-101",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Paul ever hear a strange noise?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Have you ever heard this song?",
       "word": "ever",
       "tokens": [
-        "Did",
-        "Paul",
-        "hear",
-        "a",
-        "strange",
-        "noise",
-        "yesterday"
+        "Have",
+        "you",
+        "heard",
+        "this",
+        "song"
       ],
       "correctPositions": [
         2
@@ -2270,7 +2294,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": Leo did not ride a horse.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: Leo did not (didn't) ride a horse.",
       "word": "not",
       "tokens": [
         "Leo",
@@ -2292,7 +2316,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a past negative \"not\" goes after \"did\": Sara did not speak to the manager.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\" and the verb stays in the base form: Sara did not (didn't) speak to the manager.",
       "word": "not",
       "tokens": [
         "Sara",
@@ -2310,21 +2334,20 @@
       "id": "a2-pw-104",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Zoe ever speak to the manager?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Has Zoe ever spoken to the manager?",
       "word": "ever",
       "tokens": [
-        "Did",
+        "Has",
         "Zoe",
-        "speak",
+        "spoken",
         "to",
         "the",
-        "manager",
-        "yesterday"
+        "manager"
       ],
       "correctPositions": [
         2
@@ -2334,21 +2357,19 @@
       "id": "a2-pw-105",
       "type": "place-word",
       "level": "A2",
-      "topic": "past-negative",
+      "topic": "present-perfect",
       "topics": [
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In a question \"ever\" goes after the subject: Did Mark ever lose the keys?",
+      "explanation": "In questions, \"ever\" goes after the subject and before the main verb: Have you ever lost your keys?",
       "word": "ever",
       "tokens": [
-        "Did",
-        "Mark",
-        "lose",
-        "the",
-        "keys",
-        "last",
-        "night"
+        "Have",
+        "you",
+        "lost",
+        "your",
+        "keys"
       ],
       "correctPositions": [
         2
@@ -2431,18 +2452,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"much\" makes a comparison stronger and goes before the comparative: This road is much bigger than that road.",
+      "explanation": "\"Much\" makes a comparison stronger and goes before the comparative: This road is much wider than that road.",
       "word": "much",
       "tokens": [
-        "This road",
+        "This",
+        "road",
         "is",
-        "bigger",
+        "wider",
         "than",
         "that",
         "road"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -2454,16 +2476,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"far\" makes a comparison stronger and goes before the comparative: The red car is far cleaner than the blue car.",
+      "explanation": "\"Far\" makes a comparison stronger and goes before the comparative: The train is far faster than the bus.",
       "word": "far",
       "tokens": [
-        "The red car",
+        "The train",
         "is",
-        "cleaner",
+        "faster",
         "than",
         "the",
-        "blue",
-        "car"
+        "bus"
       ],
       "correctPositions": [
         2
@@ -2478,18 +2499,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"much\" makes a comparison stronger and goes before the comparative: My phone is much easier than your phone.",
+      "explanation": "\"Much\" makes a comparison stronger and goes before the comparative: This exercise is much easier than the last one.",
       "word": "much",
       "tokens": [
-        "My phone",
+        "This",
+        "exercise",
         "is",
         "easier",
         "than",
-        "your",
-        "phone"
+        "the",
+        "last",
+        "one"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -2525,18 +2548,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"much\" makes a comparison stronger and goes before the comparative: My phone is much later than your phone.",
+      "explanation": "\"Much\" makes a comparison stronger and goes before the comparative: My train leaves much later than yours.",
       "word": "much",
       "tokens": [
-        "My phone",
-        "is",
+        "My",
+        "train",
+        "leaves",
         "later",
         "than",
-        "your",
-        "phone"
+        "yours"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -2570,18 +2593,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"far\" makes a comparison stronger and goes before the comparative: This book is far bigger than that book.",
+      "explanation": "\"Far\" makes a comparison stronger and goes before the comparative: This bag is far heavier than that bag.",
       "word": "far",
       "tokens": [
-        "This book",
+        "This",
+        "bag",
         "is",
-        "bigger",
+        "heavier",
         "than",
         "that",
-        "book"
+        "bag"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -2616,18 +2640,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"much\" makes a comparison stronger and goes before the comparative: My phone is much wider than your phone.",
+      "explanation": "\"Much\" makes a comparison stronger and goes before the comparative: My phone is much newer than your phone.",
       "word": "much",
       "tokens": [
-        "My phone",
+        "My",
+        "phone",
         "is",
-        "wider",
+        "newer",
         "than",
         "your",
         "phone"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -2662,18 +2687,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"much\" makes a comparison stronger and goes before the comparative: This shop is much wider than that shop.",
+      "explanation": "\"Much\" makes a comparison stronger and goes before the comparative: This shop is much busier than that shop.",
       "word": "much",
       "tokens": [
-        "This shop",
+        "This",
+        "shop",
         "is",
-        "wider",
+        "busier",
         "than",
         "that",
         "shop"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -2685,18 +2711,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"much\" makes a comparison stronger and goes before the comparative: My room is much cheaper than your room.",
+      "explanation": "\"Much\" makes a comparison stronger and goes before the comparative: My room is much smaller than your room.",
       "word": "much",
       "tokens": [
-        "My room",
+        "My",
+        "room",
         "is",
-        "cheaper",
+        "smaller",
         "than",
         "your",
         "room"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -2708,15 +2735,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"far\" makes a comparison stronger and goes before the comparative: Nina is far more patient than Tom.",
+      "explanation": "\"Far\" makes a comparison stronger and goes before \"more + adjective\": Tom is far more careful than his brother.",
       "word": "far",
       "tokens": [
-        "Nina",
+        "Tom",
         "is",
         "more",
-        "patient",
+        "careful",
         "than",
-        "Tom"
+        "his",
+        "brother"
       ],
       "correctPositions": [
         2
@@ -2731,18 +2759,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"much\" makes a comparison stronger and goes before the comparative: This film is much quieter than that film.",
+      "explanation": "\"Much\" makes a comparison stronger and goes before the comparative: This film is much funnier than that film.",
       "word": "much",
       "tokens": [
-        "This film",
+        "This",
+        "film",
         "is",
-        "quieter",
+        "funnier",
         "than",
         "that",
         "film"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -2754,19 +2783,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"much\" makes a comparison stronger and goes before the comparative: This shop is much more difficult than that shop.",
+      "explanation": "\"Much\" makes a comparison stronger and goes before \"more + adjective\": This test is much more difficult than the last test.",
       "word": "much",
       "tokens": [
-        "This shop",
+        "This",
+        "test",
         "is",
         "more",
         "difficult",
         "than",
-        "that",
-        "shop"
+        "the",
+        "last",
+        "test"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -2778,16 +2809,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"far\" makes a comparison stronger and goes before the comparative: This film is far more famous than that film.",
+      "explanation": "\"Far\" makes a comparison stronger and goes before the comparative: Summer is far hotter than spring here.",
       "word": "far",
       "tokens": [
-        "This film",
+        "Summer",
         "is",
-        "more",
-        "famous",
+        "hotter",
         "than",
-        "that",
-        "film"
+        "spring",
+        "here"
       ],
       "correctPositions": [
         2
@@ -2802,19 +2832,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"much\" makes a comparison stronger and goes before the comparative: The red car is much worse than the blue car.",
+      "explanation": "\"Much\" makes a comparison stronger and goes before the comparative: My new flat is much quieter than my old flat.",
       "word": "much",
       "tokens": [
-        "The red car",
+        "My",
+        "new",
+        "flat",
         "is",
-        "worse",
+        "quieter",
         "than",
-        "the",
-        "blue",
-        "car"
+        "my",
+        "old",
+        "flat"
       ],
       "correctPositions": [
-        2
+        4
       ]
     },
     {
@@ -2849,15 +2881,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Are there any biscuits in my bag?",
+      "explanation": "In questions, \"any\" goes before the noun: Are there any biscuits in the cupboard?",
       "word": "any",
       "tokens": [
         "Are",
         "there",
         "biscuits",
         "in",
-        "my",
-        "bag"
+        "the",
+        "cupboard"
       ],
       "correctPositions": [
         2
@@ -2872,15 +2904,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In negative sentences \"any\" goes before the noun: There aren't any shoes in the fridge.",
+      "explanation": "In negative sentences, \"any\" goes before the noun: There aren't any chairs in the garden.",
       "word": "any",
       "tokens": [
         "There",
         "aren't",
-        "shoes",
+        "chairs",
         "in",
         "the",
-        "fridge"
+        "garden"
       ],
       "correctPositions": [
         2
@@ -2918,15 +2950,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In negative sentences \"any\" goes before the noun: There isn't any salad on the shelf.",
+      "explanation": "In negative sentences, \"any\" goes before the noun: There isn't any salad in the fridge.",
       "word": "any",
       "tokens": [
         "There",
         "isn't",
         "salad",
-        "on",
+        "in",
         "the",
-        "shelf"
+        "fridge"
       ],
       "correctPositions": [
         2
@@ -2964,15 +2996,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In negative sentences \"any\" goes before the noun: There isn't any music on the shelf.",
+      "explanation": "In negative sentences, \"any\" goes before the noun: There isn't any bread in the cupboard.",
       "word": "any",
       "tokens": [
         "There",
         "isn't",
-        "music",
-        "on",
+        "bread",
+        "in",
         "the",
-        "shelf"
+        "cupboard"
       ],
       "correctPositions": [
         2
@@ -3010,15 +3042,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In positive sentences \"some\" goes before the noun: There is some salt in my bag.",
+      "explanation": "In positive sentences, \"some\" goes before the noun: There is some salt on the table.",
       "word": "some",
       "tokens": [
         "There",
         "is",
         "salt",
-        "in",
-        "my",
-        "bag"
+        "on",
+        "the",
+        "table"
       ],
       "correctPositions": [
         2
@@ -3056,15 +3088,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Are there any friends in the kitchen?",
+      "explanation": "In questions, \"any\" goes before the noun: Are there any shops near your house?",
       "word": "any",
       "tokens": [
         "Are",
         "there",
-        "friends",
-        "in",
-        "the",
-        "kitchen"
+        "shops",
+        "near",
+        "your",
+        "house"
       ],
       "correctPositions": [
         2
@@ -3079,15 +3111,16 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Are there any cars on the table?",
+      "explanation": "In questions, \"any\" goes before the noun: Are there any cars in the car park?",
       "word": "any",
       "tokens": [
         "Are",
         "there",
         "cars",
-        "on",
+        "in",
         "the",
-        "table"
+        "car",
+        "park"
       ],
       "correctPositions": [
         2
@@ -3102,15 +3135,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Are there any pens in the kitchen?",
+      "explanation": "In questions, \"any\" goes before the noun: Are there any pens in your bag?",
       "word": "any",
       "tokens": [
         "Are",
         "there",
         "pens",
         "in",
-        "the",
-        "kitchen"
+        "your",
+        "bag"
       ],
       "correctPositions": [
         2
@@ -3125,15 +3158,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Is there any music in the fridge?",
+      "explanation": "In questions, \"any\" goes before the noun: Is there any music at the party?",
       "word": "any",
       "tokens": [
         "Is",
         "there",
         "music",
-        "in",
+        "at",
         "the",
-        "fridge"
+        "party"
       ],
       "correctPositions": [
         2
@@ -3148,18 +3181,19 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Are there any oranges on the table?",
+      "explanation": "In questions, \"any\" goes before the noun: Did you buy any oranges at the market?",
       "word": "any",
       "tokens": [
-        "Are",
-        "there",
+        "Did",
+        "you",
+        "buy",
         "oranges",
-        "on",
+        "at",
         "the",
-        "table"
+        "market"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -3194,15 +3228,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In negative sentences \"any\" goes before the noun: There isn't any tea in my bag.",
+      "explanation": "In negative sentences, \"any\" goes before the noun: There isn't any sugar in my tea.",
       "word": "any",
       "tokens": [
         "There",
         "isn't",
-        "tea",
+        "sugar",
         "in",
         "my",
-        "bag"
+        "tea"
       ],
       "correctPositions": [
         2
@@ -3217,15 +3251,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Is there any money in the kitchen?",
+      "explanation": "In questions, \"any\" goes before the noun: Is there any money in your wallet?",
       "word": "any",
       "tokens": [
         "Is",
         "there",
         "money",
         "in",
-        "the",
-        "kitchen"
+        "your",
+        "wallet"
       ],
       "correctPositions": [
         2
@@ -3240,7 +3274,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Are there any students in the kitchen?",
+      "explanation": "In questions, \"any\" goes before the noun: Are there any students in the classroom?",
       "word": "any",
       "tokens": [
         "Are",
@@ -3248,7 +3282,7 @@
         "students",
         "in",
         "the",
-        "kitchen"
+        "classroom"
       ],
       "correctPositions": [
         2
@@ -3263,18 +3297,20 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In negative sentences \"any\" goes before the noun: There isn't any coffee in the kitchen.",
+      "explanation": "In negative sentences, \"any\" goes before the noun: We haven't got any coffee.",
       "word": "any",
       "tokens": [
-        "There",
-        "isn't",
-        "coffee",
-        "in",
-        "the",
-        "kitchen"
+        "We",
+        "haven't",
+        "got",
+        "coffee,",
+        "so",
+        "let's",
+        "buy",
+        "some"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -3286,12 +3322,12 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Are there any cups on the shelf?",
+      "explanation": "In questions, \"any\" goes before the noun: Are there any glasses on the shelf?",
       "word": "any",
       "tokens": [
         "Are",
         "there",
-        "cups",
+        "glasses",
         "on",
         "the",
         "shelf"
@@ -3309,15 +3345,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In positive sentences \"some\" goes before the noun: There are some eggs in my bag.",
+      "explanation": "In positive sentences, \"some\" goes before the noun: There are some eggs in the fridge.",
       "word": "some",
       "tokens": [
         "There",
         "are",
         "eggs",
         "in",
-        "my",
-        "bag"
+        "the",
+        "fridge"
       ],
       "correctPositions": [
         2
@@ -3332,15 +3368,15 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In negative sentences \"any\" goes before the noun: There isn't any cheese in the kitchen.",
+      "explanation": "In negative sentences, \"any\" goes before the noun: There isn't any cheese on my pizza.",
       "word": "any",
       "tokens": [
         "There",
         "isn't",
         "cheese",
-        "in",
-        "the",
-        "kitchen"
+        "on",
+        "my",
+        "pizza"
       ],
       "correctPositions": [
         2
@@ -3378,18 +3414,18 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In questions \"any\" goes before the noun: Are there any chairs on the table?",
+      "explanation": "In questions, \"any\" goes before the noun: Do you have any brothers or sisters?",
       "word": "any",
       "tokens": [
-        "Are",
-        "there",
-        "chairs",
-        "on",
-        "the",
-        "table"
+        "Do",
+        "you",
+        "have",
+        "brothers",
+        "or",
+        "sisters"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -3401,7 +3437,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An object pronoun follows the verb.",
+      "explanation": "An object pronoun (me, him, them) goes right after the verb: I saw them yesterday.",
       "word": "them",
       "tokens": [
         "I",
@@ -3421,7 +3457,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A\" is used before a singular noun.",
+      "explanation": "\"A\" goes before a singular noun, and before its adjective: She bought a new coat.",
       "word": "a",
       "tokens": [
         "She",
@@ -3442,7 +3478,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A present simple question needs \"does\".",
+      "explanation": "Present simple questions with he, she or it start with \"Does\": Does she play the piano?",
       "word": "Does",
       "tokens": [
         "she",
@@ -3463,7 +3499,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "After \"thank you\" we use \"for + gerund\".",
+      "explanation": "We say \"thank you for\" + verb-ing: Thank you for helping me.",
       "word": "for",
       "tokens": [
         "Thank",
@@ -3484,7 +3520,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Look for\" means to search.",
+      "explanation": "\"Look for\" means \"try to find\": I'm looking for my keys.",
       "word": "for",
       "tokens": [
         "I'm",
@@ -3505,7 +3541,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The adverb goes between \"have\" and the participle.",
+      "explanation": "In the present perfect, \"never\" goes between \"have\" and the past participle: I have never seen him.",
       "word": "never",
       "tokens": [
         "I",
@@ -3526,7 +3562,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Go for a walk\" is the fixed expression.",
+      "explanation": "We say \"go for a walk\": We go for a walk every evening.",
       "word": "for",
       "tokens": [
         "We",
@@ -3549,7 +3585,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency usually go before the main verb.",
+      "explanation": "Adverbs of frequency go before the main verb: I always eat breakfast at seven.",
       "word": "always",
       "tokens": [
         "I",
@@ -3571,8 +3607,8 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb.",
-      "word": "often",
+      "explanation": "\"Also\" goes before the main verb: My sister also goes to the gym. \"Too\" goes at the end: My sister goes to the gym too.",
+      "word": "also",
       "tokens": [
         "My",
         "sister",
@@ -3594,7 +3630,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Put on\" means to wear clothes.",
+      "explanation": "\"Put on\" means to start wearing clothes. \"On\" can go before or after the noun: Put on your coat. / Put your coat on.",
       "word": "on",
       "tokens": [
         "Put",
@@ -3615,7 +3651,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A lot of\" is the fixed expression.",
+      "explanation": "We say \"a lot of\" before a noun: A lot of people came.",
       "word": "of",
       "tokens": [
         "A",
@@ -3636,7 +3672,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"An\" is used before a vowel sound.",
+      "explanation": "We use \"an\" before a vowel sound, and it goes before the adjective: an interesting book.",
       "word": "an",
       "tokens": [
         "It's",
@@ -3656,7 +3692,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In\" is used for the workplace.",
+      "explanation": "We use \"in\" for the building where someone works: He works in a bank.",
       "word": "in",
       "tokens": [
         "He",
@@ -3677,16 +3713,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Any\" is used in negative sentences.",
+      "explanation": "\"Any\" can be a pronoun with no noun after it. In negative sentences it replaces the noun: there wasn't any (cake) left.",
       "word": "any",
       "tokens": [
         "I",
-        "haven't",
-        "got",
-        "money"
+        "wanted",
+        "some",
+        "cake,",
+        "but",
+        "there",
+        "wasn't",
+        "left"
       ],
       "correctPositions": [
-        3
+        7
       ]
     },
     {
@@ -3698,7 +3738,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Stay in bed\" is the fixed expression.",
+      "explanation": "We say \"stay in bed\": I always stay in bed on Sundays.",
       "word": "in",
       "tokens": [
         "I",
@@ -3721,7 +3761,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Take off\" means to remove clothes.",
+      "explanation": "\"Take off\" means to remove clothes. \"Off\" can go before or after the noun: Take off your shoes. / Take your shoes off.",
       "word": "off",
       "tokens": [
         "Take",
@@ -3746,7 +3786,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"As ... as\" needs \"as\" before the adjective.",
+      "explanation": "To say two things are the same, we use \"as + adjective + as\": He is as tall as me.",
       "word": "as",
       "tokens": [
         "He",
@@ -3768,7 +3808,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency usually go after the modal.",
+      "explanation": "With a modal verb, the adverb goes after the modal: I can always trust her.",
       "word": "always",
       "tokens": [
         "I",
@@ -3789,7 +3829,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Pick up\" means to lift.",
+      "explanation": "\"Pick up the phone\" means answer it. \"Up\" can go before or after the noun: pick up the phone / pick the phone up.",
       "word": "up",
       "tokens": [
         "Please",
@@ -3798,7 +3838,8 @@
         "phone"
       ],
       "correctPositions": [
-        2
+        2,
+        4
       ]
     },
     {
@@ -3810,7 +3851,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Need\" is followed by \"to + verb\".",
+      "explanation": "\"Need\" is followed by \"to + verb\": He needs to buy a new phone.",
       "word": "to",
       "tokens": [
         "He",
@@ -3833,7 +3874,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go after \"be\".",
+      "explanation": "With the verb \"be\", the adverb goes after it: She is always late.",
       "word": "always",
       "tokens": [
         "She",
@@ -3853,7 +3894,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An offer starts with \"would\".",
+      "explanation": "We make offers with \"Would you like...?\": Would you like some tea?",
       "word": "Would",
       "tokens": [
         "you",
@@ -3874,7 +3915,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"An\" is used before a vowel sound.",
+      "explanation": "We use \"an\" before a vowel sound: She works as an engineer.",
       "word": "an",
       "tokens": [
         "She",
@@ -3895,7 +3936,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Still\" goes after \"be\".",
+      "explanation": "\"Still\" goes after \"be\" and before the -ing verb: She is still sleeping.",
       "word": "still",
       "tokens": [
         "She",
@@ -3915,7 +3956,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An object pronoun follows the verb.",
+      "explanation": "With \"give\", the person (me, him, her) comes right after the verb: Give me the book, please.",
       "word": "me",
       "tokens": [
         "Give",
@@ -3936,7 +3977,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Wake up\" means to stop sleeping.",
+      "explanation": "\"Wake up\" means to stop sleeping: Wake up quickly!",
       "word": "up",
       "tokens": [
         "Wake",
@@ -3957,7 +3998,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Interested in\".",
+      "explanation": "\"Interested\" is followed by \"in\": She is interested in music.",
       "word": "in",
       "tokens": [
         "She",
@@ -3978,7 +4019,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "We use \"the\" with musical instruments.",
+      "explanation": "We use \"the\" with musical instruments after \"play\": I play the guitar.",
       "word": "the",
       "tokens": [
         "I",
@@ -4000,7 +4041,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In\" is used with areas.",
+      "explanation": "We use \"in\" with areas of a town or city: He lives in the city centre.",
       "word": "in",
       "tokens": [
         "He",
@@ -4022,7 +4063,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Turn off\" means to stop a light or machine.",
+      "explanation": "\"Turn off\" means to stop a light or machine. \"Off\" can go before or after the noun: turn off the light / turn the light off.",
       "word": "off",
       "tokens": [
         "Please",
@@ -4044,7 +4085,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"For\" is used with a period.",
+      "explanation": "We use \"for\" with a period of time: I've been here for two hours.",
       "word": "for",
       "tokens": [
         "I've",
@@ -4066,7 +4107,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A\" goes before the adjective and noun.",
+      "explanation": "\"A\" goes before the whole phrase \"very good singer\": He is a very good singer.",
       "word": "a",
       "tokens": [
         "He",
@@ -4076,7 +4117,7 @@
         "singer"
       ],
       "correctPositions": [
-        4
+        2
       ]
     },
     {
@@ -4088,15 +4129,16 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Yet\" goes at the end of a question.",
+      "explanation": "\"Yet\" goes at the end of a present perfect question: Has the bus arrived yet?",
       "word": "yet",
       "tokens": [
-        "Have",
-        "you",
-        "finished"
+        "Has",
+        "the",
+        "bus",
+        "arrived"
       ],
       "correctPositions": [
-        3
+        4
       ]
     },
     {
@@ -4108,7 +4150,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"By\" is used with transport.",
+      "explanation": "We use \"by\" with transport: by bus, by car, by train.",
       "word": "by",
       "tokens": [
         "We",
@@ -4130,7 +4172,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Very\" goes before an adjective.",
+      "explanation": "\"Very\" goes before an adjective: The film was very good.",
       "word": "very",
       "tokens": [
         "The",
@@ -4151,7 +4193,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used for something both people know.",
+      "explanation": "We use \"the\" for something both people know: Please close the door.",
       "word": "the",
       "tokens": [
         "Please",
@@ -4171,13 +4213,13 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Interested in\" needs the preposition \"in\".",
-      "word": "in",
+      "explanation": "After a preposition like \"before\", we use verb-ing: Wash your hands before eating.",
+      "word": "before",
       "tokens": [
-        "He",
-        "is",
-        "interested",
-        "sport"
+        "Wash",
+        "your",
+        "hands",
+        "eating"
       ],
       "correctPositions": [
         3
@@ -4192,7 +4234,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Arrive at\" a small place.",
+      "explanation": "We say \"arrive at\" a building or place: We arrived at the station.",
       "word": "at",
       "tokens": [
         "We",
@@ -4215,15 +4257,17 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A modal comes before the main verb.",
+      "explanation": "A modal verb goes before the main verb: My brother can swim very fast.",
       "word": "can",
       "tokens": [
-        "I",
-        "help",
-        "you"
+        "My",
+        "brother",
+        "swim",
+        "very",
+        "fast"
       ],
       "correctPositions": [
-        1
+        2
       ]
     },
     {
@@ -4235,7 +4279,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used with the cinema as a place.",
+      "explanation": "We say \"go to the cinema\": We went to the cinema yesterday.",
       "word": "the",
       "tokens": [
         "We",
@@ -4257,7 +4301,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Wait\" is followed by \"for\" before the person or thing you expect.",
+      "explanation": "\"Wait\" is followed by \"for\" before the person or thing: I'm waiting for my friend.",
       "word": "for",
       "tokens": [
         "I'm",
@@ -4278,7 +4322,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb.",
+      "explanation": "Adverbs of frequency go before the main verb: We sometimes go to the beach. \"Sometimes\" can also go at the start or at the end.",
       "word": "sometimes",
       "tokens": [
         "We",
@@ -4288,7 +4332,9 @@
         "beach"
       ],
       "correctPositions": [
-        1
+        1,
+        0,
+        5
       ]
     },
     {
@@ -4300,7 +4346,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Come from\" shows where a person or thing originates.",
+      "explanation": "We say \"come from\" a country: They come from Mexico.",
       "word": "from",
       "tokens": [
         "They",
@@ -4320,7 +4366,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A possessive adjective comes before a noun.",
+      "explanation": "A possessive adjective (my, your, their) goes before a noun: They love their dog.",
       "word": "their",
       "tokens": [
         "They",
@@ -4340,12 +4386,14 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go after \"be\".",
+      "explanation": "In the present perfect, \"always\" goes between \"have\" and the past participle: I have always wanted a dog.",
       "word": "always",
       "tokens": [
-        "He",
-        "is",
-        "happy"
+        "I",
+        "have",
+        "wanted",
+        "a",
+        "dog"
       ],
       "correctPositions": [
         2
@@ -4360,7 +4408,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"More\" goes before a long adjective.",
+      "explanation": "With long adjectives, we put \"more\" before the adjective: This book is more interesting.",
       "word": "more",
       "tokens": [
         "This",
@@ -4381,7 +4429,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"To\" shows direction.",
+      "explanation": "After \"go\", we use \"to\" for the place: I'm going to the dentist.",
       "word": "to",
       "tokens": [
         "I'm",
@@ -4402,7 +4450,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Anyone\" is used in questions.",
+      "explanation": "We use \"anyone\" in questions, after \"Is there\": Is there anyone in the garden?",
       "word": "anyone",
       "tokens": [
         "Is",
@@ -4424,7 +4472,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Interested in + gerund\".",
+      "explanation": "\"Interested in\" is followed by verb-ing: He is interested in learning Chinese.",
       "word": "in",
       "tokens": [
         "He",
@@ -4446,7 +4494,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Opposite\" means facing.",
+      "explanation": "\"Opposite\" means \"on the other side, facing\": The bank is opposite the post office.",
       "word": "opposite",
       "tokens": [
         "The",
@@ -4469,7 +4517,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Very much\" goes after the object.",
+      "explanation": "\"Much\" usually goes at the end, after the object: I don't like it much. It means \"not a lot\". \"I don't much like it\" is also correct.",
       "word": "much",
       "tokens": [
         "I",
@@ -4478,7 +4526,8 @@
         "it"
       ],
       "correctPositions": [
-        4
+        4,
+        2
       ]
     },
     {
@@ -4490,7 +4539,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "After \"want\" we use \"to + verb\".",
+      "explanation": "After \"want\", we use \"to + verb\": I want to go home.",
       "word": "to",
       "tokens": [
         "I",
@@ -4511,7 +4560,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"At home\" is a fixed expression.",
+      "explanation": "We say \"at home\" (no \"the\"): She is at home now.",
       "word": "at",
       "tokens": [
         "She",
@@ -4532,7 +4581,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"How much\" asks about uncountable quantity.",
+      "explanation": "\"How much\" asks about uncountable nouns: How much money do you have?",
       "word": "much",
       "tokens": [
         "How",
@@ -4554,7 +4603,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Don't have to\" means it is not necessary.",
+      "explanation": "\"Don't have to\" means it is not necessary: You don't have to wear a uniform.",
       "word": "don't",
       "tokens": [
         "You",
@@ -4579,7 +4628,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Should\" gives advice.",
+      "explanation": "We use \"should\" + verb to give advice: You should see a doctor.",
       "word": "should",
       "tokens": [
         "You",
@@ -4600,7 +4649,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A superlative needs \"the\".",
+      "explanation": "We use \"the\" before a superlative: He is the oldest in the family.",
       "word": "the",
       "tokens": [
         "He",
@@ -4623,7 +4672,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Ever\" goes between the subject and the participle.",
+      "explanation": "In questions, \"ever\" goes after the subject and before the past participle: Have you ever been to Italy?",
       "word": "ever",
       "tokens": [
         "Have",
@@ -4645,7 +4694,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Too\" goes before an adjective.",
+      "explanation": "\"Too\" goes before an adjective and means \"more than is OK\": It is too cold to go out.",
       "word": "too",
       "tokens": [
         "It",
@@ -4668,7 +4717,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Although\" introduces a contrast.",
+      "explanation": "\"Although\" starts a clause with a surprising contrast: Although it was cold, we went swimming.",
       "word": "Although",
       "tokens": [
         "it",
@@ -4691,12 +4740,16 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb.",
+      "explanation": "Adverbs of frequency go before the main verb, also in the past: We rarely went out when we were students.",
       "word": "rarely",
       "tokens": [
-        "He",
-        "eats",
-        "meat"
+        "We",
+        "went",
+        "out",
+        "when",
+        "we",
+        "were",
+        "students"
       ],
       "correctPositions": [
         1
@@ -4711,7 +4764,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Very\" goes before an adjective.",
+      "explanation": "\"Very\" goes before an adjective: The soup is very hot.",
       "word": "very",
       "tokens": [
         "The",
@@ -4732,7 +4785,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A question starts with the modal.",
+      "explanation": "In a question, the modal comes before the subject: Can you help me, please?",
       "word": "Can",
       "tokens": [
         "you",
@@ -4753,12 +4806,13 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used with musical instruments.",
-      "word": "the",
+      "explanation": "We say \"on the phone\" when someone is talking on it: She is on the phone.",
+      "word": "on",
       "tokens": [
         "She",
-        "plays",
-        "piano"
+        "is",
+        "the",
+        "phone"
       ],
       "correctPositions": [
         2
@@ -4773,14 +4827,14 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"How much\" asks about uncountable nouns.",
+      "explanation": "\"How much\" asks about price: How much does this bag cost?",
       "word": "much",
       "tokens": [
         "How",
-        "milk",
-        "do",
-        "you",
-        "want"
+        "does",
+        "this",
+        "bag",
+        "cost"
       ],
       "correctPositions": [
         1
@@ -4795,7 +4849,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Must\" expresses a rule.",
+      "explanation": "\"Must\" + verb expresses a rule: You must wear a seat belt.",
       "word": "must",
       "tokens": [
         "You",
@@ -4817,7 +4871,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The past simple negative needs \"didn't\".",
+      "explanation": "In the past simple negative, \"didn't\" goes before the base verb: He didn't come to school.",
       "word": "didn't",
       "tokens": [
         "He",
@@ -4839,7 +4893,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In\" is used with towns.",
+      "explanation": "We use \"in\" with towns and cities: I was born in a small town.",
       "word": "in",
       "tokens": [
         "I",
@@ -4862,7 +4916,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"How many\" asks about countable quantity.",
+      "explanation": "\"How many\" asks about plural nouns: How many people came?",
       "word": "many",
       "tokens": [
         "How",
@@ -4882,13 +4936,15 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Too\" goes before an adjective.",
+      "explanation": "\"Too\" goes before an adjective and means \"more than is OK\": The coffee is too hot to drink.",
       "word": "too",
       "tokens": [
         "The",
         "coffee",
         "is",
-        "hot"
+        "hot",
+        "to",
+        "drink"
       ],
       "correctPositions": [
         3
@@ -4903,7 +4959,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The adjective \"good\" is followed by \"at\" for a skill.",
+      "explanation": "We say \"good at\" something: He is good at tennis.",
       "word": "at",
       "tokens": [
         "He",
@@ -4924,7 +4980,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Will\" is used for decisions and predictions.",
+      "explanation": "\"Will\" goes before the base verb for decisions and promises: I will help you tomorrow.",
       "word": "will",
       "tokens": [
         "I",
@@ -4945,7 +5001,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Tired of + gerund\".",
+      "explanation": "\"Tired of\" + verb-ing means you don't want to do it any more: I'm tired of waiting.",
       "word": "of",
       "tokens": [
         "I'm",
@@ -4965,7 +5021,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"So\" introduces a result.",
+      "explanation": "\"So\" starts the result: It was raining, so we took an umbrella.",
       "word": "so",
       "tokens": [
         "It",
@@ -4989,7 +5045,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"And\" joins items in a list.",
+      "explanation": "\"And\" joins two things: some bread and some milk.",
       "word": "and",
       "tokens": [
         "I",
@@ -5012,19 +5068,21 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go after \"be\".",
-      "word": "usually",
+      "explanation": "In negative sentences we use \"either\" at the end, not \"too\": Tom doesn't like it either.",
+      "word": "either",
       "tokens": [
-        "He",
-        "is",
-        "at",
-        "home",
-        "in",
-        "the",
-        "evening"
+        "I",
+        "don't",
+        "like",
+        "fish,",
+        "and",
+        "Tom",
+        "doesn't",
+        "like",
+        "it"
       ],
       "correctPositions": [
-        2
+        9
       ]
     },
     {
@@ -5036,7 +5094,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A superlative needs \"the\".",
+      "explanation": "We use \"the\" before a superlative: He is the tallest boy in our class.",
       "word": "the",
       "tokens": [
         "He",
@@ -5060,7 +5118,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"At\" is used for places like airports.",
+      "explanation": "We say \"arrive at\" a place like an airport, not \"arrive to\": We arrived at the airport.",
       "word": "at",
       "tokens": [
         "We",
@@ -5083,7 +5141,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb.",
+      "explanation": "Adverbs of frequency go before the main verb: She never goes to the gym.",
       "word": "never",
       "tokens": [
         "She",
@@ -5105,7 +5163,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On\" is used with days.",
+      "explanation": "We use \"on\" with days: on Tuesday.",
       "word": "on",
       "tokens": [
         "I'll",
@@ -5126,7 +5184,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"At\" is used with clock times.",
+      "explanation": "We use \"at\" with clock times: at seven o'clock.",
       "word": "at",
       "tokens": [
         "I",
@@ -5148,7 +5206,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On\" is used with days.",
+      "explanation": "We use \"on\" with days: on Monday.",
       "word": "on",
       "tokens": [
         "We",
@@ -5170,7 +5228,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A\" goes before the adjective phrase.",
+      "explanation": "\"A\" goes before the whole phrase \"very big house\": He has a very big house.",
       "word": "a",
       "tokens": [
         "He",
@@ -5192,7 +5250,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Some\" is used in offers.",
+      "explanation": "We use \"some\" in offers: Would you like some milk?",
       "word": "some",
       "tokens": [
         "Would",
@@ -5213,7 +5271,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Who\" refers to a person.",
+      "explanation": "\"Who\" goes right after the person it describes: The man who lives next door is a dentist.",
       "word": "who",
       "tokens": [
         "The",
@@ -5238,7 +5296,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Not\" follows the modal.",
+      "explanation": "\"Not\" goes after the modal verb: You should not (shouldn't) eat too much.",
       "word": "not",
       "tokens": [
         "You",
@@ -5260,7 +5318,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Go to bed\" is the fixed expression.",
+      "explanation": "We say \"go to bed\": I go to bed at ten.",
       "word": "to",
       "tokens": [
         "I",
@@ -5282,7 +5340,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Look after\" means to take care of.",
+      "explanation": "\"Look after\" means \"take care of\": She looks after her grandmother.",
       "word": "after",
       "tokens": [
         "She",
@@ -5303,7 +5361,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The adjective \"afraid\" is followed by the preposition \"of\".",
+      "explanation": "\"Afraid\" is followed by \"of\": I'm afraid of spiders.",
       "word": "of",
       "tokens": [
         "I'm",
@@ -5323,7 +5381,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used for specific lights.",
+      "explanation": "We use \"the\" for specific things we both know: switch off the lights.",
       "word": "the",
       "tokens": [
         "Don't",
@@ -5346,7 +5404,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb.",
+      "explanation": "Adverbs of frequency go before the main verb: I usually get up at seven. \"Usually\" can also start the sentence.",
       "word": "usually",
       "tokens": [
         "I",
@@ -5356,7 +5414,8 @@
         "seven"
       ],
       "correctPositions": [
-        1
+        1,
+        0
       ]
     },
     {
@@ -5368,16 +5427,18 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"To\" shows direction.",
+      "explanation": "We say \"explain something to someone\", not \"explain me\": Can you explain this word to me?",
       "word": "to",
       "tokens": [
-        "I'm",
-        "going",
-        "the",
-        "market"
+        "Can",
+        "you",
+        "explain",
+        "this",
+        "word",
+        "me"
       ],
       "correctPositions": [
-        2
+        5
       ]
     },
     {
@@ -5389,7 +5450,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hope\" is followed by \"to + verb\".",
+      "explanation": "\"Hope\" is followed by \"to + verb\": We hope to see you soon.",
       "word": "to",
       "tokens": [
         "We",
@@ -5411,7 +5472,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Enough\" goes after an adjective.",
+      "explanation": "\"Enough\" goes after an adjective: The room is big enough.",
       "word": "enough",
       "tokens": [
         "The",
@@ -5432,7 +5493,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Look\" is followed by \"at\" when you direct your eyes to something.",
+      "explanation": "We say \"look at\" something: She is looking at the stars.",
       "word": "at",
       "tokens": [
         "She",
@@ -5454,7 +5515,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In\" is used with months.",
+      "explanation": "We use \"in\" with months: in March.",
       "word": "in",
       "tokens": [
         "My",
@@ -5475,7 +5536,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The present continuous needs \"are\".",
+      "explanation": "The present continuous is \"be + verb-ing\": They are playing football.",
       "word": "are",
       "tokens": [
         "They",
@@ -5495,7 +5556,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used with \"news\".",
+      "explanation": "We say \"the news\": I like to watch the news.",
       "word": "the",
       "tokens": [
         "I",
@@ -5517,7 +5578,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Most\" goes before a long adjective.",
+      "explanation": "With long adjectives, the superlative is \"the most + adjective\": the most intelligent boy.",
       "word": "most",
       "tokens": [
         "He",
@@ -5539,7 +5600,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Mine\" is a possessive pronoun.",
+      "explanation": "\"Mine\" is a possessive pronoun and can end the sentence: This book is mine.",
       "word": "mine",
       "tokens": [
         "This",
@@ -5559,7 +5620,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Because\" introduces a reason.",
+      "explanation": "\"Because\" starts the reason: I stayed at home because it was raining.",
       "word": "because",
       "tokens": [
         "I",
@@ -5583,7 +5644,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Which\" refers to a thing.",
+      "explanation": "\"Which\" goes right after the thing it describes: The book which I read was great.",
       "word": "which",
       "tokens": [
         "The",
@@ -5606,7 +5667,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used for specific dishes.",
+      "explanation": "We use \"the\" for specific things: Please wash the dishes after dinner.",
       "word": "the",
       "tokens": [
         "Please",
@@ -5628,12 +5689,14 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Thanks for + gerund\".",
+      "explanation": "We say \"thanks for\" + noun: Thanks for the lovely birthday card.",
       "word": "for",
       "tokens": [
         "Thanks",
-        "helping",
-        "me"
+        "the",
+        "lovely",
+        "birthday",
+        "card"
       ],
       "correctPositions": [
         1
@@ -5648,7 +5711,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"How many\" asks about plural nouns.",
+      "explanation": "\"How many\" asks about plural nouns: How many friends do you have?",
       "word": "many",
       "tokens": [
         "How",
@@ -5670,7 +5733,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Where\" refers to a place.",
+      "explanation": "\"Where\" goes after a place: This is the hotel where we stayed.",
       "word": "where",
       "tokens": [
         "This",
@@ -5693,7 +5756,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The past continuous needs \"was\".",
+      "explanation": "The past continuous is \"was/were + verb-ing\": He was sleeping when I called.",
       "word": "was",
       "tokens": [
         "He",
@@ -5715,7 +5778,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Yet\" goes at the end of a question.",
+      "explanation": "\"Yet\" goes at the end of a present perfect question: Have you finished your homework yet?",
       "word": "yet",
       "tokens": [
         "Have",
@@ -5737,7 +5800,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A\" goes before the noun.",
+      "explanation": "We say \"take a shower\": I take a shower every morning.",
       "word": "a",
       "tokens": [
         "I",
@@ -5759,7 +5822,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Very\" goes before an adverb.",
+      "explanation": "\"Very\" goes before an adverb: She speaks very well.",
       "word": "very",
       "tokens": [
         "She",
@@ -5779,7 +5842,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Many\" is used in negatives with plural nouns.",
+      "explanation": "We use \"many\" with plural nouns in negative sentences: There weren't many people.",
       "word": "many",
       "tokens": [
         "There",
@@ -5799,7 +5862,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Behind\" means at the back of.",
+      "explanation": "\"Behind\" means \"at the back of\": The dog is behind the sofa.",
       "word": "behind",
       "tokens": [
         "The",
@@ -5821,7 +5884,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Eat out\" means to eat at a restaurant.",
+      "explanation": "\"Eat out\" means \"eat at a restaurant\": We sometimes eat out on Fridays.",
       "word": "out",
       "tokens": [
         "We",
@@ -5843,7 +5906,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Wake up\" means to stop sleeping.",
+      "explanation": "With a pronoun (me, him, it), \"up\" goes after the pronoun: It wakes me up, not \"wakes up me\".",
       "word": "up",
       "tokens": [
         "My",
@@ -5855,7 +5918,7 @@
         "seven"
       ],
       "correctPositions": [
-        4
+        5
       ]
     },
     {
@@ -5867,7 +5930,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"An\" goes before a vowel sound.",
+      "explanation": "We use \"an\" before a vowel sound: She is an architect.",
       "word": "an",
       "tokens": [
         "She",
@@ -5887,7 +5950,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An adjective is followed by \"to + verb\".",
+      "explanation": "After an adjective like \"difficult\", we use \"to + verb\": It's difficult to understand him.",
       "word": "to",
       "tokens": [
         "It's",
@@ -5908,7 +5971,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Just\" goes between \"has\" and the participle.",
+      "explanation": "\"Just\" goes between \"has\" and the past participle: She has just arrived.",
       "word": "just",
       "tokens": [
         "She",
@@ -5928,7 +5991,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Decide\" is followed by \"to + verb\".",
+      "explanation": "\"Decide\" is followed by \"to + verb\": She decided to stay at home.",
       "word": "to",
       "tokens": [
         "She",
@@ -5950,7 +6013,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In\" is used with cities.",
+      "explanation": "We use \"in\" with cities: He lives in London.",
       "word": "in",
       "tokens": [
         "He",
@@ -5970,15 +6033,17 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On\" is used with days.",
+      "explanation": "We use \"on\" with dates: The concert is on 12 June.",
       "word": "on",
       "tokens": [
-        "We",
-        "meet",
-        "Monday"
+        "The",
+        "concert",
+        "is",
+        "12",
+        "June"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -5990,7 +6055,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Good at + gerund\".",
+      "explanation": "\"Good at\" is followed by verb-ing: She is good at drawing.",
       "word": "at",
       "tokens": [
         "She",
@@ -6011,7 +6076,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"At\" shows a point.",
+      "explanation": "We use \"at\" for a point or place: at the bus stop.",
       "word": "at",
       "tokens": [
         "She",
@@ -6033,7 +6098,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"While\" is used for simultaneous actions.",
+      "explanation": "\"While\" joins two actions that happen at the same time: While I was reading, my brother was playing.",
       "word": "while",
       "tokens": [
         "I",
@@ -6045,6 +6110,7 @@
         "playing"
       ],
       "correctPositions": [
+        0,
         3
       ]
     },
@@ -6057,16 +6123,20 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In\" is used with cities.",
+      "explanation": "We use \"in\" with places like a park: in the park.",
       "word": "in",
       "tokens": [
-        "My",
-        "brother",
-        "lives",
-        "London"
+        "There",
+        "are",
+        "a",
+        "lot",
+        "of",
+        "people",
+        "the",
+        "park"
       ],
       "correctPositions": [
-        3
+        6
       ]
     },
     {
@@ -6078,13 +6148,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Too\" goes before an adjective.",
+      "explanation": "\"Too\" goes before an adjective and means \"more than is OK\": The bag is too heavy to carry.",
       "word": "too",
       "tokens": [
         "The",
         "bag",
         "is",
-        "heavy"
+        "heavy",
+        "to",
+        "carry"
       ],
       "correctPositions": [
         3
@@ -6099,7 +6171,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"An\" is used before a vowel sound.",
+      "explanation": "We use \"an\" before a vowel sound: an apple.",
       "word": "an",
       "tokens": [
         "He",
@@ -6121,7 +6193,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"For\" is followed by a period.",
+      "explanation": "We use \"for\" with a period of time: for ten years.",
       "word": "for",
       "tokens": [
         "I",
@@ -6144,7 +6216,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used for a specific lesson.",
+      "explanation": "We use \"the\" for a specific thing: What time is the lesson?",
       "word": "the",
       "tokens": [
         "What",
@@ -6165,17 +6237,17 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A\" goes before the adjective phrase \"very honest\".",
+      "explanation": "We say \"once a week\" (one time every week): I go swimming once a week.",
       "word": "a",
       "tokens": [
-        "He",
-        "is",
-        "very",
-        "honest",
-        "man"
+        "I",
+        "go",
+        "swimming",
+        "once",
+        "week"
       ],
       "correctPositions": [
-        2
+        4
       ]
     },
     {
@@ -6187,13 +6259,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Any\" is used in negative sentences.",
-      "word": "any",
+      "explanation": "We use \"anything\" in negative sentences: I didn't buy anything.",
+      "word": "anything",
       "tokens": [
         "I",
-        "don't",
-        "have",
-        "money"
+        "didn't",
+        "buy",
+        "at",
+        "the",
+        "shop"
       ],
       "correctPositions": [
         3
@@ -6208,7 +6282,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Plan\" is followed by \"to + verb\".",
+      "explanation": "\"Plan\" is followed by \"to + verb\": They plan to visit Rome.",
       "word": "to",
       "tokens": [
         "They",
@@ -6229,7 +6303,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Mustn't\" shows a prohibition.",
+      "explanation": "\"Mustn't\" + verb means it is not allowed: You mustn't talk in the library.",
       "word": "mustn't",
       "tokens": [
         "You",
@@ -6251,7 +6325,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Talk\" is followed by \"about\" before the topic.",
+      "explanation": "We say \"talk about\" a topic: We are talking about the exam.",
       "word": "about",
       "tokens": [
         "We",
@@ -6273,7 +6347,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A\" is used before a singular noun.",
+      "explanation": "We use \"a\" before a singular noun: a glass of water.",
       "word": "a",
       "tokens": [
         "Can",
@@ -6296,7 +6370,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The past continuous needs \"were\".",
+      "explanation": "The past continuous is \"was/were + verb-ing\": We were watching TV at nine.",
       "word": "were",
       "tokens": [
         "We",
@@ -6318,13 +6392,14 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Want\" is followed by \"to + verb\".",
+      "explanation": "\"Forget\" is followed by \"to + verb\": We forgot to lock the door.",
       "word": "to",
       "tokens": [
-        "I",
-        "want",
-        "learn",
-        "Spanish"
+        "We",
+        "forgot",
+        "lock",
+        "the",
+        "door"
       ],
       "correctPositions": [
         2
@@ -6339,7 +6414,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Run out of\" means to have none left.",
+      "explanation": "\"Run out of\" means \"have no more\": We ran out of milk.",
       "word": "out",
       "tokens": [
         "We",
@@ -6360,17 +6435,19 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Look after\" means to take care of.",
+      "explanation": "\"Look after\" means \"take care of\": Can you look after my cat?",
       "word": "after",
       "tokens": [
-        "She",
-        "looks",
-        "her",
-        "little",
-        "brother"
+        "Can",
+        "you",
+        "look",
+        "my",
+        "cat",
+        "this",
+        "weekend"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -6382,7 +6459,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Much\" is used in negatives with uncountable nouns.",
+      "explanation": "We use \"much\" with uncountable nouns in negative sentences: There isn't much milk left.",
       "word": "much",
       "tokens": [
         "There",
@@ -6403,7 +6480,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The present perfect needs \"have\".",
+      "explanation": "The present perfect is \"have/has + past participle\": I have never been to Spain.",
       "word": "have",
       "tokens": [
         "I",
@@ -6425,15 +6502,18 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Good at\" is used for skills.",
+      "explanation": "We say \"at the weekend\": What do you do at the weekend?",
       "word": "at",
       "tokens": [
-        "I'm",
-        "good",
-        "maths"
+        "What",
+        "do",
+        "you",
+        "do",
+        "the",
+        "weekend"
       ],
       "correctPositions": [
-        2
+        4
       ]
     },
     {
@@ -6445,7 +6525,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The present continuous needs \"is\".",
+      "explanation": "The present continuous is \"be + verb-ing\": She is reading a book now.",
       "word": "is",
       "tokens": [
         "She",
@@ -6467,7 +6547,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The present perfect needs \"has\".",
+      "explanation": "The present perfect is \"has/have + past participle\": She has finished her homework.",
       "word": "has",
       "tokens": [
         "She",
@@ -6488,7 +6568,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Find out\" means to discover.",
+      "explanation": "\"Find out\" means \"discover\": I need to find out how it works.",
       "word": "out",
       "tokens": [
         "I",
@@ -6512,7 +6592,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Between\" is used for two things.",
+      "explanation": "We use \"between\" with two things: between the school and the park.",
       "word": "between",
       "tokens": [
         "The",
@@ -6537,12 +6617,16 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Wait\" is followed by \"for\" before the person or thing you expect.",
+      "explanation": "\"Wait\" is followed by \"for\": We waited for the bus.",
       "word": "for",
       "tokens": [
-        "I'm",
-        "waiting",
-        "you"
+        "We",
+        "waited",
+        "the",
+        "bus",
+        "for",
+        "twenty",
+        "minutes"
       ],
       "correctPositions": [
         2
@@ -6557,7 +6641,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Quite\" goes before an adjective.",
+      "explanation": "\"Quite\" goes before an adjective: He is quite tall.",
       "word": "quite",
       "tokens": [
         "He",
@@ -6577,7 +6661,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Next to\" means beside.",
+      "explanation": "\"Next to\" means \"beside\": Sit next to me, please.",
       "word": "next",
       "tokens": [
         "Sit",
@@ -6598,7 +6682,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Have to\" expresses obligation.",
+      "explanation": "\"Have to\" + verb means it is necessary: You have to pay to enter the museum.",
       "word": "have",
       "tokens": [
         "You",
@@ -6622,7 +6706,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "After a modal verb, \"not\" comes before the main verb.",
+      "explanation": "\"Not\" goes after the modal verb: You must not (mustn't) park here.",
       "word": "not",
       "tokens": [
         "You",
@@ -6643,7 +6727,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"But\" shows a contrast.",
+      "explanation": "\"But\" joins two opposite ideas: I like tea but I don't like coffee.",
       "word": "but",
       "tokens": [
         "I",
@@ -6667,7 +6751,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Learn\" is followed by \"to + verb\".",
+      "explanation": "\"Learn\" is followed by \"to + verb\": She learned to swim.",
       "word": "to",
       "tokens": [
         "She",
@@ -6691,14 +6775,14 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In\" is used with towns.",
+      "explanation": "We say \"arrive in\" a city or country, but \"arrive at\" a building: We arrived in Paris.",
       "word": "in",
       "tokens": [
-        "She",
-        "lives",
-        "a",
-        "small",
-        "town"
+        "We",
+        "arrived",
+        "Paris",
+        "at",
+        "night"
       ],
       "correctPositions": [
         2
@@ -6713,16 +6797,22 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb.",
+      "explanation": "Adverbs of frequency go before the main verb, also in the past: We often played in the garden. \"Often\" can also start the sentence.",
       "word": "often",
       "tokens": [
-        "They",
-        "visit",
-        "their",
-        "grandparents"
+        "We",
+        "played",
+        "in",
+        "the",
+        "garden",
+        "when",
+        "we",
+        "were",
+        "children"
       ],
       "correctPositions": [
-        1
+        1,
+        0
       ]
     },
     {
@@ -6734,13 +6824,14 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Want\" is followed by \"to + verb\".",
+      "explanation": "\"Promise\" is followed by \"to + verb\": She promised to call me tonight.",
       "word": "to",
       "tokens": [
         "She",
-        "wants",
-        "go",
-        "home"
+        "promised",
+        "call",
+        "me",
+        "tonight"
       ],
       "correctPositions": [
         2
@@ -6755,7 +6846,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"At\" is used for places like the cinema.",
+      "explanation": "We use \"at\" for being at an event or place like the cinema: They are at the cinema now.",
       "word": "at",
       "tokens": [
         "They",
@@ -6777,7 +6868,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Afraid of\" is followed by a gerund.",
+      "explanation": "\"Afraid of\" is followed by verb-ing: I'm afraid of flying.",
       "word": "of",
       "tokens": [
         "I'm",
@@ -6797,7 +6888,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A suggestion starts with \"shall\".",
+      "explanation": "We make suggestions with \"Shall we...?\": Shall we go to the cinema?",
       "word": "Shall",
       "tokens": [
         "we",
@@ -6819,17 +6910,18 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used with \"news\".",
+      "explanation": "We use \"the\" for a specific newspaper: My dad reads the newspaper every morning.",
       "word": "the",
       "tokens": [
-        "We",
-        "watch",
-        "news",
+        "My",
+        "dad",
+        "reads",
+        "newspaper",
         "every",
-        "evening"
+        "morning"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -6841,7 +6933,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"For\" is followed by a period.",
+      "explanation": "We use \"for\" with a period of time: for ten years.",
       "word": "for",
       "tokens": [
         "I've",
@@ -6863,7 +6955,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Look\" is followed by \"at\" when you direct your eyes to something.",
+      "explanation": "We say \"look at\" something: Look at this picture.",
       "word": "at",
       "tokens": [
         "Look",
@@ -6883,7 +6975,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Live with\" shows who you share a home with.",
+      "explanation": "\"Live with\" shows who you share a home with: I live with my parents.",
       "word": "with",
       "tokens": [
         "I",
@@ -6904,7 +6996,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On\" is used with days.",
+      "explanation": "We use \"on\" with days: on Sundays.",
       "word": "on",
       "tokens": [
         "We",
@@ -6927,7 +7019,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Might\" shows possibility.",
+      "explanation": "\"Might\" + verb means it is possible: It might rain tomorrow.",
       "word": "might",
       "tokens": [
         "It",
@@ -6947,7 +7039,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"At\" is used with clock times.",
+      "explanation": "We use \"at\" with clock times: at half past nine.",
       "word": "at",
       "tokens": [
         "The",
@@ -6970,7 +7062,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A polite request starts with \"could\".",
+      "explanation": "We make polite requests with \"Could you...?\": Could you open the window, please?",
       "word": "Could",
       "tokens": [
         "you",
@@ -6992,7 +7084,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Under\" shows position below.",
+      "explanation": "\"Under\" means \"below\": The cat is under the table.",
       "word": "under",
       "tokens": [
         "The",
@@ -7014,7 +7106,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An object pronoun follows the verb.",
+      "explanation": "An object pronoun (me, us, them) goes right after the verb: He phoned us last night.",
       "word": "us",
       "tokens": [
         "He",
@@ -7035,7 +7127,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A\" is used before a singular noun.",
+      "explanation": "\"A\" goes before a singular noun, and before its adjective: I need a new phone.",
       "word": "a",
       "tokens": [
         "I",
@@ -7056,7 +7148,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A possessive adjective comes before a noun.",
+      "explanation": "A possessive adjective (my, your, his) goes before a noun: This is my brother.",
       "word": "my",
       "tokens": [
         "This",
@@ -7076,16 +7168,19 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Get up\" means to leave your bed.",
+      "explanation": "\"Get up\" means \"leave your bed\": What time do you get up on Sundays?",
       "word": "up",
       "tokens": [
-        "I",
+        "What",
+        "time",
+        "do",
+        "you",
         "get",
-        "at",
-        "seven"
+        "on",
+        "Sundays"
       ],
       "correctPositions": [
-        2
+        5
       ]
     },
     {
@@ -7097,16 +7192,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An object pronoun follows the verb.",
+      "explanation": "An object pronoun (me, her, them) goes after the verb: I often call her.",
       "word": "her",
       "tokens": [
-        "Can",
-        "you",
-        "help",
-        "please"
+        "My",
+        "grandmother",
+        "lives",
+        "alone,",
+        "so",
+        "I",
+        "often",
+        "call"
       ],
       "correctPositions": [
-        3
+        8
       ]
     },
     {
@@ -7118,16 +7217,18 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used for a specific film.",
+      "explanation": "We use \"the\" for a specific thing we can both see: Can you pass me the salt?",
       "word": "the",
       "tokens": [
-        "What",
-        "time",
-        "is",
-        "film"
+        "Can",
+        "you",
+        "pass",
+        "me",
+        "salt,",
+        "please"
       ],
       "correctPositions": [
-        3
+        4
       ]
     },
     {
@@ -7139,7 +7240,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Take out\" the rubbish.",
+      "explanation": "\"Take out the rubbish\" means carry it outside. \"Out\" can go before or after the noun: take out the rubbish / take the rubbish out.",
       "word": "out",
       "tokens": [
         "Take",
@@ -7161,7 +7262,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Myself\" emphasises that I did it.",
+      "explanation": "\"Myself\" shows that I did it with no help: I made it myself. It can also go after \"I\": I myself made it.",
       "word": "myself",
       "tokens": [
         "I",
@@ -7169,7 +7270,8 @@
         "it"
       ],
       "correctPositions": [
-        3
+        3,
+        1
       ]
     },
     {
@@ -7181,12 +7283,12 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Thanks for + gerund\".",
+      "explanation": "We say \"sorry for\" + verb-ing: Sorry for being late.",
       "word": "for",
       "tokens": [
-        "Thanks",
-        "inviting",
-        "me"
+        "Sorry",
+        "being",
+        "late"
       ],
       "correctPositions": [
         1
@@ -7201,7 +7303,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The adjective \"scared\" is followed by \"of\".",
+      "explanation": "\"Scared\" is followed by \"of\": He is scared of heights.",
       "word": "of",
       "tokens": [
         "He",
@@ -7222,7 +7324,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A past simple question needs \"did\".",
+      "explanation": "Past simple questions start with \"Did\": Did you go out last night?",
       "word": "Did",
       "tokens": [
         "you",
@@ -7244,7 +7346,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A superlative needs \"the\".",
+      "explanation": "We use \"the\" before a superlative: He is the best player.",
       "word": "the",
       "tokens": [
         "He",
@@ -7265,16 +7367,18 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go after \"be\".",
-      "word": "always",
+      "explanation": "\"Already\" usually goes between \"has\" and the past participle: She has already done her homework. It can also go at the end.",
+      "word": "already",
       "tokens": [
         "She",
-        "is",
-        "on",
-        "time"
+        "has",
+        "done",
+        "her",
+        "homework"
       ],
       "correctPositions": [
-        2
+        2,
+        5
       ]
     },
     {
@@ -7286,7 +7390,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"When\" introduces a shorter event.",
+      "explanation": "\"When\" starts the short action: I was cooking when the phone rang. It can also start the sentence: When I was cooking, the phone rang.",
       "word": "when",
       "tokens": [
         "I",
@@ -7297,7 +7401,8 @@
         "rang"
       ],
       "correctPositions": [
-        3
+        3,
+        0
       ]
     },
     {
@@ -7309,7 +7414,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"By\" is used with transport.",
+      "explanation": "We use \"by\" with transport: by car, by bus, by train.",
       "word": "by",
       "tokens": [
         "I",
@@ -7331,7 +7436,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Sit down\" means to take a seat.",
+      "explanation": "\"Sit down\" means \"take a seat\": Please sit down.",
       "word": "down",
       "tokens": [
         "Please",
@@ -7350,15 +7455,15 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "Adverbs of frequency go before the main verb.",
-      "word": "never",
+      "explanation": "\"Still\" means the action has not stopped. It goes after \"be\": Is it still raining? \"Yet\" is used for things that have not happened.",
+      "word": "still",
       "tokens": [
-        "I",
-        "eat",
-        "meat"
+        "Is",
+        "it",
+        "raining"
       ],
       "correctPositions": [
-        1
+        2
       ]
     },
     {
@@ -7370,7 +7475,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"What a\" is used in exclamations.",
+      "explanation": "In exclamations with a singular noun, we say \"What a...\": What a nice day!",
       "word": "a",
       "tokens": [
         "What",
@@ -7390,7 +7495,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Than\" follows a comparative.",
+      "explanation": "\"Than\" goes after a comparative: She is taller than me.",
       "word": "than",
       "tokens": [
         "She",
@@ -7411,7 +7516,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"An\" is used before a vowel sound.",
+      "explanation": "We use \"an\" before a vowel sound: an umbrella.",
       "word": "an",
       "tokens": [
         "I",
@@ -7431,7 +7536,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Or\" shows an alternative.",
+      "explanation": "\"Or\" shows a choice between two things: tea or coffee.",
       "word": "or",
       "tokens": [
         "Do",
@@ -7453,16 +7558,18 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"To\" shows direction.",
+      "explanation": "After \"go\", we use \"to\" for the place: Does this train go to the airport?",
       "word": "to",
       "tokens": [
-        "I'm",
-        "going",
+        "Does",
+        "this",
+        "train",
+        "go",
         "the",
-        "cinema"
+        "airport"
       ],
       "correctPositions": [
-        2
+        4
       ]
     },
     {
@@ -7474,12 +7581,19 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Need not\" is used like a modal to say something is not necessary.",
+      "explanation": "\"Don't have to\" means it is not necessary. \"Not\" goes after \"do\": You do not (don't) have to buy a ticket.",
       "word": "not",
       "tokens": [
         "You",
-        "need",
-        "worry"
+        "do",
+        "have",
+        "to",
+        "buy",
+        "a",
+        "ticket",
+        "for",
+        "the",
+        "museum"
       ],
       "correctPositions": [
         2
@@ -7494,12 +7608,12 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The\" is used for something known.",
+      "explanation": "We use \"the\" for a place both people know: Where is the station?",
       "word": "the",
       "tokens": [
-        "Please",
-        "open",
-        "window"
+        "Where",
+        "is",
+        "station"
       ],
       "correctPositions": [
         2
@@ -7514,7 +7628,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In\" followed by a period means \"after that time\".",
+      "explanation": "\"In\" + a period means \"after that time from now\": The meeting is in two hours.",
       "word": "in",
       "tokens": [
         "The",
@@ -7536,7 +7650,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Already\" goes between \"have\" and the participle.",
+      "explanation": "\"Already\" usually goes between \"have\" and the past participle: I have already finished. It can also go at the end.",
       "word": "already",
       "tokens": [
         "I",
@@ -7544,7 +7658,8 @@
         "finished"
       ],
       "correctPositions": [
-        2
+        2,
+        3
       ]
     },
     {
@@ -7556,7 +7671,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Look up\" means to search in a dictionary.",
+      "explanation": "\"Look up\" means \"find a word in a dictionary\". \"Up\" can go before or after the noun: look up the word / look the word up.",
       "word": "up",
       "tokens": [
         "Please",
@@ -7565,7 +7680,8 @@
         "word"
       ],
       "correctPositions": [
-        2
+        2,
+        4
       ]
     },
     {
@@ -7577,7 +7693,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In\" is used with seasons.",
+      "explanation": "We use \"in\" with seasons: in winter.",
       "word": "in",
       "tokens": [
         "We",
@@ -7598,7 +7714,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Ago\" follows the time expression.",
+      "explanation": "\"Ago\" goes after the period of time: two years ago.",
       "word": "ago",
       "tokens": [
         "I",
@@ -7620,7 +7736,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Would like\" is followed by \"to + verb\".",
+      "explanation": "\"Would like\" is followed by \"to + verb\": I'd like to have a coffee.",
       "word": "to",
       "tokens": [
         "I'd",
@@ -7642,7 +7758,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Since\" is followed by a point in time.",
+      "explanation": "We use \"since\" with a point in time: since 2015.",
       "word": "since",
       "tokens": [
         "I",
@@ -7664,17 +7780,19 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"For\" is followed by a period.",
+      "explanation": "We use \"for\" with a period of time: We have had this car for six months.",
       "word": "for",
       "tokens": [
-        "She",
-        "has",
-        "lived",
-        "here",
-        "years"
+        "We",
+        "have",
+        "had",
+        "this",
+        "car",
+        "six",
+        "months"
       ],
       "correctPositions": [
-        4
+        5
       ]
     },
     {
@@ -7686,7 +7804,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Sit down\" means to take a seat.",
+      "explanation": "\"Sit down\" means \"take a seat\": Sit down and relax.",
       "word": "down",
       "tokens": [
         "Sit",
@@ -7706,7 +7824,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Should\" gives advice.",
+      "explanation": "We use \"should\" + verb to say what is a good idea: We should leave now.",
       "word": "should",
       "tokens": [
         "We",
@@ -7726,7 +7844,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A present simple question needs \"do\".",
+      "explanation": "Present simple questions with I, you, we or they start with \"Do\": Do you like pizza?",
       "word": "Do",
       "tokens": [
         "you",
@@ -7746,7 +7864,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Going to\" expresses a plan.",
+      "explanation": "We use \"be going to\" + verb for plans: I'm going to buy a car.",
       "word": "going",
       "tokens": [
         "I'm",
@@ -7768,7 +7886,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On\" is used for a surface.",
+      "explanation": "We use \"on\" for a surface: on the wall.",
       "word": "on",
       "tokens": [
         "The",
@@ -7790,13 +7908,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Enough\" goes after an adjective.",
+      "explanation": "\"Enough\" goes after an adjective: Is the water warm enough for swimming?",
       "word": "enough",
       "tokens": [
-        "The",
-        "box",
-        "is",
-        "big"
+        "Is",
+        "the",
+        "water",
+        "warm",
+        "for",
+        "swimming"
       ],
       "correctPositions": [
         4
@@ -7811,7 +7931,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The present simple negative needs \"doesn't\".",
+      "explanation": "In the present simple negative with he, she or it, we use \"doesn't\" + base verb: She doesn't like coffee.",
       "word": "doesn't",
       "tokens": [
         "She",
@@ -7831,7 +7951,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An object pronoun follows the verb.",
+      "explanation": "An object pronoun (him, her, them) goes right after the verb: I like him very much.",
       "word": "him",
       "tokens": [
         "I",
@@ -7852,7 +7972,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Not\" goes after the modal and before the main verb.",
+      "explanation": "\"Not\" goes after the modal verb: We should not (shouldn't) be late.",
       "word": "not",
       "tokens": [
         "We",
@@ -7873,13 +7993,14 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "After \"decide\" we use \"to + verb\".",
+      "explanation": "\"Agree\" is followed by \"to + verb\": We agreed to meet at six.",
       "word": "to",
       "tokens": [
-        "She",
-        "decided",
-        "leave",
-        "early"
+        "We",
+        "agreed",
+        "meet",
+        "at",
+        "six"
       ],
       "correctPositions": [
         2
@@ -7894,17 +8015,18 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Take out\" the rubbish.",
-      "word": "out",
+      "explanation": "\"Turn down\" means make the sound quieter. \"Down\" can go before or after the noun: turn down the music / turn the music down.",
+      "word": "down",
       "tokens": [
         "Can",
         "you",
-        "take",
+        "turn",
         "the",
-        "rubbish"
+        "music"
       ],
       "correctPositions": [
-        3
+        3,
+        5
       ]
     },
     {
@@ -7916,16 +8038,17 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"An\" is used before a vowel sound.",
+      "explanation": "We use \"an\" before a vowel sound, and it goes before the adjective: an old hotel.",
       "word": "an",
       "tokens": [
-        "She",
-        "bought",
-        "expensive",
-        "coat"
+        "We",
+        "stayed",
+        "in",
+        "old",
+        "hotel"
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -7937,7 +8060,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The fixed expression is \"on holiday\".",
+      "explanation": "We say \"on holiday\": They are on holiday.",
       "word": "on",
       "tokens": [
         "They",
@@ -7957,7 +8080,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Listen\" is followed by \"to\" before the thing you hear.",
+      "explanation": "\"Listen\" is followed by \"to\": Listen to the teacher.",
       "word": "to",
       "tokens": [
         "Listen",
@@ -7977,7 +8100,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Talk\" is followed by \"about\" before the topic.",
+      "explanation": "We say \"talk about\" a topic: We talked about our holiday.",
       "word": "about",
       "tokens": [
         "We",
@@ -7998,16 +8121,19 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"With\" shows who you share with.",
+      "explanation": "\"With\" shows who you are together with: I went to the cinema with my friends.",
       "word": "with",
       "tokens": [
         "I",
-        "live",
+        "went",
+        "to",
+        "the",
+        "cinema",
         "my",
-        "family"
+        "friends"
       ],
       "correctPositions": [
-        2
+        5
       ]
     },
     {
@@ -8019,14 +8145,13 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The adverb goes between \"have\" and the participle.",
+      "explanation": "In the present perfect, \"never\" goes between \"have\" and the past participle: We have never seen snow.",
       "word": "never",
       "tokens": [
         "We",
         "have",
-        "been",
-        "to",
-        "Spain"
+        "seen",
+        "snow"
       ],
       "correctPositions": [
         2
@@ -8041,7 +8166,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The present simple negative needs \"don't\".",
+      "explanation": "In the present simple negative, we use \"don't\" + base verb: I don't know the answer.",
       "word": "don't",
       "tokens": [
         "I",
@@ -8062,7 +8187,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Not\" goes after the auxiliary.",
+      "explanation": "In a past simple negative, \"not\" goes after \"did\": They did not (didn't) go.",
       "word": "not",
       "tokens": [
         "They",
@@ -8082,7 +8207,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Enough\" goes after an adjective.",
+      "explanation": "\"Enough\" goes after an adjective: I'm not old enough to drive.",
       "word": "enough",
       "tokens": [
         "I'm",
@@ -8104,7 +8229,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A job needs the article \"a\".",
+      "explanation": "We use \"a\" before a job: She is a teacher.",
       "word": "a",
       "tokens": [
         "She",
@@ -8124,7 +8249,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Can't\" shows that something is not possible.",
+      "explanation": "\"Can't\" + verb means it is not possible: She can't come to the party.",
       "word": "can't",
       "tokens": [
         "She",
@@ -8146,16 +8271,17 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A modal comes before the main verb.",
+      "explanation": "\"Can\" + verb shows ability: My sister can speak three languages.",
       "word": "can",
       "tokens": [
-        "I",
+        "My",
+        "sister",
         "speak",
         "three",
         "languages"
       ],
       "correctPositions": [
-        1
+        2
       ]
     },
     {
@@ -8167,13 +8293,17 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Very\" goes before an adjective.",
+      "explanation": "\"Very\" goes before an adjective, after \"a\": We had a very nice time at the party.",
       "word": "very",
       "tokens": [
-        "The",
-        "film",
-        "is",
-        "good"
+        "We",
+        "had",
+        "a",
+        "nice",
+        "time",
+        "at",
+        "the",
+        "party"
       ],
       "correctPositions": [
         3
@@ -8188,7 +8318,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Couldn't\" is the negative of \"could\".",
+      "explanation": "\"Couldn't\" is the past of \"can't\": I couldn't find my keys yesterday.",
       "word": "couldn't",
       "tokens": [
         "I",
@@ -8210,7 +8340,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"From\" shows origin.",
+      "explanation": "We say \"be from\" a country: I'm from Italy.",
       "word": "from",
       "tokens": [
         "I'm",

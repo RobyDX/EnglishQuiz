@@ -11,7 +11,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With he, she and it use doesn't, not don't.",
+      "explanation": "With he, she and it we use \"doesn't\", not \"don't\": He doesn't like pizza.",
       "tokens": [
         "He",
         "don't",
@@ -55,7 +55,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In negative sentences use 'any', not 'some'.",
+      "explanation": "In negative sentences we use \"any\", not \"some\": There isn't any milk.",
       "tokens": [
         "There",
         "isn't",
@@ -187,15 +187,16 @@
       "prompt": "Tap the word that is wrong.",
       "explanation": "\"hear\" is irregular: the past is \"heard\".",
       "tokens": [
-        "The girls",
+        "The",
+        "girls",
         "hear",
         "a",
         "strange",
         "noise",
         "last",
-        "summer"
+        "night"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 2,
       "fix": "heard"
     },
     {
@@ -211,10 +212,12 @@
       "tokens": [
         "Dan",
         "lose",
-        "the",
+        "his",
         "keys",
-        "in",
-        "2019"
+        "on",
+        "the",
+        "bus",
+        "yesterday"
       ],
       "wrongIndex": 1,
       "fix": "lost"
@@ -250,14 +253,14 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"last year\" shows the past, so the verb needs the past form \"washed\".",
+      "explanation": "\"last Sunday\" shows the past, so the verb needs the past form \"washed\".",
       "tokens": [
         "They",
         "wash",
         "the",
         "car",
         "last",
-        "year"
+        "Sunday"
       ],
       "wrongIndex": 1,
       "fix": "washed"
@@ -275,8 +278,9 @@
       "tokens": [
         "Lily",
         "paint",
-        "the",
-        "wall",
+        "her",
+        "bedroom",
+        "blue",
         "in",
         "2019"
       ],
@@ -292,12 +296,14 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"you\" we use the base form: walk.",
+      "explanation": "With \"you\" the present simple verb has no -s: you walk.",
       "tokens": [
         "You",
         "walks",
         "to",
-        "work"
+        "work",
+        "every",
+        "day"
       ],
       "wrongIndex": 1,
       "fix": "walk"
@@ -311,13 +317,19 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"our teacher\" the verb needs -s/-es/-ies: cooks.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: our teacher cooks.",
       "tokens": [
-        "Our teacher",
+        "Our",
+        "teacher",
         "cook",
-        "rice"
+        "dinner",
+        "for",
+        "her",
+        "family",
+        "every",
+        "evening"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 2,
       "fix": "cooks"
     },
     {
@@ -329,14 +341,16 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Hugo\" the verb needs -s/-es/-ies: buys.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Hugo buys.",
       "tokens": [
         "Hugo",
         "buy",
         "fruit",
         "at",
         "the",
-        "market"
+        "market",
+        "every",
+        "Saturday"
       ],
       "wrongIndex": 1,
       "fix": "buys"
@@ -350,11 +364,14 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"she\" the verb needs -s/-es/-ies: finishes.",
+      "explanation": "With he/she/it, verbs ending in -sh add -es: she finishes.",
       "tokens": [
         "She",
         "finish",
-        "work"
+        "work",
+        "at",
+        "five",
+        "o'clock"
       ],
       "wrongIndex": 1,
       "fix": "finishes"
@@ -368,13 +385,15 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"the children\" we use the base form: love.",
+      "explanation": "With a plural subject the present simple verb has no -s: the children love.",
       "tokens": [
-        "The children",
+        "All",
+        "the",
+        "children",
         "loves",
         "chocolate"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 3,
       "fix": "love"
     },
     {
@@ -386,10 +405,11 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"I\" we use the base form: love.",
+      "explanation": "With \"I\" the present simple verb has no -s: I love.",
       "tokens": [
         "I",
         "loves",
+        "pop",
         "music"
       ],
       "wrongIndex": 1,
@@ -404,13 +424,15 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Dan\" the verb needs -s/-es/-ies: waits.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Dan waits.",
       "tokens": [
         "Dan",
         "wait",
         "for",
         "the",
-        "bus"
+        "bus",
+        "every",
+        "morning"
       ],
       "wrongIndex": 1,
       "fix": "waits"
@@ -424,11 +446,16 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Tom\" the verb needs -s/-es/-ies: asks.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Tom asks.",
       "tokens": [
         "Tom",
         "ask",
-        "questions"
+        "a",
+        "lot",
+        "of",
+        "questions",
+        "in",
+        "class"
       ],
       "wrongIndex": 1,
       "fix": "asks"
@@ -442,11 +469,13 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Jack\" the verb needs -s/-es/-ies: likes.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Jack likes.",
       "tokens": [
         "Jack",
         "like",
-        "pizza"
+        "pizza",
+        "very",
+        "much"
       ],
       "wrongIndex": 1,
       "fix": "likes"
@@ -460,11 +489,13 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Mia\" the verb needs -s/-es/-ies: speaks.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Mia speaks.",
       "tokens": [
         "Mia",
         "speak",
-        "French"
+        "French",
+        "and",
+        "English"
       ],
       "wrongIndex": 1,
       "fix": "speaks"
@@ -478,14 +509,16 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Lily\" the verb needs -s/-es/-ies: asks.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Lily plays.",
       "tokens": [
         "Lily",
-        "ask",
-        "questions"
+        "play",
+        "tennis",
+        "on",
+        "Saturdays"
       ],
       "wrongIndex": 1,
-      "fix": "asks"
+      "fix": "plays"
     },
     {
       "id": "a2-es-025",
@@ -496,11 +529,16 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Anna\" the verb needs -s/-es/-ies: drinks.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Anna drinks.",
       "tokens": [
         "Anna",
         "drink",
-        "water"
+        "two",
+        "glasses",
+        "of",
+        "water",
+        "every",
+        "day"
       ],
       "wrongIndex": 1,
       "fix": "drinks"
@@ -514,12 +552,15 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Lucy\" the verb needs -s/-es/-ies: writes.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Lucy writes.",
       "tokens": [
         "Lucy",
         "write",
-        "a",
-        "letter"
+        "to",
+        "her",
+        "grandmother",
+        "every",
+        "month"
       ],
       "wrongIndex": 1,
       "fix": "writes"
@@ -533,14 +574,18 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"the boys\" we use the base form: visit.",
+      "explanation": "With a plural subject the present simple verb has no -s: my brothers visit.",
       "tokens": [
-        "The boys",
+        "My",
+        "two",
+        "brothers",
         "visits",
-        "a",
-        "museum"
+        "our",
+        "grandparents",
+        "every",
+        "summer"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 3,
       "fix": "visit"
     },
     {
@@ -552,12 +597,14 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Ivan\" the verb needs -s/-es/-ies: opens.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Ivan opens.",
       "tokens": [
         "Ivan",
         "open",
         "the",
-        "window"
+        "window",
+        "every",
+        "morning"
       ],
       "wrongIndex": 1,
       "fix": "opens"
@@ -571,12 +618,14 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"Maya\" the verb needs -s/-es/-ies: reads.",
+      "explanation": "With one person (he/she), the present simple verb adds -s: Maya reads.",
       "tokens": [
         "Maya",
         "read",
         "a",
-        "book"
+        "book",
+        "every",
+        "night"
       ],
       "wrongIndex": 1,
       "fix": "reads"
@@ -639,7 +688,7 @@
         "Zoe",
         "didn't",
         "needed",
-        "some",
+        "any",
         "help",
         "yesterday"
       ],
@@ -730,9 +779,8 @@
         "at",
         "a",
         "hotel",
-        "two",
-        "days",
-        "ago"
+        "last",
+        "summer"
       ],
       "wrongIndex": 2,
       "fix": "stay"
@@ -746,17 +794,17 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"didn't\" the verb stays in the base form: begin.",
+      "explanation": "After \"didn't\" the verb stays in the base form: didn't begin.",
       "tokens": [
-        "My parents",
+        "The",
+        "lesson",
         "didn't",
-        "begins",
+        "began",
         "at",
         "nine",
-        "last",
-        "year"
+        "yesterday"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "begin"
     },
     {
@@ -768,15 +816,17 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"the boys\" we use \"were\" in the past.",
+      "explanation": "With a plural subject (Tom and Ben = they) we use \"were\" in the past.",
       "tokens": [
-        "The boys",
+        "Tom",
+        "and",
+        "Ben",
         "was",
         "in",
         "London",
         "yesterday"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 3,
       "fix": "were"
     },
     {
@@ -830,14 +880,15 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"we\" we use \"were\" in the past.",
+      "explanation": "With \"we\" we use \"were\" in the past: We were at school.",
       "tokens": [
         "We",
         "was",
         "at",
         "school",
-        "last",
-        "night"
+        "all",
+        "day",
+        "yesterday"
       ],
       "wrongIndex": 1,
       "fix": "were"
@@ -913,9 +964,12 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "With \"the children\" we use \"were\" in the past.",
+      "explanation": "With a plural subject (my cousins and I = we) we use \"were\" in the past.",
       "tokens": [
-        "The children",
+        "My",
+        "cousins",
+        "and",
+        "I",
         "was",
         "at",
         "the",
@@ -923,7 +977,7 @@
         "last",
         "week"
       ],
-      "wrongIndex": 1,
+      "wrongIndex": 4,
       "fix": "were"
     },
     {
@@ -1042,14 +1096,15 @@
       "prompt": "Tap the word that is wrong.",
       "explanation": "\"late\" is a short adjective. Short adjectives add -er: later than.",
       "tokens": [
-        "This book",
+        "The",
+        "bus",
         "is",
         "more late",
         "than",
-        "that",
-        "book"
+        "usual",
+        "today"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "later"
     },
     {
@@ -1061,14 +1116,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "To compare two things we need the comparative: easier than.",
+      "explanation": "To compare two things we use the comparative + than. \"Easy\" becomes \"easier\": easier than.",
       "tokens": [
-        "My room",
+        "Maths",
         "is",
         "easy",
         "than",
-        "your",
-        "room"
+        "science",
+        "for",
+        "me"
       ],
       "wrongIndex": 2,
       "fix": "easier"
@@ -1082,17 +1138,18 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"old\" is a short adjective. Short adjectives add -er: older than.",
+      "explanation": "\"young\" is a short adjective. Short adjectives add -er: younger than.",
       "tokens": [
-        "Our house",
+        "My",
+        "grandmother",
         "is",
-        "more old",
+        "more young",
         "than",
-        "their",
-        "house"
+        "my",
+        "grandfather"
       ],
-      "wrongIndex": 2,
-      "fix": "older"
+      "wrongIndex": 3,
+      "fix": "younger"
     },
     {
       "id": "a2-es-054",
@@ -1144,7 +1201,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"the\" we use the superlative: the kindest.",
+      "explanation": "To say \"number one\" in a group we use the + superlative: the kindest, not \"the kinder\".",
       "tokens": [
         "Jack",
         "is",
@@ -1167,16 +1224,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"the\" we use the superlative: the happiest.",
+      "explanation": "To say \"number one\" in a group we use the + superlative: the happiest.",
       "tokens": [
-        "Sam",
+        "Today",
         "is",
         "the",
         "happy",
-        "boy",
-        "in",
-        "the",
-        "class"
+        "day",
+        "of",
+        "my",
+        "life"
       ],
       "wrongIndex": 3,
       "fix": "happiest"
@@ -1190,16 +1247,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"the\" we use the superlative: the shortest.",
+      "explanation": "To say \"number one\" in a group we use the + superlative: the shortest.",
       "tokens": [
-        "Mark",
+        "February",
         "is",
         "the",
         "short",
-        "boy",
-        "in",
+        "month",
+        "of",
         "the",
-        "class"
+        "year"
       ],
       "wrongIndex": 3,
       "fix": "shortest"
@@ -1213,19 +1270,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"the\" we use the superlative: the strongest.",
+      "explanation": "To say \"number one\" in a group we use the + superlative: the biggest (double the g).",
       "tokens": [
-        "Mark",
+        "The",
+        "elephant",
         "is",
         "the",
-        "strong",
-        "boy",
+        "big",
+        "animal",
         "in",
         "the",
-        "class"
+        "zoo"
       ],
-      "wrongIndex": 3,
-      "fix": "strongest"
+      "wrongIndex": 4,
+      "fix": "biggest"
     },
     {
       "id": "a2-es-060",
@@ -1236,16 +1294,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"the\" we use the superlative: the most careful.",
+      "explanation": "Long adjectives use \"the most\" in the superlative: the most careful.",
       "tokens": [
         "Sam",
         "is",
         "the",
         "more careful",
-        "boy",
+        "driver",
         "in",
-        "the",
-        "class"
+        "our",
+        "family"
       ],
       "wrongIndex": 3,
       "fix": "most careful"
@@ -1259,16 +1317,16 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"the\" we use the superlative: the saddest.",
+      "explanation": "To say \"number one\" in a group we use the + superlative: the saddest, not \"the sadder\".",
       "tokens": [
-        "Omar",
+        "This",
         "is",
         "the",
         "sadder",
-        "boy",
-        "in",
+        "song",
+        "on",
         "the",
-        "class"
+        "album"
       ],
       "wrongIndex": 3,
       "fix": "saddest"
@@ -1350,20 +1408,20 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"going to\" we use the base form: carry.",
+      "explanation": "After \"going to\" we use the base form of the verb: going to clean.",
       "tokens": [
         "I",
         "am",
         "going",
         "to",
-        "carrying",
-        "a",
-        "heavy",
-        "bag",
-        "this weekend"
+        "cleaning",
+        "my",
+        "room",
+        "this",
+        "weekend"
       ],
       "wrongIndex": 4,
-      "fix": "carry"
+      "fix": "clean"
     },
     {
       "id": "a2-es-066",
@@ -1466,17 +1524,19 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"going to\" + base verb: are going to speak.",
+      "explanation": "We say \"going to\" + base verb: are going to visit.",
       "tokens": [
-        "My parents",
+        "My",
+        "parents",
         "are",
         "going",
-        "speak",
-        "Spanish",
+        "visit",
+        "my",
+        "aunt",
         "tonight"
       ],
-      "wrongIndex": 3,
-      "fix": "to speak"
+      "wrongIndex": 4,
+      "fix": "to visit"
     },
     {
       "id": "a2-es-071",
@@ -1510,17 +1570,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In questions we usually use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": We haven't got any tea.",
       "tokens": [
-        "Is",
-        "there",
+        "We",
+        "haven't",
+        "got",
         "some",
         "tea",
-        "in",
-        "the",
-        "kitchen"
+        "at",
+        "home"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "any"
     },
     {
@@ -1532,15 +1592,15 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In questions we usually use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": There aren't any tomatoes.",
       "tokens": [
-        "Are",
-        "there",
+        "There",
+        "aren't",
         "some",
         "tomatoes",
         "in",
         "the",
-        "kitchen"
+        "salad"
       ],
       "wrongIndex": 2,
       "fix": "any"
@@ -1554,15 +1614,14 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In negative sentences use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": There wasn't any rain.",
       "tokens": [
         "There",
-        "isn't",
+        "wasn't",
         "some",
         "rain",
-        "in",
-        "the",
-        "fridge"
+        "last",
+        "month"
       ],
       "wrongIndex": 2,
       "fix": "any"
@@ -1576,17 +1635,19 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In questions we usually use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": I don't have any friends here.",
       "tokens": [
-        "Are",
-        "there",
+        "I",
+        "don't",
+        "have",
         "some",
         "friends",
         "in",
-        "the",
-        "kitchen"
+        "this",
+        "town",
+        "yet"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "any"
     },
     {
@@ -1598,15 +1659,15 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In questions we usually use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": There aren't any books.",
       "tokens": [
-        "Are",
-        "there",
+        "There",
+        "aren't",
         "some",
         "books",
-        "in",
+        "on",
         "the",
-        "kitchen"
+        "shelf"
       ],
       "wrongIndex": 2,
       "fix": "any"
@@ -1620,15 +1681,15 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In negative sentences use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": There aren't any pens.",
       "tokens": [
         "There",
         "aren't",
         "some",
         "pens",
         "in",
-        "the",
-        "fridge"
+        "my",
+        "bag"
       ],
       "wrongIndex": 2,
       "fix": "any"
@@ -1642,17 +1703,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In questions we usually use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": We didn't eat any soup.",
       "tokens": [
-        "Is",
-        "there",
+        "We",
+        "didn't",
+        "eat",
         "some",
         "soup",
-        "in",
-        "the",
-        "kitchen"
+        "at",
+        "lunch"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "any"
     },
     {
@@ -1664,11 +1725,12 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In questions we usually use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": There aren't any clean cups.",
       "tokens": [
-        "Are",
-        "there",
+        "There",
+        "aren't",
         "some",
+        "clean",
         "cups",
         "in",
         "the",
@@ -1686,7 +1748,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In negative sentences use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": There aren't any sandwiches.",
       "tokens": [
         "There",
         "aren't",
@@ -1708,17 +1770,17 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In questions we usually use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": She didn't take any photos.",
       "tokens": [
-        "Are",
-        "there",
+        "She",
+        "didn't",
+        "take",
         "some",
         "photos",
-        "in",
-        "the",
-        "kitchen"
+        "on",
+        "holiday"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 3,
       "fix": "any"
     },
     {
@@ -1730,7 +1792,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In negative sentences use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": There aren't any bottles.",
       "tokens": [
         "There",
         "aren't",
@@ -1752,15 +1814,14 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In questions we usually use \"any\", not \"some\".",
+      "explanation": "In negative sentences we use \"any\", not \"some\": There isn't any bread.",
       "tokens": [
-        "Is",
-        "there",
+        "There",
+        "isn't",
         "some",
         "bread",
-        "in",
-        "the",
-        "kitchen"
+        "for",
+        "breakfast"
       ],
       "wrongIndex": 2,
       "fix": "any"
@@ -1774,11 +1835,11 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"rain\" is uncountable, so we say \"How much\".",
+      "explanation": "\"money\" is uncountable, so we say \"How much\".",
       "tokens": [
         "How",
         "many",
-        "rain",
+        "money",
         "do",
         "you",
         "need"
@@ -1800,9 +1861,9 @@
         "How",
         "much",
         "bags",
-        "do",
+        "can",
         "you",
-        "need"
+        "carry"
       ],
       "wrongIndex": 1,
       "fix": "many"
@@ -1821,9 +1882,9 @@
         "How",
         "much",
         "bananas",
-        "do",
+        "did",
         "you",
-        "need"
+        "buy"
       ],
       "wrongIndex": 1,
       "fix": "many"
@@ -1842,9 +1903,11 @@
         "How",
         "much",
         "flowers",
-        "do",
-        "you",
-        "need"
+        "are",
+        "there",
+        "in",
+        "the",
+        "garden"
       ],
       "wrongIndex": 1,
       "fix": "many"
@@ -1865,7 +1928,9 @@
         "water",
         "do",
         "you",
-        "need"
+        "drink",
+        "every",
+        "day"
       ],
       "wrongIndex": 1,
       "fix": "much"
@@ -1884,9 +1949,11 @@
         "How",
         "many",
         "cheese",
-        "do",
-        "you",
-        "need"
+        "is",
+        "there",
+        "in",
+        "the",
+        "fridge"
       ],
       "wrongIndex": 1,
       "fix": "much"
@@ -1907,7 +1974,10 @@
         "sugar",
         "do",
         "you",
-        "need"
+        "take",
+        "in",
+        "your",
+        "coffee"
       ],
       "wrongIndex": 1,
       "fix": "much"
@@ -1926,9 +1996,11 @@
         "How",
         "many",
         "juice",
-        "do",
-        "you",
-        "need"
+        "is",
+        "left",
+        "in",
+        "the",
+        "bottle"
       ],
       "wrongIndex": 1,
       "fix": "much"
@@ -1947,9 +2019,11 @@
         "How",
         "much",
         "bottles",
-        "do",
+        "of",
+        "water",
+        "did",
         "you",
-        "need"
+        "bring"
       ],
       "wrongIndex": 1,
       "fix": "many"
@@ -1968,9 +2042,11 @@
         "How",
         "many",
         "pasta",
-        "do",
-        "you",
-        "need"
+        "should",
+        "I",
+        "cook",
+        "for",
+        "dinner"
       ],
       "wrongIndex": 1,
       "fix": "much"
@@ -2004,7 +2080,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"should\" we do not use \"to\": should make.",
+      "explanation": "After \"should\" we use the base verb without \"to\": Emma should make a cake.",
       "tokens": [
         "Emma",
         "should",
@@ -2014,7 +2090,7 @@
         "cake"
       ],
       "wrongIndex": 2,
-      "fix": "(delete \"to\")"
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-096",
@@ -2065,7 +2141,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"can\" we do not use \"to\": can sleep.",
+      "explanation": "After \"can\" we use the base verb without \"to\": My father can sleep on the sofa.",
       "tokens": [
         "My father",
         "can",
@@ -2076,7 +2152,7 @@
         "sofa"
       ],
       "wrongIndex": 2,
-      "fix": "(delete \"to\")"
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-099",
@@ -2149,7 +2225,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"should\" we do not use \"to\": should wash.",
+      "explanation": "After \"should\" we use the base verb without \"to\": My sister should wash the dishes.",
       "tokens": [
         "My sister",
         "should",
@@ -2159,7 +2235,7 @@
         "dishes"
       ],
       "wrongIndex": 2,
-      "fix": "(delete \"to\")"
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-103",
@@ -2170,16 +2246,18 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"must\" we do not use \"to\": must finish.",
+      "explanation": "After \"must\" we use the base verb without \"to\": Lily must finish her homework.",
       "tokens": [
         "Lily",
         "must",
         "to",
         "finish",
-        "work"
+        "her",
+        "homework",
+        "tonight"
       ],
       "wrongIndex": 2,
-      "fix": "(delete \"to\")"
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-104",
@@ -2190,16 +2268,16 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"must\" the verb stays in the base form: want.",
+      "explanation": "After \"must\" the verb stays in the base form: must drink.",
       "tokens": [
         "Kate",
         "must",
-        "wants",
-        "some",
+        "drinks",
+        "more",
         "water"
       ],
       "wrongIndex": 2,
-      "fix": "want"
+      "fix": "drink"
     },
     {
       "id": "a2-es-105",
@@ -2210,7 +2288,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"can\" we do not use \"to\": can sing.",
+      "explanation": "After \"can\" we use the base verb without \"to\": Mark can sing songs.",
       "tokens": [
         "Mark",
         "can",
@@ -2219,7 +2297,7 @@
         "songs"
       ],
       "wrongIndex": 2,
-      "fix": "(delete \"to\")"
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-106",
@@ -2230,13 +2308,13 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"on\" with \"Monday\", not \"in\".",
+      "explanation": "We use \"on\" with days: on Monday, on Mondays.",
       "tokens": [
         "We",
-        "sing",
-        "songs",
+        "go",
+        "swimming",
         "in",
-        "Monday"
+        "Mondays"
       ],
       "wrongIndex": 3,
       "fix": "on"
@@ -2250,16 +2328,19 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"at\" with \"night\", not \"in\".",
+      "explanation": "We say \"at night\", not \"in night\".",
       "tokens": [
-        "Rosa",
-        "cleans",
+        "Owls",
+        "sleep",
+        "during",
         "the",
-        "windows",
+        "day",
+        "and",
+        "hunt",
         "in",
         "night"
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 7,
       "fix": "at"
     },
     {
@@ -2271,17 +2352,16 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"at\" with \"7 o'clock\", not \"in\".",
+      "explanation": "We use \"at\" with clock times: at 7 o'clock.",
       "tokens": [
         "Leo",
-        "cleans",
-        "the",
-        "windows",
+        "starts",
+        "work",
         "in",
         "7",
         "o'clock"
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 3,
       "fix": "at"
     },
     {
@@ -2293,7 +2373,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"in\" with \"the morning\", not \"on\".",
+      "explanation": "We say \"in the morning\", not \"on the morning\".",
       "tokens": [
         "Eva",
         "studies",
@@ -2314,15 +2394,18 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"in\" with \"2019\", not \"on\".",
+      "explanation": "We use \"in\" with years: in 2019.",
       "tokens": [
-        "Our teacher",
-        "teaches",
-        "English",
+        "Our",
+        "teacher",
+        "started",
+        "at",
+        "this",
+        "school",
         "on",
         "2019"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 6,
       "fix": "in"
     },
     {
@@ -2334,15 +2417,16 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"in\" with \"July\", not \"on\".",
+      "explanation": "We use \"in\" with months: in July.",
       "tokens": [
-        "The girls",
-        "ask",
-        "questions",
+        "The",
+        "school",
+        "holidays",
+        "start",
         "on",
         "July"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 4,
       "fix": "in"
     },
     {
@@ -2354,15 +2438,15 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"in\" with \"the morning\", not \"on\".",
+      "explanation": "We say \"in the evening\", not \"on the evening\".",
       "tokens": [
-        "Mia",
-        "passes",
-        "the",
-        "ball",
+        "I",
+        "never",
+        "drink",
+        "coffee",
         "on",
         "the",
-        "morning"
+        "evening"
       ],
       "wrongIndex": 4,
       "fix": "in"
@@ -2376,17 +2460,16 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"at\" with \"7 o'clock\", not \"on\".",
+      "explanation": "We use \"at\" with clock times: at 9 o'clock.",
       "tokens": [
-        "Omar",
-        "fixes",
-        "old",
-        "bikes",
+        "The",
+        "shop",
+        "opens",
         "on",
-        "7",
+        "9",
         "o'clock"
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 3,
       "fix": "at"
     },
     {
@@ -2398,17 +2481,16 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"in\" with \"July\", not \"on\".",
+      "explanation": "We use \"in\" with months: in August.",
       "tokens": [
-        "Sara",
-        "jumps",
+        "It's",
+        "very",
+        "hot",
+        "here",
         "on",
-        "the",
-        "bed",
-        "on",
-        "July"
+        "August"
       ],
-      "wrongIndex": 5,
+      "wrongIndex": 4,
       "fix": "in"
     },
     {
@@ -2420,17 +2502,16 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"on\" with \"5 May\", not \"in\".",
+      "explanation": "We use \"on\" with dates: on 5 May.",
       "tokens": [
-        "Ivan",
-        "washes",
-        "the",
-        "car",
+        "The",
+        "concert",
+        "is",
         "in",
         "5",
         "May"
       ],
-      "wrongIndex": 4,
+      "wrongIndex": 3,
       "fix": "on"
     },
     {
@@ -2442,14 +2523,14 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"in\" with \"2019\", not \"on\".",
+      "explanation": "We use \"in\" with years: in 1975.",
       "tokens": [
-        "Sara",
-        "reads",
-        "a",
-        "book",
+        "My",
+        "grandparents",
+        "got",
+        "married",
         "on",
-        "2019"
+        "1975"
       ],
       "wrongIndex": 4,
       "fix": "in"
@@ -2463,16 +2544,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Use \"in\" with \"July\", not \"on\".",
+      "explanation": "We use \"on\" with days: on Saturday.",
       "tokens": [
-        "Jack",
-        "teaches",
-        "music",
-        "on",
-        "July"
+        "Jack's",
+        "birthday",
+        "party",
+        "is",
+        "in",
+        "Saturday"
       ],
-      "wrongIndex": 3,
-      "fix": "in"
+      "wrongIndex": 4,
+      "fix": "on"
     },
     {
       "id": "a2-es-118",
@@ -2491,7 +2573,7 @@
         "tired"
       ],
       "wrongIndex": 1,
-      "fix": "(move \"often\" after \"are\")"
+      "fix": "(move it after \"are\")"
     },
     {
       "id": "a2-es-119",
@@ -2510,7 +2592,7 @@
         "late"
       ],
       "wrongIndex": 1,
-      "fix": "(move \"never\" after \"are\")"
+      "fix": "(move it after \"are\")"
     },
     {
       "id": "a2-es-120",
@@ -2529,7 +2611,7 @@
         "happy"
       ],
       "wrongIndex": 1,
-      "fix": "(move \"often\" after \"is\")"
+      "fix": "(move it after \"is\")"
     },
     {
       "id": "a2-es-121",
@@ -2548,7 +2630,7 @@
         "happy"
       ],
       "wrongIndex": 1,
-      "fix": "(move \"never\" after \"is\")"
+      "fix": "(move it after \"is\")"
     },
     {
       "id": "a2-es-122",
@@ -2567,7 +2649,7 @@
         "tired"
       ],
       "wrongIndex": 1,
-      "fix": "(move \"usually\" after \"is\")"
+      "fix": "(move it after \"is\")"
     },
     {
       "id": "a2-es-123",
@@ -2586,7 +2668,7 @@
         "late"
       ],
       "wrongIndex": 1,
-      "fix": "(move \"usually\" after \"is\")"
+      "fix": "(move it after \"is\")"
     },
     {
       "id": "a2-es-124",
@@ -2605,7 +2687,7 @@
         "busy"
       ],
       "wrongIndex": 1,
-      "fix": "(move \"always\" after \"is\")"
+      "fix": "(move it after \"is\")"
     },
     {
       "id": "a2-es-125",
@@ -2624,7 +2706,7 @@
         "busy"
       ],
       "wrongIndex": 1,
-      "fix": "(move \"usually\" after \"is\")"
+      "fix": "(move it after \"is\")"
     },
     {
       "id": "a2-es-126",
@@ -2656,12 +2738,14 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"last night\" shows the past, so the question uses \"did\".",
+      "explanation": "\"last night\" shows the past, so the question uses \"did\": What did you watch?",
       "tokens": [
-        "Where",
+        "What",
         "do",
-        "my father",
+        "you",
         "watch",
+        "on",
+        "TV",
         "last",
         "night"
       ],
@@ -2677,12 +2761,15 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"last night\" shows the past, so the question uses \"did\".",
+      "explanation": "\"last night\" shows the past, so the question uses \"did\": Where did you sit?",
       "tokens": [
         "Where",
         "do",
-        "Sara",
+        "you",
         "sit",
+        "at",
+        "the",
+        "concert",
         "last",
         "night"
       ],
@@ -2704,6 +2791,8 @@
         "did",
         "Ben",
         "rode",
+        "his",
+        "bike",
         "yesterday"
       ],
       "wrongIndex": 3,
@@ -2720,14 +2809,16 @@
       "prompt": "Tap the word that is wrong.",
       "explanation": "After \"did\" the verb stays in the base form: write.",
       "tokens": [
-        "Where",
+        "What",
         "did",
-        "my brother",
+        "your",
+        "brother",
         "wrote",
-        "this",
-        "morning"
+        "in",
+        "his",
+        "letter"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 4,
       "fix": "write"
     },
     {
@@ -2739,13 +2830,15 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"yesterday\" shows the past, so the question uses \"did\".",
+      "explanation": "\"last summer\" shows the past, so the question uses \"did\": Where did they stay?",
       "tokens": [
         "Where",
         "do",
-        "Maya",
-        "watch",
-        "yesterday"
+        "your",
+        "parents",
+        "stay",
+        "last",
+        "summer"
       ],
       "wrongIndex": 1,
       "fix": "did"
@@ -2761,14 +2854,16 @@
       "prompt": "Tap the word that is wrong.",
       "explanation": "After \"did\" the verb stays in the base form: get.",
       "tokens": [
-        "Where",
+        "What",
         "did",
-        "the boys",
+        "the",
+        "boys",
         "got",
-        "this",
-        "morning"
+        "for",
+        "their",
+        "birthday"
       ],
-      "wrongIndex": 3,
+      "wrongIndex": 4,
       "fix": "get"
     },
     {
@@ -2844,7 +2939,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"take a shower\" or \"have a shower\".",
+      "explanation": "We say \"take a shower\" or \"have a shower\", not \"make a shower\".",
       "tokens": [
         "She",
         "made",
@@ -2865,7 +2960,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"tell someone the time\".",
+      "explanation": "We \"tell\" someone something: Can you tell me the time? We don't say \"say me\".",
       "tokens": [
         "Can",
         "you",
@@ -2887,15 +2982,15 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"He\" needs \"doesn't\".",
+      "explanation": "In questions with \"does\", the verb stays in the base form: Does she like coffee?",
       "tokens": [
-        "He",
-        "don't",
-        "like",
-        "fish"
+        "Does",
+        "she",
+        "likes",
+        "coffee"
       ],
-      "wrongIndex": 1,
-      "fix": "doesn't"
+      "wrongIndex": 2,
+      "fix": "like"
     },
     {
       "id": "a2-es-139",
@@ -2906,7 +3001,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Elephant\" begins with a vowel sound.",
+      "explanation": "We use \"an\" before a vowel sound: an elephant, an apple.",
       "tokens": [
         "I",
         "saw",
@@ -2925,7 +3020,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Since\" needs the present perfect.",
+      "explanation": "With \"since\" + a point in time we use the present perfect: She has lived here since 2015.",
       "tokens": [
         "She",
         "lives",
@@ -2945,7 +3040,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "He took the pen from me, so he \"borrowed\" it.",
+      "explanation": "\"Borrow\" = take something and give it back later; \"lend\" = give it to someone for a time. He took my pen, so he borrowed it.",
       "tokens": [
         "He",
         "lent",
@@ -2965,7 +3060,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"make a mistake\".",
+      "explanation": "We say \"make a mistake\", not \"do a mistake\": He made a lot of mistakes.",
       "tokens": [
         "He",
         "did",
@@ -2986,15 +3081,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"look at\".",
+      "explanation": "We say \"look at\" something: Look at this photo.",
       "tokens": [
-        "Please",
-        "look",
-        "up",
-        "the",
-        "stars"
+        "Look",
+        "to",
+        "this",
+        "photo",
+        "of",
+        "my",
+        "dog"
       ],
-      "wrongIndex": 2,
+      "wrongIndex": 1,
       "fix": "at"
     },
     {
@@ -3006,7 +3103,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A subject pronoun is needed.",
+      "explanation": "\"Tom and I\" is the subject of the sentence, so we use the subject pronoun \"I\", not \"me\".",
       "tokens": [
         "Tom",
         "and",
@@ -3026,7 +3123,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"To\" shows direction.",
+      "explanation": "We use \"to\" for movement to a place: We went to the cinema.",
       "tokens": [
         "We",
         "went",
@@ -3047,7 +3144,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Bored\" describes how a person feels.",
+      "explanation": "\"-ed\" adjectives say how a person feels (bored); \"-ing\" adjectives describe the thing (a boring lesson).",
       "tokens": [
         "I",
         "am",
@@ -3071,7 +3168,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"by\" with transport.",
+      "explanation": "We use \"by\" with transport: by bus, by car, by train.",
       "tokens": [
         "We",
         "go",
@@ -3092,7 +3189,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"He\" takes \"has\".",
+      "explanation": "With he, she and it we use \"has\", not \"have\": He has a new bike.",
       "tokens": [
         "He",
         "have",
@@ -3112,7 +3209,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Tell\" needs a person as an object.",
+      "explanation": "\"Tell\" needs a person after it: I told him. \"Say\" doesn't: I said that I was tired.",
       "tokens": [
         "I",
         "said",
@@ -3134,7 +3231,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"tell a story\".",
+      "explanation": "We say \"tell somebody a story\", not \"say somebody a story\".",
       "tokens": [
         "He",
         "said",
@@ -3155,7 +3252,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Could\" is followed by the base form without \"to\".",
+      "explanation": "After \"could\" we use the base verb without \"to\": Could you open the window?",
       "tokens": [
         "Could",
         "you",
@@ -3165,7 +3262,7 @@
         "window"
       ],
       "wrongIndex": 2,
-      "fix": "delete \"to\""
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-152",
@@ -3176,7 +3273,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Decide\" is followed by \"to + verb\".",
+      "explanation": "\"Decide\" is followed by \"to\" + verb: She decided to stay at home.",
       "tokens": [
         "She",
         "decided",
@@ -3196,18 +3293,17 @@
         "everyday-life"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We wash our \"hands\" in the plural.",
+      "explanation": "We say \"brush your teeth\", not \"wash your teeth\".",
       "tokens": [
-        "She",
-        "is",
-        "washing",
-        "her",
-        "hand",
-        "after",
-        "dinner"
+        "I",
+        "wash",
+        "my",
+        "teeth",
+        "every",
+        "morning"
       ],
-      "wrongIndex": 4,
-      "fix": "hands"
+      "wrongIndex": 1,
+      "fix": "brush"
     },
     {
       "id": "a2-es-154",
@@ -3218,7 +3314,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"come from\".",
+      "explanation": "We say \"come from\" a country: She comes from Spain.",
       "tokens": [
         "She",
         "comes",
@@ -3237,7 +3333,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Information\" is uncountable.",
+      "explanation": "\"Information\" is uncountable, so it has no plural -s: a lot of information.",
       "tokens": [
         "I",
         "have",
@@ -3258,7 +3354,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The sentence is in the past.",
+      "explanation": "\"When I was young\" is in the past, so we use \"couldn't\", the past of \"can't\".",
       "tokens": [
         "I",
         "can't",
@@ -3280,7 +3376,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"University\" begins with the sound /j/.",
+      "explanation": "\"University\" begins with a /j/ sound (like \"you\"), so we use \"a\": a university.",
       "tokens": [
         "My",
         "sister",
@@ -3301,7 +3397,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Good\" has an irregular comparative.",
+      "explanation": "\"Good\" has an irregular comparative: good – better – best.",
       "tokens": [
         "This",
         "film",
@@ -3324,15 +3420,18 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"by\" with transport.",
+      "explanation": "We usually say \"arrive at\" a building or place like an airport or a station: We arrived at the airport.",
       "tokens": [
         "We",
-        "travelled",
-        "with",
-        "train"
+        "arrived",
+        "in",
+        "the",
+        "airport",
+        "at",
+        "six"
       ],
       "wrongIndex": 2,
-      "fix": "by"
+      "fix": "at"
     },
     {
       "id": "a2-es-160",
@@ -3343,7 +3442,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Must\" is followed by the base form without \"to\".",
+      "explanation": "After \"must\" we use the base verb without \"to\": You must wear a helmet.",
       "tokens": [
         "You",
         "must",
@@ -3358,7 +3457,7 @@
         "bike"
       ],
       "wrongIndex": 2,
-      "fix": "delete \"to\""
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-161",
@@ -3369,18 +3468,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"make a mistake\".",
+      "explanation": "We say \"do exercise\", not \"make exercise\": I need to do more exercise.",
       "tokens": [
-        "He",
-        "did",
-        "a",
-        "mistake",
-        "in",
-        "the",
-        "test"
+        "I",
+        "need",
+        "to",
+        "make",
+        "more",
+        "exercise"
       ],
-      "wrongIndex": 1,
-      "fix": "made"
+      "wrongIndex": 3,
+      "fix": "do"
     },
     {
       "id": "a2-es-162",
@@ -3391,7 +3489,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Mine\" is a possessive pronoun that stands alone.",
+      "explanation": "We use \"mine\" without a noun after it: These books are mine. \"My\" needs a noun: my books.",
       "tokens": [
         "These",
         "books",
@@ -3410,7 +3508,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"afraid of\".",
+      "explanation": "We say \"afraid of\" something: He is afraid of dogs.",
       "tokens": [
         "He",
         "is",
@@ -3430,7 +3528,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Avoid\" is followed by the -ing form.",
+      "explanation": "\"Avoid\" is followed by the -ing form: She avoids eating sweets.",
       "tokens": [
         "She",
         "avoids",
@@ -3449,18 +3547,18 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The cat is below the table.",
+      "explanation": "We say \"next to\" a place: The bank is next to the post office.",
       "tokens": [
         "The",
-        "cat",
+        "bank",
         "is",
-        "on",
+        "next",
         "the",
-        "table,",
-        "hiding"
+        "post",
+        "office"
       ],
       "wrongIndex": 3,
-      "fix": "under"
+      "fix": "next to"
     },
     {
       "id": "a2-es-166",
@@ -3471,7 +3569,7 @@
         "everyday-life"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Verbs ending in -ch add -es in the third person.",
+      "explanation": "Verbs ending in -ch add -es with he/she/it: he watches.",
       "tokens": [
         "He",
         "watchs",
@@ -3491,7 +3589,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"on\" with a surface.",
+      "explanation": "We sit \"on\" a sofa or a chair: He sat on the sofa.",
       "tokens": [
         "He",
         "sat",
@@ -3511,16 +3609,18 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The word \"bored\" does not fit the meaning \"afraid something bad will happen\".",
+      "explanation": "\"Quiet\" means with no noise. \"Quite\" means \"fairly\", as in \"quite good\".",
       "tokens": [
-        "I'm",
-        "bored",
-        "about",
+        "Please",
+        "be",
+        "quite,",
         "the",
-        "news"
+        "baby",
+        "is",
+        "sleeping"
       ],
-      "wrongIndex": 1,
-      "fix": "worried"
+      "wrongIndex": 2,
+      "fix": "quiet"
     },
     {
       "id": "a2-es-169",
@@ -3531,18 +3631,18 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Suggest\" is followed by the -ing form.",
+      "explanation": "\"Finish\" is followed by the -ing form: I finished reading the book.",
       "tokens": [
-        "He",
-        "suggested",
-        "to",
-        "go",
-        "to",
+        "I",
+        "finished",
+        "to read",
         "the",
-        "beach"
+        "book",
+        "last",
+        "night"
       ],
-      "wrongIndex": 1,
-      "fix": "suggested going"
+      "wrongIndex": 2,
+      "fix": "reading"
     },
     {
       "id": "a2-es-170",
@@ -3553,12 +3653,11 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The sentence is in the past, so we need \"couldn't\".",
+      "explanation": "\"Yesterday\" shows the past, so we use \"couldn't\", the past of \"can't\".",
       "tokens": [
         "Yesterday",
         "I",
-        "can",
-        "not",
+        "can't",
         "find",
         "my",
         "keys"
@@ -3575,7 +3674,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Because of\" is followed by a noun; \"because\" is followed by a clause.",
+      "explanation": "\"Because of\" is followed by a noun (because of the traffic); \"because\" is followed by a subject and verb (because it rained).",
       "tokens": [
         "She",
         "was",
@@ -3596,7 +3695,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Modal verbs do not take -s.",
+      "explanation": "Modal verbs like \"must\" never add -s: He must leave.",
       "tokens": [
         "They",
         "musts",
@@ -3616,7 +3715,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Who\" is used for people.",
+      "explanation": "We use \"who\" (or \"that\") for people and \"which\" for things: the man who lives next door.",
       "tokens": [
         "The",
         "man",
@@ -3640,17 +3739,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Anything\" is used in questions.",
+      "explanation": "After a preposition like \"to\" we use an object pronoun: talk to us.",
       "tokens": [
-        "Do",
-        "you",
-        "have",
-        "something",
+        "My",
+        "parents",
+        "want",
         "to",
-        "drink"
+        "talk",
+        "to",
+        "we"
       ],
-      "wrongIndex": 3,
-      "fix": "anything"
+      "wrongIndex": 6,
+      "fix": "us"
     },
     {
       "id": "a2-es-175",
@@ -3661,16 +3761,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Any\" is used in negative sentences.",
+      "explanation": "In negative sentences we use \"anything\", not \"something\": I didn't buy anything.",
       "tokens": [
         "I",
-        "haven't",
-        "got",
-        "some",
-        "money"
+        "didn't",
+        "buy",
+        "something",
+        "at",
+        "the",
+        "shop"
       ],
       "wrongIndex": 3,
-      "fix": "any"
+      "fix": "anything"
     },
     {
       "id": "a2-es-176",
@@ -3681,7 +3783,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Modal verbs do not take -s in the third person.",
+      "explanation": "\"Can\" never adds -s: She can play the piano.",
       "tokens": [
         "She",
         "cans",
@@ -3703,7 +3805,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After a preposition we use the -ing form.",
+      "explanation": "After a preposition like \"in\" we use the -ing form: interested in learning.",
       "tokens": [
         "I'm",
         "interested",
@@ -3723,7 +3825,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"on\" with days.",
+      "explanation": "We use \"on\" with days: on Monday.",
       "tokens": [
         "I'll",
         "see",
@@ -3743,7 +3845,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"at\" with clock times.",
+      "explanation": "We use \"at\" with clock times: at eight o'clock.",
       "tokens": [
         "The",
         "film",
@@ -3764,17 +3866,16 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In \"be used to\", \"to\" is a preposition, so a gerund follows.",
+      "explanation": "After a preposition like \"at\" we use the -ing form: good at drawing.",
       "tokens": [
         "I'm",
-        "used",
-        "to",
-        "get",
-        "up",
-        "early"
+        "good",
+        "at",
+        "draw",
+        "pictures"
       ],
       "wrongIndex": 3,
-      "fix": "getting"
+      "fix": "drawing"
     },
     {
       "id": "a2-es-181",
@@ -3785,7 +3886,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"So\" introduces a result, \"because\" introduces a reason.",
+      "explanation": "\"Because\" gives a reason; \"so\" gives a result. She didn't go out because she had homework.",
       "tokens": [
         "She",
         "didn't",
@@ -3808,7 +3909,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A possessive adjective comes before a noun.",
+      "explanation": "Before a noun we use a possessive adjective: my book, not \"me book\".",
       "tokens": [
         "This",
         "is",
@@ -3827,7 +3928,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Enjoy\" is followed by the -ing form.",
+      "explanation": "\"Enjoy\" is followed by the -ing form: I enjoy swimming.",
       "tokens": [
         "I",
         "enjoy",
@@ -3848,7 +3949,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Most countries have no article.",
+      "explanation": "Most countries have no article: I live in Italy.",
       "tokens": [
         "I",
         "live",
@@ -3857,7 +3958,7 @@
         "Italy"
       ],
       "wrongIndex": 3,
-      "fix": "–"
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-185",
@@ -3868,16 +3969,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A negative verb is followed by \"anybody\", not \"nobody\".",
+      "explanation": "With a positive verb we use \"nobody\" to mean \"not one person\": Nobody knows the answer.",
       "tokens": [
-        "I",
-        "don't",
-        "know",
-        "nobody",
-        "here"
+        "Anybody",
+        "knows",
+        "the",
+        "answer.",
+        "It's",
+        "too",
+        "difficult"
       ],
-      "wrongIndex": 3,
-      "fix": "anybody"
+      "wrongIndex": 0,
+      "fix": "Nobody"
     },
     {
       "id": "a2-es-186",
@@ -3888,15 +3991,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Many\" is used with plural countable nouns.",
+      "explanation": "After a verb we use an object pronoun: ask him, not \"ask he\".",
       "tokens": [
-        "She",
-        "has",
-        "much",
-        "friends"
+        "Ask",
+        "he.",
+        "He",
+        "knows",
+        "the",
+        "answer"
       ],
-      "wrongIndex": 2,
-      "fix": "many"
+      "wrongIndex": 1,
+      "fix": "him"
     },
     {
       "id": "a2-es-187",
@@ -3907,7 +4012,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"She\" needs -s in the present simple.",
+      "explanation": "With he, she and it the present simple verb adds -s: She works in a bank.",
       "tokens": [
         "She",
         "work",
@@ -3927,7 +4032,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Modal verbs do not take -s.",
+      "explanation": "Modal verbs like \"should\" never add -s: She should see a doctor.",
       "tokens": [
         "She",
         "shoulds",
@@ -3947,7 +4052,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"at\" with clock times.",
+      "explanation": "We use \"at\" with clock times: at six o'clock.",
       "tokens": [
         "I'll",
         "meet",
@@ -3968,7 +4073,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Interested\" describes a person's feeling.",
+      "explanation": "\"Interested\" describes how a person feels: I'm interested in music. \"Interesting\" describes the thing.",
       "tokens": [
         "I'm",
         "interesting",
@@ -3987,7 +4092,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A subject pronoun is needed at the start.",
+      "explanation": "The subject of a sentence needs a subject pronoun: He is my brother.",
       "tokens": [
         "Him",
         "is",
@@ -4006,18 +4111,20 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"take a shower\".",
+      "explanation": "We say \"have fun\", not \"do fun\": We had a lot of fun.",
       "tokens": [
-        "She",
-        "made",
+        "We",
+        "did",
         "a",
-        "shower",
-        "after",
+        "lot",
+        "of",
+        "fun",
+        "at",
         "the",
-        "match"
+        "beach"
       ],
       "wrongIndex": 1,
-      "fix": "took"
+      "fix": "had"
     },
     {
       "id": "a2-es-193",
@@ -4028,7 +4135,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The superlative of \"good\" is irregular: \"best\".",
+      "explanation": "\"Good\" has an irregular superlative: good – better – best.",
       "tokens": [
         "He",
         "is",
@@ -4051,7 +4158,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"They\" takes \"are\".",
+      "explanation": "With \"they\" we use \"are\": They are playing football.",
       "tokens": [
         "They",
         "is",
@@ -4070,7 +4177,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "There is only one capital.",
+      "explanation": "A country has only one capital, so we use \"the\": London is the capital of England.",
       "tokens": [
         "London",
         "is",
@@ -4091,7 +4198,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In exclamations we use \"what a\".",
+      "explanation": "In exclamations with a singular noun we say \"What a ...!\": What a nice day!",
       "tokens": [
         "What",
         "the",
@@ -4110,7 +4217,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We do not use an article with sports.",
+      "explanation": "We don't use an article with sports: He plays football.",
       "tokens": [
         "He",
         "plays",
@@ -4118,7 +4225,7 @@
         "football"
       ],
       "wrongIndex": 2,
-      "fix": "–"
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-198",
@@ -4129,17 +4236,16 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Decide\" is followed by \"to + verb\".",
+      "explanation": "\"Promise\" is followed by \"to\" + verb: He promised to call me.",
       "tokens": [
-        "She",
-        "decided",
-        "going",
-        "to",
-        "the",
-        "party"
+        "He",
+        "promised",
+        "calling",
+        "me",
+        "tonight"
       ],
       "wrongIndex": 2,
-      "fix": "to go"
+      "fix": "to call"
     },
     {
       "id": "a2-es-199",
@@ -4150,10 +4256,10 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"a\" we need a singular noun.",
+      "explanation": "After \"a\" we need a singular noun: a mistake.",
       "tokens": [
         "He",
-        "did",
+        "made",
         "a",
         "mistakes",
         "in",
@@ -4172,7 +4278,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"miss the train\".",
+      "explanation": "We say \"miss the train\" when we are too late for it. \"Lose\" is for things we cannot find.",
       "tokens": [
         "I",
         "lost",
@@ -4194,16 +4300,20 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"on\" with days.",
+      "explanation": "We use \"at\" for a point or place where we wait: at the bus stop.",
       "tokens": [
-        "I'll",
-        "see",
-        "you",
-        "at",
-        "Friday"
+        "There",
+        "are",
+        "lots",
+        "of",
+        "people",
+        "in",
+        "the",
+        "bus",
+        "stop"
       ],
-      "wrongIndex": 3,
-      "fix": "on"
+      "wrongIndex": 5,
+      "fix": "at"
     },
     {
       "id": "a2-es-202",
@@ -4214,17 +4324,19 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We compare two people with the comparative \"taller\".",
+      "explanation": "\"Remind\" = make someone remember: Can you remind me to call Mum? \"Remember\" = not forget.",
       "tokens": [
-        "Her",
-        "sister",
-        "is",
-        "tallest",
-        "than",
-        "her"
+        "Can",
+        "you",
+        "remember",
+        "me",
+        "to",
+        "call",
+        "Mum",
+        "tonight"
       ],
-      "wrongIndex": 3,
-      "fix": "taller"
+      "wrongIndex": 2,
+      "fix": "remind"
     },
     {
       "id": "a2-es-203",
@@ -4235,7 +4347,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Arrive in\" is used with cities.",
+      "explanation": "We say \"arrive in\" a city or country: We arrived in London.",
       "tokens": [
         "We",
         "arrived",
@@ -4256,7 +4368,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"interested in\".",
+      "explanation": "We say \"interested in\": She is interested in art.",
       "tokens": [
         "She",
         "is",
@@ -4276,7 +4388,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"She\" needs -s in the present simple.",
+      "explanation": "With he, she and it the present simple verb adds -s or -es: She goes to school.",
       "tokens": [
         "She",
         "go",
@@ -4297,15 +4409,16 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Interested\" describes a person's feeling.",
+      "explanation": "\"-ing\" adjectives describe the thing: an interesting book. \"Interested\" is how a person feels.",
       "tokens": [
-        "I'm",
-        "interesting",
-        "in",
-        "football"
+        "This",
+        "book",
+        "is",
+        "very",
+        "interested"
       ],
-      "wrongIndex": 1,
-      "fix": "interested"
+      "wrongIndex": 4,
+      "fix": "interesting"
     },
     {
       "id": "a2-es-207",
@@ -4316,7 +4429,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"catch a cold\".",
+      "explanation": "We say \"catch a cold\", not \"take a cold\".",
       "tokens": [
         "I",
         "took",
@@ -4338,7 +4451,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Last night\" needs the past simple.",
+      "explanation": "\"Last night\" shows the past, so we need the past simple: He studied.",
       "tokens": [
         "He",
         "study",
@@ -4360,17 +4473,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A reflexive pronoun is needed when subject and object are the same.",
+      "explanation": "When the subject and object are the same person, we use a reflexive pronoun: I cut myself.",
       "tokens": [
-        "He",
+        "I",
         "cut",
-        "him",
+        "me",
         "with",
         "the",
         "knife"
       ],
       "wrongIndex": 2,
-      "fix": "himself"
+      "fix": "myself"
     },
     {
       "id": "a2-es-210",
@@ -4381,7 +4494,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"married to\".",
+      "explanation": "We say \"married to\" someone: She is married to a pilot.",
       "tokens": [
         "She",
         "is",
@@ -4402,7 +4515,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"They\" takes \"were\".",
+      "explanation": "With \"they\" we use \"were\" in the past: They were at home.",
       "tokens": [
         "They",
         "was",
@@ -4422,7 +4535,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"look for\" to search.",
+      "explanation": "\"Look for\" = try to find: I'm looking for my keys. \"Look after\" = take care of.",
       "tokens": [
         "I'm",
         "looking",
@@ -4442,18 +4555,19 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Enjoy\" is followed by the -ing form.",
+      "explanation": "\"Would like\" is followed by \"to\" + verb: Would you like to go?",
       "tokens": [
-        "She",
-        "enjoys",
-        "dance",
-        "in",
-        "her",
-        "free",
-        "time"
+        "Would",
+        "you",
+        "like",
+        "going",
+        "to",
+        "the",
+        "cinema",
+        "tonight"
       ],
-      "wrongIndex": 2,
-      "fix": "dancing"
+      "wrongIndex": 3,
+      "fix": "to go"
     },
     {
       "id": "a2-es-214",
@@ -4464,16 +4578,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"A little\" is used with uncountable nouns.",
+      "explanation": "At the end, without a noun, we use a possessive pronoun: Is it hers?",
       "tokens": [
-        "I",
-        "have",
-        "a",
-        "few",
-        "milk"
+        "Is",
+        "this",
+        "phone",
+        "her"
       ],
       "wrongIndex": 3,
-      "fix": "little"
+      "fix": "hers"
     },
     {
       "id": "a2-es-215",
@@ -4484,7 +4597,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The third person singular of \"have to\" is \"has to\".",
+      "explanation": "With he, she and it we say \"has to\": My brother has to wear a uniform.",
       "tokens": [
         "My",
         "brother",
@@ -4508,7 +4621,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "In \"look forward to\", \"to\" is a preposition, so a gerund follows.",
+      "explanation": "In \"look forward to\", \"to\" is a preposition, so we use the -ing form: looking forward to seeing you.",
       "tokens": [
         "I'm",
         "looking",
@@ -4529,21 +4642,20 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Plays\" is a verb, so it needs an adverb, \"well\".",
+      "explanation": "To describe a verb (how he sings) we use an adverb: he sings badly.",
       "tokens": [
         "He",
         "is",
         "good",
         "at",
-        "playing",
         "tennis,",
         "but",
         "he",
-        "plays",
+        "sings",
         "bad"
       ],
-      "wrongIndex": 2,
-      "fix": "well"
+      "wrongIndex": 8,
+      "fix": "badly"
     },
     {
       "id": "a2-es-218",
@@ -4554,7 +4666,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"the\" with instruments.",
+      "explanation": "We usually use \"the\" with musical instruments: He plays the guitar.",
       "tokens": [
         "He",
         "plays",
@@ -4575,7 +4687,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"good at\".",
+      "explanation": "We say \"good at\" something: She is good at cooking.",
       "tokens": [
         "She",
         "is",
@@ -4595,7 +4707,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"in\" with villages.",
+      "explanation": "We use \"in\" with towns and villages: They live in a small village.",
       "tokens": [
         "They",
         "live",
@@ -4616,7 +4728,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"We\" takes \"have\".",
+      "explanation": "With \"we\" we use \"have\": We have finished.",
       "tokens": [
         "We",
         "has",
@@ -4636,7 +4748,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Yours\" is a possessive pronoun that stands alone.",
+      "explanation": "At the end, without a noun, we use a possessive pronoun: Is this pen yours?",
       "tokens": [
         "Is",
         "this",
@@ -4655,15 +4767,19 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We do not use an article for a general idea.",
+      "explanation": "We don't use \"the\" with school subjects: We have English on Mondays.",
       "tokens": [
-        "I",
-        "like",
+        "We",
+        "have",
         "the",
-        "pizza"
+        "English",
+        "on",
+        "Mondays",
+        "and",
+        "Fridays"
       ],
       "wrongIndex": 2,
-      "fix": "delete \"the\""
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-224",
@@ -4674,15 +4790,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"interested in\".",
+      "explanation": "We say \"different from\": This bag is different from mine.",
       "tokens": [
-        "I'm",
-        "interested",
-        "about",
-        "art"
+        "This",
+        "bag",
+        "is",
+        "different",
+        "of",
+        "mine"
       ],
-      "wrongIndex": 2,
-      "fix": "in"
+      "wrongIndex": 4,
+      "fix": "from"
     },
     {
       "id": "a2-es-225",
@@ -4693,17 +4811,16 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"married to\".",
+      "explanation": "We say \"depend on\": It depends on the weather.",
       "tokens": [
-        "She",
-        "is",
-        "married",
-        "with",
-        "a",
-        "doctor"
+        "It",
+        "depends",
+        "of",
+        "the",
+        "weather"
       ],
-      "wrongIndex": 3,
-      "fix": "to"
+      "wrongIndex": 2,
+      "fix": "on"
     },
     {
       "id": "a2-es-226",
@@ -4714,7 +4831,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"in\" with months.",
+      "explanation": "We use \"in\" with months: in May.",
       "tokens": [
         "My",
         "birthday",
@@ -4734,7 +4851,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"in\" with cities.",
+      "explanation": "We use \"in\" with cities: They live in Madrid.",
       "tokens": [
         "They",
         "live",
@@ -4753,7 +4870,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Arrive at\" is used with a station.",
+      "explanation": "We say \"arrive at\" a station or an airport: He arrived at the station.",
       "tokens": [
         "He",
         "arrived",
@@ -4775,7 +4892,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A verb needs an adverb.",
+      "explanation": "To describe a verb (how he drives) we use an adverb: He drives slowly.",
       "tokens": [
         "He",
         "drives",
@@ -4794,17 +4911,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A reflexive pronoun is needed when subject and object are the same.",
+      "explanation": "When the subject and object are the same people, we use a reflexive pronoun: we enjoyed ourselves.",
       "tokens": [
-        "She",
-        "hurt",
-        "her",
-        "when",
-        "she",
-        "fell"
+        "We",
+        "enjoyed",
+        "us",
+        "at",
+        "the",
+        "party"
       ],
       "wrongIndex": 2,
-      "fix": "herself"
+      "fix": "ourselves"
     },
     {
       "id": "a2-es-231",
@@ -4815,7 +4932,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"They\" needs \"have\".",
+      "explanation": "With \"they\" we use \"have\": They have a new car.",
       "tokens": [
         "They",
         "has",
@@ -4835,7 +4952,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"We\" does not take -s.",
+      "explanation": "With \"we\" the present simple verb has no -s: We go to school.",
       "tokens": [
         "We",
         "goes",
@@ -4856,7 +4973,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"They\" takes \"don't\".",
+      "explanation": "With \"they\" we use \"don't\": They don't live here.",
       "tokens": [
         "They",
         "doesn't",
@@ -4877,13 +4994,16 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A superlative needs \"the\".",
+      "explanation": "A superlative needs \"the\": the best player.",
       "tokens": [
         "He",
         "is",
         "a",
         "best",
-        "player"
+        "player",
+        "in",
+        "the",
+        "team"
       ],
       "wrongIndex": 2,
       "fix": "the"
@@ -4897,11 +5017,10 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Mustn't\" means forbidden; \"don't have to\" means not necessary.",
+      "explanation": "\"Mustn't\" means it is not allowed. \"Don't have to\" means it is not necessary: We don't have to pay.",
       "tokens": [
         "We",
         "mustn't",
-        "to",
         "pay",
         "for",
         "the",
@@ -4912,7 +5031,7 @@
         "today"
       ],
       "wrongIndex": 1,
-      "fix": "don't have"
+      "fix": "don't have to"
     },
     {
       "id": "a2-es-236",
@@ -4923,7 +5042,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Last night\" needs the past simple.",
+      "explanation": "\"Last night\" shows the past, so we need the past simple: We watched TV.",
       "tokens": [
         "We",
         "watches",
@@ -4943,7 +5062,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A birth in the past needs \"was\".",
+      "explanation": "We talk about birth in the past: He was born in 1990.",
       "tokens": [
         "He",
         "is",
@@ -4963,7 +5082,7 @@
         "everyday-life"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"make the bed\".",
+      "explanation": "We say \"make the bed\", not \"do the bed\".",
       "tokens": [
         "I",
         "do",
@@ -4984,7 +5103,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After a verb we use an object pronoun.",
+      "explanation": "After a verb we use an object pronoun: I gave her the book.",
       "tokens": [
         "I",
         "gave",
@@ -5004,7 +5123,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Turn down\" lowers the volume.",
+      "explanation": "\"Turn down\" = make the sound quieter. \"Turn on\" = start it.",
       "tokens": [
         "Can",
         "you",
@@ -5028,7 +5147,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Bad\" has an irregular superlative.",
+      "explanation": "\"Bad\" has an irregular superlative: bad – worse – worst.",
       "tokens": [
         "It",
         "is",
@@ -5050,7 +5169,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"listen to\".",
+      "explanation": "We say \"listen to\": He listens to the radio.",
       "tokens": [
         "He",
         "listens",
@@ -5072,16 +5191,17 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Must\" never takes -s.",
+      "explanation": "The negative of \"should\" is \"shouldn't\". We don't use \"don't\" with modal verbs.",
       "tokens": [
-        "They",
-        "musts",
-        "leave",
-        "at",
-        "five"
+        "You",
+        "don't should",
+        "eat",
+        "so",
+        "much",
+        "sugar"
       ],
       "wrongIndex": 1,
-      "fix": "must"
+      "fix": "shouldn't"
     },
     {
       "id": "a2-es-244",
@@ -5092,7 +5212,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Enjoy\" is followed directly by a gerund.",
+      "explanation": "\"Enjoy\" is followed directly by the -ing form: He enjoys playing chess.",
       "tokens": [
         "He",
         "enjoys",
@@ -5101,7 +5221,7 @@
         "chess"
       ],
       "wrongIndex": 2,
-      "fix": "delete \"to\""
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-245",
@@ -5112,7 +5232,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A possessive adjective comes before a noun.",
+      "explanation": "Before a noun we use a possessive adjective: her bag, not \"she bag\".",
       "tokens": [
         "That",
         "is",
@@ -5131,15 +5251,16 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Little\" is used with uncountable nouns.",
+      "explanation": "The reflexive pronoun for \"we\" is \"ourselves\": We made it ourselves.",
       "tokens": [
-        "I",
-        "have",
-        "few",
-        "money"
+        "We",
+        "made",
+        "the",
+        "cake",
+        "ourself"
       ],
-      "wrongIndex": 2,
-      "fix": "little"
+      "wrongIndex": 4,
+      "fix": "ourselves"
     },
     {
       "id": "a2-es-247",
@@ -5150,7 +5271,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"It's important\" is followed by \"to + verb\".",
+      "explanation": "After \"It's important\" we use \"to\" + verb: It's important to exercise.",
       "tokens": [
         "It's",
         "important",
@@ -5170,15 +5291,19 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We do not use an article for a general idea.",
+      "explanation": "We say \"go to bed\" with no article: I go to bed at ten.",
       "tokens": [
         "I",
-        "like",
+        "usually",
+        "go",
+        "to",
         "the",
-        "chocolate"
+        "bed",
+        "at",
+        "ten"
       ],
-      "wrongIndex": 2,
-      "fix": "–"
+      "wrongIndex": 4,
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-249",
@@ -5189,16 +5314,16 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"He\" takes \"doesn't\".",
+      "explanation": "With \"they\" questions use \"do\", not \"does\": Do they live near you?",
       "tokens": [
-        "He",
-        "don't",
-        "like",
-        "spicy",
-        "food"
+        "Does",
+        "they",
+        "live",
+        "near",
+        "you"
       ],
-      "wrongIndex": 1,
-      "fix": "doesn't"
+      "wrongIndex": 0,
+      "fix": "Do"
     },
     {
       "id": "a2-es-250",
@@ -5209,17 +5334,18 @@
         "everyday-life"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"make the bed\".",
+      "explanation": "We say \"do the shopping\", not \"make the shopping\".",
       "tokens": [
-        "She",
-        "does",
+        "My",
+        "mum",
+        "makes",
         "the",
-        "bed",
-        "every",
-        "morning"
+        "shopping",
+        "on",
+        "Saturdays"
       ],
-      "wrongIndex": 1,
-      "fix": "makes"
+      "wrongIndex": 2,
+      "fix": "does"
     },
     {
       "id": "a2-es-251",
@@ -5230,7 +5356,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Boring\" describes the thing.",
+      "explanation": "\"-ing\" adjectives describe the thing: The film was boring. \"Bored\" is how a person feels.",
       "tokens": [
         "The",
         "film",
@@ -5249,7 +5375,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Orange\" begins with a vowel sound.",
+      "explanation": "We use \"an\" before a vowel sound: an orange car.",
       "tokens": [
         "He",
         "has",
@@ -5269,7 +5395,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Will\" is followed by the base form without \"to\".",
+      "explanation": "After \"will\" we use the base verb without \"to\": I will help you.",
       "tokens": [
         "I",
         "will",
@@ -5278,7 +5404,7 @@
         "you"
       ],
       "wrongIndex": 2,
-      "fix": "delete \"to\""
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-254",
@@ -5289,7 +5415,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Hope\" is followed by \"to + verb\".",
+      "explanation": "\"Hope\" is followed by \"to\" + verb: We hope to see you again.",
       "tokens": [
         "We",
         "hope",
@@ -5309,7 +5435,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Like\" is not used in the continuous form.",
+      "explanation": "\"Like\" is not used in the continuous form: I like pizza.",
       "tokens": [
         "I",
         "am",
@@ -5328,7 +5454,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A verb needs an adverb, \"well\".",
+      "explanation": "To describe a verb (how she sings) we use an adverb: She sings well.",
       "tokens": [
         "She",
         "sings",
@@ -5346,16 +5472,16 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The correct preposition is \"interested in\".",
+      "explanation": "After a preposition like \"without\" we use the -ing form: without saying goodbye.",
       "tokens": [
-        "He",
-        "is",
-        "interested",
-        "of",
-        "sport"
+        "She",
+        "left",
+        "without",
+        "say",
+        "goodbye"
       ],
       "wrongIndex": 3,
-      "fix": "in"
+      "fix": "saying"
     },
     {
       "id": "a2-es-258",
@@ -5366,16 +5492,18 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"University\" begins with the sound /j/.",
+      "explanation": "\"Hour\" begins with a vowel sound (the h is silent), so we use \"an\": an hour.",
       "tokens": [
-        "She",
-        "has",
-        "an",
-        "university",
-        "degree"
+        "It",
+        "takes",
+        "a",
+        "hour",
+        "to",
+        "get",
+        "there"
       ],
       "wrongIndex": 2,
-      "fix": "a"
+      "fix": "an"
     },
     {
       "id": "a2-es-259",
@@ -5386,7 +5514,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Yesterday\" needs the past simple \"saw\".",
+      "explanation": "\"Yesterday\" shows the past, so we use the past simple: I saw him. \"Seen\" needs \"have\".",
       "tokens": [
         "I",
         "seen",
@@ -5405,7 +5533,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We do not use an article with languages.",
+      "explanation": "We don't use an article with languages: I'm learning English.",
       "tokens": [
         "I'm",
         "learning",
@@ -5413,7 +5541,7 @@
         "English"
       ],
       "wrongIndex": 2,
-      "fix": "–"
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-261",
@@ -5424,7 +5552,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Go\" is irregular.",
+      "explanation": "\"Go\" is irregular: the past is \"went\".",
       "tokens": [
         "She",
         "goed",
@@ -5445,7 +5573,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"tired of\".",
+      "explanation": "We say \"tired of\" + -ing: I'm tired of waiting.",
       "tokens": [
         "I'm",
         "tired",
@@ -5464,16 +5592,17 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Tell\" takes a person directly.",
+      "explanation": "Before a noun we need an adjective: a kind person. \"Kindness\" is a noun.",
       "tokens": [
-        "He",
-        "said",
-        "me",
-        "the",
-        "truth"
+        "She",
+        "is",
+        "a",
+        "very",
+        "kindness",
+        "person"
       ],
-      "wrongIndex": 1,
-      "fix": "told"
+      "wrongIndex": 4,
+      "fix": "kind"
     },
     {
       "id": "a2-es-264",
@@ -5484,14 +5613,17 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"We\" takes \"were\".",
+      "explanation": "\"People\" is plural, so we say \"there were\": There were a lot of people.",
       "tokens": [
-        "We",
+        "There",
         "was",
+        "a",
+        "lot",
+        "of",
+        "people",
         "at",
         "the",
-        "cinema",
-        "yesterday"
+        "party"
       ],
       "wrongIndex": 1,
       "fix": "were"
@@ -5505,19 +5637,20 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The superlative of \"tall\" is \"tallest\".",
+      "explanation": "To say \"number one\" in a group we use the + superlative: the highest.",
       "tokens": [
-        "He",
+        "Mount",
+        "Everest",
         "is",
         "the",
-        "taller",
-        "boy",
+        "higher",
+        "mountain",
         "in",
         "the",
-        "class"
+        "world"
       ],
-      "wrongIndex": 3,
-      "fix": "tallest"
+      "wrongIndex": 4,
+      "fix": "highest"
     },
     {
       "id": "a2-es-266",
@@ -5528,7 +5661,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Stop talking\" means to finish talking.",
+      "explanation": "\"Stop\" + -ing means we finish an action: They stopped talking.",
       "tokens": [
         "They",
         "stopped",
@@ -5551,7 +5684,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Now\" needs the present continuous.",
+      "explanation": "\"Now\" shows an action happening at this moment, so we use the present continuous: It is raining.",
       "tokens": [
         "It",
         "rains",
@@ -5572,15 +5705,17 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"They\" takes \"don't\".",
+      "explanation": "With he, she and it questions use \"does\": Does your brother play the guitar?",
       "tokens": [
-        "They",
-        "doesn't",
-        "like",
-        "pizza"
+        "Do",
+        "your",
+        "brother",
+        "play",
+        "the",
+        "guitar"
       ],
-      "wrongIndex": 1,
-      "fix": "don't"
+      "wrongIndex": 0,
+      "fix": "Does"
     },
     {
       "id": "a2-es-269",
@@ -5591,7 +5726,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Honest\" begins with a vowel sound.",
+      "explanation": "\"Honest\" begins with a vowel sound (the h is silent), so we use \"an\": an honest woman.",
       "tokens": [
         "She",
         "is",
@@ -5611,7 +5746,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After a preposition we use the -ing form.",
+      "explanation": "After a preposition like \"for\" we use the -ing form: Thank you for helping me.",
       "tokens": [
         "Thank",
         "you",
@@ -5631,16 +5766,17 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"She\" takes \"doesn't\".",
+      "explanation": "With he, she and it we use \"hasn't got\": My sister hasn't got a bike.",
       "tokens": [
-        "She",
-        "don't",
-        "have",
+        "My",
+        "sister",
+        "haven't",
+        "got",
         "a",
-        "car"
+        "bike"
       ],
-      "wrongIndex": 1,
-      "fix": "doesn't"
+      "wrongIndex": 2,
+      "fix": "hasn't"
     },
     {
       "id": "a2-es-272",
@@ -5651,7 +5787,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Which\" is used for things.",
+      "explanation": "We use \"which\" (or \"that\") for things and \"who\" for people: the book which I bought.",
       "tokens": [
         "The",
         "book",
@@ -5673,15 +5809,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Any\" is used in negative sentences.",
+      "explanation": "In negative sentences we use \"anywhere\", not \"somewhere\": I can't find them anywhere.",
       "tokens": [
-        "There",
-        "isn't",
-        "some",
-        "milk"
+        "I",
+        "can't",
+        "find",
+        "my",
+        "glasses",
+        "somewhere"
       ],
-      "wrongIndex": 2,
-      "fix": "any"
+      "wrongIndex": 5,
+      "fix": "anywhere"
     },
     {
       "id": "a2-es-274",
@@ -5692,7 +5830,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"make a decision\".",
+      "explanation": "We say \"make a decision\", not \"do a decision\".",
       "tokens": [
         "They",
         "did",
@@ -5712,16 +5850,18 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Hear\" is to perceive a sound without trying.",
+      "explanation": "\"Hear\" = sounds come to your ears: I can't hear you. \"Listen\" means you try to hear, and it needs \"to\".",
       "tokens": [
+        "Speak",
+        "louder,",
+        "please.",
         "I",
+        "can't",
         "listen",
-        "a",
-        "strange",
-        "noise"
+        "you"
       ],
-      "wrongIndex": 1,
-      "fix": "heard"
+      "wrongIndex": 5,
+      "fix": "hear"
     },
     {
       "id": "a2-es-276",
@@ -5732,17 +5872,20 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Questions with \"can\" invert the subject and the modal.",
+      "explanation": "We use \"Shall I ...?\" to offer to do something: Shall I open the window?",
       "tokens": [
-        "Do",
-        "you",
-        "can",
-        "help",
-        "me,",
-        "please"
+        "Will",
+        "I",
+        "open",
+        "the",
+        "window?",
+        "It's",
+        "hot",
+        "in",
+        "here"
       ],
-      "wrongIndex": 2,
-      "fix": "Can you"
+      "wrongIndex": 0,
+      "fix": "Shall"
     },
     {
       "id": "a2-es-277",
@@ -5753,15 +5896,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Enjoy\" is followed directly by a gerund.",
+      "explanation": "\"Need\" is followed by \"to\" + verb: She needs to buy a new coat.",
       "tokens": [
-        "He",
-        "enjoys",
-        "to",
-        "swimming"
+        "She",
+        "needs",
+        "buying",
+        "a",
+        "new",
+        "coat"
       ],
       "wrongIndex": 2,
-      "fix": "delete \"to\""
+      "fix": "to buy"
     },
     {
       "id": "a2-es-278",
@@ -5772,7 +5917,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"They\" needs \"were\".",
+      "explanation": "With \"they\" we use \"were\": They were playing football.",
       "tokens": [
         "They",
         "was",
@@ -5791,7 +5936,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Yesterday\" needs the past simple.",
+      "explanation": "\"Yesterday\" shows the past, so we use the past simple: I went.",
       "tokens": [
         "Yesterday",
         "I",
@@ -5812,7 +5957,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Questions need an auxiliary before the subject.",
+      "explanation": "Questions need the auxiliary \"do\" before the subject: What do you do at the weekend?",
       "tokens": [
         "What",
         "you",
@@ -5833,14 +5978,13 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"do homework\".",
+      "explanation": "We say \"do the shopping\", not \"make the shopping\".",
       "tokens": [
-        "She",
+        "I",
         "made",
-        "her",
-        "homework",
-        "before",
-        "dinner"
+        "the",
+        "shopping",
+        "yesterday"
       ],
       "wrongIndex": 1,
       "fix": "did"
@@ -5854,7 +5998,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"wait for\".",
+      "explanation": "We say \"wait for\": I'm waiting for the bus.",
       "tokens": [
         "I'm",
         "waiting",
@@ -5874,7 +6018,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"take a photo\".",
+      "explanation": "We say \"take a photo\", not \"do a photo\".",
       "tokens": [
         "I",
         "did",
@@ -5896,7 +6040,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Suggest\" is followed by the -ing form.",
+      "explanation": "\"Suggest\" is followed by the -ing form: He suggested taking a taxi.",
       "tokens": [
         "He",
         "suggested",
@@ -5916,7 +6060,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Idea\" begins with a vowel sound.",
+      "explanation": "We use \"an\" before a vowel sound: an idea.",
       "tokens": [
         "I",
         "have",
@@ -5935,7 +6079,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"did\" we use the base form.",
+      "explanation": "After \"did\" we use the base form: Did you see the film?",
       "tokens": [
         "Did",
         "you",
@@ -5957,7 +6101,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Might\" never takes -s.",
+      "explanation": "Modal verbs like \"might\" never add -s: He might be late.",
       "tokens": [
         "He",
         "mights",
@@ -5976,17 +6120,16 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"To\" is a preposition here, so a gerund follows.",
+      "explanation": "We say \"go\" + -ing for activities: go swimming, go shopping.",
       "tokens": [
-        "I'm",
-        "looking",
-        "forward",
-        "to",
-        "meet",
-        "you"
+        "Let's",
+        "go",
+        "swim",
+        "this",
+        "afternoon"
       ],
-      "wrongIndex": 4,
-      "fix": "meeting"
+      "wrongIndex": 2,
+      "fix": "swimming"
     },
     {
       "id": "a2-es-289",
@@ -5997,7 +6140,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We compare two people with the comparative.",
+      "explanation": "To compare two people we use the comparative + than: She is taller than me.",
       "tokens": [
         "She",
         "is",
@@ -6017,7 +6160,7 @@
         "everyday-life"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"do homework\".",
+      "explanation": "We say \"do homework\", not \"make homework\".",
       "tokens": [
         "I",
         "make",
@@ -6038,7 +6181,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Look!\" suggests the present continuous.",
+      "explanation": "\"Look!\" shows an action happening now, so we use the present continuous: The sun is shining.",
       "tokens": [
         "Look!",
         "The",
@@ -6057,7 +6200,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A subject needs a noun or a gerund.",
+      "explanation": "A verb as the subject of a sentence takes the -ing form: Swimming is good for you.",
       "tokens": [
         "Swim",
         "is",
@@ -6078,16 +6221,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"in\" with months.",
+      "explanation": "We use \"on\" with days: on Sundays.",
       "tokens": [
-        "My",
-        "birthday",
+        "The",
+        "shop",
         "is",
-        "on",
-        "July"
+        "closed",
+        "in",
+        "Sundays"
       ],
-      "wrongIndex": 3,
-      "fix": "in"
+      "wrongIndex": 4,
+      "fix": "on"
     },
     {
       "id": "a2-es-294",
@@ -6098,17 +6242,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"How much\" is used with uncountable nouns.",
+      "explanation": "Without a noun after it we use a possessive pronoun: Mine is black.",
       "tokens": [
-        "How",
-        "many",
-        "water",
-        "do",
-        "you",
-        "drink"
+        "This",
+        "isn't",
+        "my",
+        "coat.",
+        "My",
+        "is",
+        "black"
       ],
-      "wrongIndex": 1,
-      "fix": "much"
+      "wrongIndex": 4,
+      "fix": "Mine"
     },
     {
       "id": "a2-es-295",
@@ -6119,7 +6264,7 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We do not use an article with meals.",
+      "explanation": "We don't use an article with meals: We had lunch at one.",
       "tokens": [
         "We",
         "had",
@@ -6129,7 +6274,7 @@
         "one"
       ],
       "wrongIndex": 2,
-      "fix": "–"
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-296",
@@ -6140,17 +6285,20 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The student takes an exam.",
+      "explanation": "We say \"take a test\" or \"take an exam\", not \"make a test\".",
       "tokens": [
-        "He",
-        "gave",
-        "an",
-        "exam",
-        "last",
+        "I'm",
+        "going",
+        "to",
+        "make",
+        "my",
+        "driving",
+        "test",
+        "next",
         "week"
       ],
-      "wrongIndex": 1,
-      "fix": "took"
+      "wrongIndex": 3,
+      "fix": "take"
     },
     {
       "id": "a2-es-297",
@@ -6161,16 +6309,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"afraid of\".",
+      "explanation": "We use \"at\" for a point on a road: at the traffic lights.",
       "tokens": [
-        "He",
-        "is",
-        "afraid",
-        "from",
-        "snakes"
+        "Turn",
+        "left",
+        "in",
+        "the",
+        "traffic",
+        "lights"
       ],
-      "wrongIndex": 3,
-      "fix": "of"
+      "wrongIndex": 2,
+      "fix": "at"
     },
     {
       "id": "a2-es-298",
@@ -6181,7 +6330,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After a verb we use an object pronoun.",
+      "explanation": "After a verb we use an object pronoun: I like her.",
       "tokens": [
         "I",
         "like",
@@ -6201,18 +6350,18 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"take a photo\".",
+      "explanation": "We say \"take the bus\": I take the bus to school.",
       "tokens": [
-        "He",
-        "did",
-        "a",
-        "photo",
-        "of",
+        "I",
+        "usually",
+        "go",
         "the",
-        "castle"
+        "bus",
+        "to",
+        "school"
       ],
-      "wrongIndex": 1,
-      "fix": "took"
+      "wrongIndex": 2,
+      "fix": "take"
     },
     {
       "id": "a2-es-300",
@@ -6223,15 +6372,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"in\" with cities.",
+      "explanation": "We use \"on\" for things touching a surface: on the wall.",
       "tokens": [
-        "They",
-        "live",
-        "on",
-        "London"
+        "The",
+        "picture",
+        "is",
+        "in",
+        "the",
+        "wall"
       ],
-      "wrongIndex": 2,
-      "fix": "in"
+      "wrongIndex": 3,
+      "fix": "on"
     },
     {
       "id": "a2-es-301",
@@ -6242,7 +6393,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The person who gives uses \"lend\".",
+      "explanation": "\"Lend\" = give something for a time; \"borrow\" = take it. The person who gives says \"lend\": Can you lend me some money?",
       "tokens": [
         "Can",
         "you",
@@ -6263,7 +6414,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"take off a jacket\".",
+      "explanation": "\"Take off\" = remove clothes: He took off his jacket.",
       "tokens": [
         "He",
         "put",
@@ -6286,7 +6437,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Advice\" is uncountable.",
+      "explanation": "\"Advice\" is uncountable, so it has no plural -s: some advice.",
       "tokens": [
         "She",
         "gave",
@@ -6306,7 +6457,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Exciting\" describes the match.",
+      "explanation": "\"-ing\" adjectives describe the thing: an exciting match. \"Excited\" is how a person feels.",
       "tokens": [
         "The",
         "match",
@@ -6325,7 +6476,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Stop smoking\" means to give up a habit.",
+      "explanation": "\"Stop\" + -ing means we finish a habit: I stopped smoking.",
       "tokens": [
         "I",
         "stopped",
@@ -6345,7 +6496,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"She\" takes \"doesn't\" in the negative of \"have to\".",
+      "explanation": "With he, she and it we use \"doesn't have to\": She doesn't have to work.",
       "tokens": [
         "She",
         "don't",
@@ -6367,16 +6518,20 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"do homework\".",
+      "explanation": "We say \"make a noise\", not \"do a noise\".",
       "tokens": [
-        "She",
-        "made",
-        "her",
-        "homework",
-        "quickly"
+        "We",
+        "did",
+        "a",
+        "lot",
+        "of",
+        "noise",
+        "at",
+        "the",
+        "party"
       ],
       "wrongIndex": 1,
-      "fix": "did"
+      "fix": "made"
     },
     {
       "id": "a2-es-308",
@@ -6387,7 +6542,7 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Mustn't\" is followed by the base form.",
+      "explanation": "After \"mustn't\" we use the base verb without \"to\": You mustn't be late.",
       "tokens": [
         "You",
         "mustn't",
@@ -6396,7 +6551,7 @@
         "late"
       ],
       "wrongIndex": 2,
-      "fix": "delete \"to\""
+      "fix": "(delete it)"
     },
     {
       "id": "a2-es-309",
@@ -6407,18 +6562,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Arrive\" is followed by \"at\" or \"in\", not \"to\".",
+      "explanation": "We say \"on holiday\": She is on holiday.",
       "tokens": [
-        "We",
-        "arrived",
-        "to",
-        "the",
-        "station",
-        "at",
-        "six"
+        "She",
+        "is",
+        "in",
+        "holiday",
+        "this",
+        "week"
       ],
       "wrongIndex": 2,
-      "fix": "at"
+      "fix": "on"
     },
     {
       "id": "a2-es-310",
@@ -6429,7 +6583,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"did\" we use the base form.",
+      "explanation": "After \"did\" we use the base form: Did you go?",
       "tokens": [
         "Did",
         "you",
@@ -6450,7 +6604,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We compare two people with the comparative.",
+      "explanation": "To compare two people we use the comparative + than: I'm older than my sister.",
       "tokens": [
         "I'm",
         "oldest",
@@ -6470,16 +6624,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"wait for\".",
+      "explanation": "We use \"in\" with languages: say it in English.",
       "tokens": [
-        "I'm",
-        "waiting",
-        "to",
-        "my",
-        "friend"
+        "Can",
+        "you",
+        "say",
+        "it",
+        "on",
+        "English"
       ],
-      "wrongIndex": 2,
-      "fix": "for"
+      "wrongIndex": 4,
+      "fix": "in"
     },
     {
       "id": "a2-es-313",
@@ -6490,7 +6645,7 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"at\" with house numbers.",
+      "explanation": "We use \"at\" with an exact address: at 12 Green Road.",
       "tokens": [
         "I",
         "live",
@@ -6511,17 +6666,16 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"miss the bus\".",
+      "explanation": "We say \"ask a question\", not \"make a question\".",
       "tokens": [
+        "Can",
         "I",
-        "lost",
-        "the",
-        "bus",
-        "this",
-        "morning"
+        "make",
+        "a",
+        "question"
       ],
-      "wrongIndex": 1,
-      "fix": "missed"
+      "wrongIndex": 2,
+      "fix": "ask"
     },
     {
       "id": "a2-es-315",
@@ -6532,7 +6686,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Whose\" asks about possession.",
+      "explanation": "\"Whose\" asks who something belongs to: Whose bike is this?",
       "tokens": [
         "Who",
         "bike",
@@ -6551,18 +6705,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Who\" is used for people.",
+      "explanation": "We use \"who\" to ask about a person: Who is that girl?",
       "tokens": [
-        "The",
-        "women",
-        "which",
-        "work",
-        "here",
-        "are",
-        "nurses"
+        "Where",
+        "is",
+        "that",
+        "girl?",
+        "She's",
+        "my",
+        "cousin"
       ],
-      "wrongIndex": 2,
-      "fix": "who"
+      "wrongIndex": 0,
+      "fix": "Who"
     },
     {
       "id": "a2-es-317",
@@ -6573,7 +6727,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After a verb we use an object pronoun.",
+      "explanation": "After a verb we use an object pronoun: Give me the book.",
       "tokens": [
         "Give",
         "I",
@@ -6593,16 +6747,19 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Last year\" needs the past simple.",
+      "explanation": "For a longer action in progress when something else happened, we use the past continuous: We were having dinner when the phone rang.",
       "tokens": [
-        "He",
-        "study",
-        "hard",
-        "last",
-        "year"
+        "Yesterday",
+        "we",
+        "have",
+        "dinner",
+        "when",
+        "the",
+        "phone",
+        "rang"
       ],
-      "wrongIndex": 1,
-      "fix": "studied"
+      "wrongIndex": 2,
+      "fix": "were having"
     },
     {
       "id": "a2-es-319",
@@ -6613,17 +6770,17 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We use \"at\" with clock times.",
+      "explanation": "We use \"in\" with seasons: in winter.",
       "tokens": [
-        "The",
-        "film",
-        "starts",
-        "in",
-        "seven",
-        "o'clock"
+        "We",
+        "usually",
+        "go",
+        "skiing",
+        "on",
+        "winter"
       ],
-      "wrongIndex": 3,
-      "fix": "at"
+      "wrongIndex": 4,
+      "fix": "in"
     },
     {
       "id": "a2-es-320",
@@ -6634,17 +6791,16 @@
         "prepositions"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"look forward to\".",
+      "explanation": "We say \"thank you for\" something: Thank you for the flowers.",
       "tokens": [
-        "I",
-        "look",
-        "forward",
-        "for",
-        "seeing",
-        "you"
+        "Thank",
+        "you",
+        "about",
+        "the",
+        "flowers"
       ],
-      "wrongIndex": 3,
-      "fix": "to"
+      "wrongIndex": 2,
+      "fix": "for"
     },
     {
       "id": "a2-es-321",
@@ -6655,7 +6811,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"She\" takes \"doesn't\".",
+      "explanation": "With he, she and it we use \"doesn't\": She doesn't speak French.",
       "tokens": [
         "She",
         "don't",
@@ -6674,17 +6830,18 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"miss a train\".",
+      "explanation": "When we say where we forgot something, we use \"leave\": I left my bag on the bus.",
       "tokens": [
         "I",
-        "lost",
+        "forgot",
         "my",
-        "train",
-        "this",
-        "morning"
+        "bag",
+        "on",
+        "the",
+        "bus"
       ],
       "wrongIndex": 1,
-      "fix": "missed"
+      "fix": "left"
     },
     {
       "id": "a2-es-323",
@@ -6695,16 +6852,16 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"tell a story\".",
+      "explanation": "We say \"pay attention\", not \"make attention\".",
       "tokens": [
-        "He",
-        "spoke",
-        "me",
-        "a",
-        "story"
+        "Please",
+        "make",
+        "attention",
+        "in",
+        "class"
       ],
       "wrongIndex": 1,
-      "fix": "told"
+      "fix": "pay"
     },
     {
       "id": "a2-es-324",
@@ -6715,7 +6872,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"have a party\".",
+      "explanation": "We say \"have a party\", not \"do a party\".",
       "tokens": [
         "I'm",
         "going",
@@ -6738,17 +6895,18 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"How many\" is used with plural nouns.",
+      "explanation": "Before a noun we use a possessive adjective: their new house.",
       "tokens": [
-        "How",
-        "much",
-        "books",
-        "do",
-        "you",
-        "have"
+        "Tom",
+        "and",
+        "Lisa",
+        "love",
+        "theirs",
+        "new",
+        "house"
       ],
-      "wrongIndex": 1,
-      "fix": "many"
+      "wrongIndex": 4,
+      "fix": "their"
     },
     {
       "id": "a2-es-326",
@@ -6759,16 +6917,17 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Modal verbs do not take -s.",
+      "explanation": "With a finished past time like \"last week\" we use the past simple: I saw it last week.",
       "tokens": [
-        "He",
-        "cans",
-        "swim",
-        "very",
-        "well"
+        "I",
+        "have seen",
+        "that",
+        "film",
+        "last",
+        "week"
       ],
       "wrongIndex": 1,
-      "fix": "can"
+      "fix": "saw"
     },
     {
       "id": "a2-es-327",
@@ -6779,16 +6938,17 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Which\" is used for things.",
+      "explanation": "We use \"which\" (or \"that\") for things and \"who\" for people: the bus which goes to the station.",
       "tokens": [
-        "This",
-        "is",
+        "Is",
+        "this",
         "the",
-        "film",
+        "bus",
         "who",
-        "I",
-        "saw",
-        "yesterday"
+        "goes",
+        "to",
+        "the",
+        "station"
       ],
       "wrongIndex": 4,
       "fix": "which"
@@ -6802,17 +6962,19 @@
         "everyday-life"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"do homework\".",
+      "explanation": "We say \"set the table\" or \"lay the table\", not \"put the table\": I set the table for dinner.",
       "tokens": [
-        "He",
-        "makes",
-        "his",
-        "homework",
-        "every",
-        "evening"
+        "Every",
+        "evening",
+        "I",
+        "put",
+        "the",
+        "table",
+        "for",
+        "dinner"
       ],
-      "wrongIndex": 1,
-      "fix": "does"
+      "wrongIndex": 3,
+      "fix": "set"
     },
     {
       "id": "a2-es-329",
@@ -6823,17 +6985,17 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"have a party\".",
+      "explanation": "We say \"do someone a favour\": Can you do me a favour?",
       "tokens": [
-        "They",
-        "made",
+        "Can",
+        "you",
+        "make",
+        "me",
         "a",
-        "party",
-        "last",
-        "night"
+        "favour"
       ],
-      "wrongIndex": 1,
-      "fix": "had"
+      "wrongIndex": 2,
+      "fix": "do"
     },
     {
       "id": "a2-es-330",
@@ -6844,7 +7006,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Decide\" is followed by \"to + verb\".",
+      "explanation": "\"Decide\" is followed by \"to\" + verb: We decided to go by train.",
       "tokens": [
         "We",
         "decided",
@@ -6864,7 +7026,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"didn't\" we use the base form.",
+      "explanation": "After \"didn't\" we use the base form: I didn't see him.",
       "tokens": [
         "I",
         "didn't",
@@ -6884,15 +7046,21 @@
         "modal-verbs"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "Modal verbs do not take -s.",
+      "explanation": "The person is busy, so the sentence must be negative: I can't come.",
       "tokens": [
-        "He",
-        "musts",
-        "leave",
-        "now"
+        "Sorry,",
+        "I",
+        "can",
+        "come",
+        "to",
+        "your",
+        "party",
+        "tomorrow.",
+        "I'm",
+        "busy"
       ],
-      "wrongIndex": 1,
-      "fix": "must"
+      "wrongIndex": 2,
+      "fix": "can't"
     },
     {
       "id": "a2-es-333",
@@ -6903,7 +7071,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "\"Want\" is followed by \"to + verb\".",
+      "explanation": "\"Want\" is followed by \"to\" + verb: I want to go home.",
       "tokens": [
         "I",
         "want",
@@ -6923,7 +7091,7 @@
         "verb-tenses"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After \"didn't\" we use the base form.",
+      "explanation": "After \"didn't\" we use the base form: We didn't go.",
       "tokens": [
         "We",
         "didn't",
@@ -6944,14 +7112,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "After the adjective \"afraid\" we use \"of\" and a gerund.",
+      "explanation": "\"Want\" is followed by \"to\" + verb: Do you want to come with us?",
       "tokens": [
-        "He's",
-        "afraid",
-        "fly"
+        "Do",
+        "you",
+        "want",
+        "come",
+        "with",
+        "us"
       ],
-      "wrongIndex": 2,
-      "fix": "of flying"
+      "wrongIndex": 3,
+      "fix": "to come"
     },
     {
       "id": "a2-es-336",
@@ -6962,7 +7133,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "We say \"afraid of flying\".",
+      "explanation": "We say \"afraid of\" + -ing: She is afraid of flying.",
       "tokens": [
         "She",
         "is",
@@ -6982,7 +7153,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "The person who gives lessons \"teaches\".",
+      "explanation": "\"Teach\" = give lessons; \"learn\" = get knowledge. She taught me to swim.",
       "tokens": [
         "She",
         "learned",
@@ -7002,15 +7173,15 @@
         "articles-determiners"
       ],
       "prompt": "Tap the word that is wrong.",
-      "explanation": "A job uses \"a\" when we first mention it.",
+      "explanation": "With jobs we use \"a\" or \"an\": She is a nurse.",
       "tokens": [
-        "She",
+        "My",
+        "mother",
         "is",
-        "the",
-        "teacher"
+        "nurse"
       ],
-      "wrongIndex": 2,
-      "fix": "a"
+      "wrongIndex": 3,
+      "fix": "a nurse"
     }
   ]
 }
