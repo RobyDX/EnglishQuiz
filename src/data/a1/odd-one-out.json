@@ -11,11 +11,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "Apple, banana and orange are fruits. A table is furniture.",
+      "explanation": "Apple, banana and orange are fruit. A carrot is a vegetable.",
       "options": [
         "apple",
         "banana",
-        "table",
+        "carrot",
         "orange"
       ],
       "correct": 2,
@@ -30,11 +30,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "Red, blue and green are colours. A chair is furniture.",
+      "explanation": "Red, blue and green are colours. \"Big\" tells us the size of something.",
       "options": [
         "red",
         "blue",
-        "chair",
+        "big",
         "green"
       ],
       "correct": 2,
@@ -49,7 +49,7 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "Monday, Friday and Sunday are days. June is a month.",
+      "explanation": "Monday, Friday and Sunday are days of the week. June is a month.",
       "options": [
         "Monday",
         "Friday",
@@ -57,7 +57,7 @@
         "Sunday"
       ],
       "correct": 2,
-      "category": "days"
+      "category": "days of the week"
     },
     {
       "id": "a1-oo-004",
@@ -68,12 +68,12 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "Dog, cat and horse are animals. A car is a vehicle.",
+      "explanation": "Dogs, cats and horses are animals. A tree is a plant.",
       "options": [
         "dog",
         "cat",
         "horse",
-        "car"
+        "tree"
       ],
       "correct": 3,
       "category": "animals"
@@ -87,11 +87,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "Mother, father and sister are family members. A teacher is a job.",
+      "explanation": "Mother, father and sister are family members. A friend is not family.",
       "options": [
         "mother",
         "father",
-        "teacher",
+        "friend",
         "sister"
       ],
       "correct": 2,
@@ -107,14 +107,14 @@
       ],
       "prompt": "Which word does not belong to the group?",
       "options": [
-        "red",
-        "blue",
-        "table",
-        "green"
+        "pink",
+        "purple",
+        "round",
+        "orange"
       ],
       "correct": 2,
       "category": "colours",
-      "explanation": "Red, blue and green are colours. A table is furniture."
+      "explanation": "Pink, purple and orange are colours. \"Round\" describes a shape, like a ball."
     },
     {
       "id": "a1-oo-007",
@@ -126,14 +126,14 @@
       ],
       "prompt": "Which word does not belong to the group?",
       "options": [
-        "apple",
-        "banana",
-        "bread",
-        "orange"
+        "pear",
+        "grape",
+        "bean",
+        "cherry"
       ],
       "correct": 2,
       "category": "fruit",
-      "explanation": "Apple, banana and orange are fruit. Bread is not a fruit."
+      "explanation": "Pears, grapes and cherries are fruit. A bean is a vegetable."
     },
     {
       "id": "a1-oo-008",
@@ -147,12 +147,12 @@
       "options": [
         "uncle",
         "aunt",
-        "doctor",
+        "neighbour",
         "cousin"
       ],
       "correct": 2,
       "category": "family",
-      "explanation": "Uncle, aunt and cousin are family members. A doctor is a job."
+      "explanation": "Uncle, aunt and cousin are family members. A neighbour lives near you, but is not family."
     },
     {
       "id": "a1-oo-009",
@@ -164,14 +164,14 @@
       ],
       "prompt": "Which word does not belong to the group?",
       "options": [
+        "morning",
+        "afternoon",
         "Monday",
-        "Friday",
-        "July",
-        "Sunday"
+        "evening"
       ],
       "correct": 2,
-      "category": "days",
-      "explanation": "Monday, Friday and Sunday are days. July is a month."
+      "category": "parts of the day",
+      "explanation": "Morning, afternoon and evening are parts of a day. Monday is a day of the week."
     },
     {
       "id": "a1-oo-010",
@@ -182,11 +182,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"grandmother\", \"uncle\" and \"brother\" are family members. \"lemon\" is a fruit.",
+      "explanation": "Brother, uncle and grandmother are family members. A classmate is a person in your class.",
       "options": [
         "brother",
         "uncle",
-        "lemon",
+        "classmate",
         "grandmother"
       ],
       "correct": 2,
@@ -201,12 +201,12 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"driver\", \"doctor\" and \"cook\" are jobs. \"lemon\" is a fruit.",
+      "explanation": "Cook, doctor and driver are jobs. A kitchen is a room, not a job.",
       "options": [
         "cook",
         "doctor",
         "driver",
-        "lemon"
+        "kitchen"
       ],
       "correct": 3,
       "category": "jobs"
@@ -220,10 +220,10 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"baker\", \"doctor\" and \"waiter\" are jobs. \"peach\" is a fruit.",
+      "explanation": "Waiter, doctor and baker are jobs. Bread is food: a baker makes it.",
       "options": [
         "waiter",
-        "peach",
+        "bread",
         "doctor",
         "baker"
       ],
@@ -239,15 +239,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"shirt\", \"socks\" and \"shoes\" are clothes. \"pencil\" is a thing in a classroom.",
+      "explanation": "A shirt, a T-shirt and a jumper are for the top of your body. Jeans are for your legs.",
       "options": [
-        "socks",
         "shirt",
-        "shoes",
-        "pencil"
+        "T-shirt",
+        "jumper",
+        "jeans"
       ],
       "correct": 3,
-      "category": "clothes"
+      "category": "clothes for the top of your body"
     },
     {
       "id": "a1-oo-014",
@@ -258,9 +258,9 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"rainy\", \"cold\" and \"cloudy\" are kinds of weather. \"sofa\" is a piece of furniture.",
+      "explanation": "Cold, cloudy and rainy describe the weather. \"Hungry\" describes how a person feels.",
       "options": [
-        "sofa",
+        "hungry",
         "cold",
         "cloudy",
         "rainy"
@@ -277,12 +277,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"skirt\", \"gloves\" and \"shirt\" are clothes. \"table\" is a piece of furniture.",
+      "explanation": "A jacket, a skirt and a dress are clothes. A wardrobe is furniture: we keep clothes in it.",
       "options": [
-        "shirt",
+        "jacket",
         "skirt",
-        "gloves",
-        "table"
+        "dress",
+        "wardrobe"
       ],
       "correct": 3,
       "category": "clothes"
@@ -296,7 +296,7 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"Sunday\", \"Friday\" and \"Wednesday\" are days of the week. \"sunny\" is a kind of weather.",
+      "explanation": "Wednesday, Sunday and Friday are days of the week. \"Sunny\" looks like \"Sunday\", but it describes the weather.",
       "options": [
         "Wednesday",
         "sunny",
@@ -304,7 +304,7 @@
         "Friday"
       ],
       "correct": 1,
-      "category": "days"
+      "category": "days of the week"
     },
     {
       "id": "a1-oo-017",
@@ -315,11 +315,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"skiing\", \"basketball\" and \"football\" are sports. \"tiger\" is an animal.",
+      "explanation": "Skiing, football and basketball are sports. A ball is a thing we use in some sports.",
       "options": [
         "skiing",
         "football",
-        "tiger",
+        "ball",
         "basketball"
       ],
       "correct": 2,
@@ -334,11 +334,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"jacket\", \"hat\" and \"dress\" are clothes. \"potato\" is a vegetable.",
+      "explanation": "A jacket, a hat and a dress are clothes. A pocket is a part of some clothes.",
       "options": [
         "jacket",
         "hat",
-        "potato",
+        "pocket",
         "dress"
       ],
       "correct": 2,
@@ -353,15 +353,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"head\", \"mouth\" and \"nose\" are parts of the body. \"red\" is a colour.",
+      "explanation": "The head, the nose and the mouth are parts of the body. We wear glasses; they are not part of the body.",
       "options": [
-        "red",
+        "glasses",
         "head",
         "nose",
         "mouth"
       ],
       "correct": 0,
-      "category": "body"
+      "category": "parts of the body"
     },
     {
       "id": "a1-oo-020",
@@ -372,15 +372,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"garden\", \"garage\" and \"bedroom\" are rooms in a house. \"school\" is a place in a town.",
+      "explanation": "Bedroom, bathroom and living room are rooms in a house. A garden is outside the house.",
       "options": [
         "bedroom",
-        "school",
         "garden",
-        "garage"
+        "bathroom",
+        "living room"
       ],
       "correct": 1,
-      "category": "rooms"
+      "category": "rooms in a house"
     },
     {
       "id": "a1-oo-021",
@@ -391,12 +391,12 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"tram\", \"boat\" and \"car\" are ways to travel. \"bank\" is a place in a town.",
+      "explanation": "A car, a tram and a boat are kinds of transport. A driver is a person.",
       "options": [
         "car",
         "tram",
         "boat",
-        "bank"
+        "driver"
       ],
       "correct": 3,
       "category": "transport"
@@ -410,9 +410,9 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"daughter\", \"brother\" and \"grandmother\" are family members. \"hand\" is a part of the body.",
+      "explanation": "Brother, grandmother and daughter are family members. A teacher is a job.",
       "options": [
-        "hand",
+        "teacher",
         "brother",
         "grandmother",
         "daughter"
@@ -429,12 +429,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"pear\", \"orange\" and \"banana\" are fruit. \"circle\" is a shape.",
+      "explanation": "Pears, oranges and bananas are fruit. Rice is a food we cook; it is not a fruit.",
       "options": [
-        "circle",
+        "rice",
+        "pear",
         "orange",
-        "banana",
-        "pear"
+        "banana"
       ],
       "correct": 0,
       "category": "fruit"
@@ -448,15 +448,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"ruler\", \"book\" and \"board\" are things in a classroom. \"Friday\" is a day.",
+      "explanation": "A book, a ruler and a pencil case go in a school bag. A board is on the classroom wall.",
       "options": [
-        "ruler",
         "book",
-        "board",
-        "Friday"
+        "ruler",
+        "pencil case",
+        "board"
       ],
       "correct": 3,
-      "category": "school"
+      "category": "things in a school bag"
     },
     {
       "id": "a1-oo-025",
@@ -467,10 +467,10 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"nurse\", \"cook\" and \"pilot\" are jobs. \"cat\" is an animal.",
+      "explanation": "Nurse, cook and pilot are jobs. A patient is an ill person who sees a doctor.",
       "options": [
         "nurse",
-        "cat",
+        "patient",
         "cook",
         "pilot"
       ],
@@ -486,11 +486,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"train\", \"taxi\" and \"plane\" are ways to travel. \"tea\" is a drink.",
+      "explanation": "A taxi, a plane and a train are kinds of transport. A ticket is the paper you buy to travel.",
       "options": [
         "taxi",
         "plane",
-        "tea",
+        "ticket",
         "train"
       ],
       "correct": 2,
@@ -505,11 +505,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"cola\", \"coffee\" and \"juice\" are drinks. \"Friday\" is a day.",
+      "explanation": "Coffee, tea and juice are drinks. Sugar is not a drink: we put it in tea or coffee.",
       "options": [
-        "cola",
         "coffee",
-        "Friday",
+        "tea",
+        "sugar",
         "juice"
       ],
       "correct": 2,
@@ -524,12 +524,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"tomato\", \"cabbage\" and \"carrot\" are vegetables. \"hall\" is a room in a house.",
+      "explanation": "Carrots, cabbages and potatoes are vegetables. A peach is a fruit.",
       "options": [
-        "hall",
+        "peach",
+        "carrot",
         "cabbage",
-        "tomato",
-        "carrot"
+        "potato"
       ],
       "correct": 0,
       "category": "vegetables"
@@ -543,15 +543,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"arm\", \"head\" and \"finger\" are parts of the body. \"square\" is a shape.",
+      "explanation": "The arm, the finger and the head are parts of the body. A glove is clothing for your hand.",
       "options": [
-        "square",
+        "glove",
         "arm",
         "finger",
         "head"
       ],
       "correct": 0,
-      "category": "body"
+      "category": "parts of the body"
     },
     {
       "id": "a1-oo-030",
@@ -562,11 +562,11 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"autumn\", \"summer\" and \"spring\" are seasons. \"mother\" is a family member.",
+      "explanation": "Spring, summer and autumn are seasons. Rain is weather, not a season.",
       "options": [
         "spring",
         "summer",
-        "mother",
+        "rain",
         "autumn"
       ],
       "correct": 2,
@@ -581,15 +581,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"garden\", \"garage\" and \"hall\" are rooms in a house. \"grandmother\" is a family member.",
+      "explanation": "Kitchen, bathroom and bedroom are rooms. A shower is a thing in the bathroom.",
       "options": [
-        "grandmother",
-        "garage",
-        "garden",
-        "hall"
+        "shower",
+        "kitchen",
+        "bathroom",
+        "bedroom"
       ],
       "correct": 0,
-      "category": "rooms"
+      "category": "rooms in a house"
     },
     {
       "id": "a1-oo-032",
@@ -600,15 +600,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"Sunday\", \"Friday\" and \"Tuesday\" are days of the week. \"milk\" is a drink.",
+      "explanation": "Tuesday, Friday and Sunday are days. A week is seven days, not one day.",
       "options": [
+        "Tuesday",
         "Friday",
         "Sunday",
-        "Tuesday",
-        "milk"
+        "week"
       ],
       "correct": 3,
-      "category": "days"
+      "category": "days of the week"
     },
     {
       "id": "a1-oo-033",
@@ -619,7 +619,7 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"grey\", \"pink\" and \"green\" are colours. \"triangle\" is a shape.",
+      "explanation": "Grey, pink and green are colours. A triangle is a shape.",
       "options": [
         "grey",
         "pink",
@@ -638,15 +638,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"school\", \"cinema\" and \"bank\" are places in a town. \"cook\" is a job.",
+      "explanation": "A cinema, a bank and a school are places. A film is what we watch at the cinema.",
       "options": [
         "cinema",
         "bank",
         "school",
-        "cook"
+        "film"
       ],
       "correct": 3,
-      "category": "places"
+      "category": "places in a town"
     },
     {
       "id": "a1-oo-035",
@@ -657,11 +657,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"golf\", \"running\" and \"tennis\" are sports. \"sunny\" is a kind of weather.",
+      "explanation": "Running, golf and tennis are sports. A team is a group of players.",
       "options": [
         "running",
         "golf",
-        "sunny",
+        "team",
         "tennis"
       ],
       "correct": 2,
@@ -676,15 +676,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"kitchen\", \"bathroom\" and \"garage\" are rooms in a house. \"purple\" is a colour.",
+      "explanation": "Bathroom, kitchen and dining room are rooms. A fridge is a thing in the kitchen.",
       "options": [
         "bathroom",
-        "purple",
+        "fridge",
         "kitchen",
-        "garage"
+        "dining room"
       ],
       "correct": 1,
-      "category": "rooms"
+      "category": "rooms in a house"
     },
     {
       "id": "a1-oo-037",
@@ -695,12 +695,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"tea\", \"juice\" and \"cola\" are drinks. \"arm\" is a part of the body.",
+      "explanation": "Water, milk and lemonade are drinks. A bottle holds a drink; it is not a drink.",
       "options": [
-        "juice",
-        "tea",
-        "cola",
-        "arm"
+        "water",
+        "milk",
+        "lemonade",
+        "bottle"
       ],
       "correct": 3,
       "category": "drinks"
@@ -714,15 +714,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"hall\", \"garden\" and \"bedroom\" are rooms in a house. \"grandfather\" is a family member.",
+      "explanation": "A bed, a wardrobe and a pillow are in a bedroom. A cooker is in the kitchen.",
       "options": [
-        "grandfather",
-        "garden",
-        "hall",
-        "bedroom"
+        "cooker",
+        "bed",
+        "wardrobe",
+        "pillow"
       ],
       "correct": 0,
-      "category": "rooms"
+      "category": "things in a bedroom"
     },
     {
       "id": "a1-oo-039",
@@ -733,11 +733,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"strawberry\", \"grape\" and \"melon\" are fruit. \"dog\" is an animal.",
+      "explanation": "Strawberries, grapes and melons are fruit. Juice is a drink that we make from fruit.",
       "options": [
-        "dog",
-        "grape",
+        "juice",
         "strawberry",
+        "grape",
         "melon"
       ],
       "correct": 0,
@@ -752,12 +752,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"strawberry\", \"orange\" and \"pear\" are fruit. \"bike\" is a way to travel.",
+      "explanation": "Oranges, pears and plums are fruit. A cake is sweet, but it is not a fruit.",
       "options": [
         "orange",
-        "strawberry",
         "pear",
-        "bike"
+        "plum",
+        "cake"
       ],
       "correct": 3,
       "category": "fruit"
@@ -771,12 +771,12 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"skiing\", \"tennis\" and \"golf\" are sports. \"pepper\" is a vegetable.",
+      "explanation": "Tennis, golf and skiing are sports. Watching TV is a free-time activity, not a sport.",
       "options": [
         "tennis",
         "golf",
         "skiing",
-        "pepper"
+        "watching TV"
       ],
       "correct": 3,
       "category": "sports"
@@ -790,15 +790,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"bathroom\", \"garage\" and \"garden\" are rooms in a house. \"car\" is a way to travel.",
+      "explanation": "Trees, grass and flowers are in a garden. A bath is in the bathroom.",
       "options": [
-        "garage",
-        "garden",
-        "car",
-        "bathroom"
+        "tree",
+        "grass",
+        "bath",
+        "flowers"
       ],
       "correct": 2,
-      "category": "rooms"
+      "category": "things in a garden"
     },
     {
       "id": "a1-oo-043",
@@ -809,10 +809,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"water\", \"milk\" and \"lemonade\" are drinks. \"bag\" is a thing in a classroom.",
+      "explanation": "Lemonade, milk and water are drinks. An egg is food.",
       "options": [
         "lemonade",
-        "bag",
+        "egg",
         "milk",
         "water"
       ],
@@ -828,11 +828,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"August\", \"April\" and \"December\" are months. \"ear\" is a part of the body.",
+      "explanation": "April, December and August are months. Autumn is a season.",
       "options": [
         "April",
         "December",
-        "ear",
+        "autumn",
         "August"
       ],
       "correct": 2,
@@ -847,10 +847,10 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"skiing\", \"tennis\" and \"running\" are sports. \"baker\" is a job.",
+      "explanation": "Running, skiing and tennis are sports. Shopping is an activity, not a sport.",
       "options": [
         "running",
-        "baker",
+        "shopping",
         "skiing",
         "tennis"
       ],
@@ -866,9 +866,9 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"basketball\", \"golf\" and \"swimming\" are sports. \"rectangle\" is a shape.",
+      "explanation": "Golf, swimming and basketball are sports. A gym is a place where you do exercise.",
       "options": [
-        "rectangle",
+        "gym",
         "golf",
         "swimming",
         "basketball"
@@ -885,11 +885,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"scarf\", \"socks\" and \"jacket\" are clothes. \"mother\" is a family member.",
+      "explanation": "Socks, a jacket and a scarf are clothes. A suitcase is a big bag: we put clothes in it.",
       "options": [
         "socks",
         "jacket",
-        "mother",
+        "suitcase",
         "scarf"
       ],
       "correct": 2,
@@ -904,11 +904,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"golf\", \"football\" and \"tennis\" are sports. \"cook\" is a job.",
+      "explanation": "Football, golf and tennis are sports. A piano is a musical instrument.",
       "options": [
         "football",
         "golf",
-        "cook",
+        "piano",
         "tennis"
       ],
       "correct": 2,
@@ -923,10 +923,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"triangle\", \"circle\" and \"square\" are shapes. \"spring\" is a season.",
+      "explanation": "Circle, triangle and square are names of shapes. A ball is round, but it is a thing.",
       "options": [
         "circle",
-        "spring",
+        "ball",
         "triangle",
         "square"
       ],
@@ -942,10 +942,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"lemon\", \"apple\" and \"strawberry\" are fruit. \"cold\" is a kind of weather.",
+      "explanation": "Apples, strawberries and lemons are fruit. A sandwich is bread with food in it.",
       "options": [
         "apple",
-        "cold",
+        "sandwich",
         "strawberry",
         "lemon"
       ],
@@ -961,11 +961,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"bed\", \"sofa\" and \"table\" are furniture. \"lion\" is an animal.",
+      "explanation": "A bed, a table and a sofa are furniture. A window is part of the house.",
       "options": [
         "bed",
         "table",
-        "lion",
+        "window",
         "sofa"
       ],
       "correct": 2,
@@ -980,15 +980,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"kitchen\", \"bedroom\" and \"bathroom\" are rooms in a house. \"daughter\" is a family member.",
+      "explanation": "Bedroom, bathroom and kitchen are rooms. A house has rooms; it is not a room.",
       "options": [
         "bedroom",
         "bathroom",
-        "daughter",
+        "house",
         "kitchen"
       ],
       "correct": 2,
-      "category": "rooms"
+      "category": "rooms in a house"
     },
     {
       "id": "a1-oo-053",
@@ -1018,11 +1018,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"August\", \"September\" and \"June\" are months. \"grey\" is a colour.",
+      "explanation": "June, August and September are months. A year has twelve months; it is not a month.",
       "options": [
         "June",
         "August",
-        "grey",
+        "year",
         "September"
       ],
       "correct": 2,
@@ -1037,12 +1037,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"juice\", \"milk\" and \"tea\" are drinks. \"skirt\" is a piece of clothing.",
+      "explanation": "Juice, milk and tea are drinks. Toast is bread, so it is food.",
       "options": [
         "juice",
         "milk",
         "tea",
-        "skirt"
+        "toast"
       ],
       "correct": 3,
       "category": "drinks"
@@ -1056,11 +1056,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"swimming\", \"skiing\" and \"golf\" are sports. \"cold\" is a kind of weather.",
+      "explanation": "Swimming, golf and skiing are sports. Singing is a music activity.",
       "options": [
         "swimming",
         "golf",
-        "cold",
+        "singing",
         "skiing"
       ],
       "correct": 2,
@@ -1075,12 +1075,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"shelf\", \"bed\" and \"table\" are furniture. \"rubber\" is a thing in a classroom.",
+      "explanation": "A table, a shelf and a bed are furniture. A picture hangs on the wall; it is not furniture.",
       "options": [
         "table",
         "shelf",
         "bed",
-        "rubber"
+        "picture"
       ],
       "correct": 3,
       "category": "furniture"
@@ -1094,12 +1094,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"tea\", \"coffee\" and \"lemonade\" are drinks. \"pen\" is a thing in a classroom.",
+      "explanation": "Tea, coffee and lemonade are drinks. We boil water in a kettle.",
       "options": [
-        "pen",
-        "lemonade",
+        "kettle",
         "tea",
-        "coffee"
+        "coffee",
+        "lemonade"
       ],
       "correct": 0,
       "category": "drinks"
@@ -1113,10 +1113,10 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"plane\", \"bus\" and \"boat\" are ways to travel. \"juice\" is a drink.",
+      "explanation": "A boat, a plane and a bus are kinds of transport. An airport is a place for planes.",
       "options": [
         "boat",
-        "juice",
+        "airport",
         "plane",
         "bus"
       ],
@@ -1132,12 +1132,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"jacket\", \"trousers\" and \"socks\" are clothes. \"juice\" is a drink.",
+      "explanation": "Socks, trousers and a jacket are clothes. \"Wash\" is an action (a verb).",
       "options": [
         "socks",
         "trousers",
         "jacket",
-        "juice"
+        "wash"
       ],
       "correct": 3,
       "category": "clothes"
@@ -1151,10 +1151,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"square\", \"circle\" and \"triangle\" are shapes. \"October\" is a month.",
+      "explanation": "Triangle, circle and square are shapes. Ten is a number.",
       "options": [
         "triangle",
-        "October",
+        "ten",
         "circle",
         "square"
       ],
@@ -1170,12 +1170,12 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"cold\", \"snowy\" and \"hot\" are kinds of weather. \"Saturday\" is a day.",
+      "explanation": "Hot, cold and snowy describe the weather. A coat is clothing for cold weather.",
       "options": [
         "hot",
         "cold",
         "snowy",
-        "Saturday"
+        "coat"
       ],
       "correct": 3,
       "category": "weather"
@@ -1208,15 +1208,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"hall\", \"garden\" and \"bathroom\" are rooms in a house. \"summer\" is a season.",
+      "explanation": "Bathroom, hall and bedroom are rooms. The roof is the top of the house, not a room.",
       "options": [
         "bathroom",
         "hall",
-        "summer",
-        "garden"
+        "roof",
+        "bedroom"
       ],
       "correct": 2,
-      "category": "rooms"
+      "category": "rooms in a house"
     },
     {
       "id": "a1-oo-065",
@@ -1246,10 +1246,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"jacket\", \"socks\" and \"hat\" are clothes. \"taxi\" is a way to travel.",
+      "explanation": "A jacket, a hat and socks are clothes. Hair grows on your head; you do not put it on.",
       "options": [
         "jacket",
-        "taxi",
+        "hair",
         "hat",
         "socks"
       ],
@@ -1265,15 +1265,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"eye\", \"arm\" and \"hand\" are parts of the body. \"sofa\" is a piece of furniture.",
+      "explanation": "The arm, the hand and the eye are parts of the body. A ring is a thing we wear on a finger.",
       "options": [
         "arm",
         "hand",
-        "sofa",
+        "ring",
         "eye"
       ],
       "correct": 2,
-      "category": "body"
+      "category": "parts of the body"
     },
     {
       "id": "a1-oo-068",
@@ -1284,10 +1284,10 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"farmer\", \"cook\" and \"doctor\" are jobs. \"black\" is a colour.",
+      "explanation": "Farmer, doctor and cook are jobs. A farm is a place: a farmer works there.",
       "options": [
         "farmer",
-        "black",
+        "farm",
         "doctor",
         "cook"
       ],
@@ -1303,12 +1303,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"chair\", \"table\" and \"bed\" are furniture. \"car\" is a way to travel.",
+      "explanation": "A bed, a table and a chair are furniture. A television is an electric machine.",
       "options": [
         "bed",
         "table",
         "chair",
-        "car"
+        "television"
       ],
       "correct": 3,
       "category": "furniture"
@@ -1322,11 +1322,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"father\", \"uncle\" and \"grandmother\" are family members. \"milk\" is a drink.",
+      "explanation": "Father, grandmother and uncle are family words. \"Man\" is a word for any adult male.",
       "options": [
         "father",
         "grandmother",
-        "milk",
+        "man",
         "uncle"
       ],
       "correct": 2,
@@ -1341,15 +1341,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"hand\", \"nose\" and \"head\" are parts of the body. \"bathroom\" is a room in a house.",
+      "explanation": "The nose, the hand and the head are parts of the body. A toothbrush is a thing for your teeth.",
       "options": [
         "nose",
-        "bathroom",
+        "toothbrush",
         "hand",
         "head"
       ],
       "correct": 1,
-      "category": "body"
+      "category": "parts of the body"
     },
     {
       "id": "a1-oo-072",
@@ -1360,10 +1360,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"blue\", \"purple\" and \"green\" are colours. \"bean\" is a vegetable.",
+      "explanation": "Green, purple and blue are colours. Grass is green, but it is a plant.",
       "options": [
         "green",
-        "bean",
+        "grass",
         "purple",
         "blue"
       ],
@@ -1379,9 +1379,9 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"scarf\", \"gloves\" and \"dress\" are clothes. \"hospital\" is a place in a town.",
+      "explanation": "A scarf, gloves and a dress are clothes. \"Size\" tells us how big clothes are.",
       "options": [
-        "hospital",
+        "size",
         "scarf",
         "gloves",
         "dress"
@@ -1398,15 +1398,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"Monday\", \"Wednesday\" and \"Tuesday\" are days of the week. \"hand\" is a part of the body.",
+      "explanation": "Monday, Tuesday and Wednesday are days. A monkey is an animal; it only looks like \"Monday\".",
       "options": [
-        "Wednesday",
         "Monday",
         "Tuesday",
-        "hand"
+        "Wednesday",
+        "monkey"
       ],
       "correct": 3,
-      "category": "days"
+      "category": "days of the week"
     },
     {
       "id": "a1-oo-075",
@@ -1417,10 +1417,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"square\", \"triangle\" and \"circle\" are shapes. \"peach\" is a fruit.",
+      "explanation": "Square, triangle and circle are shapes. Pink is a colour.",
       "options": [
         "square",
-        "peach",
+        "pink",
         "triangle",
         "circle"
       ],
@@ -1436,9 +1436,9 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"September\", \"August\" and \"June\" are months. \"cloudy\" is a kind of weather.",
+      "explanation": "August, June and September are months. A holiday is time when you do not work or go to school.",
       "options": [
-        "cloudy",
+        "holiday",
         "August",
         "June",
         "September"
@@ -1455,15 +1455,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"eye\", \"nose\" and \"foot\" are parts of the body. \"grey\" is a colour.",
+      "explanation": "The nose, the foot and the eye are parts of the body. A sock is clothing for your foot.",
       "options": [
         "nose",
         "foot",
         "eye",
-        "grey"
+        "sock"
       ],
       "correct": 3,
-      "category": "body"
+      "category": "parts of the body"
     },
     {
       "id": "a1-oo-078",
@@ -1474,9 +1474,9 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"peach\", \"cherry\" and \"grape\" are fruit. \"triangle\" is a shape.",
+      "explanation": "Grapes, peaches and cherries are fruit. A leaf is a green part of a plant.",
       "options": [
-        "triangle",
+        "leaf",
         "grape",
         "peach",
         "cherry"
@@ -1493,12 +1493,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"pear\", \"strawberry\" and \"cherry\" are fruit. \"notebook\" is a thing in a classroom.",
+      "explanation": "Cherries, strawberries and pears are fruit. Chocolate is sweet, but it is not a fruit.",
       "options": [
         "cherry",
         "strawberry",
         "pear",
-        "notebook"
+        "chocolate"
       ],
       "correct": 3,
       "category": "fruit"
@@ -1512,10 +1512,10 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"summer\", \"winter\" and \"spring\" are seasons. \"hot\" is a kind of weather.",
+      "explanation": "Summer, spring and winter are seasons of the year. \"Morning\" is a part of the day.",
       "options": [
         "summer",
-        "hot",
+        "morning",
         "spring",
         "winter"
       ],
@@ -1531,9 +1531,9 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"red\", \"brown\" and \"white\" are colours. \"dog\" is an animal.",
+      "explanation": "White, red and brown are colours. Snow is white, but it is weather.",
       "options": [
-        "dog",
+        "snow",
         "white",
         "red",
         "brown"
@@ -1550,9 +1550,9 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"autumn\", \"summer\" and \"spring\" are seasons. \"head\" is a part of the body.",
+      "explanation": "Summer, spring and autumn are seasons. The sun is in the sky.",
       "options": [
-        "head",
+        "sun",
         "summer",
         "spring",
         "autumn"
@@ -1569,12 +1569,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"carrot\", \"pea\" and \"bean\" are vegetables. \"leg\" is a part of the body.",
+      "explanation": "Peas, beans and carrots are vegetables. Meat comes from animals.",
       "options": [
         "pea",
         "bean",
         "carrot",
-        "leg"
+        "meat"
       ],
       "correct": 3,
       "category": "vegetables"
@@ -1588,11 +1588,11 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"waiter\", \"driver\" and \"nurse\" are jobs. \"July\" is a month.",
+      "explanation": "Nurse, driver and waiter are jobs. A uniform is clothing for some jobs.",
       "options": [
         "nurse",
         "driver",
-        "July",
+        "uniform",
         "waiter"
       ],
       "correct": 2,
@@ -1607,15 +1607,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"bank\", \"hospital\" and \"library\" are places in a town. \"pea\" is a vegetable.",
+      "explanation": "A hospital, a library and a bank are places. A nurse is a person: a nurse works in a hospital.",
       "options": [
         "hospital",
-        "pea",
+        "nurse",
         "library",
         "bank"
       ],
       "correct": 1,
-      "category": "places"
+      "category": "places in a town"
     },
     {
       "id": "a1-oo-086",
@@ -1626,12 +1626,12 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"singer\", \"nurse\" and \"cook\" are jobs. \"June\" is a month.",
+      "explanation": "Singer, cook and nurse are jobs. A song is what a singer sings.",
       "options": [
         "singer",
         "cook",
         "nurse",
-        "June"
+        "song"
       ],
       "correct": 3,
       "category": "jobs"
@@ -1645,11 +1645,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"peach\", \"strawberry\" and \"lemon\" are fruit. \"pen\" is a thing in a classroom.",
+      "explanation": "Lemons, strawberries and peaches are fruit. A tree is a big plant.",
       "options": [
         "lemon",
         "strawberry",
-        "pen",
+        "tree",
         "peach"
       ],
       "correct": 2,
@@ -1664,11 +1664,11 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"snowy\", \"hot\" and \"cold\" are kinds of weather. \"strawberry\" is a fruit.",
+      "explanation": "Hot, snowy and cold describe the weather. \"Tired\" describes how a person feels.",
       "options": [
         "hot",
         "snowy",
-        "strawberry",
+        "tired",
         "cold"
       ],
       "correct": 2,
@@ -1683,11 +1683,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"grey\", \"white\" and \"green\" are colours. \"son\" is a family member.",
+      "explanation": "Green, white and grey are colours. Paint is a thing we use to give colour to a wall.",
       "options": [
         "green",
         "white",
-        "son",
+        "paint",
         "grey"
       ],
       "correct": 2,
@@ -1702,12 +1702,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"five\", \"fifteen\" and \"ten\" are numbers. \"aunt\" is a family member.",
+      "explanation": "Thirteen, fourteen and fifteen end in -teen. Forty ends in -ty (40).",
       "options": [
-        "five",
+        "thirteen",
+        "fourteen",
         "fifteen",
-        "ten",
-        "aunt"
+        "forty"
       ],
       "correct": 3,
       "category": "numbers"
@@ -1721,12 +1721,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"seven\", \"fifteen\" and \"thirty\" are numbers. \"Sunday\" is a day.",
+      "explanation": "Twenty, thirty and fifty end in -ty (20, 30, 50). Fifteen ends in -teen (15).",
       "options": [
-        "Sunday",
-        "seven",
+        "fifteen",
+        "twenty",
         "thirty",
-        "fifteen"
+        "fifty"
       ],
       "correct": 0,
       "category": "numbers"
@@ -1740,11 +1740,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"two\", \"three\" and \"seven\" are numbers. \"it\" is a subject pronoun.",
+      "explanation": "One, two and three are for counting. \"First\" tells us the order (1st).",
       "options": [
+        "one",
         "two",
-        "seven",
-        "it",
+        "first",
         "three"
       ],
       "correct": 2,
@@ -1759,15 +1759,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"forty\", \"three\" and \"ten\" are numbers. \"bird\" is an animal.",
+      "explanation": "First, second and third tell us the order. Three is a number for counting.",
       "options": [
-        "ten",
-        "forty",
-        "bird",
-        "three"
+        "first",
+        "second",
+        "three",
+        "third"
       ],
       "correct": 2,
-      "category": "numbers"
+      "category": "order words"
     },
     {
       "id": "a1-oo-094",
@@ -1778,15 +1778,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"seven\", \"three\" and \"twelve\" are numbers. \"waiter\" is a job.",
+      "explanation": "Two, four and eight are even numbers (2, 4, 8). Five is an odd number.",
       "options": [
-        "waiter",
-        "three",
-        "seven",
-        "twelve"
+        "five",
+        "two",
+        "four",
+        "eight"
       ],
       "correct": 0,
-      "category": "numbers"
+      "category": "even numbers"
     },
     {
       "id": "a1-oo-095",
@@ -1797,15 +1797,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"thirty\", \"forty\" and \"fifty\" are numbers. \"cat\" is an animal.",
+      "explanation": "One, three and seven are odd numbers (1, 3, 7). Six is an even number.",
       "options": [
-        "cat",
-        "forty",
-        "fifty",
-        "thirty"
+        "six",
+        "one",
+        "three",
+        "seven"
       ],
       "correct": 0,
-      "category": "numbers"
+      "category": "odd numbers"
     },
     {
       "id": "a1-oo-096",
@@ -1816,12 +1816,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"one\", \"eleven\" and \"forty\" are numbers. \"sheep\" is an animal.",
+      "explanation": "Two, six and nine are exact numbers. \"Many\" means a lot, but not an exact number.",
       "options": [
-        "eleven",
-        "one",
-        "sheep",
-        "forty"
+        "two",
+        "six",
+        "many",
+        "nine"
       ],
       "correct": 2,
       "category": "numbers"
@@ -1835,12 +1835,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"three\", \"five\" and \"nine\" are numbers. \"banana\" is a fruit.",
+      "explanation": "Two, four and six are numbers. \"Too\" sounds like \"two\", but it means \"also\".",
       "options": [
-        "three",
-        "five",
-        "banana",
-        "nine"
+        "two",
+        "four",
+        "too",
+        "six"
       ],
       "correct": 2,
       "category": "numbers"
@@ -1854,15 +1854,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"one\", \"twenty\" and \"nine\" are numbers. \"June\" is a month.",
+      "explanation": "Eleven, twelve and thirteen are between 10 and 20. Twenty-one is 21.",
       "options": [
-        "one",
-        "nine",
-        "twenty",
-        "June"
+        "eleven",
+        "twelve",
+        "thirteen",
+        "twenty-one"
       ],
       "correct": 3,
-      "category": "numbers"
+      "category": "numbers from 10 to 20"
     },
     {
       "id": "a1-oo-099",
@@ -1873,12 +1873,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"one\", \"seven\" and \"five\" are numbers. \"shoes\" is a piece of clothing.",
+      "explanation": "One, five and seven are numbers. \"Once\" means one time.",
       "options": [
-        "seven",
+        "one",
         "five",
-        "shoes",
-        "one"
+        "once",
+        "seven"
       ],
       "correct": 2,
       "category": "numbers"
@@ -1892,12 +1892,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"one\", \"twenty\" and \"fifty\" are numbers. \"Wednesday\" is a day.",
+      "explanation": "Sixty, seventy and eighty end in -ty (60, 70, 80). Eighteen is 18.",
       "options": [
-        "twenty",
-        "one",
-        "Wednesday",
-        "fifty"
+        "sixty",
+        "seventy",
+        "eighteen",
+        "eighty"
       ],
       "correct": 2,
       "category": "numbers"
@@ -1911,15 +1911,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"seven\", \"three\" and \"nine\" are numbers. \"pilot\" is a job.",
+      "explanation": "Fourth, fifth and sixth tell us the order. Six is a number for counting.",
       "options": [
-        "nine",
-        "seven",
-        "three",
-        "pilot"
+        "fourth",
+        "fifth",
+        "sixth",
+        "six"
       ],
       "correct": 3,
-      "category": "numbers"
+      "category": "order words"
     },
     {
       "id": "a1-oo-102",
@@ -1930,12 +1930,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"fifteen\", \"three\" and \"twenty\" are numbers. \"you\" is a subject pronoun.",
+      "explanation": "Twelve, fifteen and nineteen are between 10 and 20. Ninety is 90.",
       "options": [
+        "twelve",
         "fifteen",
-        "three",
-        "twenty",
-        "you"
+        "nineteen",
+        "ninety"
       ],
       "correct": 3,
       "category": "numbers"
@@ -1949,12 +1949,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"forty\", \"five\" and \"seven\" are numbers. \"lemon\" is a fruit.",
+      "explanation": "Seventeen, eighteen and nineteen end in -teen. Seventy ends in -ty (70).",
       "options": [
-        "seven",
-        "five",
-        "lemon",
-        "forty"
+        "seventeen",
+        "eighteen",
+        "seventy",
+        "nineteen"
       ],
       "correct": 2,
       "category": "numbers"
@@ -1968,15 +1968,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"one\", \"fifteen\" and \"four\" are numbers. \"duck\" is an animal.",
+      "explanation": "Four, ten and twelve are even numbers. Nine is an odd number.",
       "options": [
-        "one",
-        "fifteen",
-        "duck",
-        "four"
+        "four",
+        "ten",
+        "nine",
+        "twelve"
       ],
       "correct": 2,
-      "category": "numbers"
+      "category": "even numbers"
     },
     {
       "id": "a1-oo-105",
@@ -1987,12 +1987,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"fifteen\", \"eleven\" and \"seven\" are numbers. \"cousin\" is a family member.",
+      "explanation": "Seven, eight and nine are numbers. \"Night\" looks like \"eight\", but it is the dark part of the day.",
       "options": [
         "seven",
-        "fifteen",
-        "eleven",
-        "cousin"
+        "eight",
+        "nine",
+        "night"
       ],
       "correct": 3,
       "category": "numbers"
@@ -2006,12 +2006,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"six\", \"two\" and \"fifty\" are numbers. \"socks\" is a piece of clothing.",
+      "explanation": "Three, four and five are numbers. \"For\" sounds like \"four\", but it is a preposition: a present for you.",
       "options": [
-        "fifty",
-        "six",
-        "two",
-        "socks"
+        "three",
+        "four",
+        "five",
+        "for"
       ],
       "correct": 3,
       "category": "numbers"
@@ -2025,15 +2025,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"six\", \"twelve\" and \"five\" are numbers. \"April\" is a month.",
+      "explanation": "Second, fifth and tenth tell us the order. Ten is a number for counting.",
       "options": [
-        "April",
-        "five",
-        "six",
-        "twelve"
+        "ten",
+        "second",
+        "fifth",
+        "tenth"
       ],
       "correct": 0,
-      "category": "numbers"
+      "category": "order words"
     },
     {
       "id": "a1-oo-108",
@@ -2044,12 +2044,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"thirty\", \"eleven\" and \"seven\" are numbers. \"singer\" is a job.",
+      "explanation": "Eleven, twelve and twenty are numbers for counting. \"Twelfth\" tells us the order (12th).",
       "options": [
-        "thirty",
-        "singer",
-        "seven",
-        "eleven"
+        "eleven",
+        "twelfth",
+        "twelve",
+        "twenty"
       ],
       "correct": 1,
       "category": "numbers"
@@ -2063,11 +2063,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"one\", \"fifty\" and \"nine\" are numbers. \"monkey\" is an animal.",
+      "explanation": "Five, fifteen and fifty are numbers for counting. \"Fifth\" tells us the order (5th).",
       "options": [
-        "nine",
-        "one",
-        "monkey",
+        "five",
+        "fifteen",
+        "fifth",
         "fifty"
       ],
       "correct": 2,
@@ -2082,15 +2082,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"between\", \"in front of\" and \"behind\" are prepositions. \"brown\" is a colour.",
+      "explanation": "Behind, between and in front of tell us where: behind the door. \"Before\" is about time: before lunch.",
       "options": [
-        "between",
         "behind",
-        "brown",
+        "between",
+        "before",
         "in front of"
       ],
       "correct": 2,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-111",
@@ -2101,15 +2101,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"next to\", \"between\" and \"at\" are prepositions. \"shelf\" is a piece of furniture.",
+      "explanation": "Next to, between and behind tell us where something is. \"Always\" tells us how often.",
       "options": [
-        "at",
-        "shelf",
         "next to",
-        "between"
+        "always",
+        "between",
+        "behind"
       ],
       "correct": 1,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-112",
@@ -2120,15 +2120,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"on\", \"in front of\" and \"between\" are prepositions. \"train\" is a way to travel.",
+      "explanation": "Under, on and near tell us where something is. \"Quickly\" tells us how we do something.",
       "options": [
-        "train",
+        "quickly",
+        "under",
         "on",
-        "in front of",
-        "between"
+        "near"
       ],
       "correct": 0,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-113",
@@ -2139,15 +2139,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"in\", \"under\" and \"in front of\" are prepositions. \"plane\" is a way to travel.",
+      "explanation": "In, under and in front of are prepositions of place. \"The\" is an article: the book.",
       "options": [
-        "in front of",
+        "in",
         "under",
-        "plane",
-        "in"
+        "the",
+        "in front of"
       ],
       "correct": 2,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-114",
@@ -2158,15 +2158,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"on\", \"in front of\" and \"between\" are prepositions. \"fish\" is an animal.",
+      "explanation": "On, between and near tell us where something is. \"And\" joins two words: cats and dogs.",
       "options": [
         "on",
-        "fish",
-        "in front of",
-        "between"
+        "and",
+        "between",
+        "near"
       ],
       "correct": 1,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-115",
@@ -2177,15 +2177,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"in\", \"under\" and \"next to\" are prepositions. \"bus\" is a way to travel.",
+      "explanation": "In, under and next to tell us where something is. \"After\" is about time: after school.",
       "options": [
         "in",
         "under",
-        "bus",
+        "after",
         "next to"
       ],
       "correct": 2,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-116",
@@ -2196,15 +2196,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"in\", \"behind\" and \"in front of\" are prepositions. \"bed\" is a piece of furniture.",
+      "explanation": "In, behind and in front of are prepositions. \"Sit\" is a verb (an action).",
       "options": [
         "in",
         "behind",
-        "bed",
+        "sit",
         "in front of"
       ],
       "correct": 2,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-117",
@@ -2215,7 +2215,7 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"behind\", \"between\" and \"in\" are prepositions. \"it\" is a subject pronoun.",
+      "explanation": "Between, behind and in are prepositions. \"It\" is a pronoun: It is a cat.",
       "options": [
         "between",
         "behind",
@@ -2223,7 +2223,7 @@
         "it"
       ],
       "correct": 3,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-118",
@@ -2234,15 +2234,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"under\", \"in front of\" and \"at\" are prepositions. \"she\" is a subject pronoun.",
+      "explanation": "Under, on and near are prepositions. \"Small\" is an adjective: a small dog.",
       "options": [
-        "in front of",
         "under",
-        "she",
-        "at"
+        "on",
+        "small",
+        "near"
       ],
       "correct": 2,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-119",
@@ -2253,15 +2253,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"in front of\", \"in\" and \"behind\" are prepositions. \"cook\" is a job.",
+      "explanation": "In front of, in and behind are prepositions. \"Very\" makes an adjective stronger: very big.",
       "options": [
-        "cook",
+        "very",
         "in front of",
-        "behind",
-        "in"
+        "in",
+        "behind"
       ],
       "correct": 0,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-120",
@@ -2272,12 +2272,12 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"at\", \"between\" and \"in front of\" are prepositions. \"shelf\" is a piece of furniture.",
+      "explanation": "At, in and on are prepositions: at home, in the box, on the table. \"Every\" goes before a noun: every day.",
       "options": [
-        "between",
-        "in front of",
-        "shelf",
-        "at"
+        "at",
+        "in",
+        "every",
+        "on"
       ],
       "correct": 2,
       "category": "prepositions"
@@ -2291,15 +2291,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"on\", \"in\" and \"behind\" are prepositions. \"cherry\" is a fruit.",
+      "explanation": "On, in and behind tell us where something is. A table is a thing (a noun).",
       "options": [
-        "cherry",
+        "table",
         "on",
         "in",
         "behind"
       ],
       "correct": 0,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-122",
@@ -2310,15 +2310,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"in front of\", \"on\" and \"at\" are prepositions. \"uncle\" is a family member.",
+      "explanation": "In front of, on and at are prepositions. \"But\" joins two ideas: I like tea, but I don't like coffee.",
       "options": [
-        "at",
-        "on",
         "in front of",
-        "uncle"
+        "on",
+        "at",
+        "but"
       ],
       "correct": 3,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-123",
@@ -2329,15 +2329,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"next to\", \"behind\" and \"between\" are prepositions. \"tiger\" is an animal.",
+      "explanation": "Behind, between and next to tell us where something is. A box is a thing (a noun).",
       "options": [
         "behind",
         "between",
-        "tiger",
+        "box",
         "next to"
       ],
       "correct": 2,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-124",
@@ -2348,15 +2348,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"in front of\", \"next to\" and \"on\" are prepositions. \"farmer\" is a job.",
+      "explanation": "In front of, next to and on are prepositions. \"Go\" is a verb (an action).",
       "options": [
         "in front of",
         "next to",
-        "farmer",
+        "go",
         "on"
       ],
       "correct": 2,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-125",
@@ -2367,9 +2367,9 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"at\", \"between\" and \"on\" are prepositions. \"tram\" is a way to travel.",
+      "explanation": "Between, on and at are prepositions. \"Or\" joins two choices: tea or coffee?",
       "options": [
-        "tram",
+        "or",
         "between",
         "on",
         "at"
@@ -2386,15 +2386,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"behind\", \"next to\" and \"under\" are prepositions. \"uncle\" is a family member.",
+      "explanation": "Next to, behind and under tell us where something is. \"Where\" is a question word: Where is it?",
       "options": [
         "next to",
         "behind",
         "under",
-        "uncle"
+        "where"
       ],
       "correct": 3,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-127",
@@ -2405,15 +2405,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"on\", \"between\" and \"under\" are prepositions. \"baker\" is a job.",
+      "explanation": "Under, on and between are prepositions. \"Happy\" is an adjective: a happy child.",
       "options": [
-        "baker",
+        "happy",
         "under",
         "on",
         "between"
       ],
       "correct": 0,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-128",
@@ -2424,12 +2424,12 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"on\", \"at\" and \"under\" are prepositions. \"banana\" is a fruit.",
+      "explanation": "At, on and under are prepositions. \"Often\" tells us how many times: I often swim.",
       "options": [
         "at",
         "on",
         "under",
-        "banana"
+        "often"
       ],
       "correct": 3,
       "category": "prepositions"
@@ -2443,15 +2443,15 @@
         "prepositions"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"on\", \"in\" and \"in front of\" are prepositions. \"peach\" is a fruit.",
+      "explanation": "On, in and in front of are prepositions. A room is a place (a noun).",
       "options": [
         "on",
         "in",
         "in front of",
-        "peach"
+        "room"
       ],
       "correct": 3,
-      "category": "prepositions"
+      "category": "prepositions of place"
     },
     {
       "id": "a1-oo-130",
@@ -2462,7 +2462,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"she\", \"you\" and \"we\" are subject pronouns. \"their\" is a possessive word.",
+      "explanation": "She, you and we are subject pronouns: We are happy. \"Their\" is a possessive word: their house.",
       "options": [
         "she",
         "you",
@@ -2470,7 +2470,7 @@
         "their"
       ],
       "correct": 3,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-131",
@@ -2481,7 +2481,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"their\", \"your\" and \"her\" are possessive words. \"we\" is a subject pronoun.",
+      "explanation": "Their, your and her are possessive words: her bag. \"We\" is a subject pronoun: We are friends.",
       "options": [
         "their",
         "your",
@@ -2489,7 +2489,7 @@
         "we"
       ],
       "correct": 3,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-132",
@@ -2500,15 +2500,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"their\", \"my\" and \"his\" are possessive words. \"I\" is a subject pronoun.",
+      "explanation": "Me, him and us are object pronouns: Help me! \"They\" is a subject pronoun: They are here.",
       "options": [
-        "their",
-        "I",
-        "his",
-        "my"
+        "me",
+        "they",
+        "him",
+        "us"
       ],
       "correct": 1,
-      "category": "possessives"
+      "category": "object pronouns"
     },
     {
       "id": "a1-oo-133",
@@ -2519,15 +2519,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"your\", \"my\" and \"his\" are possessive words. \"I\" is a subject pronoun.",
+      "explanation": "Him, them and me are object pronouns: I see them. \"My\" is a possessive word: my book.",
       "options": [
-        "your",
-        "his",
-        "I",
-        "my"
+        "him",
+        "them",
+        "my",
+        "me"
       ],
       "correct": 2,
-      "category": "possessives"
+      "category": "object pronouns"
     },
     {
       "id": "a1-oo-134",
@@ -2538,7 +2538,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"she\", \"it\" and \"I\" are subject pronouns. \"your\" is a possessive word.",
+      "explanation": "She, I and it are subject pronouns: I am ten. \"Your\" is a possessive word: your name.",
       "options": [
         "your",
         "she",
@@ -2546,7 +2546,7 @@
         "it"
       ],
       "correct": 0,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-135",
@@ -2557,15 +2557,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"my\", \"our\" and \"your\" are possessive words. \"you\" is a subject pronoun.",
+      "explanation": "My, our and your are possessive words: our school. \"Us\" is an object pronoun: Call us.",
       "options": [
-        "your",
-        "our",
         "my",
-        "you"
+        "our",
+        "your",
+        "us"
       ],
       "correct": 3,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-136",
@@ -2576,7 +2576,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"your\", \"his\" and \"her\" are possessive words. \"they\" is a subject pronoun.",
+      "explanation": "Her, your and his are possessive words: his car. \"They\" is a subject pronoun: They live here.",
       "options": [
         "her",
         "your",
@@ -2584,7 +2584,7 @@
         "his"
       ],
       "correct": 2,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-137",
@@ -2595,15 +2595,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"your\", \"my\" and \"their\" are possessive words. \"he\" is a subject pronoun.",
+      "explanation": "This, that and these point to things: this book, these pens. \"They\" is a subject pronoun.",
       "options": [
-        "he",
-        "my",
-        "their",
-        "your"
+        "they",
+        "this",
+        "that",
+        "these"
       ],
       "correct": 0,
-      "category": "possessives"
+      "category": "this and that words"
     },
     {
       "id": "a1-oo-138",
@@ -2614,15 +2614,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"their\", \"his\" and \"my\" are possessive words. \"she\" is a subject pronoun.",
+      "explanation": "I, he and she are about one person. \"We\" is about two or more people.",
       "options": [
-        "his",
-        "she",
-        "their",
-        "my"
+        "I",
+        "we",
+        "he",
+        "she"
       ],
       "correct": 1,
-      "category": "possessives"
+      "category": "singular subject pronouns"
     },
     {
       "id": "a1-oo-139",
@@ -2633,15 +2633,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"your\", \"our\" and \"my\" are possessive words. \"I\" is a subject pronoun.",
+      "explanation": "Mine, yours and ours stand alone: It's mine. \"Our\" needs a noun after it: our car.",
       "options": [
-        "my",
-        "our",
-        "your",
-        "I"
+        "mine",
+        "yours",
+        "ours",
+        "our"
       ],
       "correct": 3,
-      "category": "possessives"
+      "category": "possessive pronouns"
     },
     {
       "id": "a1-oo-140",
@@ -2652,7 +2652,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"you\", \"he\" and \"she\" are subject pronouns. \"your\" is a possessive word.",
+      "explanation": "He, she and you are subject pronouns: You are nice. \"Your\" is a possessive word: your dog.",
       "options": [
         "he",
         "she",
@@ -2660,7 +2660,7 @@
         "your"
       ],
       "correct": 3,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-141",
@@ -2671,7 +2671,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"they\", \"I\" and \"she\" are subject pronouns. \"her\" is a possessive word.",
+      "explanation": "She, I and they are subject pronouns. \"Her\" is never a subject: we say \"She is here\", not \"Her is here\".",
       "options": [
         "she",
         "I",
@@ -2679,7 +2679,7 @@
         "they"
       ],
       "correct": 2,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-142",
@@ -2690,15 +2690,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"she\", \"you\" and \"they\" are subject pronouns. \"her\" is a possessive word.",
+      "explanation": "Them, us and him are object pronouns: Look at him. \"We\" is a subject pronoun: We play.",
       "options": [
-        "her",
-        "you",
-        "she",
-        "they"
+        "we",
+        "them",
+        "us",
+        "him"
       ],
       "correct": 0,
-      "category": "subjectpronouns"
+      "category": "object pronouns"
     },
     {
       "id": "a1-oo-143",
@@ -2709,7 +2709,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"I\", \"he\" and \"she\" are subject pronouns. \"my\" is a possessive word.",
+      "explanation": "He, I and she are subject pronouns: He is tall. \"My\" is a possessive word: my mum.",
       "options": [
         "he",
         "my",
@@ -2717,7 +2717,7 @@
         "she"
       ],
       "correct": 1,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-144",
@@ -2728,15 +2728,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"we\", \"I\" and \"he\" are subject pronouns. \"their\" is a possessive word.",
+      "explanation": "These, those and that point to things: that car. \"The\" is an article.",
       "options": [
-        "their",
-        "he",
-        "I",
-        "we"
+        "the",
+        "these",
+        "those",
+        "that"
       ],
       "correct": 0,
-      "category": "subjectpronouns"
+      "category": "this and that words"
     },
     {
       "id": "a1-oo-145",
@@ -2747,7 +2747,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"her\", \"their\" and \"your\" are possessive words. \"she\" is a subject pronoun.",
+      "explanation": "Your, her and their are possessive words: their cat. \"She\" is a subject pronoun: She is ten.",
       "options": [
         "she",
         "your",
@@ -2755,7 +2755,7 @@
         "their"
       ],
       "correct": 0,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-146",
@@ -2766,7 +2766,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"my\", \"our\" and \"his\" are possessive words. \"you\" is a subject pronoun.",
+      "explanation": "Our, my and his are possessive words: my room. \"You\" is a pronoun (You are kind); the possessive word is \"your\".",
       "options": [
         "our",
         "you",
@@ -2774,7 +2774,7 @@
         "his"
       ],
       "correct": 1,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-147",
@@ -2785,15 +2785,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"he\", \"we\" and \"she\" are subject pronouns. \"their\" is a possessive word.",
+      "explanation": "Me, us and them are object pronouns: Tell them. \"Our\" is a possessive word: our teacher.",
       "options": [
-        "he",
-        "their",
-        "she",
-        "we"
+        "me",
+        "our",
+        "us",
+        "them"
       ],
       "correct": 1,
-      "category": "subjectpronouns"
+      "category": "object pronouns"
     },
     {
       "id": "a1-oo-148",
@@ -2804,15 +2804,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"your\", \"my\" and \"her\" are possessive words. \"I\" is a subject pronoun.",
+      "explanation": "Theirs, mine and yours stand alone: Is this yours? \"Their\" needs a noun after it: their house.",
       "options": [
-        "I",
-        "your",
-        "her",
-        "my"
+        "their",
+        "theirs",
+        "mine",
+        "yours"
       ],
       "correct": 0,
-      "category": "possessives"
+      "category": "possessive pronouns"
     },
     {
       "id": "a1-oo-149",
@@ -2823,15 +2823,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"my\", \"your\" and \"their\" are possessive words. \"they\" is a subject pronoun.",
+      "explanation": "I, we and they are subject pronouns: They walk. \"Them\" is an object pronoun: I know them.",
       "options": [
-        "they",
-        "your",
-        "my",
-        "their"
+        "them",
+        "I",
+        "we",
+        "they"
       ],
       "correct": 0,
-      "category": "possessives"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-150",
@@ -2842,7 +2842,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"their\", \"my\" and \"our\" are possessive words. \"I\" is a subject pronoun.",
+      "explanation": "My, our and their are possessive words: our flat. \"I\" is a subject pronoun: I am Tom.",
       "options": [
         "my",
         "I",
@@ -2850,7 +2850,7 @@
         "their"
       ],
       "correct": 1,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-151",
@@ -2861,15 +2861,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"my\", \"their\" and \"our\" are possessive words. \"we\" is a subject pronoun.",
+      "explanation": "Him, me and them are object pronouns: Ask him. \"He\" is a subject pronoun: He is my dad.",
       "options": [
-        "we",
-        "our",
-        "their",
-        "my"
+        "he",
+        "him",
+        "me",
+        "them"
       ],
       "correct": 0,
-      "category": "possessives"
+      "category": "object pronouns"
     },
     {
       "id": "a1-oo-152",
@@ -2880,7 +2880,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"her\", \"your\" and \"our\" are possessive words. \"he\" is a subject pronoun.",
+      "explanation": "Our, her and your are possessive words: your phone. \"He\" is a subject pronoun.",
       "options": [
         "our",
         "he",
@@ -2888,7 +2888,7 @@
         "your"
       ],
       "correct": 1,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-153",
@@ -2899,15 +2899,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"your\", \"their\" and \"my\" are possessive words. \"you\" is a subject pronoun.",
+      "explanation": "He, she and it are about one person or thing: She runs. \"We\" is about two or more people.",
       "options": [
-        "you",
-        "their",
-        "your",
-        "my"
+        "we",
+        "he",
+        "she",
+        "it"
       ],
       "correct": 0,
-      "category": "possessives"
+      "category": "singular subject pronouns"
     },
     {
       "id": "a1-oo-154",
@@ -2918,15 +2918,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"their\", \"your\" and \"her\" are possessive words. \"I\" is a subject pronoun.",
+      "explanation": "This, these and those point to things: those shoes. \"Them\" is an object pronoun: I like them.",
       "options": [
-        "your",
-        "her",
-        "I",
-        "their"
+        "this",
+        "these",
+        "them",
+        "those"
       ],
       "correct": 2,
-      "category": "possessives"
+      "category": "this and that words"
     },
     {
       "id": "a1-oo-155",
@@ -2937,15 +2937,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"his\", \"my\" and \"their\" are possessive words. \"he\" is a subject pronoun.",
+      "explanation": "My, his and their are possessive words: his bike. \"Him\" is an object pronoun: I see him.",
       "options": [
         "my",
         "his",
-        "he",
+        "him",
         "their"
       ],
       "correct": 2,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-156",
@@ -2956,7 +2956,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"our\", \"my\" and \"your\" are possessive words. \"they\" is a subject pronoun.",
+      "explanation": "Our, your and my are possessive words: my pen. \"They\" is a subject pronoun.",
       "options": [
         "they",
         "our",
@@ -2964,7 +2964,7 @@
         "my"
       ],
       "correct": 0,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-157",
@@ -2975,7 +2975,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"she\", \"you\" and \"it\" are subject pronouns. \"his\" is a possessive word.",
+      "explanation": "She, you and it are subject pronouns: It is big. \"His\" is a possessive word: his hat.",
       "options": [
         "she",
         "you",
@@ -2983,7 +2983,7 @@
         "his"
       ],
       "correct": 3,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-158",
@@ -2994,15 +2994,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"it\", \"I\" and \"she\" are subject pronouns. \"my\" is a possessive word.",
+      "explanation": "We, they and he are subject pronouns: We are late. \"Us\" is an object pronoun: Wait for us.",
       "options": [
-        "she",
-        "my",
-        "I",
-        "it"
+        "we",
+        "us",
+        "they",
+        "he"
       ],
       "correct": 1,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-159",
@@ -3013,15 +3013,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"my\", \"his\" and \"her\" are possessive words. \"he\" is a subject pronoun.",
+      "explanation": "My, his and its are possessive words: The dog eats its food. \"It\" is a pronoun: It is a dog.",
       "options": [
         "my",
         "his",
-        "her",
-        "he"
+        "its",
+        "it"
       ],
       "correct": 3,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-160",
@@ -3032,15 +3032,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"his\", \"my\" and \"her\" are possessive words. \"they\" is a subject pronoun.",
+      "explanation": "Ours, theirs and yours are possessive pronouns: The ball is ours. \"Them\" is an object pronoun.",
       "options": [
-        "her",
-        "they",
-        "his",
-        "my"
+        "ours",
+        "them",
+        "theirs",
+        "yours"
       ],
       "correct": 1,
-      "category": "possessives"
+      "category": "possessive pronouns"
     },
     {
       "id": "a1-oo-161",
@@ -3051,7 +3051,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"we\", \"she\" and \"it\" are subject pronouns. \"our\" is a possessive word.",
+      "explanation": "It, we and she are subject pronouns: She sings. \"Our\" is a possessive word: our garden.",
       "options": [
         "it",
         "we",
@@ -3059,7 +3059,7 @@
         "she"
       ],
       "correct": 2,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-162",
@@ -3070,15 +3070,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"her\", \"their\" and \"our\" are possessive words. \"it\" is a subject pronoun.",
+      "explanation": "Their, our and my are possessive words: my sister. \"Me\" is an object pronoun: Call me.",
       "options": [
         "their",
-        "her",
         "our",
-        "it"
+        "my",
+        "me"
       ],
       "correct": 3,
-      "category": "possessives"
+      "category": "possessive words"
     },
     {
       "id": "a1-oo-163",
@@ -3089,15 +3089,15 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"her\", \"our\" and \"your\" are possessive words. \"we\" is a subject pronoun.",
+      "explanation": "She, he and they are subject pronouns: He reads. \"Him\" is an object pronoun: Phone him.",
       "options": [
-        "your",
-        "her",
-        "we",
-        "our"
+        "she",
+        "he",
+        "him",
+        "they"
       ],
       "correct": 2,
-      "category": "possessives"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-164",
@@ -3108,7 +3108,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"they\", \"you\" and \"it\" are subject pronouns. \"my\" is a possessive word.",
+      "explanation": "You, they and it are subject pronouns: They are cold. \"My\" is a possessive word: my keys.",
       "options": [
         "you",
         "they",
@@ -3116,7 +3116,7 @@
         "my"
       ],
       "correct": 3,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-165",
@@ -3127,7 +3127,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"they\", \"he\" and \"she\" are subject pronouns. \"their\" is a possessive word.",
+      "explanation": "They, he and she are subject pronouns: They are at home. \"Their\" is a possessive word: their home.",
       "options": [
         "they",
         "their",
@@ -3135,7 +3135,7 @@
         "she"
       ],
       "correct": 1,
-      "category": "subjectpronouns"
+      "category": "subject pronouns"
     },
     {
       "id": "a1-oo-413",
@@ -3165,7 +3165,7 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"eagle\", \"owl\" and \"pigeon\" are birds. A \"spider\" is not a bird.",
+      "explanation": "Eagles, owls and pigeons are birds with wings and feathers. A spider has eight legs and is not a bird.",
       "options": [
         "pigeon",
         "owl",
@@ -3184,7 +3184,7 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"sheep\", \"goat\" and \"cow\" are farm animals. A \"wolf\" is a wild animal.",
+      "explanation": "Sheep, goats and cows are farm animals: they give us wool or milk. A wolf is a wild animal.",
       "options": [
         "wolf",
         "goat",
@@ -3192,7 +3192,7 @@
         "cow"
       ],
       "correct": 0,
-      "category": "animals that give us wool or milk"
+      "category": "farm animals"
     },
     {
       "id": "a1-oo-416",
@@ -3241,15 +3241,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"penguin\", \"seal\" and \"starfish\" live near or in the sea. A \"camel\" lives in the desert.",
+      "explanation": "Starfish, dolphins and seals live in the sea. A camel lives in the desert.",
       "options": [
         "starfish",
         "camel",
-        "penguin",
+        "dolphin",
         "seal"
       ],
       "correct": 1,
-      "category": "animals that live in water"
+      "category": "sea animals"
     },
     {
       "id": "a1-oo-419",
@@ -3260,11 +3260,11 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"knee\", \"foot\" and \"toe\" are parts of the body. \"apple\" is a fruit.",
+      "explanation": "Knee, foot and toe are parts of the body. A shoe is a thing you wear on your foot.",
       "options": [
         "toe",
         "knee",
-        "apple",
+        "shoe",
         "foot"
       ],
       "correct": 2,
@@ -3279,15 +3279,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"rubbish\", \"plastic\" and \"litter\" are things we throw away. A \"flower\" is a plant.",
+      "explanation": "Rivers, trees and flowers are part of nature. People make plastic in factories.",
       "options": [
-        "litter",
-        "rubbish",
-        "flower",
-        "plastic"
+        "river",
+        "tree",
+        "plastic",
+        "flower"
       ],
       "correct": 2,
-      "category": "environment words"
+      "category": "things in nature"
     },
     {
       "id": "a1-oo-421",
@@ -3298,11 +3298,11 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"butterfly\", \"mosquito\" and \"ladybird\" are insects. A \"whale\" is a sea animal.",
+      "explanation": "Ladybirds, butterflies and mosquitoes are insects. A bird has feathers; it is not an insect.",
       "options": [
         "ladybird",
         "butterfly",
-        "whale",
+        "bird",
         "mosquito"
       ],
       "correct": 2,
@@ -3355,10 +3355,10 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"cloudy\", \"foggy\" and \"stormy\" describe the weather. \"football\" is a sport.",
+      "explanation": "Cloudy, foggy and stormy describe the weather. \"Funny\" describes a person or a joke that makes you laugh.",
       "options": [
         "stormy",
-        "football",
+        "funny",
         "foggy",
         "cloudy"
       ],
@@ -3393,10 +3393,10 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"arm\", \"elbow\" and \"hand\" are parts of the body. \"table\" is furniture.",
+      "explanation": "Arm, elbow and hand are parts of the body. A glove is a thing you wear on your hand.",
       "options": [
         "hand",
-        "table",
+        "glove",
         "elbow",
         "arm"
       ],
@@ -3431,11 +3431,11 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"man\", \"woman\" and \"boy\" are people. A \"table\" is furniture.",
+      "explanation": "A boy, a woman and a man are people. A dog is an animal.",
       "options": [
         "boy",
         "woman",
-        "table",
+        "dog",
         "man"
       ],
       "correct": 2,
@@ -3469,7 +3469,7 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"knee\", \"elbow\" and \"wrist\" are joints that bend. A \"tooth\" does not bend.",
+      "explanation": "The knee, the elbow and the wrist can bend. A tooth cannot bend.",
       "options": [
         "wrist",
         "knee",
@@ -3526,15 +3526,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"adult\", \"teenager\" and \"baby\" are people of different ages. A \"bin\" is a container for rubbish.",
+      "explanation": "A baby, a teenager and an adult are people of different ages. A puppy is a young dog.",
       "options": [
         "teenager",
-        "bin",
+        "puppy",
         "baby",
         "adult"
       ],
       "correct": 1,
-      "category": "people"
+      "category": "people of different ages"
     },
     {
       "id": "a1-oo-434",
@@ -3545,15 +3545,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"planet\", \"moon\" and \"star\" are in space. A \"volcano\" is on the Earth.",
+      "explanation": "The sun, a lamp and a fire give us light. A cloud does not give light.",
       "options": [
-        "volcano",
-        "star",
-        "planet",
-        "moon"
+        "sun",
+        "lamp",
+        "cloud",
+        "fire"
       ],
-      "correct": 0,
-      "category": "things in space"
+      "correct": 2,
+      "category": "things that give light"
     },
     {
       "id": "a1-oo-435",
@@ -3583,11 +3583,11 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"sunny\", \"rainy\" and \"windy\" describe the weather. \"Tuesday\" is a day.",
+      "explanation": "Sunny, rainy and windy describe the weather. \"Happy\" describes a feeling.",
       "options": [
         "sunny",
         "rainy",
-        "Tuesday",
+        "happy",
         "windy"
       ],
       "correct": 2,
@@ -3621,15 +3621,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"eyes\", \"mouth\" and \"nose\" are on the face. \"feet\" are at the end of the legs.",
+      "explanation": "We have two eyes, two ears and two hands. We have only one nose.",
       "options": [
-        "eyes",
-        "feet",
+        "eye",
+        "ear",
         "nose",
-        "mouth"
+        "hand"
       ],
-      "correct": 1,
-      "category": "things on the face"
+      "correct": 2,
+      "category": "parts of the body we have two of"
     },
     {
       "id": "a1-oo-439",
@@ -3659,14 +3659,14 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"team\", \"crowd\" and \"club\" are groups of people. A \"rock\" is a stone.",
+      "explanation": "A team, a class and a family are groups of people. A person is only one.",
       "options": [
-        "club",
-        "rock",
-        "crowd",
-        "team"
+        "team",
+        "class",
+        "person",
+        "family"
       ],
-      "correct": 1,
+      "correct": 2,
       "category": "groups of people"
     },
     {
@@ -3697,9 +3697,9 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"headache\", \"fever\" and \"cough\" are health problems. \"knee\" is a part of the body.",
+      "explanation": "A cold, a cough and a headache are health problems. A knee is a part of the body.",
       "options": [
-        "fever",
+        "cold",
         "knee",
         "cough",
         "headache"
@@ -3754,12 +3754,12 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"head\", \"neck\" and \"shoulder\" are parts of the body. \"pencil\" is a classroom object.",
+      "explanation": "The head, the neck and the shoulder are parts of the body. A scarf is clothing we wear around the neck.",
       "options": [
         "head",
         "neck",
         "shoulder",
-        "pencil"
+        "scarf"
       ],
       "correct": 3,
       "category": "parts of the body"
@@ -3792,15 +3792,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"village\", \"town\" and \"city\" are places to live. A \"planet\" is a big object in space.",
+      "explanation": "People live in a village, a town or a city. A forest is a place with a lot of trees.",
       "options": [
         "village",
         "city",
-        "planet",
+        "forest",
         "town"
       ],
       "correct": 2,
-      "category": "places to live"
+      "category": "places where people live"
     },
     {
       "id": "a1-oo-448",
@@ -3868,15 +3868,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"dolphin\", \"whale\" and \"seal\" are in the sea. A \"giraffe\" lives on land.",
+      "explanation": "A bee, an ant and a butterfly are insects with six legs. A bird has two legs and feathers.",
       "options": [
-        "whale",
-        "giraffe",
-        "seal",
-        "dolphin"
+        "bee",
+        "ant",
+        "bird",
+        "butterfly"
       ],
-      "correct": 1,
-      "category": "sea animals"
+      "correct": 2,
+      "category": "insects"
     },
     {
       "id": "a1-oo-452",
@@ -3906,15 +3906,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"recycling\", \"bin\" and \"planet\" are environment words. A \"wardrobe\" is furniture.",
+      "explanation": "Wood, glass and plastic are materials: what things are made of. A table is a thing; we often make it from wood.",
       "options": [
-        "wardrobe",
-        "recycling",
-        "planet",
-        "bin"
+        "table",
+        "wood",
+        "glass",
+        "plastic"
       ],
       "correct": 0,
-      "category": "environment words"
+      "category": "materials"
     },
     {
       "id": "a1-oo-454",
@@ -3971,7 +3971,7 @@
         "king"
       ],
       "correct": 0,
-      "category": "people"
+      "category": "royal family"
     },
     {
       "id": "a1-oo-457",
@@ -4039,7 +4039,7 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"eyes\", \"ears\" and \"nose\" are senses. The \"knee\" bends the leg.",
+      "explanation": "We see with our eyes, hear with our ears and smell with our nose. We do not use the knee for this.",
       "options": [
         "eyes",
         "ears",
@@ -4077,11 +4077,11 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"fog\", \"storm\" and \"thunder\" are weather. \"cow\" is an animal.",
+      "explanation": "Fog, thunder and storms are kinds of weather. An umbrella is a thing we use in the rain.",
       "options": [
         "fog",
         "thunder",
-        "cow",
+        "umbrella",
         "storm"
       ],
       "correct": 2,
@@ -4096,15 +4096,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"pollution\", \"energy\" and \"electricity\" are environment words. A \"hamster\" is a pet.",
+      "explanation": "A fridge, a TV and a lamp need electricity. A bicycle does not.",
       "options": [
-        "hamster",
-        "energy",
-        "electricity",
-        "pollution"
+        "bicycle",
+        "fridge",
+        "TV",
+        "lamp"
       ],
       "correct": 0,
-      "category": "environment words"
+      "category": "things that use electricity"
     },
     {
       "id": "a1-oo-464",
@@ -4115,11 +4115,11 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"snow\", \"rain\" and \"wind\" are weather. \"spring\" is a season.",
+      "explanation": "Snow, rain and wind are kinds of weather. A snowman is a thing children make from snow.",
       "options": [
         "snow",
         "wind",
-        "spring",
+        "snowman",
         "rain"
       ],
       "correct": 2,
@@ -4153,15 +4153,15 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"bandage\", \"plaster\" and \"medicine\" help when you are hurt or ill. \"rainbow\" is in the sky.",
+      "explanation": "Medicine, a plaster and a bandage help when you are hurt or ill. Shampoo is for washing your hair.",
       "options": [
         "medicine",
         "plaster",
-        "rainbow",
+        "shampoo",
         "bandage"
       ],
       "correct": 2,
-      "category": "health words"
+      "category": "things for when you are hurt or ill"
     },
     {
       "id": "a1-oo-467",
@@ -4191,11 +4191,11 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"spring\", \"summer\" and \"winter\" are seasons. \"Friday\" is a day.",
+      "explanation": "Summer, winter and spring are seasons. The weekend is Saturday and Sunday.",
       "options": [
         "summer",
         "winter",
-        "Friday",
+        "weekend",
         "spring"
       ],
       "correct": 2,
@@ -4210,10 +4210,10 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"bee\", \"ant\" and \"fly\" are insects. A \"penguin\" is a bird.",
+      "explanation": "Flies, bees and ants are insects with six legs. A spider has eight legs, so it is not an insect.",
       "options": [
         "fly",
-        "penguin",
+        "spider",
         "bee",
         "ant"
       ],
@@ -4286,12 +4286,12 @@
         "society-health-environment"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"crow\", \"swan\" and \"seagull\" are birds. An \"ant\" is an insect.",
+      "explanation": "Ducks, parrots and chickens are birds. An ant is an insect.",
       "options": [
-        "crow",
+        "duck",
         "ant",
-        "swan",
-        "seagull"
+        "parrot",
+        "chicken"
       ],
       "correct": 1,
       "category": "birds"
@@ -4324,15 +4324,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"bag\", \"umbrella\" and \"comb\" are personal things. \"sausage\" is meat.",
+      "explanation": "We use a comb, a brush and shampoo for our hair. Toothpaste is for our teeth.",
       "options": [
         "comb",
-        "bag",
-        "umbrella",
-        "sausage"
+        "brush",
+        "shampoo",
+        "toothpaste"
       ],
       "correct": 3,
-      "category": "personal things"
+      "category": "things for your hair"
     },
     {
       "id": "a1-oo-476",
@@ -4381,11 +4381,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"pillow\", \"blanket\" and \"mattress\" are for the bed. \"spoon\" is a kitchen tool.",
+      "explanation": "A blanket, a sheet and a pillow go on a bed. A towel is for drying your body.",
       "options": [
-        "spoon",
+        "towel",
         "blanket",
-        "mattress",
+        "sheet",
         "pillow"
       ],
       "correct": 0,
@@ -4419,15 +4419,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"salmon\", \"tuna\" and \"shrimp\" come from the sea. \"bread\" is baked from flour.",
+      "explanation": "Tuna, salmon and shrimp come from the sea. Chicken is meat from a bird.",
       "options": [
         "tuna",
-        "bread",
+        "chicken",
         "salmon",
         "shrimp"
       ],
       "correct": 1,
-      "category": "meat and fish"
+      "category": "fish and seafood"
     },
     {
       "id": "a1-oo-481",
@@ -4438,15 +4438,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"hall\", \"attic\" and \"cellar\" are places in a house. \"wardrobe\" is furniture.",
+      "explanation": "A bed, a chair and a wardrobe are furniture. A kitchen is a room in a house.",
       "options": [
-        "cellar",
-        "hall",
-        "attic",
-        "wardrobe"
+        "wardrobe",
+        "bed",
+        "kitchen",
+        "chair"
       ],
-      "correct": 3,
-      "category": "rooms in a house"
+      "correct": 2,
+      "category": "furniture"
     },
     {
       "id": "a1-oo-482",
@@ -4476,10 +4476,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"lemonade\", \"smoothie\" and \"milkshake\" are drinks. \"rice\" is food.",
+      "explanation": "You drink a milkshake, lemonade and a smoothie. You eat ice cream.",
       "options": [
         "milkshake",
-        "rice",
+        "ice cream",
         "lemonade",
         "smoothie"
       ],
@@ -4495,15 +4495,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"socks\", \"shoes\" and \"boots\" go on your feet. \"pencil\" is for writing.",
+      "explanation": "Boots, shoes and socks go on your feet. Gloves go on your hands.",
       "options": [
         "boots",
-        "pencil",
+        "gloves",
         "shoes",
         "socks"
       ],
       "correct": 1,
-      "category": "clothes"
+      "category": "things for your feet"
     },
     {
       "id": "a1-oo-485",
@@ -4552,12 +4552,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"brother\", \"nephew\" and \"niece\" are family. \"kitchen\" is a room.",
+      "explanation": "Niece, nephew and brother are family words. A teacher is a job.",
       "options": [
         "niece",
         "nephew",
         "brother",
-        "kitchen"
+        "teacher"
       ],
       "correct": 3,
       "category": "family words"
@@ -4590,15 +4590,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"pan\", \"pot\" and \"kettle\" are things for cooking. \"scarf\" is clothing.",
+      "explanation": "We cook or boil water in a pan, a pot and a kettle. We eat from a plate.",
       "options": [
         "kettle",
         "pan",
-        "scarf",
+        "plate",
         "pot"
       ],
       "correct": 2,
-      "category": "things in the kitchen"
+      "category": "things for cooking"
     },
     {
       "id": "a1-oo-490",
@@ -4628,15 +4628,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"living room\", \"dining room\" and \"garage\" are places in a house. \"spoon\" is a kitchen tool.",
+      "explanation": "The garage, the living room and the dining room are parts of a house. A street is outside.",
       "options": [
-        "spoon",
+        "street",
         "garage",
         "living room",
         "dining room"
       ],
       "correct": 0,
-      "category": "rooms in a house"
+      "category": "parts of a house"
     },
     {
       "id": "a1-oo-492",
@@ -4685,12 +4685,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"happy\", \"sad\" and \"angry\" are feelings. \"table\" is furniture.",
+      "explanation": "Angry, sad and happy are feelings. \"Tall\" describes how a person looks.",
       "options": [
         "angry",
         "sad",
         "happy",
-        "table"
+        "tall"
       ],
       "correct": 3,
       "category": "feelings"
@@ -4723,15 +4723,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"watch\", \"ring\" and \"glasses\" are things we wear. \"carrot\" is a vegetable.",
+      "explanation": "We wear a ring, glasses and a watch. We carry a wallet in a pocket or a bag.",
       "options": [
         "ring",
         "glasses",
         "watch",
-        "carrot"
+        "wallet"
       ],
       "correct": 3,
-      "category": "personal things"
+      "category": "things we wear"
     },
     {
       "id": "a1-oo-497",
@@ -4742,11 +4742,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"brown\", \"gold\" and \"silver\" are colours. \"sofa\" is furniture.",
+      "explanation": "Silver, gold and brown are colours. \"Heavy\" tells us the weight of something.",
       "options": [
         "silver",
         "gold",
-        "sofa",
+        "heavy",
         "brown"
       ],
       "correct": 2,
@@ -4761,15 +4761,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"pyjamas\", \"tie\" and \"belt\" are clothes. \"cheese\" is food.",
+      "explanation": "We wear a belt, pyjamas and a tie. We carry an umbrella in our hand.",
       "options": [
         "belt",
         "pyjamas",
-        "cheese",
+        "umbrella",
         "tie"
       ],
       "correct": 2,
-      "category": "clothes"
+      "category": "things we wear"
     },
     {
       "id": "a1-oo-499",
@@ -4837,10 +4837,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"shelf\", \"bookcase\" and \"cupboard\" are furniture. \"banana\" is a fruit.",
+      "explanation": "A bookcase, a shelf and a cupboard are furniture. A book is a thing we put on a shelf.",
       "options": [
         "bookcase",
-        "banana",
+        "book",
         "shelf",
         "cupboard"
       ],
@@ -4856,11 +4856,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"nervous\", \"worried\" and \"proud\" are feelings. \"kitchen\" is a room.",
+      "explanation": "Proud, nervous and worried describe how you feel at one moment. \"Kind\" describes what a person is like.",
       "options": [
         "proud",
         "nervous",
-        "kitchen",
+        "kind",
         "worried"
       ],
       "correct": 2,
@@ -4875,15 +4875,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"wallet\", \"purse\" and \"key\" are things we carry in a pocket or bag. \"cake\" is a dessert.",
+      "explanation": "A key, a wallet and a purse are small things we carry in a pocket or bag. A suitcase is a big bag for travel.",
       "options": [
         "key",
         "wallet",
-        "cake",
+        "suitcase",
         "purse"
       ],
       "correct": 2,
-      "category": "personal things"
+      "category": "small things in a pocket or bag"
     },
     {
       "id": "a1-oo-505",
@@ -4894,10 +4894,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"black\", \"white\" and \"grey\" are colours. \"June\" is a month.",
+      "explanation": "Grey, black and white are colours. \"Small\" tells us the size of something.",
       "options": [
         "grey",
-        "June",
+        "small",
         "black",
         "white"
       ],
@@ -4913,9 +4913,9 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"red\", \"blue\" and \"green\" are colours. \"Monday\" is a day.",
+      "explanation": "Green, blue and red are colours. \"Fast\" tells us the speed of something.",
       "options": [
-        "Monday",
+        "fast",
         "green",
         "blue",
         "red"
@@ -4932,10 +4932,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"water\", \"coffee\" and \"cola\" are drinks. \"cheese\" is food.",
+      "explanation": "Cola, water and coffee are drinks. A biscuit is food.",
       "options": [
         "cola",
-        "cheese",
+        "biscuit",
         "water",
         "coffee"
       ],
@@ -4970,11 +4970,11 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"table\", \"chair\" and \"sofa\" are furniture. \"umbrella\" is a personal thing.",
+      "explanation": "A sofa, a chair and a table are furniture. A door is part of the house.",
       "options": [
         "sofa",
         "chair",
-        "umbrella",
+        "door",
         "table"
       ],
       "correct": 2,
@@ -4989,10 +4989,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"bed\", \"desk\" and \"wardrobe\" are furniture. \"plate\" is a kitchen thing.",
+      "explanation": "A bed, a wardrobe and a desk are furniture. A pillow is a soft thing that goes on a bed.",
       "options": [
         "bed",
-        "plate",
+        "pillow",
         "wardrobe",
         "desk"
       ],
@@ -5027,10 +5027,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"yellow\", \"pink\" and \"purple\" are colours. \"table\" is furniture.",
+      "explanation": "Pink, purple and yellow are colours. \"Long\" tells us the size of something.",
       "options": [
         "pink",
-        "table",
+        "long",
         "purple",
         "yellow"
       ],
@@ -5084,15 +5084,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"hat\", \"cap\" and \"scarf\" are clothes. \"plate\" is for food.",
+      "explanation": "A hat, a helmet and a cap go on your head. A glove goes on your hand.",
       "options": [
-        "plate",
+        "glove",
         "hat",
-        "scarf",
+        "helmet",
         "cap"
       ],
       "correct": 0,
-      "category": "clothes"
+      "category": "things for your head"
     },
     {
       "id": "a1-oo-516",
@@ -5103,15 +5103,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"toothbrush\", \"soap\" and \"towel\" are things we use to wash. \"banana\" is a fruit.",
+      "explanation": "A towel, soap and a toothbrush are in the bathroom. A saucepan is in the kitchen.",
       "options": [
         "towel",
         "soap",
-        "banana",
+        "saucepan",
         "toothbrush"
       ],
       "correct": 2,
-      "category": "personal things"
+      "category": "things in the bathroom"
     },
     {
       "id": "a1-oo-517",
@@ -5160,12 +5160,12 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"apple\", \"pear\" and \"banana\" are fruit. \"carrot\" is a vegetable.",
+      "explanation": "Apples, pears and bananas are fruit. Lettuce is a vegetable.",
       "options": [
         "pear",
         "banana",
         "apple",
-        "carrot"
+        "lettuce"
       ],
       "correct": 3,
       "category": "fruit"
@@ -5179,15 +5179,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"jeans\", \"shorts\" and \"trousers\" are clothes for your legs. \"fork\" is for eating.",
+      "explanation": "Shorts, trousers and jeans are clothes for your legs. A T-shirt is for the top of your body.",
       "options": [
         "shorts",
         "trousers",
-        "fork",
+        "T-shirt",
         "jeans"
       ],
       "correct": 2,
-      "category": "clothes"
+      "category": "clothes for your legs"
     },
     {
       "id": "a1-oo-521",
@@ -5198,10 +5198,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"shirt\", \"skirt\" and \"dress\" are clothes. \"spoon\" is a kitchen tool.",
+      "explanation": "A dress, a shirt and a skirt are clothes. A bag is a thing you carry.",
       "options": [
         "dress",
-        "spoon",
+        "bag",
         "shirt",
         "skirt"
       ],
@@ -5236,15 +5236,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"tired\", \"hungry\" and \"thirsty\" describe how your body feels. \"green\" is a colour.",
+      "explanation": "Hungry, thirsty and tired describe how your body feels. \"Late\" is about time.",
       "options": [
         "thirsty",
         "tired",
         "hungry",
-        "green"
+        "late"
       ],
       "correct": 3,
-      "category": "feelings"
+      "category": "how your body feels"
     },
     {
       "id": "a1-oo-524",
@@ -5274,10 +5274,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"cereal\", \"toast\" and \"jam\" are breakfast food. \"sandals\" are shoes.",
+      "explanation": "Cereal, toast and jam are breakfast food. Soup is usually for lunch or dinner.",
       "options": [
         "jam",
-        "sandals",
+        "soup",
         "cereal",
         "toast"
       ],
@@ -5293,15 +5293,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"January\", \"March\" and \"June\" are months. \"Tuesday\" is a day.",
+      "explanation": "In Europe, December, January and February are winter months. July is a summer month.",
       "options": [
-        "June",
-        "March",
-        "Tuesday",
-        "January"
+        "December",
+        "January",
+        "July",
+        "February"
       ],
       "correct": 2,
-      "category": "months"
+      "category": "winter months in Europe"
     },
     {
       "id": "a1-oo-527",
@@ -5331,15 +5331,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"armchair\", \"lamp\" and \"carpet\" are things in a living room. \"strawberry\" is a fruit.",
+      "explanation": "A lamp, a sofa and an armchair are in a living room. A cooker is in the kitchen.",
       "options": [
         "lamp",
-        "carpet",
-        "strawberry",
+        "sofa",
+        "cooker",
         "armchair"
       ],
       "correct": 2,
-      "category": "furniture"
+      "category": "things in a living room"
     },
     {
       "id": "a1-oo-529",
@@ -5388,15 +5388,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"coat\", \"jacket\" and \"sweater\" are warm clothes. \"lamp\" gives light.",
+      "explanation": "A coat, a jacket and a sweater are warm clothes. Shorts are for hot weather.",
       "options": [
         "coat",
         "jacket",
         "sweater",
-        "lamp"
+        "shorts"
       ],
       "correct": 3,
-      "category": "clothes"
+      "category": "warm clothes"
     },
     {
       "id": "a1-oo-532",
@@ -5407,15 +5407,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"fork\", \"knife\" and \"spoon\" are things for eating. \"towel\" is for drying.",
+      "explanation": "We eat with a fork, a knife and a spoon. We cook in a pan.",
       "options": [
         "spoon",
-        "towel",
+        "pan",
         "fork",
         "knife"
       ],
       "correct": 1,
-      "category": "things in the kitchen"
+      "category": "things we eat with"
     },
     {
       "id": "a1-oo-533",
@@ -5426,15 +5426,15 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"plate\", \"bowl\" and \"cup\" are things in the kitchen. \"pillow\" is for the bed.",
+      "explanation": "We put food or drinks in a cup, a plate and a bowl. We use a fork to pick up food.",
       "options": [
         "cup",
         "plate",
-        "pillow",
+        "fork",
         "bowl"
       ],
       "correct": 2,
-      "category": "things in the kitchen"
+      "category": "things we put food or drink in"
     },
     {
       "id": "a1-oo-534",
@@ -5464,10 +5464,10 @@
         "everyday-life"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"excited\", \"surprised\" and \"bored\" are feelings. \"towel\" is a thing for drying.",
+      "explanation": "Excited, bored and surprised are feelings. \"Young\" tells us about age.",
       "options": [
         "excited",
-        "towel",
+        "young",
         "bored",
         "surprised"
       ],
@@ -5559,11 +5559,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"blanket\", \"sandwich\" and \"juice\" are good for a picnic. A \"stove\" is too big to carry.",
+      "explanation": "A blanket, sandwiches and juice are good for a picnic. An oven is in the kitchen; you cannot take it to a picnic.",
       "options": [
         "juice",
         "sandwich",
-        "stove",
+        "oven",
         "blanket"
       ],
       "correct": 2,
@@ -5597,12 +5597,12 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"school\", \"library\" and \"museum\" are places to learn. A \"swimming pool\" is for sport.",
+      "explanation": "A school, a library and a museum are places to learn. A supermarket is a place to buy food.",
       "options": [
         "library",
         "museum",
         "school",
-        "swimming pool"
+        "supermarket"
       ],
       "correct": 3,
       "category": "places to learn"
@@ -5635,15 +5635,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"passport\", \"ticket\" and \"map\" are useful on a trip. \"spoon\" is a kitchen tool.",
+      "explanation": "A passport, a ticket and a map are useful on a trip. Homework is for school.",
       "options": [
         "passport",
         "map",
-        "spoon",
+        "homework",
         "ticket"
       ],
       "correct": 2,
-      "category": "holiday words"
+      "category": "things for a trip"
     },
     {
       "id": "a1-oo-545",
@@ -5654,15 +5654,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"traffic lights\", \"bridge\" and \"street\" are on the road. A \"spoon\" is a kitchen tool.",
+      "explanation": "A street, traffic lights and a bridge are outside in a town. A bedroom is in a house.",
       "options": [
         "street",
         "traffic lights",
-        "spoon",
+        "bedroom",
         "bridge"
       ],
       "correct": 2,
-      "category": "words for the road"
+      "category": "things outside in a town"
     },
     {
       "id": "a1-oo-546",
@@ -5711,12 +5711,12 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"left\", \"right\" and \"straight on\" are directions. \"breakfast\" is a meal.",
+      "explanation": "Left, right and straight on are directions. A street is a place.",
       "options": [
         "straight on",
         "left",
         "right",
-        "breakfast"
+        "street"
       ],
       "correct": 3,
       "category": "directions"
@@ -5730,15 +5730,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"corner\", \"crossroads\" and \"roundabout\" are places on the road. A \"pillow\" is for a bed.",
+      "explanation": "A corner, a crossroads and a roundabout are places on the road. A garden is next to a house.",
       "options": [
-        "pillow",
+        "garden",
         "roundabout",
         "corner",
         "crossroads"
       ],
       "correct": 0,
-      "category": "words for the road"
+      "category": "places on the road"
     },
     {
       "id": "a1-oo-550",
@@ -5806,15 +5806,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"Japan\", \"China\" and \"India\" are countries. \"Japanese\" is a nationality.",
+      "explanation": "London, Paris and Rome are cities. Spain is a country.",
       "options": [
-        "Japanese",
-        "Japan",
-        "China",
-        "India"
+        "Spain",
+        "London",
+        "Paris",
+        "Rome"
       ],
       "correct": 0,
-      "category": "countries"
+      "category": "cities"
     },
     {
       "id": "a1-oo-554",
@@ -5863,11 +5863,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"restaurant\", \"café\" and \"canteen\" are places to eat. A \"library\" is for books.",
+      "explanation": "A restaurant, a café and a canteen are places to eat. A bank keeps your money.",
       "options": [
         "café",
         "restaurant",
-        "library",
+        "bank",
         "canteen"
       ],
       "correct": 2,
@@ -5939,15 +5939,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"Spanish\", \"Greek\" and \"Irish\" are nationalities. \"Greece\" is a country.",
+      "explanation": "Spain, Greece and Ireland are countries. \"Greek\" is a nationality and a language.",
       "options": [
-        "Spanish",
-        "Greece",
+        "Spain",
         "Greek",
-        "Irish"
+        "Greece",
+        "Ireland"
       ],
       "correct": 1,
-      "category": "nationalities"
+      "category": "countries"
     },
     {
       "id": "a1-oo-561",
@@ -5958,9 +5958,9 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"stadium\", \"swimming pool\" and \"gym\" are for sport. A \"bakery\" sells bread.",
+      "explanation": "A stadium, a swimming pool and a gym are places for sport. A library is a place for books.",
       "options": [
-        "bakery",
+        "library",
         "gym",
         "swimming pool",
         "stadium"
@@ -6015,9 +6015,9 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"car\", \"bus\" and \"train\" are means of transport. \"kitchen\" is a room.",
+      "explanation": "A car, a bus and a train are means of transport. A road is where cars and buses go.",
       "options": [
-        "kitchen",
+        "road",
         "train",
         "bus",
         "car"
@@ -6110,15 +6110,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"Italy\", \"Spain\" and \"France\" are countries. \"Italian\" is a nationality.",
+      "explanation": "Rome, Milan and Naples are cities in Italy. Paris is in France.",
       "options": [
-        "Spain",
-        "Italy",
-        "France",
-        "Italian"
+        "Rome",
+        "Milan",
+        "Naples",
+        "Paris"
       ],
       "correct": 3,
-      "category": "countries"
+      "category": "cities in Italy"
     },
     {
       "id": "a1-oo-570",
@@ -6167,15 +6167,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"lorry\", \"van\" and \"train\" can carry goods. A \"taxi\" carries people.",
+      "explanation": "A car, a bus and a motorbike have an engine. A bicycle has no engine: you use your legs.",
       "options": [
-        "taxi",
-        "van",
-        "lorry",
-        "train"
+        "bicycle",
+        "car",
+        "bus",
+        "motorbike"
       ],
       "correct": 0,
-      "category": "vehicles for goods"
+      "category": "things with an engine"
     },
     {
       "id": "a1-oo-573",
@@ -6243,15 +6243,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"restaurant\", \"café\" and \"market\" are places for food. A \"stadium\" is for sports.",
+      "explanation": "A menu, a waiter and a bill are in a restaurant. You need a ticket for a train or a concert.",
       "options": [
-        "stadium",
-        "café",
-        "market",
-        "restaurant"
+        "ticket",
+        "menu",
+        "waiter",
+        "bill"
       ],
       "correct": 0,
-      "category": "places to buy food"
+      "category": "things in a restaurant"
     },
     {
       "id": "a1-oo-577",
@@ -6281,9 +6281,9 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"cinema\", \"theatre\" and \"stadium\" are places for leisure. A \"bakery\" is a shop.",
+      "explanation": "A cinema, a theatre and a stadium are places for free time. An office is a place of work.",
       "options": [
-        "bakery",
+        "office",
         "theatre",
         "stadium",
         "cinema"
@@ -6300,9 +6300,9 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"sand\", \"sea\" and \"swimsuit\" belong to the beach. A \"blackboard\" belongs to a classroom.",
+      "explanation": "Sand, the sea and a swimsuit belong to the beach. Snow is in cold places.",
       "options": [
-        "blackboard",
+        "snow",
         "swimsuit",
         "sea",
         "sand"
@@ -6319,7 +6319,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"Mexico\", \"Canada\" and \"Brazil\" are in America. \"Spain\" is in Europe.",
+      "explanation": "Mexico, Canada and Brazil are in North or South America. Spain is in Europe.",
       "options": [
         "Brazil",
         "Canada",
@@ -6327,7 +6327,7 @@
         "Mexico"
       ],
       "correct": 2,
-      "category": "countries in America"
+      "category": "countries in the Americas"
     },
     {
       "id": "a1-oo-581",
@@ -6376,15 +6376,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"tourist\", \"passenger\" and \"traveller\" are people on a trip. A \"judge\" works in a court.",
+      "explanation": "A tourist, a passenger and a traveller are people on a trip. A farmer works on a farm.",
       "options": [
-        "judge",
+        "farmer",
         "passenger",
         "traveller",
         "tourist"
       ],
       "correct": 0,
-      "category": "people on holiday"
+      "category": "people on a trip"
     },
     {
       "id": "a1-oo-584",
@@ -6528,12 +6528,12 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"swimsuit\", \"pool\" and \"towel\" are for swimming. An \"umbrella\" is for rain.",
+      "explanation": "A swimsuit, a pool and a towel are for swimming. Gloves keep your hands warm in winter.",
       "options": [
         "towel",
         "swimsuit",
         "pool",
-        "umbrella"
+        "gloves"
       ],
       "correct": 3,
       "category": "things for swimming"
@@ -6604,15 +6604,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"Brazil\", \"Mexico\" and \"Canada\" are countries. \"Mexican\" is a nationality.",
+      "explanation": "Africa, Asia and Europe are continents. Canada is a country.",
       "options": [
+        "Africa",
         "Canada",
-        "Mexican",
-        "Brazil",
-        "Mexico"
+        "Asia",
+        "Europe"
       ],
       "correct": 1,
-      "category": "countries"
+      "category": "continents"
     },
     {
       "id": "a1-oo-596",
@@ -6699,9 +6699,9 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"maths\", \"IT\" and \"physics\" use numbers a lot. \"drama\" is about acting.",
+      "explanation": "Maths, physics and science use a lot of numbers. Drama is about acting.",
       "options": [
-        "IT",
+        "science",
         "drama",
         "physics",
         "maths"
@@ -6756,15 +6756,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"phone\", \"camera\" and \"headphones\" are devices. A \"banana\" is a fruit.",
+      "explanation": "A phone, headphones and a camera are electronic devices. A book is made of paper.",
       "options": [
         "phone",
         "headphones",
-        "banana",
+        "book",
         "camera"
       ],
       "correct": 2,
-      "category": "devices"
+      "category": "electronic devices"
     },
     {
       "id": "a1-oo-604",
@@ -6794,11 +6794,11 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"phone\", \"laptop\" and \"tablet\" need a charger. A \"sandwich\" does not.",
+      "explanation": "A phone, a laptop and a tablet need a charger. A pen does not.",
       "options": [
         "phone",
         "tablet",
-        "sandwich",
+        "pen",
         "laptop"
       ],
       "correct": 2,
@@ -6851,11 +6851,11 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"receptionist\", \"cleaner\" and \"waiter\" can work in a hotel. A \"judge\" works in a court.",
+      "explanation": "A receptionist, a cleaner and a waiter can work in a hotel. A farmer works on a farm.",
       "options": [
         "cleaner",
         "receptionist",
-        "judge",
+        "farmer",
         "waiter"
       ],
       "correct": 2,
@@ -6870,12 +6870,12 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"meeting\", \"company\" and \"shift\" are words about work. A \"wardrobe\" is furniture.",
+      "explanation": "An office, a meeting and a boss are words about work. A bedroom is a room at home.",
       "options": [
-        "company",
+        "office",
         "meeting",
-        "wardrobe",
-        "shift"
+        "bedroom",
+        "boss"
       ],
       "correct": 2,
       "category": "words about work"
@@ -6946,15 +6946,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"experiment\", \"microscope\" and \"scientist\" belong to a laboratory. \"football\" is a sport.",
+      "explanation": "We listen to music with a radio, headphones or speakers. We take photos with a camera.",
       "options": [
-        "scientist",
-        "experiment",
-        "football",
-        "microscope"
+        "radio",
+        "headphones",
+        "camera",
+        "speakers"
       ],
       "correct": 2,
-      "category": "things in a laboratory"
+      "category": "things for listening"
     },
     {
       "id": "a1-oo-614",
@@ -6984,12 +6984,12 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"website\", \"email\" and \"wifi\" are about the internet. A \"pillow\" is for sleeping.",
+      "explanation": "Wifi, email and websites are about the internet. A letter is on paper; we send it by post.",
       "options": [
         "wifi",
         "email",
         "website",
-        "pillow"
+        "letter"
       ],
       "correct": 3,
       "category": "the internet"
@@ -7041,15 +7041,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"book\", \"notebook\" and \"dictionary\" are things to read or write in. A \"tomato\" is a vegetable.",
+      "explanation": "We read or write in a book, a notebook and a dictionary. We write with a pencil.",
       "options": [
         "notebook",
-        "tomato",
+        "pencil",
         "dictionary",
         "book"
       ],
       "correct": 1,
-      "category": "classroom objects"
+      "category": "things to read or write in"
     },
     {
       "id": "a1-oo-619",
@@ -7060,15 +7060,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "You can send an \"email\", a \"message\" or a \"letter\". You cannot send a \"table\" in a message.",
+      "explanation": "You can read a letter, a message or an email. You listen to the radio.",
       "options": [
         "letter",
-        "table",
+        "radio",
         "message",
         "email"
       ],
       "correct": 1,
-      "category": "things you can send"
+      "category": "things you can read"
     },
     {
       "id": "a1-oo-620",
@@ -7079,12 +7079,12 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"file\", \"screen\" and \"keyboard\" are about computers. \"bread\" is food.",
+      "explanation": "A screen, a keyboard and files are things on a computer. A pencil is for writing on paper.",
       "options": [
         "screen",
         "keyboard",
         "file",
-        "bread"
+        "pencil"
       ],
       "correct": 3,
       "category": "things on a computer"
@@ -7193,15 +7193,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"biology\", \"chemistry\" and \"physics\" are sciences. \"drama\" is about acting.",
+      "explanation": "English, French and Spanish are languages. Maths is about numbers.",
       "options": [
-        "physics",
-        "biology",
-        "drama",
-        "chemistry"
+        "English",
+        "French",
+        "maths",
+        "Spanish"
       ],
       "correct": 2,
-      "category": "school subjects"
+      "category": "languages"
     },
     {
       "id": "a1-oo-627",
@@ -7326,15 +7326,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"rubber\", \"sharpener\" and \"pencil case\" are in a pencil case or bag. A \"sofa\" is furniture.",
+      "explanation": "A rubber, a sharpener and a pencil case are small things in a school bag. A desk is furniture.",
       "options": [
         "sharpener",
         "pencil case",
         "rubber",
-        "sofa"
+        "desk"
       ],
       "correct": 3,
-      "category": "classroom objects"
+      "category": "small things in a school bag"
     },
     {
       "id": "a1-oo-634",
@@ -7383,15 +7383,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"salary\", \"overtime\" and \"contract\" are about work and money. A \"cake\" is a dessert.",
+      "explanation": "A euro, a dollar and a cent are money. A kilo is for weight.",
       "options": [
-        "cake",
-        "salary",
-        "overtime",
-        "contract"
+        "kilo",
+        "euro",
+        "dollar",
+        "cent"
       ],
       "correct": 0,
-      "category": "work and money"
+      "category": "money"
     },
     {
       "id": "a1-oo-637",
@@ -7402,15 +7402,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"student\", \"pupil\" and \"teacher\" are people at school. A \"pilot\" flies a plane.",
+      "explanation": "A teacher, a pupil and a student are people. A classroom is a room.",
       "options": [
         "teacher",
-        "pilot",
+        "classroom",
         "pupil",
         "student"
       ],
       "correct": 1,
-      "category": "school words"
+      "category": "people at school"
     },
     {
       "id": "a1-oo-638",
@@ -7421,15 +7421,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"boss\", \"colleague\" and \"customer\" are people at work. A \"pillow\" is for sleeping.",
+      "explanation": "A boss, a colleague and a customer are people. An office is a place.",
       "options": [
         "colleague",
-        "pillow",
+        "office",
         "boss",
         "customer"
       ],
       "correct": 1,
-      "category": "words about work"
+      "category": "people at work"
     },
     {
       "id": "a1-oo-639",
@@ -7440,10 +7440,10 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"classroom\", \"playground\" and \"lesson\" are about school. A \"beach\" is for holidays.",
+      "explanation": "Classroom, playground and lesson are school words. A kitchen is a room for cooking.",
       "options": [
         "classroom",
-        "beach",
+        "kitchen",
         "playground",
         "lesson"
       ],
@@ -7478,9 +7478,9 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"computer\", \"laptop\" and \"tablet\" are devices. A \"towel\" is for drying.",
+      "explanation": "A computer, a laptop and a tablet are devices. A desk is furniture.",
       "options": [
-        "towel",
+        "desk",
         "laptop",
         "tablet",
         "computer"
@@ -7497,15 +7497,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"app\", \"message\" and \"video\" are used on a phone or computer. A \"spoon\" is a kitchen tool.",
+      "explanation": "Apps, messages and videos are on a phone or computer. A newspaper is on paper.",
       "options": [
         "app",
-        "spoon",
+        "newspaper",
         "video",
         "message"
       ],
       "correct": 1,
-      "category": "the internet"
+      "category": "things on a phone"
     },
     {
       "id": "a1-oo-643",
@@ -7516,9 +7516,9 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"file\", \"link\" and \"password\" are computer words. A \"wardrobe\" is furniture.",
+      "explanation": "A file, a link and a password are computer words. A pen is for writing on paper.",
       "options": [
-        "wardrobe",
+        "pen",
         "file",
         "link",
         "password"
@@ -7611,11 +7611,11 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"scissors\", \"glue\" and \"paper\" are used for crafts. An \"umbrella\" is for the rain.",
+      "explanation": "Scissors, glue and paper are for crafts in class. A spoon is for eating.",
       "options": [
         "scissors",
         "paper",
-        "umbrella",
+        "spoon",
         "glue"
       ],
       "correct": 2,
@@ -7668,15 +7668,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"courtroom\", \"call centre\" and \"building site\" are places of work. A \"sofa\" is furniture.",
+      "explanation": "A police officer, a nurse and a pilot usually wear a uniform at work. A writer does not.",
       "options": [
-        "building site",
-        "call centre",
-        "sofa",
-        "courtroom"
+        "police officer",
+        "nurse",
+        "writer",
+        "pilot"
       ],
       "correct": 2,
-      "category": "workplaces"
+      "category": "jobs with a uniform"
     },
     {
       "id": "a1-oo-652",
@@ -7687,15 +7687,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"salary\", \"contract\" and \"interview\" are words about work. \"pyjamas\" are clothes.",
+      "explanation": "A holiday, the weekend and a day off are times when you do not work. A meeting is part of work.",
       "options": [
-        "salary",
-        "pyjamas",
-        "contract",
-        "interview"
+        "holiday",
+        "meeting",
+        "weekend",
+        "day off"
       ],
       "correct": 1,
-      "category": "words about work"
+      "category": "time when you do not work"
     },
     {
       "id": "a1-oo-653",
@@ -7706,15 +7706,15 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"keyboard\", \"mouse\" and \"screen\" are parts of a computer. A \"spoon\" is a kitchen tool.",
+      "explanation": "A keyboard, a screen and a mouse are parts of a computer. A desk is furniture.",
       "options": [
         "keyboard",
         "screen",
-        "spoon",
+        "desk",
         "mouse"
       ],
       "correct": 2,
-      "category": "computer words"
+      "category": "parts of a computer"
     },
     {
       "id": "a1-oo-654",
@@ -7763,10 +7763,10 @@
         "work-education-technology"
       ],
       "prompt": "Which word does not belong to the group?",
-      "explanation": "\"cook\", \"chef\" and \"butcher\" work with food. A \"firefighter\" puts out fires.",
+      "explanation": "A cook, a chef and a butcher work with food. A police officer keeps people safe.",
       "options": [
         "butcher",
-        "firefighter",
+        "police officer",
         "cook",
         "chef"
       ],
