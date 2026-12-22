@@ -46,7 +46,7 @@ Risposta data dall'utente = `A` (tipo specifico). Domanda non risposta = errata.
 - **UI**: `<input>` inline nella frase, uno per ogni `___`. Invio sposta al campo successivo / invia sull'ultimo.
 - **Schema**: `{ "text": "I ___ a student and she ___ a teacher.", "answers": [["am"], ["is","'s"]] }`
   (`answers[i]` = risposte accettate per lo spazio *i*)
-- **Correzione**: **tutti** gli spazi corretti (dopo normalizzazione, §6 progettazione).
+- **Correzione**: **tutti** gli spazi corretti (dopo normalizzazione e confronto tollerante su virgole e contrazioni, §6 progettazione; `exactMatch: true` lo spegne).
 - **Livelli**: A1–C2.
 
 ## 4. `verb-conjugate` – Coniuga il verbo
@@ -58,7 +58,7 @@ Risposta data dall'utente = `A` (tipo specifico). Domanda non risposta = errata.
 
 ## 5. `word-bank` – Completa con parole da un elenco
 - **Scopo**: riempire gli spazi usando le parole di un riquadro (ognuna usata una volta).
-- **UI**: per ogni spazio un `<select>` con le parole del riquadro; le parole già usate vengono evidenziate.
+- **UI**: per ogni spazio un `<select>` con le parole del riquadro; le parole già usate vengono evidenziate. Le parole del riquadro sono **mescolate** a ogni quiz (`buildQuiz`), perché nei dati la risposta è spesso la prima.
 - **Schema**: `{ "bank": ["in","on","at","under"], "text": "The book is ___ the table.", "answers": ["on"] }`
 - **Correzione**: tutti gli spazi uguali alla risposta.
 - **Livelli**: A1–B2 (preposizioni, articoli, connettivi).
@@ -73,6 +73,7 @@ Risposta data dall'utente = `A` (tipo specifico). Domanda non risposta = errata.
     "correctPositions": [1] }
   ```
   `correctPositions` = indici di inserimento validi (0 = prima del primo token, n = dopo l'ultimo). Esempio: *She **always** goes…* → posizione 1.
+- **Maiuscole**: i dati scrivono la frase come nella soluzione (se la parola va all'inizio, `word` può avere la maiuscola e `tokens[0]` è minuscolo). L'app mostra la parola da inserire **sempre in minuscolo** (tranne *I*), così la maiuscola non suggerisce la posizione; a frase vuota il primo token ha la maiuscola. Quando la parola è inserita, la maiuscola passa alla **nuova prima parola**: la parola inserita in posizione 0 prende la maiuscola e il vecchio primo token la perde, tranne *I* (*I'm*, …) e i nomi propri, segnati con `firstIsName: true` (es. *Anna*, *Everest*, *English*). Vale anche per *Your answer* / *Correct answer* (`placeWordTokens` in `rules.ts`).
 - **Correzione**: la posizione scelta ∈ `correctPositions`.
 - **Livelli**: A2–C1.
 
@@ -87,14 +88,15 @@ Risposta data dall'utente = `A` (tipo specifico). Domanda non risposta = errata.
 - **Scopo**: individuare la parola sbagliata in una frase.
 - **UI**: frase in token cliccabili; se ne seleziona uno.
 - **Schema**: `{ "tokens": ["He","don't","like","pizza"], "wrongIndex": 1, "fix": "doesn't" }`
-- **Correzione**: indice scelto === `wrongIndex`. La soluzione mostra anche `fix`.
+- **Correzione**: indice scelto === `wrongIndex`. La soluzione mostra anche `fix`: `"don't" should be "doesn't"`.
+- **Parola da togliere**: `fix: ""` (stringa vuota) quando la correzione è eliminare la parola (*I can ~~to~~ swim*); `wrongIndex` è la parola da togliere e la soluzione mostra `"to" should be removed`. Mai scrivere l'istruzione in `fix` ("delete …"): il test sui dati lo vieta.
 - **Livelli**: A2–C2.
 
 ## 9. `error-correct` – Correggi la frase
 - **Scopo**: riscrivere correttamente una frase sbagliata.
 - **UI**: textarea precompilata con la frase errata.
 - **Schema**: `{ "wrong": "She have two brothers.", "solutions": ["She has two brothers."] }`
-- **Correzione**: testo normalizzato ∈ `solutions`.
+- **Correzione**: testo normalizzato ∈ `solutions`, con il confronto tollerante su virgole e contrazioni (§6 progettazione), mai se rende giusta la frase `wrong` o una chiave di `wrongReasons`; `exactMatch: true` per le domande su punteggiatura o contrazioni.
 - **Livelli**: B1–C2.
 
 ## 10. `true-false` – Vero / Falso (con testo)

@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { normalize } from './normalize';
+import { matchesAnswer, normalize, relaxed } from './normalize';
 import { buildQuiz, prepareQuestion } from './buildQuiz';
 import { gradeQuiz } from './gradeQuiz';
 import { bandOf, percentOf } from './score';
-import { explainWrong, formatAnswer, formatSolution, gradeQuestion, isAnswered, wrongReasonFor } from './rules';
+import { explainWrong, formatAnswer, formatSolution, gradeQuestion, isAnswered, placeWordLabel, wrongReasonFor } from './rules';
 import type { Question } from '../types';
 
 const base = { level: 'A1' as const, topic: 't', prompt: 'p', explanation: 'rule' };
@@ -22,6 +22,53 @@ const mp: Question = { ...base, id: 'mp1', type: 'match-pairs', pairs: [{ left: 
 describe('normalize', () => {
   it('ignores case, spaces, curly quotes and trailing punctuation', () => {
     expect(normalize("  Don’t   GO. ")).toBe("don't go");
+  });
+  it('relaxed form ignores commas and writes out unambiguous contractions', () => {
+    expect(relaxed("Yes, I don't, and I can't.")).toBe('yes i do not and i cannot');
+    expect(relaxed("I'm sure they'll say we've won't")).toBe('i am sure they will say we have will not');
+    expect(relaxed("It's John's")).toBe("it's john's");
+  });
+});
+
+describe('lenient matching of typed answers', () => {
+  it('accepts commas and contractions written another way', () => {
+    expect(matchesAnswer('However I did not go', ['However, I didn\'t go.'])).toBe(true);
+    expect(matchesAnswer("She doesn't like it", ['She does not like it.'])).toBe(true);
+    expect(matchesAnswer('cannot', ["can't"])).toBe(true);
+    expect(matchesAnswer('can not', ["can't"])).toBe(true);
+  });
+  it("lets a typed 's or 'd stand for either full form, but not the other way round", () => {
+    expect(matchesAnswer("It's raining", ['It is raining.'])).toBe(true);
+    expect(matchesAnswer("He's finished", ['He has finished.'])).toBe(true);
+    expect(matchesAnswer("I'd better go", ['I had better go.'])).toBe(true);
+    expect(matchesAnswer('I would better go', ["I'd better go."])).toBe(false);
+    expect(matchesAnswer('He is finished', ["He's finished."])).toBe(false);
+  });
+  it('does not accept a different word', () => {
+    expect(matchesAnswer("He don't like it", ["He doesn't like it."])).toBe(false);
+    expect(matchesAnswer("Its fine", ["It's fine."])).toBe(false);
+    expect(matchesAnswer("won't", ["want"])).toBe(false);
+  });
+  it('stays strict when the comma or the contraction is what the question tests', () => {
+    const sol = ['My brother, who lives in Rome, is a doctor.'];
+    expect(matchesAnswer('My brother who lives in Rome is a doctor', sol)).toBe(true);
+    expect(matchesAnswer('My brother who lives in Rome is a doctor', sol, ['My brother who lives in Rome is a doctor.'])).toBe(false);
+    expect(matchesAnswer('My brother, who lives in Rome, is a doctor', sol, ['My brother who lives in Rome is a doctor.'])).toBe(true);
+  });
+  it('applies to gaps and sentences in grading', () => {
+    expect(gradeQuestion(fb, ['am', "'s"])).toBe(true);
+    const neg: Question = { ...base, id: 'fb2', type: 'fill-blank', text: 'They ___ coffee.', answers: [["don't like"]] };
+    expect(gradeQuestion(neg, ['do not like'])).toBe(true);
+    const ec2: Question = { ...base, id: 'ec2', type: 'error-correct', wrong: 'The man which I met, was nice.', solutions: ['The man that I met was nice.'] };
+    expect(gradeQuestion(ec2, 'The man, that I met was nice')).toBe(true);
+    const commaTest: Question = { ...base, id: 'ec3', type: 'error-correct', wrong: 'My sister who lives in Rome is a doctor.', solutions: ['My sister, who lives in Rome, is a doctor.'] };
+    expect(gradeQuestion(commaTest, 'My sister who lives in Rome is a doctor')).toBe(false);
+    expect(gradeQuestion(commaTest, 'My sister, who lives in Rome, is a doctor.')).toBe(true);
+    const tr: Question = { ...base, id: 'tr1', type: 'transform', original: 'x', solutions: ["I won't go."], wrongReasons: { 'i will not go': 'tests the contraction' } };
+    expect(gradeQuestion(tr, 'I will not go')).toBe(false);
+    const exact: Question = { ...base, id: 'ec4', type: 'error-correct', wrong: 'x', solutions: ['Yes, I am.'], exactMatch: true };
+    expect(gradeQuestion(exact, 'Yes I am')).toBe(false);
+    expect(gradeQuestion(exact, 'yes, i am')).toBe(true);
   });
 });
 
@@ -64,6 +111,22 @@ describe('grading', () => {
     expect(gradeQuestion(pw, 1)).toBe(true);
     expect(gradeQuestion(pw, 0)).toBe(false);
     expect(formatSolution(pw)).toBe('She always goes home');
+  });
+  it('place word moves the capital letter to the new first word', () => {
+    expect(formatAnswer(pw, 0)).toBe('Always she goes home');
+    const named: Question = { ...pw, id: 'pw2', tokens: ['Anna', 'goes', 'home'], firstIsName: true };
+    expect(formatAnswer(named, 0)).toBe('Always Anna goes home');
+    const first: Question = { ...pw, id: 'pw3', word: 'Nobody', tokens: ['knows', 'the', 'answer'], correctPositions: [0] };
+    expect(placeWordLabel(first as Extract<Question, { type: 'place-word' }>)).toBe('nobody');
+    expect(formatSolution(first)).toBe('Nobody knows the answer');
+    expect(formatAnswer(first, 1)).toBe('Knows nobody the answer');
+    const withI: Question = { ...pw, id: 'pw4', tokens: ["I'm", 'late'] };
+    expect(formatAnswer(withI, 0)).toBe("Always I'm late");
+  });
+  it('error spot: a word to remove is shown as removed', () => {
+    const del: Question = { ...base, id: 'es2', type: 'error-spot', tokens: ['I', 'can', 'to', 'swim'], wrongIndex: 2, fix: '' };
+    expect(formatSolution(del)).toBe('"to" should be removed');
+    expect(formatSolution(es)).toBe('"go" should be "goes"');
   });
   it('word order', () => {
     expect(gradeQuestion(wo, ['she', 'goes'])).toBe(true);
@@ -139,6 +202,21 @@ describe('buildQuiz', () => {
   it('returns fewer questions when the pool is small', () => {
     expect(buildQuiz([mc], 10)).toHaveLength(1);
     expect(buildQuiz([], 10)).toHaveLength(0);
+  });
+
+  it('shuffles the word bank, keeping the same words', () => {
+    const bank = ['on', 'in', 'at', 'under', 'over', 'by'];
+    const q = { ...wb, bank };
+    const orders = new Set<string>();
+    for (let seed = 1; seed <= 20; seed++) {
+      let s = seed;
+      const rng = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+      const p = prepareQuestion(q, rng) as typeof wb & { bank: string[] };
+      expect([...p.bank].sort()).toEqual([...bank].sort());
+      orders.add(p.bank.join(','));
+    }
+    expect(orders.size).toBeGreaterThan(1);
+    expect([...orders].some((o) => !o.startsWith('on,'))).toBe(true);
   });
 
   it('shuffles match-pairs right options and word order', () => {

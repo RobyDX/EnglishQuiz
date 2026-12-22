@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { countGaps } from '../engine/rules';
+import { countGaps, gradeQuestion } from '../engine/rules';
+import { normalize } from '../engine/normalize';
 import { LEVELS, TOPICS, type Level, type Question, type QuestionFile } from '../types';
 
 const files = import.meta.glob<QuestionFile>('./*/*.json', { eager: true, import: 'default' });
@@ -145,6 +146,22 @@ describe('question data', () => {
     }
   });
 
+  it('uses exactMatch only on typed answers', () => {
+    const typed = ['fill-blank', 'verb-conjugate', 'word-order', 'error-correct', 'transform'];
+    for (const { q } of all) if (q.exactMatch !== undefined) expect(typed, q.id).toContain(q.type);
+  });
+
+  it('never accepts a typed wrong answer that the question names', () => {
+    for (const { q } of all) {
+      if (q.type !== 'error-correct' && q.type !== 'transform') continue;
+      const wrongs = [...(q.wrong ? [q.wrong] : []), ...Object.keys(q.wrongReasons ?? {})];
+      for (const w of wrongs) {
+        if (q.solutions.some((s) => normalize(s) === normalize(w))) continue;
+        expect(gradeQuestion(q, w), `${q.id}: "${w}" graded as right`).toBe(false);
+      }
+    }
+  });
+
   it('is structurally valid for every type', () => {
     for (const { q } of all) {
       const id = q.id;
@@ -202,7 +219,9 @@ describe('question data', () => {
         }
         case 'error-spot':
           expect(q.wrongIndex, id).toBeLessThan(q.tokens.length);
-          expect(q.fix, id).toBeTruthy();
+          // fix = '' means "remove the word"; never write the instruction ("delete …") in fix.
+          expect(typeof q.fix, id).toBe('string');
+          expect(q.fix, id).not.toMatch(/\b(delete|remove)\b/i);
           break;
         case 'error-correct':
           expect(Object.keys(q.wrongReasons ?? {}).length, `${id}: add wrongReasons for typical mistakes`).toBeGreaterThan(0);

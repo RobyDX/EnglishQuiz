@@ -51,6 +51,11 @@ export interface QuestionBase {
   explanation: string;
   /** Why a specific wrong answer is wrong. Key = option index or normalized wrong text. */
   wrongReasons?: Record<string, string>;
+  /**
+   * Typed answers only: compare exactly (after normalize), without ignoring commas or
+   * contractions. Set when punctuation or a contraction is what the question tests.
+   */
+  exactMatch?: boolean;
 }
 
 export interface ChoiceQuestion extends QuestionBase {
@@ -81,6 +86,8 @@ export interface PlaceWordQuestion extends QuestionBase {
   word: string;
   tokens: string[];
   correctPositions: number[];
+  /** The first token is a name ("Anna", "Everest"): it keeps its capital when the word is placed before it. */
+  firstIsName?: boolean;
 }
 
 export interface WordOrderQuestion extends QuestionBase {

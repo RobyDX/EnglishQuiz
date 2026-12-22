@@ -94,6 +94,15 @@ Strumenti di produzione in `src/scripts/content/` (Python, senza dipendenze): le
 - [x] Pagina di esempio *Present perfect* (approvata) e tutte le altre: 49 pagine in 7 aree (vedi `src/grammar/registry.ts`), con test di struttura per ogni pagina (`src/grammar/topics.test.tsx`)
 - [x] Build in `docs/`
 
+## Difetti segnalati dalla revisione delle domande (decisioni 48–50)
+- [x] Specifiche: `01` §6–7, `02`, `03`, `07`, `08`
+- [x] Confronto tollerante su virgole e contrazioni (`matchesAnswer`) + `exactMatch` su 93 domande + test
+- [x] `word-bank` mescolato in `buildQuiz` + test
+- [x] `place-word`: maiuscola sulla nuova prima parola, `firstIsName` su 62 domande + test
+- [x] `error-spot`: `fix: ""` per le parole da togliere (57 domande) + test
+- [x] `core.save_level` rifiuta i livelli completi
+- [x] Build in `docs/`
+
 ## Definizione di "fatto"
 Soddisfatti i criteri di accettazione in `01-progettazione.md` §9 e la checklist PWA in `05-pwa.md`.
 
