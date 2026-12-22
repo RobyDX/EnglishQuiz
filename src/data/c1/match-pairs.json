@@ -11,7 +11,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each verb with the noun it goes with.",
-      "explanation": "Collocations are words that are naturally used together.",
+      "explanation": "Some verbs and nouns form fixed pairs that you learn together: we 'reach a consensus', 'draw a distinction' between two things, 'raise awareness' and 'meet a deadline'.",
       "pairs": [
         {
           "left": "reach",
@@ -19,7 +19,7 @@
         },
         {
           "left": "draw",
-          "right": "a conclusion"
+          "right": "a distinction"
         },
         {
           "left": "raise",
@@ -40,7 +40,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each idiom with its meaning.",
-      "explanation": "An idiom's meaning is different from the meaning of its separate words.",
+      "explanation": "An idiom has a fixed meaning that you cannot guess from its words. For example, 'She finally spilled the beans' means she revealed a secret, not that she dropped any food.",
       "pairs": [
         {
           "left": "bite the bullet",
@@ -387,20 +387,20 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Match each informal word with its neutral equivalent.",
-      "explanation": "Informal words are used in casual speech, not formal writing. For example: 'Where's the loo?' = 'Where's the toilet?'",
+      "prompt": "Match each informal British word with its neutral equivalent.",
+      "explanation": "Informal British words are used in casual speech, not formal writing. For example: 'It cost me twenty quid' = 'It cost me twenty pounds'.",
       "pairs": [
         {
-          "left": "kids",
-          "right": "children"
+          "left": "quid",
+          "right": "pound (money)"
         },
         {
-          "left": "cop",
+          "left": "bloke",
+          "right": "man"
+        },
+        {
+          "left": "copper",
           "right": "police officer"
-        },
-        {
-          "left": "buck",
-          "right": "dollar"
         },
         {
           "left": "loo",
@@ -417,7 +417,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each intensifying adverb with the adjective it usually goes with.",
-      "explanation": "Certain adverbs strengthen particular adjectives. For example: 'She was bitterly disappointed with the result.'",
+      "explanation": "Certain adverbs strengthen particular adjectives. For example: 'It was bitterly cold on the hills' and 'You'll be sorely missed'.",
       "pairs": [
         {
           "left": "highly",
@@ -425,7 +425,7 @@
         },
         {
           "left": "bitterly",
-          "right": "disappointed"
+          "right": "cold"
         },
         {
           "left": "fully",
@@ -544,8 +544,8 @@
           "right": "recall"
         },
         {
-          "left": "readily",
-          "right": "admit"
+          "left": "wholeheartedly",
+          "right": "agree"
         },
         {
           "left": "sincerely",
@@ -620,7 +620,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each formal linking word with its neutral equivalent.",
-      "explanation": "Formal linkers are used in essays and reports. For example: 'Consequently, prices rose' = 'So prices rose'.",
+      "explanation": "Formal linkers are used in essays and reports. For example: 'Consequently, prices rose' = 'As a result, prices rose'; 'Notwithstanding the cost, they went ahead' = 'Despite the cost, ...'.",
       "pairs": [
         {
           "left": "furthermore",
@@ -635,8 +635,8 @@
           "right": "even so"
         },
         {
-          "left": "hence",
-          "right": "that's why"
+          "left": "notwithstanding",
+          "right": "despite"
         }
       ]
     },
@@ -765,19 +765,19 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each 'a ... of' expression with the noun it usually goes with.",
-      "explanation": "Partitive phrases like 'a ray of' pair with specific nouns. For example: 'The news brought a ray of hope.'",
+      "explanation": "Phrases like 'a ray of' or 'a pang of' pair with specific nouns. For example: 'The news brought a ray of hope' and 'She felt a pang of guilt'.",
       "pairs": [
         {
           "left": "a fit of",
-          "right": "jealousy"
+          "right": "coughing"
         },
         {
           "left": "a wealth of",
           "right": "experience"
         },
         {
-          "left": "a shred of",
-          "right": "evidence"
+          "left": "a pang of",
+          "right": "guilt"
         },
         {
           "left": "a ray of",
@@ -1120,8 +1120,8 @@
           "right": "a career"
         },
         {
-          "left": "embark on",
-          "right": "a journey"
+          "left": "gain",
+          "right": "work experience"
         },
         {
           "left": "climb",
@@ -1447,7 +1447,7 @@
           "right": "piece of clothing"
         },
         {
-          "left": "inquiry",
+          "left": "enquiry",
           "right": "question"
         }
       ]
@@ -1461,7 +1461,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each verb with the noun it collocates with: the environment.",
-      "explanation": "Environmental texts use typical verb-noun pairs. For example: 'The council wants to curb urban sprawl.'",
+      "explanation": "Environmental texts use typical verb-noun pairs. For example: 'The council wants to curb urban sprawl' and 'The Dutch reclaimed land from the sea'.",
       "pairs": [
         {
           "left": "deplete",
@@ -1476,8 +1476,8 @@
           "right": "urban sprawl"
         },
         {
-          "left": "restore",
-          "right": "wetlands"
+          "left": "reclaim",
+          "right": "land from the sea"
         }
       ]
     },
@@ -1668,11 +1668,11 @@
       "pairs": [
         {
           "left": "it could be argued that",
-          "right": "maybe"
+          "right": "some people might say that"
         },
         {
           "left": "there is evidence to suggest that",
-          "right": "it seems that"
+          "right": "some data seem to show that"
         },
         {
           "left": "to a certain extent",
@@ -1680,7 +1680,7 @@
         },
         {
           "left": "it is widely held that",
-          "right": "many people think that"
+          "right": "most people believe that"
         }
       ]
     },
@@ -1932,8 +1932,8 @@
           "right": "share"
         },
         {
-          "left": "profit",
-          "right": "margin"
+          "left": "cash",
+          "right": "flow"
         },
         {
           "left": "supply",
@@ -2041,11 +2041,11 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each verb with the phrase it collocates with: time.",
-      "explanation": "Time expressions often have fixed verbs. For example: 'We played cards to while away the hours.'",
+      "explanation": "Time expressions often have fixed verbs. For example: 'We played cards to while away the hours' and 'Her designs have stood the test of time'.",
       "pairs": [
         {
-          "left": "kill",
-          "right": "time"
+          "left": "stand",
+          "right": "the test of time"
         },
         {
           "left": "while away",
@@ -2127,8 +2127,8 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Match each informal intensifier with its neutral meaning.",
-      "explanation": "Informal intensifiers are used in casual speech. For example: 'I've been waiting for ages' = 'I've been waiting for a long time'.",
+      "prompt": "Match each informal degree word with its neutral meaning.",
+      "explanation": "Informal degree words are used in casual speech. For example: 'I've been waiting for ages' = 'I've been waiting for a long time'; 'It's a tad expensive' = 'It's slightly expensive'.",
       "pairs": [
         {
           "left": "heaps of",
@@ -2139,8 +2139,8 @@
           "right": "very"
         },
         {
-          "left": "super (as in 'super busy')",
-          "right": "extremely"
+          "left": "a tad (as in 'a tad pricey')",
+          "right": "slightly"
         },
         {
           "left": "ages",
@@ -2244,7 +2244,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each formal connector with its plain meaning.",
-      "explanation": "Formal connectors are used in written argument. For example: 'Subsequently, he resigned' = 'Later, he resigned'.",
+      "explanation": "Formal connectors are used in written argument. For example: 'Subsequently, he resigned' = 'Later, he resigned'; 'Costs rose; thus, prices went up' = 'Costs rose, so prices went up'.",
       "pairs": [
         {
           "left": "subsequently",
@@ -2252,7 +2252,7 @@
         },
         {
           "left": "thus",
-          "right": "in this way"
+          "right": "therefore"
         },
         {
           "left": "whereas",
@@ -2538,7 +2538,7 @@
       "pairs": [
         {
           "left": "home and dry",
-          "right": "sure to succeed after a difficult period"
+          "right": "safe and successful at last"
         },
         {
           "left": "make oneself at home",
@@ -3217,7 +3217,7 @@
         },
         {
           "left": "keep",
-          "right": "a secret"
+          "right": "a promise"
         }
       ]
     },
@@ -3234,11 +3234,11 @@
       "pairs": [
         {
           "left": "go up in smoke",
-          "right": "fail completely"
+          "right": "be destroyed or come to nothing suddenly"
         },
         {
           "left": "go down the drain",
-          "right": "be wasted"
+          "right": "be wasted (of money or effort)"
         },
         {
           "left": "a shot in the dark",
@@ -3495,11 +3495,11 @@
       "pairs": [
         {
           "left": "wrap up",
-          "right": "finish"
+          "right": "bring a meeting or event to a close"
         },
         {
           "left": "pack in",
-          "right": "stop doing something"
+          "right": "give up a job or activity (informal)"
         },
         {
           "left": "break off",
@@ -3549,11 +3549,11 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each adjective with the noun it collocates with: arguments and mistakes.",
-      "explanation": "Adjectives often have typical noun partners. For example: 'She made a compelling argument for change.'",
+      "explanation": "Adjectives often have typical noun partners. For example: 'There is compelling evidence that the drug works' and 'They had a heated debate'.",
       "pairs": [
         {
           "left": "compelling",
-          "right": "argument"
+          "right": "evidence"
         },
         {
           "left": "heated",
@@ -3926,7 +3926,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each modal structure with its meaning.",
-      "explanation": "Past modals: for example, \"can't have\" goes with \"negative deduction about the past\".",
+      "explanation": "Modal + have + past participle talks about the past: 'might have' = it was possible; 'can't have' = it was impossible; 'needn't have' = you did it but it wasn't necessary; 'ought to have' = it was right but you didn't do it.",
       "pairs": [
         {
           "left": "might have",
@@ -3955,7 +3955,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each sentence with its meaning.",
-      "explanation": "Tense meanings: for example, \"I was going to call.\" goes with \"an unfulfilled plan\".",
+      "explanation": "Each form places the action differently in time: 'I had called' happened before another past event; 'I will have called' is finished before a future point; 'I was going to call' was a plan that didn't happen.",
       "pairs": [
         {
           "left": "I have been calling.",
@@ -3984,7 +3984,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Match each sentence with its passive pattern.",
-      "explanation": "Passive patterns: for example, \"I was told to wait.\" goes with \"passive with infinitive\".",
+      "explanation": "Passive patterns: 'It is said that...' is impersonal; 'He is said to have lied' makes the person the subject; 'being + past participle' is a passive gerund; 'have something done' is causative; 'was being + past participle' is a continuous passive.",
       "pairs": [
         {
           "left": "I like being praised.",
@@ -3995,8 +3995,8 @@
           "right": "impersonal passive"
         },
         {
-          "left": "I was told to wait.",
-          "right": "passive with infinitive"
+          "left": "The letter was being typed.",
+          "right": "past continuous passive"
         },
         {
           "left": "He is said to have lied.",
@@ -4017,11 +4017,11 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each noun with the word it collocates with.",
-      "explanation": "Travel collocations: for example, \"luggage\" goes with \"allowance\".",
+      "explanation": "Many travel terms are fixed noun + noun compounds. For example: 'I always suffer from jet lag' and 'What is the luggage allowance on this flight?'",
       "pairs": [
         {
-          "left": "travel",
-          "right": "insurance"
+          "left": "jet",
+          "right": "lag"
         },
         {
           "left": "boarding",
@@ -4036,8 +4036,8 @@
           "right": "allowance"
         },
         {
-          "left": "flight",
-          "right": "delay"
+          "left": "peak",
+          "right": "season"
         }
       ]
     },
@@ -4050,27 +4050,27 @@
         "society-health-environment"
       ],
       "prompt": "Match each history word with its meaning.",
-      "explanation": "History words: for example, \"dynasty\" goes with \"a ruling family\".",
+      "explanation": "History texts use precise nouns. For example: 'The treaty ended the war' (a formal agreement) and 'The insurrection was crushed within days' (an armed uprising).",
       "pairs": [
         {
           "left": "treaty",
-          "right": "a formal agreement"
+          "right": "a formal agreement between states"
         },
         {
           "left": "dynasty",
-          "right": "a ruling family"
+          "right": "a series of rulers from one family"
         },
         {
-          "left": "revolt",
-          "right": "an uprising"
+          "left": "insurrection",
+          "right": "an armed uprising against rulers"
         },
         {
           "left": "era",
-          "right": "a period of time"
+          "right": "a long period with a particular character"
         },
         {
-          "left": "empire",
-          "right": "a group of lands under one ruler"
+          "left": "regime",
+          "right": "a government, especially an authoritarian one"
         }
       ]
     },
@@ -4082,28 +4082,28 @@
       "topics": [
         "travel-places-leisure"
       ],
-      "prompt": "Match each word with its meaning.",
-      "explanation": "Travel words: for example, \"currency\" goes with \"money used in a country\".",
+      "prompt": "Match each travel term with its meaning.",
+      "explanation": "Travel writing uses specific terms. For example: 'We flew with a no-frills airline' means a cheap airline offering only basic services.",
       "pairs": [
         {
-          "left": "boarding pass",
-          "right": "permission to board"
+          "left": "jet lag",
+          "right": "tiredness after flying across time zones"
         },
         {
-          "left": "baggage",
-          "right": "bags and cases"
+          "left": "amenities",
+          "right": "useful facilities at a hotel or resort"
         },
         {
-          "left": "currency",
-          "right": "money used in a country"
+          "left": "off-peak",
+          "right": "at a quieter, cheaper time"
         },
         {
-          "left": "destination",
-          "right": "the place you travel to"
+          "left": "package holiday",
+          "right": "a trip with travel and hotel sold together"
         },
         {
-          "left": "customs",
-          "right": "officials checking goods"
+          "left": "no-frills airline",
+          "right": "a cheap carrier offering only basic services"
         }
       ]
     },
@@ -4116,7 +4116,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Work words: for example, \"tenure\" goes with \"the period of holding a position\".",
+      "explanation": "These are formal workplace words. For example: 'The incumbent will remain in office until May' (the current holder) and 'Her tenure as director lasted ten years' (the period in the post).",
       "pairs": [
         {
           "left": "incumbent",
@@ -4149,27 +4149,27 @@
         "everyday-life"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"give up\" goes with \"stop trying\".",
+      "explanation": "These phrasal verbs describe coping, persuading and wasting. For example: 'We didn't have much money, but we scraped by' and 'He frittered away his savings'.",
       "pairs": [
         {
-          "left": "bring up",
-          "right": "raise a child"
+          "left": "fob off",
+          "right": "make someone accept something inferior"
         },
         {
-          "left": "give up",
-          "right": "stop trying"
+          "left": "muddle through",
+          "right": "manage despite having no clear plan"
         },
         {
-          "left": "take after",
-          "right": "resemble"
+          "left": "scrape by",
+          "right": "manage with very little money"
         },
         {
-          "left": "run out of",
-          "right": "have none left"
+          "left": "fritter away",
+          "right": "waste money or time gradually"
         },
         {
-          "left": "look after",
-          "right": "take care of"
+          "left": "rope in",
+          "right": "persuade someone to help"
         }
       ]
     },
@@ -4181,28 +4181,28 @@
       "topics": [
         "modal-verbs"
       ],
-      "prompt": "Match each phrase with its register.",
-      "explanation": "Modal phrases: for example, \"I dare say\" goes with \"formal\".",
+      "prompt": "Match each phrase with its meaning.",
+      "explanation": "These phrases express different attitudes: 'I dare say you're tired' = I suppose you probably are; 'You had better hurry' = advice with a warning; 'Shall I open the window?' = an offer.",
       "pairs": [
         {
           "left": "ought to",
-          "right": "formal advice"
+          "right": "what is morally right or advisable"
         },
         {
           "left": "I dare say",
-          "right": "formal"
+          "right": "I suppose it is probably true"
         },
         {
           "left": "had better",
-          "right": "informal advice"
+          "right": "advice with a warning of trouble"
         },
         {
           "left": "be bound to",
           "right": "near-certainty"
         },
         {
-          "left": "shall",
-          "right": "formal future or offer"
+          "left": "Shall I...?",
+          "right": "an offer to do something"
         }
       ]
     },
@@ -4215,23 +4215,23 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adjective with its meaning.",
-      "explanation": "Adjectives: for example, \"obsolete\" goes with \"no longer used\".",
+      "explanation": "Choose the precise sense: 'a vague memory' is not clearly remembered; 'a subtle difference' is delicate and hard to notice; 'obsolete technology' is out of date and no longer used.",
       "pairs": [
         {
           "left": "vague",
-          "right": "not clear"
+          "right": "not clearly expressed or remembered"
         },
         {
           "left": "obsolete",
-          "right": "no longer used"
+          "right": "out of date and no longer used"
         },
         {
           "left": "rigid",
-          "right": "not flexible"
+          "right": "unable to bend or change"
         },
         {
           "left": "subtle",
-          "right": "not obvious"
+          "right": "delicate and hard to notice"
         },
         {
           "left": "trivial",
@@ -4248,27 +4248,27 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Conditional linkers: for example, \"provided that\" goes with \"only if\".",
+      "explanation": "Conditional linkers differ in meaning: 'Take a map in case you get lost' (as a precaution); 'Provided that you pay, you can come' (only on this condition); 'Even if it rains, we'll go' (whether or not it rains).",
       "pairs": [
         {
           "left": "in case",
-          "right": "as a precaution"
+          "right": "as a precaution against something happening"
         },
         {
-          "left": "as long as",
-          "right": "on condition that"
+          "left": "unless",
+          "right": "except if"
         },
         {
           "left": "otherwise",
-          "right": "or else"
+          "right": "if not; or else"
         },
         {
           "left": "provided that",
-          "right": "only if"
+          "right": "only on this condition"
         },
         {
           "left": "even if",
-          "right": "although it may be true"
+          "right": "whether or not"
         }
       ]
     },
@@ -4281,19 +4281,19 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Confusing verbs: for example, \"lie\" goes with \"to rest flat\".",
+      "explanation": "'Raise' and 'lay' take an object (raise your hand, lay the table); 'rise', 'lie' and 'arise' do not (prices rise, he lies down, a problem arises).",
       "pairs": [
         {
           "left": "raise",
-          "right": "to lift"
+          "right": "to lift something"
         },
         {
           "left": "lie",
           "right": "to rest flat"
         },
         {
-          "left": "lend",
-          "right": "to give for a time"
+          "left": "arise",
+          "right": "to come into being (of a problem or chance)"
         },
         {
           "left": "rise",
@@ -4301,7 +4301,7 @@
         },
         {
           "left": "lay",
-          "right": "to put down"
+          "right": "to put something down"
         }
       ]
     },
@@ -4314,27 +4314,27 @@
         "articles-determiners"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Quantity phrases: for example, \"a handful\" goes with \"a few\".",
+      "explanation": "Quantity nouns have precise meanings: 'a smattering of French' is a slight knowledge; 'a handful of people' is a small number; 'a dearth of jobs' is a serious lack.",
       "pairs": [
         {
           "left": "a wealth",
-          "right": "a lot"
+          "right": "a large and valuable amount"
         },
         {
           "left": "a plethora",
-          "right": "too many"
+          "right": "more than is needed"
         },
         {
           "left": "a dearth",
-          "right": "a lack"
+          "right": "a serious lack"
         },
         {
           "left": "a smattering",
-          "right": "a small amount"
+          "right": "a slight knowledge (e.g. of a language)"
         },
         {
           "left": "a handful",
-          "right": "a few"
+          "right": "a small number of people or things"
         }
       ]
     },
@@ -4347,7 +4347,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Society words: for example, \"urbanisation\" goes with \"growth of cities\".",
+      "explanation": "These words describe how societies change. For example: 'Gentrification has pushed rents up' means wealthier people moving into a poor area and changing it.",
       "pairs": [
         {
           "left": "urbanisation",
@@ -4355,19 +4355,19 @@
         },
         {
           "left": "gentrification",
-          "right": "wealthy people moving into poor areas"
+          "right": "wealthier people moving into poor areas"
         },
         {
           "left": "demographics",
-          "right": "population statistics"
+          "right": "statistics about a population"
         },
         {
           "left": "migration",
-          "right": "movement of people"
+          "right": "movement of people from one place to another"
         },
         {
           "left": "infrastructure",
-          "right": "basic systems"
+          "right": "roads, power and other basic systems"
         }
       ]
     },
@@ -4380,27 +4380,27 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Society verbs: for example, \"combat\" goes with \"fight against\".",
+      "explanation": "Verbs for dealing with problems differ: 'curb spending' (keep it under control); 'alleviate pain' (make suffering less severe); 'eradicate a disease' (destroy it completely); 'exacerbate a problem' (make it worse).",
       "pairs": [
         {
           "left": "curb",
-          "right": "restrain"
+          "right": "keep under control; limit"
         },
         {
           "left": "eradicate",
-          "right": "eliminate"
+          "right": "destroy completely"
         },
         {
           "left": "exacerbate",
-          "right": "worsen"
+          "right": "make worse"
         },
         {
           "left": "combat",
-          "right": "fight against"
+          "right": "take action to fight against"
         },
         {
           "left": "alleviate",
-          "right": "reduce"
+          "right": "make suffering less severe"
         }
       ]
     },
@@ -4413,7 +4413,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each environmental word with its meaning.",
-      "explanation": "Environmental vocabulary: for example, \"emissions\" goes with \"gases released into the air\".",
+      "explanation": "Environmental reports use these terms. For example: 'Deforestation threatens biodiversity' means clearing forests reduces the variety of living things.",
       "pairs": [
         {
           "left": "biodiversity",
@@ -4446,7 +4446,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each structure with its function.",
-      "explanation": "Modal structures: for example, \"had better\" goes with \"strong advice\".",
+      "explanation": "Modal structures express degrees of certainty and attitude: 'She may well win' (quite likely); 'He's bound to be late' (almost certain); 'You'd better leave' (strong advice); 'You ought to have told me' (criticism).",
       "pairs": [
         {
           "left": "may well",
@@ -4479,11 +4479,11 @@
         "everyday-life"
       ],
       "prompt": "Match each idiom with its meaning.",
-      "explanation": "Idioms: for example, \"a blessing in disguise\" goes with \"something good that seemed bad\".",
+      "explanation": "An idiom's meaning cannot be guessed from its words. For example: 'Losing that job was a blessing in disguise' means it turned out well in the end.",
       "pairs": [
         {
-          "left": "the last straw",
-          "right": "the final problem"
+          "left": "the elephant in the room",
+          "right": "an obvious problem nobody mentions"
         },
         {
           "left": "a storm in a teacup",
@@ -4494,12 +4494,12 @@
           "right": "something good that seemed bad"
         },
         {
-          "left": "cost an arm and a leg",
-          "right": "be very expensive"
+          "left": "once in a blue moon",
+          "right": "very rarely"
         },
         {
-          "left": "bite the bullet",
-          "right": "face something unpleasant"
+          "left": "let sleeping dogs lie",
+          "right": "avoid stirring up an old problem"
         }
       ]
     },
@@ -4512,27 +4512,27 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Physics words: for example, \"gravity\" goes with \"a force pulling objects\".",
+      "explanation": "Physics uses precise terms. For example: 'Velocity' is speed in a particular direction, and 'friction' is the force that resists movement between surfaces.",
       "pairs": [
         {
           "left": "friction",
-          "right": "resistance to movement"
+          "right": "resistance to movement between surfaces"
         },
         {
           "left": "orbit",
-          "right": "a curved path"
+          "right": "the curved path of one body around another"
         },
         {
           "left": "velocity",
-          "right": "speed in a direction"
+          "right": "speed in a given direction"
         },
         {
           "left": "molecule",
-          "right": "a group of atoms"
+          "right": "a group of atoms bonded together"
         },
         {
           "left": "gravity",
-          "right": "a force pulling objects"
+          "right": "the force that pulls objects together"
         }
       ]
     },
@@ -4545,23 +4545,23 @@
         "passive-reported-speech"
       ],
       "prompt": "Match each active sentence with its passive.",
-      "explanation": "Passive forms: for example, \"They are building a bridge.\" goes with \"A bridge is being built.\".",
+      "explanation": "Passives keep the tense or modal of the active verb: 'should have told' becomes 'should have been told'. After 'need', '-ing' has a passive meaning, and 'make someone do' becomes 'be made to do'.",
       "pairs": [
         {
-          "left": "They have built a bridge.",
-          "right": "A bridge has been built."
+          "left": "They should have told us.",
+          "right": "We should have been told."
         },
         {
-          "left": "They built a bridge.",
-          "right": "A bridge was built."
+          "left": "They're going to sack him.",
+          "right": "He's going to be sacked."
         },
         {
-          "left": "They are building a bridge.",
-          "right": "A bridge is being built."
+          "left": "Someone needs to repair the roof.",
+          "right": "The roof needs repairing."
         },
         {
-          "left": "They will build a bridge.",
-          "right": "A bridge will be built."
+          "left": "They made him apologise.",
+          "right": "He was made to apologise."
         }
       ]
     },
@@ -4574,27 +4574,27 @@
         "everyday-life"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"break down\" goes with \"stop working\".",
+      "explanation": "These informal phrasal verbs are common in everyday speech. For example: 'We all chipped in for her present' and 'They splashed out on a new sofa'.",
       "pairs": [
         {
-          "left": "break down",
-          "right": "stop working"
+          "left": "chip in",
+          "right": "contribute money to a shared cost"
         },
         {
-          "left": "fill in",
-          "right": "complete a form"
+          "left": "cave in",
+          "right": "give in under pressure"
         },
         {
-          "left": "get over",
-          "right": "recover from"
+          "left": "drift off",
+          "right": "gradually fall asleep"
         },
         {
-          "left": "pick up",
-          "right": "learn casually"
+          "left": "splash out",
+          "right": "spend a lot of money on a treat"
         },
         {
-          "left": "cut down",
-          "right": "reduce"
+          "left": "tide over",
+          "right": "help through a short difficult period"
         }
       ]
     },
@@ -4607,7 +4607,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Society idioms: for example, \"the grassroots\" goes with \"ordinary members of society\".",
+      "explanation": "These fixed phrases are common in social commentary. For example: 'Rising sea levels may reach a tipping point' means a critical moment after which change cannot be stopped.",
       "pairs": [
         {
           "left": "a tipping point",
@@ -4640,7 +4640,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Modal phrases: for example, \"may well\" goes with \"is very likely to\".",
+      "explanation": "Modal phrases express likelihood and preference: 'It may well rain' (it is quite likely); 'Old wiring is liable to catch fire' (it tends to suffer this); 'I would rather stay' (I prefer to).",
       "pairs": [
         {
           "left": "be bound to",
@@ -4673,7 +4673,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Travel phrases: for example, \"bound for\" goes with \"travelling towards\".",
+      "explanation": "Travel phrases describe timing and movement. For example: 'a train bound for Leeds' is travelling towards Leeds, and goods 'in transit' are being transported.",
       "pairs": [
         {
           "left": "bound for",
@@ -4706,19 +4706,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adjective with its meaning.",
-      "explanation": "Adjectives: for example, \"lucrative\" goes with \"very profitable\".",
+      "explanation": "These adjectives are common in formal English. For example: 'a lucrative contract' earns a lot of money, and 'a plausible excuse' seems reasonable.",
       "pairs": [
         {
           "left": "hostile",
-          "right": "unfriendly"
+          "right": "openly unfriendly and aggressive"
         },
         {
-          "left": "urgent",
-          "right": "needing immediate action"
+          "left": "pressing",
+          "right": "needing to be dealt with soon"
         },
         {
           "left": "feeble",
-          "right": "weak"
+          "right": "weak and ineffective"
         },
         {
           "left": "lucrative",
@@ -4726,7 +4726,7 @@
         },
         {
           "left": "plausible",
-          "right": "believable"
+          "right": "seeming reasonable or likely"
         }
       ]
     },
@@ -4739,7 +4739,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Match each pronoun with its use.",
-      "explanation": "Relative pronouns: for example, \"whose\" goes with \"shows possession\".",
+      "explanation": "'Whose' shows possession (the man whose car...), 'whom' is the object form (the person whom I met), and '-ever' words mean 'any': whoever = any person who, whatever = anything that.",
       "pairs": [
         {
           "left": "whom",
@@ -4772,27 +4772,27 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Confusing words: for example, \"adapt\" goes with \"to adjust\".",
+      "explanation": "Similar-looking words differ: 'adapt' = change to suit new conditions; 'adopt' = take up an idea or a child; 'affect' is usually a verb and 'effect' a noun: 'The rain affected the match' / 'The rain had an effect on the match'.",
       "pairs": [
         {
           "left": "adapt",
-          "right": "to adjust"
+          "right": "to change to suit new conditions"
         },
         {
           "left": "advice",
-          "right": "a recommendation"
+          "right": "a recommendation (noun)"
         },
         {
           "left": "adopt",
-          "right": "to take up"
+          "right": "to take up and use (an idea or a child)"
         },
         {
           "left": "effect",
-          "right": "a result"
+          "right": "a result (noun)"
         },
         {
           "left": "affect",
-          "right": "to influence"
+          "right": "to influence (verb)"
         }
       ]
     },
@@ -4804,27 +4804,27 @@
       "topics": [
         "verb-tenses"
       ],
-      "prompt": "Match each time expression with the tense it normally takes.",
-      "explanation": "Tense signals: for example, \"by the time\" goes with \"future perfect\".",
+      "prompt": "Match each sentence frame with the tense it normally takes.",
+      "explanation": "Time expressions signal tenses: 'No sooner had we sat down than...' (past perfect with inversion); 'By the time you get back, I will have finished' (future perfect); 'As soon as she arrives, tell her' (present simple for the future).",
       "pairs": [
         {
-          "left": "no sooner",
+          "left": "No sooner ___ than the phone rang.",
           "right": "past perfect"
         },
         {
-          "left": "at this time tomorrow",
+          "left": "At this time tomorrow, I ___ on a beach.",
           "right": "future continuous"
         },
         {
-          "left": "by the time",
+          "left": "By the time you get back, I ___ the report.",
           "right": "future perfect"
         },
         {
-          "left": "as soon as",
+          "left": "As soon as she ___, tell her to call me.",
           "right": "present simple for the future"
         },
         {
-          "left": "ever since",
+          "left": "Ever since we moved here, we ___ happy.",
           "right": "present perfect"
         }
       ]
@@ -4838,7 +4838,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each noun with its meaning.",
-      "explanation": "Travel words: for example, \"gateway\" goes with \"an entrance or access point\".",
+      "explanation": "Geography and travel nouns. For example: 'From the summit there is a stunning vista' (a wide view), and 'the rugged terrain' describes the physical features of the land.",
       "pairs": [
         {
           "left": "hinterland",
@@ -4871,7 +4871,7 @@
         "everyday-life"
       ],
       "prompt": "Match each adjective with its meaning.",
-      "explanation": "Describing character: for example, \"gregarious\" goes with \"fond of company\".",
+      "explanation": "Character adjectives: 'a gregarious host' enjoys company; 'a taciturn neighbour' says very little; 'a frugal lifestyle' avoids spending money.",
       "pairs": [
         {
           "left": "impulsive",
@@ -4879,11 +4879,11 @@
         },
         {
           "left": "frugal",
-          "right": "careful with money"
+          "right": "careful not to spend much money"
         },
         {
           "left": "meticulous",
-          "right": "extremely careful"
+          "right": "extremely careful about detail"
         },
         {
           "left": "gregarious",
@@ -4904,7 +4904,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each phrase with its function.",
-      "explanation": "Modal phrases: for example, \"I'd rather\" goes with \"preference\".",
+      "explanation": "Modal phrases have different functions: 'I'd rather stay in' (preference); 'He may well be right' (strong possibility); 'You needn't come' (no necessity); 'You must wear a helmet' (obligation).",
       "pairs": [
         {
           "left": "I'd rather",
@@ -4916,15 +4916,15 @@
         },
         {
           "left": "you'd better",
-          "right": "advice"
+          "right": "advice with a warning"
         },
         {
           "left": "you needn't",
           "right": "no necessity"
         },
         {
-          "left": "they ought to",
-          "right": "recommendation"
+          "left": "you must",
+          "right": "strong obligation"
         }
       ]
     },
@@ -4937,7 +4937,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Confusing words: for example, \"effect\" goes with \"a result\".",
+      "explanation": "'Ensure' means make certain (ensure that the door is locked); 'assure' means promise someone (I assure you it's safe); 'insure' means protect with insurance (insure your house).",
       "pairs": [
         {
           "left": "effect",
@@ -4970,7 +4970,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each sentence with the conditional it shows.",
-      "explanation": "Conditional types: for example, \"If it rains, we stay in.\" goes with \"first\".",
+      "explanation": "Zero: general truths (If you heat ice, it melts). First: real future. Second: unreal present (If it rained...). Third: unreal past. Mixed: past condition with present result (If it had rained, we would stay in now).",
       "pairs": [
         {
           "left": "If it rains, we stay in.",
@@ -5003,7 +5003,7 @@
         "everyday-life"
       ],
       "prompt": "Match each noun with the word that completes the phrase.",
-      "explanation": "Partitive phrases: for example, \"a stroke of\" goes with \"luck\".",
+      "explanation": "Partitive phrases pair with specific nouns: 'a stroke of luck', 'a pang of guilt', 'a bout of flu', 'a flash of inspiration'. 'Advice' is uncountable, so we say 'a piece of advice'.",
       "pairs": [
         {
           "left": "a pang of",
@@ -5036,7 +5036,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each academic word with its meaning.",
-      "explanation": "Academic vocabulary: for example, \"dissertation\" goes with \"a long piece of research\".",
+      "explanation": "University vocabulary: a 'dissertation' is a long piece of research written for a degree, and 'plagiarism' is copying someone else's work without giving them credit.",
       "pairs": [
         {
           "left": "seminar",
@@ -5069,23 +5069,23 @@
         "passive-reported-speech"
       ],
       "prompt": "Match each sentence with the form it shows.",
-      "explanation": "Passive forms: for example, \"The letter was written.\" goes with \"past passive\".",
+      "explanation": "Passive = be (in the right form) + past participle: 'must have been written' (past deduction), 'will have been written' (future perfect), 'was being written' (past continuous).",
       "pairs": [
         {
-          "left": "The letter was written.",
-          "right": "past passive"
+          "left": "The letter must have been written.",
+          "right": "past modal passive"
+        },
+        {
+          "left": "The letter was being written.",
+          "right": "past continuous passive"
+        },
+        {
+          "left": "The letter will have been written.",
+          "right": "future perfect passive"
         },
         {
           "left": "The letter had been written.",
           "right": "past perfect passive"
-        },
-        {
-          "left": "The letter will be written.",
-          "right": "future passive"
-        },
-        {
-          "left": "The letter has been written.",
-          "right": "present perfect passive"
         },
         {
           "left": "The letter is being written.",
@@ -5102,7 +5102,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Match each pronoun with its function.",
-      "explanation": "Wh-ever words: for example, \"whoever\" goes with \"any person\".",
+      "explanation": "'-ever' words mean 'any': whoever = any person; wherever = any place; whichever = any one from a limited set (Take whichever you like); whomever is the formal object form.",
       "pairs": [
         {
           "left": "whoever",
@@ -5135,7 +5135,7 @@
         "prepositions"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Formal prepositions: for example, \"at the expense of\" goes with \"harming\".",
+      "explanation": "Formal prepositional phrases: 'by virtue of her experience' = because of; 'growth at the expense of the environment' = causing harm to it; 'in the light of new evidence' = considering it.",
       "pairs": [
         {
           "left": "by virtue of",
@@ -5168,7 +5168,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Travel idioms: for example, \"off the beaten track\" goes with \"in a remote place\".",
+      "explanation": "These fixed phrases describe places and decisions. For example: 'The hotel is a stone's throw from the beach' (very close) and 'We booked it on the spur of the moment' (without planning).",
       "pairs": [
         {
           "left": "a stone's throw",
@@ -5201,7 +5201,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"back down\" goes with \"withdraw a claim\".",
+      "explanation": "Phrasal verbs in formal contexts: 'The police have ruled out foul play' (excluded it); 'The meeting was brought forward to Monday' (moved earlier); 'The minister backed down' (withdrew a claim).",
       "pairs": [
         {
           "left": "rule out",
@@ -5234,27 +5234,27 @@
         "verb-tenses"
       ],
       "prompt": "Match each tense with an example.",
-      "explanation": "Tense forms: for example, \"present perfect\" goes with \"I have finished.\".",
+      "explanation": "Continuous forms show an action in progress; perfect continuous forms show duration up to a point: 'I had been waiting for hours when she arrived'; 'By June I will have been working here for a year'.",
       "pairs": [
         {
-          "left": "present perfect",
-          "right": "I have finished."
+          "left": "past perfect continuous",
+          "right": "I had been waiting for hours."
         },
         {
-          "left": "past perfect",
-          "right": "I had finished."
+          "left": "future perfect continuous",
+          "right": "By June I'll have been working here a year."
         },
         {
-          "left": "future perfect",
-          "right": "I will have finished."
-        },
-        {
-          "left": "past continuous",
-          "right": "I was finishing."
+          "left": "present perfect continuous",
+          "right": "She's been painting all morning."
         },
         {
           "left": "future continuous",
-          "right": "I will be finishing."
+          "right": "This time tomorrow we'll be flying."
+        },
+        {
+          "left": "past continuous",
+          "right": "We were having dinner when it happened."
         }
       ]
     },
@@ -5266,8 +5266,8 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Match each pair with the correct sense.",
-      "explanation": "Confusing words: for example, \"continual\" goes with \"repeated\".",
+      "prompt": "Match each word with its meaning.",
+      "explanation": "'Continual' = repeated often (continual interruptions); 'continuous' = without a break (continuous rain); a speaker 'implies' something, and the listener 'infers' it.",
       "pairs": [
         {
           "left": "continual",
@@ -5300,11 +5300,11 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adverb with the adjective it often intensifies.",
-      "explanation": "Collocations: for example, \"deeply\" goes with \"ashamed\".",
+      "explanation": "Intensifying adverbs have fixed partners. For example: 'I'm eternally grateful for your help' and 'She was painfully shy as a child'.",
       "pairs": [
         {
-          "left": "deeply",
-          "right": "ashamed"
+          "left": "eternally",
+          "right": "grateful"
         },
         {
           "left": "painfully",
@@ -5332,8 +5332,8 @@
       "topics": [
         "everyday-life"
       ],
-      "prompt": "Match each noun with its collective.",
-      "explanation": "Collective nouns: for example, \"a pack of\" goes with \"wolves\".",
+      "prompt": "Match each collective noun with the animals it describes.",
+      "explanation": "English uses different collective nouns for groups of animals: a pride of lions, a swarm of bees, a herd of cattle, a flock of sheep, a pack of wolves.",
       "pairs": [
         {
           "left": "a swarm of",
@@ -5366,7 +5366,7 @@
         "everyday-life"
       ],
       "prompt": "Match each idiom with its meaning.",
-      "explanation": "Idioms: for example, \"on the ball\" goes with \"alert\".",
+      "explanation": "Idioms have fixed meanings: 'She's really on the ball' (alert and quick); 'A new project is in the pipeline' (being prepared); 'You hit the nail on the head' (you were exactly right).",
       "pairs": [
         {
           "left": "out of the blue",
@@ -5399,7 +5399,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each modal with its use.",
-      "explanation": "Modal uses: for example, \"might\" goes with \"weak possibility\".",
+      "explanation": "Modals have typical uses: 'Would you help me?' (polite request); 'He must be tired' (strong deduction); 'It might rain' (weak possibility); in legal texts, 'The tenant shall pay...' (formal obligation).",
       "pairs": [
         {
           "left": "would",
@@ -5432,7 +5432,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"cut back\" goes with \"reduce\".",
+      "explanation": "Phrasal verbs about coping: 'We get by on one salary' (manage); 'If all else fails, we can fall back on our savings' (rely on); 'The rebels held out for weeks' (resisted).",
       "pairs": [
         {
           "left": "keep up with",
@@ -5465,7 +5465,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adverb with the adjective it collocates with.",
-      "explanation": "Collocations: for example, \"bitterly\" goes with \"cold\".",
+      "explanation": "Adverb + adjective collocations: 'bitterly cold', 'blissfully unaware', 'fiercely independent', 'wildly exaggerated', 'painfully obvious'.",
       "pairs": [
         {
           "left": "painfully",
@@ -5498,7 +5498,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each health word with its meaning.",
-      "explanation": "Health vocabulary: for example, \"pandemic\" goes with \"a disease affecting many countries\".",
+      "explanation": "Medical words: an 'outbreak' is a sudden appearance of a disease in one place; a 'pandemic' spreads across many countries; a 'chronic' illness lasts a long time.",
       "pairs": [
         {
           "left": "diagnosis",
@@ -5531,7 +5531,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its description.",
-      "explanation": "Describing places: for example, \"rustic\" goes with \"simple and country-style\".",
+      "explanation": "Adjectives describing places: 'a secluded beach' is private and quiet; 'a bustling market' is full of activity; 'a derelict factory' is abandoned and falling apart.",
       "pairs": [
         {
           "left": "secluded",
@@ -5564,7 +5564,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Related adjectives: for example, \"sceptical\" goes with \"doubtful\".",
+      "explanation": "These words describe attitudes to belief: a 'gullible' person is easily fooled; a 'sceptical' person doubts claims; a 'cynical' person thinks others act only from selfish motives.",
       "pairs": [
         {
           "left": "naive",
@@ -5596,28 +5596,28 @@
       "topics": [
         "verb-tenses"
       ],
-      "prompt": "Match each time expression with its use.",
-      "explanation": "Time adverbs: for example, \"already\" goes with \"earlier than expected\".",
+      "prompt": "Match each formal time expression with its meaning.",
+      "explanation": "Formal time expressions: 'As yet, no one has replied' (up to now); 'Henceforth, all visitors must sign in' (from now on); 'In the interim, a deputy will lead the team' (in the meantime).",
       "pairs": [
         {
-          "left": "just",
-          "right": "a moment ago"
+          "left": "as yet",
+          "right": "up to now (usually in negatives)"
         },
         {
-          "left": "ever",
-          "right": "at any time"
+          "left": "of late",
+          "right": "recently"
         },
         {
-          "left": "still",
-          "right": "continuing now"
+          "left": "henceforth",
+          "right": "from this moment on"
         },
         {
-          "left": "yet",
-          "right": "in questions and negatives"
+          "left": "in the interim",
+          "right": "in the meantime"
         },
         {
-          "left": "already",
-          "right": "earlier than expected"
+          "left": "for the foreseeable future",
+          "right": "for as long as anyone can predict"
         }
       ]
     },
@@ -5630,7 +5630,7 @@
         "everyday-life"
       ],
       "prompt": "Match each idiom with its meaning.",
-      "explanation": "Idioms about feelings: for example, \"over the moon\" goes with \"delighted\".",
+      "explanation": "Idioms about feelings: 'over the moon' (delighted), 'down in the dumps' (depressed), 'at the end of one's tether' (with no patience left), 'under the weather' (unwell).",
       "pairs": [
         {
           "left": "over the moon",
@@ -5645,8 +5645,8 @@
           "right": "depressed"
         },
         {
-          "left": "on cloud nine",
-          "right": "extremely happy"
+          "left": "at the end of one's tether",
+          "right": "with no patience or strength left"
         },
         {
           "left": "under the weather",
@@ -5663,7 +5663,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Work nouns: for example, \"tenure\" goes with \"the period of holding a post\".",
+      "explanation": "Workplace nouns: a 'secondment' is a temporary move to another department or organisation; a 'sabbatical' is a long period of leave; your 'remit' is the area you are responsible for.",
       "pairs": [
         {
           "left": "appraisal",
@@ -5696,7 +5696,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adjective with its meaning.",
-      "explanation": "Character adjectives: for example, \"gullible\" goes with \"easily deceived\".",
+      "explanation": "Character adjectives: 'candid' = honest and direct; 'reticent' = unwilling to talk about oneself; 'gullible' = easily deceived.",
       "pairs": [
         {
           "left": "frugal",
@@ -5728,23 +5728,23 @@
       "topics": [
         "verb-tenses"
       ],
-      "prompt": "Match each time expression with its tense.",
-      "explanation": "Time expressions: for example, \"by next week\" goes with \"future perfect\".",
+      "prompt": "Match each sentence with the tense needed in the gap.",
+      "explanation": "Time expressions signal tenses: 'By next week we will have finished' (future perfect); 'For the past year she has been studying' (present perfect continuous); 'had already locked' shows an action before another past action.",
       "pairs": [
         {
-          "left": "by next week",
+          "left": "By next week, we ___ the report.",
           "right": "future perfect"
         },
         {
-          "left": "for the past year",
+          "left": "For the past year, she ___ Spanish every evening.",
           "right": "present perfect continuous"
         },
         {
-          "left": "at this moment",
+          "left": "Look! The children ___ in the garden right now.",
           "right": "present continuous"
         },
         {
-          "left": "before she left",
+          "left": "Before she left, she ___ already ___ the door.",
           "right": "past perfect"
         }
       ]
@@ -5758,7 +5758,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Medical words: for example, \"symptom\" goes with \"a sign of illness\".",
+      "explanation": "Medical words: a 'symptom' is a sign of illness (a fever is a symptom of flu); a 'diagnosis' identifies the disease; an 'epidemic' is a widespread outbreak.",
       "pairs": [
         {
           "left": "remedy",
@@ -5791,7 +5791,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each travel word with its meaning.",
-      "explanation": "Travel nouns: for example, \"gateway\" goes with \"an entrance to a region\".",
+      "explanation": "Travel nouns: a 'detour' is a longer, indirect route; a 'vantage point' is a place with a good view; a 'checkpoint' is where travellers are stopped and checked.",
       "pairs": [
         {
           "left": "landmark",
@@ -5824,7 +5824,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Match each reporting structure with its meaning.",
-      "explanation": "Reporting passives: for example, \"is alleged to\" goes with \"is claimed to\".",
+      "explanation": "Reporting passives show how sure the information is: 'He is alleged to have stolen it' (accused, not yet proven); 'She is rumoured to be leaving' (unconfirmed gossip); 'It is known to be safe' (generally recognised).",
       "pairs": [
         {
           "left": "is known to",
@@ -5832,11 +5832,11 @@
         },
         {
           "left": "is alleged to",
-          "right": "is claimed to"
+          "right": "is accused, without proof yet, of"
         },
         {
           "left": "is rumoured to",
-          "right": "is said without proof to"
+          "right": "is said in unconfirmed gossip to"
         },
         {
           "left": "is reported to",
@@ -5857,7 +5857,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Types of journey: for example, \"getaway\" goes with \"a short holiday\".",
+      "explanation": "Journey nouns: a 'voyage' is a long journey by sea; an 'expedition' is an organised journey for exploration; a 'pilgrimage' is a journey to a holy place; a 'getaway' is a short escape from routine.",
       "pairs": [
         {
           "left": "voyage",
@@ -5865,15 +5865,15 @@
         },
         {
           "left": "expedition",
-          "right": "a journey with a purpose"
+          "right": "an organised journey to explore or research"
         },
         {
           "left": "getaway",
-          "right": "a short holiday"
+          "right": "a short break to escape daily routine"
         },
         {
-          "left": "excursion",
-          "right": "a short trip"
+          "left": "tour",
+          "right": "a journey visiting several places"
         },
         {
           "left": "pilgrimage",
@@ -5890,7 +5890,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Past modals: for example, \"needn't have\" goes with \"unnecessary but done\".",
+      "explanation": "'I needn't have cooked' = I cooked, but it wasn't necessary; 'I didn't need to cook' = it wasn't necessary (and perhaps I didn't). 'Shouldn't have' criticises a past action.",
       "pairs": [
         {
           "left": "shouldn't have",
@@ -5919,7 +5919,7 @@
         "everyday-life"
       ],
       "prompt": "Match each idiom with its meaning.",
-      "explanation": "Idioms: for example, \"a drop in the ocean\" goes with \"a very small amount\".",
+      "explanation": "Idioms: 'Fame is a double-edged sword' (it has good and bad effects); 'Their donation was a drop in the ocean' (too small to matter); 'It was a wild goose chase' (a pointless search).",
       "pairs": [
         {
           "left": "a storm in a teacup",
@@ -5952,7 +5952,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adjective with its opposite.",
-      "explanation": "Opposites: for example, \"transparent\" goes with \"opaque\".",
+      "explanation": "Opposites: 'transparent' glass lets light through and 'opaque' glass does not; a 'voluntary' course is optional and a 'compulsory' one is required; 'fragile' breaks easily and 'sturdy' does not.",
       "pairs": [
         {
           "left": "permanent",
@@ -5985,7 +5985,7 @@
         "everyday-life"
       ],
       "prompt": "Match each adverb with the adjective it intensifies.",
-      "explanation": "Collocations: for example, \"blissfully\" goes with \"happy\".",
+      "explanation": "Adverbs that intensify have fixed partners: 'acutely aware', 'fiercely loyal', 'wholly inadequate', 'agonisingly slow', 'blissfully happy'.",
       "pairs": [
         {
           "left": "blissfully",
@@ -5996,7 +5996,7 @@
           "right": "aware"
         },
         {
-          "left": "painfully",
+          "left": "agonisingly",
           "right": "slow"
         },
         {
@@ -6018,27 +6018,27 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"bring up\" goes with \"raise a child or topic\".",
+      "explanation": "These phrasal verbs are typical of C1 English. For example: 'The report glossed over the main problem' (treated it as unimportant) and 'Garlic was believed to ward off evil' (keep it away).",
       "pairs": [
         {
-          "left": "look into",
-          "right": "investigate"
+          "left": "gloss over",
+          "right": "treat a problem as unimportant"
         },
         {
-          "left": "turn down",
-          "right": "refuse"
+          "left": "drum up",
+          "right": "try hard to get support or business"
         },
         {
-          "left": "carry out",
-          "right": "perform"
+          "left": "ward off",
+          "right": "keep something harmful away"
         },
         {
-          "left": "come across",
-          "right": "find by chance"
+          "left": "weed out",
+          "right": "remove unwanted people or things"
         },
         {
-          "left": "bring up",
-          "right": "raise a child or topic"
+          "left": "egg on",
+          "right": "encourage someone to do something unwise"
         }
       ]
     },
@@ -6051,27 +6051,27 @@
         "passive-reported-speech"
       ],
       "prompt": "Match each sentence with the form it shows.",
-      "explanation": "Passive forms: for example, \"It must be done.\" goes with \"modal passive\".",
+      "explanation": "Modals and 'be to' take a passive infinitive: 'It must have been done' (past deduction), 'It is to be done by Friday' (formal instruction). After 'need', the -ing form has a passive meaning: 'It needs doing' = it needs to be done.",
       "pairs": [
         {
-          "left": "It must be done.",
-          "right": "modal passive"
-        },
-        {
-          "left": "It has to be done.",
-          "right": "necessity passive"
+          "left": "It must have been done.",
+          "right": "passive past deduction"
         },
         {
           "left": "It needs doing.",
-          "right": "passive gerund"
+          "right": "-ing form with a passive meaning"
         },
         {
-          "left": "It is to be done.",
-          "right": "obligation passive"
+          "left": "It is to be done by Friday.",
+          "right": "formal instruction (be + to + passive)"
         },
         {
           "left": "It can't be done.",
-          "right": "impossibility passive"
+          "right": "present impossibility (modal passive)"
+        },
+        {
+          "left": "It was going to be done.",
+          "right": "unfulfilled past plan (passive)"
         }
       ]
     },
@@ -6084,15 +6084,15 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Employment terms: for example, \"redundancy\" goes with \"loss of a job\".",
+      "explanation": "Employment terms: 'redundancy' is losing a job because it is no longer needed; 'attrition' is staff leaving and not being replaced; 'probation' is a trial period in a new job.",
       "pairs": [
         {
           "left": "secondment",
           "right": "a temporary transfer"
         },
         {
-          "left": "promotion",
-          "right": "moving to a higher post"
+          "left": "attrition",
+          "right": "staff leaving and not being replaced"
         },
         {
           "left": "redundancy",
@@ -6116,28 +6116,28 @@
       "topics": [
         "travel-places-leisure"
       ],
-      "prompt": "Match each phrase with its meaning.",
-      "explanation": "Travel phrases: for example, \"check in\" goes with \"register on arrival\".",
+      "prompt": "Match each phrasal verb with its meaning: holidays.",
+      "explanation": "Holiday phrasal verbs: 'We stopped over in Dubai' (broke the journey); 'We lazed about by the pool' (relaxed and did very little); 'We holed up in a cabin during the storm' (sheltered there).",
       "pairs": [
         {
-          "left": "check out",
-          "right": "leave a hotel"
+          "left": "hole up",
+          "right": "shelter or hide somewhere for a while"
         },
         {
           "left": "stop over",
-          "right": "break a journey"
+          "right": "break a long journey"
         },
         {
-          "left": "set off",
-          "right": "begin a journey"
+          "left": "head off",
+          "right": "leave for somewhere"
         },
         {
-          "left": "check in",
-          "right": "register on arrival"
+          "left": "laze about",
+          "right": "relax and do very little"
         },
         {
-          "left": "see off",
-          "right": "say goodbye at a departure"
+          "left": "venture out",
+          "right": "go outside despite risk or bad weather"
         }
       ]
     },
@@ -6149,24 +6149,24 @@
       "topics": [
         "passive-reported-speech"
       ],
-      "prompt": "Match each sentence with its tense.",
-      "explanation": "Passive tenses: for example, \"It is being done.\" goes with \"present continuous passive\".",
+      "prompt": "Match each sentence with its passive form.",
+      "explanation": "Passive = be in the right tense + past participle: 'will have been done' (future perfect), 'would have been done' (conditional perfect), 'was being done' (past continuous).",
       "pairs": [
         {
-          "left": "It will be done.",
-          "right": "future passive"
+          "left": "It will have been done by noon.",
+          "right": "future perfect passive"
         },
         {
-          "left": "It is being done.",
-          "right": "present continuous passive"
+          "left": "It would have been done.",
+          "right": "conditional perfect passive"
         },
         {
-          "left": "It was done.",
-          "right": "past simple passive"
+          "left": "It was being done.",
+          "right": "past continuous passive"
         },
         {
-          "left": "It has been done.",
-          "right": "present perfect passive"
+          "left": "It might be done.",
+          "right": "modal passive"
         },
         {
           "left": "It had been done.",
@@ -6183,11 +6183,11 @@
         "verb-tenses"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Time phrases: for example, \"up to now\" goes with \"until the present\".",
+      "explanation": "Time phrases: 'From now on, I'll walk to work' (from this moment into the future); 'For the time being, she's staying with us' (temporarily); 'By then, it was too late' (not later than that time).",
       "pairs": [
         {
           "left": "from now on",
-          "right": "starting at present"
+          "right": "from this moment into the future"
         },
         {
           "left": "up to now",
@@ -6199,7 +6199,7 @@
         },
         {
           "left": "ever since",
-          "right": "continuously from then"
+          "right": "continuously from then until now"
         },
         {
           "left": "for the time being",
@@ -6216,7 +6216,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Confusing words: for example, \"continual\" goes with \"repeated often\".",
+      "explanation": "'Economic' relates to the economy (economic growth); 'economical' means not wasteful (an economical car). 'Continual' = repeated often; 'continuous' = without a break.",
       "pairs": [
         {
           "left": "economical",
@@ -6232,7 +6232,7 @@
         },
         {
           "left": "sensible",
-          "right": "practical"
+          "right": "showing good judgement"
         },
         {
           "left": "continual",
@@ -6248,28 +6248,28 @@
       "topics": [
         "pronouns-relative-clauses"
       ],
-      "prompt": "Match each pronoun with its example.",
-      "explanation": "Pronouns: for example, \"one another\" goes with \"they respect one another\".",
+      "prompt": "Match each pronoun with the sentence it completes.",
+      "explanation": "'Either' means one or the other of two; 'neither' means not one and not the other; 'whoever' means any person who; 'whatever' means anything that; 'one another' shows a two-way action.",
       "pairs": [
         {
           "left": "either",
-          "right": "either of them"
+          "right": "You can take ___ road; both lead to the station."
         },
         {
           "left": "one another",
-          "right": "they respect one another"
+          "right": "The players hugged ___ after the final whistle."
         },
         {
           "left": "neither",
-          "right": "neither of us"
+          "right": "___ of the twins came, which surprised us."
         },
         {
           "left": "whoever",
-          "right": "whoever calls"
+          "right": "___ broke the window must pay for it."
         },
         {
           "left": "whatever",
-          "right": "whatever you say"
+          "right": "Don't believe ___ he tells you."
         }
       ]
     },
@@ -6282,11 +6282,11 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Media words: for example, \"censorship\" goes with \"suppression of information\".",
+      "explanation": "Media words: an 'editorial' gives the newspaper's opinion; 'censorship' is the suppression of information; 'propaganda' is biased information designed to persuade.",
       "pairs": [
         {
           "left": "editorial",
-          "right": "an opinion article"
+          "right": "an article giving the paper's opinion"
         },
         {
           "left": "censorship",
@@ -6294,15 +6294,15 @@
         },
         {
           "left": "tabloid",
-          "right": "a popular newspaper"
+          "right": "a popular newspaper with short, sensational stories"
         },
         {
           "left": "propaganda",
-          "right": "biased persuasion"
+          "right": "biased information meant to persuade"
         },
         {
           "left": "broadcast",
-          "right": "a programme sent out"
+          "right": "a programme sent out on radio or TV"
         }
       ]
     },
@@ -6315,7 +6315,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Travel phrasal verbs: for example, \"pull in\" goes with \"arrive at a station\".",
+      "explanation": "Travel phrasal verbs: 'The plane touched down at six' (landed); 'The train pulled in on time' (arrived at the station); 'They came to see us off' (said goodbye as we left).",
       "pairs": [
         {
           "left": "set off",
@@ -6348,27 +6348,27 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adjective with its meaning.",
-      "explanation": "Character adjectives: for example, \"arrogant\" goes with \"too proud\".",
+      "explanation": "Character adjectives: an 'obstinate' person refuses to change their mind; a 'conceited' person is too proud of themselves; a 'conscientious' worker does the job carefully.",
       "pairs": [
         {
-          "left": "stubborn",
-          "right": "refusing to change"
+          "left": "obstinate",
+          "right": "refusing to change one's mind"
         },
         {
-          "left": "arrogant",
-          "right": "too proud"
+          "left": "conceited",
+          "right": "too proud of oneself"
         },
         {
-          "left": "reliable",
-          "right": "dependable"
+          "left": "conscientious",
+          "right": "careful to do one's work well"
         },
         {
           "left": "humble",
-          "right": "not proud"
+          "right": "modest about one's achievements"
         },
         {
-          "left": "flexible",
-          "right": "able to adapt"
+          "left": "accommodating",
+          "right": "willing to help and adapt"
         }
       ]
     },
@@ -6381,7 +6381,7 @@
         "everyday-life"
       ],
       "prompt": "Match each verb with the noun it collocates with.",
-      "explanation": "Verb-noun collocations: for example, \"harbour\" goes with \"resentment\".",
+      "explanation": "Verb-noun collocations: 'He still harbours resentment' (keeps the feeling); 'The minister tried to quell rumours' (stop them); 'You'll reap the rewards' (get the benefits).",
       "pairs": [
         {
           "left": "quell",
@@ -6414,15 +6414,15 @@
         "prepositions"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Prepositional phrases: for example, \"on account of\" goes with \"because of\".",
+      "explanation": "Prepositional phrases: 'on account of the rain' = because of; 'by means of a ladder' = using; 'in pursuit of happiness' = trying to get it; 'on behalf of the team' = representing.",
       "pairs": [
         {
           "left": "on behalf of",
           "right": "representing"
         },
         {
-          "left": "in view of",
-          "right": "considering"
+          "left": "in pursuit of",
+          "right": "trying to get or achieve"
         },
         {
           "left": "on account of",
@@ -6447,7 +6447,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Biology words: for example, \"habitat\" goes with \"natural home of a species\".",
+      "explanation": "Biology words: a 'predator' hunts other animals; a species' 'habitat' is its natural home; an 'extinct' species no longer exists.",
       "pairs": [
         {
           "left": "evolve",
@@ -6480,15 +6480,11 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each conditional structure with its function.",
-      "explanation": "Conditional linkers: for example, \"supposing\" goes with \"a hypothetical situation\".",
+      "explanation": "Formal conditional linkers: 'Supposing you lost your job...' (imagine that); 'But for your help, I'd have failed' (without); 'Should you need anything, call' (if you happen to); 'Hurry, or else you'll miss it' (if not).",
       "pairs": [
         {
-          "left": "were it not for",
-          "right": "a hypothetical absence"
-        },
-        {
           "left": "supposing",
-          "right": "a hypothetical situation"
+          "right": "imagine that"
         },
         {
           "left": "but for",
@@ -6496,11 +6492,15 @@
         },
         {
           "left": "should you",
-          "right": "a formal condition"
+          "right": "if you happen to (formal)"
         },
         {
           "left": "provided that",
-          "right": "a condition"
+          "right": "only on condition that"
+        },
+        {
+          "left": "or else",
+          "right": "if not (often a warning)"
         }
       ]
     },
@@ -6512,27 +6512,27 @@
       "topics": [
         "pronouns-relative-clauses"
       ],
-      "prompt": "Match each sentence with the pronoun it needs.",
-      "explanation": "Pronouns: for example, \"She hurt ___.\" goes with \"herself\".",
+      "prompt": "Match each sentence with the word that fills the gap.",
+      "explanation": "'Whose' shows possession; 'whom' follows a preposition (with whom); 'whoever' means any person who; 'pride oneself on' needs a reflexive pronoun; 'none of' means not one of a group.",
       "pairs": [
         {
-          "left": "Each of ___ passed.",
-          "right": "them"
+          "left": "___ of the applicants was suitable, so we readvertised.",
+          "right": "None"
         },
         {
-          "left": "The man ___ car is red.",
+          "left": "The architect, ___ designs had won awards, got the job.",
           "right": "whose"
         },
         {
-          "left": "___ knows the answer.",
-          "right": "Nobody"
-        },
-        {
-          "left": "She hurt ___.",
+          "left": "She prides ___ on her punctuality.",
           "right": "herself"
         },
         {
-          "left": "The woman ___ I met.",
+          "left": "I'll give the ticket to ___ wants it most.",
+          "right": "whoever"
+        },
+        {
+          "left": "The colleague with ___ I shared an office has left.",
           "right": "whom"
         }
       ]
@@ -6546,7 +6546,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Describing people: for example, \"candid\" goes with \"frank\".",
+      "explanation": "Adjectives for people: 'candid' = frank; 'reticent' = reserved about oneself; 'jovial' = cheerful and friendly; 'stoic' = enduring pain without complaining; 'wary' = cautious.",
       "pairs": [
         {
           "left": "candid",
@@ -6579,7 +6579,7 @@
         "prepositions"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Prepositional phrases: for example, \"in the wake of\" goes with \"following\".",
+      "explanation": "Formal phrases with 'in the ... of': 'in the wake of the scandal' = following it; 'in the face of opposition' = despite it; 'in the event of fire' = if there is a fire; 'in the course of the day' = during it.",
       "pairs": [
         {
           "left": "in the course of",
@@ -6612,27 +6612,27 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Pronoun phrases: for example, \"each other\" goes with \"reciprocal pronoun\".",
+      "explanation": "'Each other' shows a two-way action (they help each other); 'the others' are the remaining ones; 'whichever' is any one from a limited set; 'another' is one more or a different one.",
       "pairs": [
         {
           "left": "each other",
-          "right": "reciprocal pronoun"
+          "right": "used when two people act on one another"
         },
         {
           "left": "the others",
-          "right": "the remaining ones"
+          "right": "the remaining people or things"
         },
         {
           "left": "whichever",
-          "right": "any one of a choice"
+          "right": "any one from a limited set"
         },
         {
-          "left": "all of us",
-          "right": "quantifier with pronoun"
+          "left": "another",
+          "right": "one more, or a different one"
         },
         {
           "left": "one's own",
-          "right": "possessive"
+          "right": "belonging to oneself and nobody else"
         }
       ]
     },
@@ -6645,7 +6645,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"bring about\" goes with \"cause to happen\".",
+      "explanation": "Phrasal verbs about change: 'The plan didn't pan out' (didn't turn out well); 'Petrol cars are being phased out' (gradually withdrawn); 'I had to wade through 300 emails' (deal with them slowly).",
       "pairs": [
         {
           "left": "phase out",
@@ -6657,7 +6657,7 @@
         },
         {
           "left": "pan out",
-          "right": "develop"
+          "right": "turn out in a particular way"
         },
         {
           "left": "wade through",
@@ -6678,7 +6678,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Match each reporting structure with its meaning.",
-      "explanation": "Reporting passives: for example, \"He is said to be rich.\" goes with \"people say he is rich\".",
+      "explanation": "Subject + passive reporting verb + to-infinitive: 'He is said to be rich' = people say he is rich; a perfect infinitive refers to the past: 'He is thought to have left' = people think he left.",
       "pairs": [
         {
           "left": "He is said to be rich.",
@@ -6711,7 +6711,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each modal with its meaning.",
-      "explanation": "Past modals: for example, \"can't have\" goes with \"it is impossible that\".",
+      "explanation": "Modal + have + past participle: 'She must have known' (I'm sure she did); 'She can't have known' (I'm sure she didn't); 'You should have asked' (it would have been right).",
       "pairs": [
         {
           "left": "must have",
@@ -6744,7 +6744,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each conditional word with its use.",
-      "explanation": "Conditional words: for example, \"if\" goes with \"general condition\".",
+      "explanation": "'Unless' = if not (Unless you hurry, ...); 'even if' concedes a point (Even if it rains, we'll go); 'as long as' limits the condition (You can go as long as you're back by ten).",
       "pairs": [
         {
           "left": "if",
@@ -6777,27 +6777,27 @@
         "passive-reported-speech"
       ],
       "prompt": "Match each active sentence with a passive form.",
-      "explanation": "Passive forms: for example, \"They sell books.\" goes with \"Books are sold.\".",
+      "explanation": "Passive transformations keep the meaning: 'People believe that he fled' → 'He is believed to have fled'; 'let us' → 'we are allowed to'; a phrasal verb keeps its particle: 'had been broken into'.",
       "pairs": [
         {
-          "left": "They will sell books.",
-          "right": "Books will be sold."
+          "left": "People believe that he fled the country.",
+          "right": "He is believed to have fled the country."
         },
         {
-          "left": "They are selling books.",
-          "right": "Books are being sold."
+          "left": "Somebody had broken into the flat.",
+          "right": "The flat had been broken into."
         },
         {
-          "left": "They have sold books.",
-          "right": "Books have been sold."
+          "left": "They're going to have to close the road.",
+          "right": "The road is going to have to be closed."
         },
         {
-          "left": "They sold books.",
-          "right": "Books were sold."
+          "left": "They won't let us leave.",
+          "right": "We won't be allowed to leave."
         },
         {
-          "left": "They sell books.",
-          "right": "Books are sold."
+          "left": "Someone ought to have warned them.",
+          "right": "They ought to have been warned."
         }
       ]
     },
@@ -6810,11 +6810,11 @@
         "articles-determiners"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Quantity phrases: for example, \"a good deal of\" goes with \"a lot of\".",
+      "explanation": "Quantity phrases: 'a modicum of common sense' = a small but reasonable amount; 'the odd mistake' = an occasional one; 'a good deal of money' = a lot of.",
       "pairs": [
         {
-          "left": "a mass of",
-          "right": "a large amount"
+          "left": "a modicum of",
+          "right": "a small but reasonable amount"
         },
         {
           "left": "the odd",
@@ -6830,7 +6830,7 @@
         },
         {
           "left": "a few",
-          "right": "some"
+          "right": "a small number (positive)"
         }
       ]
     },
@@ -6843,7 +6843,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"set back\" goes with \"delay\".",
+      "explanation": "Common phrasal verbs: 'The fire set the project back months' (delayed it); 'It turned out to be a mistake' (proved to be); 'She took over the company' (assumed control).",
       "pairs": [
         {
           "left": "set back",
@@ -6876,15 +6876,15 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each pair with the correct sense.",
-      "explanation": "Confusing words: for example, \"alternate\" goes with \"by turns\".",
+      "explanation": "'Alternate' = by turns (on alternate days); 'alternative' = another option. A 'sceptic' doubts claims; a 'cynic' believes people act only out of self-interest. 'Stationary' (not moving) differs from 'stationery' (paper and pens).",
       "pairs": [
         {
           "left": "sceptic",
-          "right": "a doubter"
+          "right": "someone who doubts claims"
         },
         {
           "left": "cynic",
-          "right": "a distrustful person"
+          "right": "someone who believes people act only out of self-interest"
         },
         {
           "left": "alternate",
@@ -6908,8 +6908,8 @@
       "topics": [
         "prepositions"
       ],
-      "prompt": "Match each preposition with the noun it follows.",
-      "explanation": "Prepositional phrases: for example, \"in\" goes with \"accordance\".",
+      "prompt": "Match each preposition with the noun that follows it in a fixed phrase.",
+      "explanation": "Fixed prepositional phrases: 'by virtue of', 'at odds with', 'in accordance with', 'under pressure', 'on behalf of'.",
       "pairs": [
         {
           "left": "by",
@@ -6942,15 +6942,15 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each travel word with its meaning.",
-      "explanation": "Travel vocabulary: for example, \"itinerary\" goes with \"a detailed plan of a journey\".",
+      "explanation": "A 'stopover' is a stay of a night or more during a long journey; a 'layover' is a few hours' wait between connecting flights; an 'itinerary' is a detailed plan of a journey.",
       "pairs": [
         {
           "left": "stopover",
-          "right": "a break in a long journey"
+          "right": "a stay of a night or more on a long journey"
         },
         {
           "left": "layover",
-          "right": "a wait between connecting flights"
+          "right": "a wait of a few hours between connecting flights"
         },
         {
           "left": "sabbatical",
@@ -6975,7 +6975,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Public health words: for example, \"mortality\" goes with \"the death rate\".",
+      "explanation": "Public health terms: 'mortality' is the death rate and 'morbidity' the rate of illness; an 'endemic' disease is always present in an area, while an 'epidemic' is a sudden widespread outbreak.",
       "pairs": [
         {
           "left": "sanitation",
@@ -7008,7 +7008,7 @@
         "everyday-life"
       ],
       "prompt": "Match each expression of feeling with its situation.",
-      "explanation": "Feelings: for example, \"on tenterhooks\" goes with \"waiting anxiously\".",
+      "explanation": "Expressions of feeling: 'up in arms' (protesting angrily), 'at a loss' (not knowing what to do), 'on tenterhooks' (waiting anxiously), 'in high spirits' (cheerful).",
       "pairs": [
         {
           "left": "up in arms",
@@ -7041,7 +7041,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each modal expression with its function.",
-      "explanation": "Past modals: for example, \"needn't have\" goes with \"unnecessary action done\".",
+      "explanation": "'He can't have seen us' (negative deduction); 'You should have called' (criticism); 'I needn't have worried' (I worried, but it wasn't necessary); 'We might as well go home' (there's no better option).",
       "pairs": [
         {
           "left": "can't have",
@@ -7049,7 +7049,7 @@
         },
         {
           "left": "may have",
-          "right": "possible past"
+          "right": "past possibility"
         },
         {
           "left": "should have",
@@ -7061,7 +7061,7 @@
         },
         {
           "left": "might as well",
-          "right": "suggestion"
+          "right": "there is no better option"
         }
       ]
     },
@@ -7074,7 +7074,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Business idioms: for example, \"in the pipeline\" goes with \"being prepared\".",
+      "explanation": "Business phrases: 'Jobs are at stake' (at risk); 'A new deal is on the table' (offered for discussion); 'The company is in the red' (in debt).",
       "pairs": [
         {
           "left": "at stake",
@@ -7107,7 +7107,7 @@
         "everyday-life"
       ],
       "prompt": "Match each idiom with its meaning.",
-      "explanation": "Idioms: for example, \"on the spur of the moment\" goes with \"without planning\".",
+      "explanation": "Idioms: 'At the end of the day, it's your decision' (when everything is considered); 'Let's call it a day' (stop working); 'She went the extra mile' (made an extra effort).",
       "pairs": [
         {
           "left": "on the spur of the moment",
@@ -7119,11 +7119,11 @@
         },
         {
           "left": "keep an eye on",
-          "right": "watch"
+          "right": "watch carefully"
         },
         {
           "left": "at the end of the day",
-          "right": "in conclusion"
+          "right": "when everything is considered"
         },
         {
           "left": "call it a day",
@@ -7140,7 +7140,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adjective with its opposite.",
-      "explanation": "Opposites: for example, \"generous\" goes with \"mean\".",
+      "explanation": "Opposites: 'scarce' (hard to find) vs 'abundant' (plentiful); 'cautious' vs 'reckless'; 'superficial' (only on the surface) vs 'profound' (deep).",
       "pairs": [
         {
           "left": "scarce",
@@ -7173,7 +7173,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Match each sentence beginning with its relative pronoun.",
-      "explanation": "Relative pronouns: for example, \"The woman, ___ husband is a doctor\" goes with \"whose\".",
+      "explanation": "Relative words: 'why' after 'reason', 'when' after a time word, 'whose' for possession, 'whom' after a preposition (to whom), 'which' for things after a preposition (in which).",
       "pairs": [
         {
           "left": "The reason ___ he left",
@@ -7205,8 +7205,8 @@
       "topics": [
         "articles-determiners"
       ],
-      "prompt": "Match each quantifier with the noun it goes with.",
-      "explanation": "Quantifiers: for example, \"a great deal of\" goes with \"uncountable\".",
+      "prompt": "Match each quantifier with the type of noun it goes with.",
+      "explanation": "'Each' takes a singular countable noun (each student); 'a large number of' takes plural countables; 'a great deal of' takes uncountables (a great deal of time); 'hardly any' takes either.",
       "pairs": [
         {
           "left": "each",
@@ -7239,7 +7239,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Environment adjectives: for example, \"sustainable\" goes with \"able to continue without harm\".",
+      "explanation": "Environment adjectives: 'finite resources' will run out; 'biodegradable packaging' decays naturally; 'sustainable farming' can continue without harming the environment.",
       "pairs": [
         {
           "left": "renewable",
@@ -7272,7 +7272,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each social word with its meaning.",
-      "explanation": "Social vocabulary: for example, \"welfare\" goes with \"support for those in need\".",
+      "explanation": "Social vocabulary: 'deprivation' is the lack of basic necessities; 'philanthropy' is giving money to help others; 'welfare' is support for people in need.",
       "pairs": [
         {
           "left": "philanthropy",
@@ -7305,7 +7305,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Verbs with similar forms: for example, \"precede\" goes with \"come before\".",
+      "explanation": "Similar verbs: 'precede' = come before; 'proceed' = go on; 'defer' = postpone; 'refer to' = mention; 'prescribe' = recommend as a remedy (The doctor prescribed antibiotics).",
       "pairs": [
         {
           "left": "proceed",
@@ -7338,7 +7338,7 @@
         "articles-determiners"
       ],
       "prompt": "Match each quantifier with its use.",
-      "explanation": "Quantifiers: for example, \"several\" goes with \"more than two but not many\".",
+      "explanation": "Quantifiers: 'the majority of' = most; 'a couple of' = two or so; 'several' = more than two but not many; 'plenty of' = more than enough.",
       "pairs": [
         {
           "left": "the majority of",
@@ -7371,7 +7371,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Modal phrases: for example, \"needn't have\" goes with \"was not necessary\".",
+      "explanation": "Modal phrases: 'You needn't have paid' (it wasn't necessary, but you did); 'She may well agree' (quite likely); 'It is bound to rain' (certain); 'I would rather walk' (I prefer to).",
       "pairs": [
         {
           "left": "needn't have",
@@ -7404,7 +7404,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Match each word with its use.",
-      "explanation": "Wh-ever words: for example, \"whomever\" goes with \"object form of whoever\".",
+      "explanation": "'-ever' words mean 'any': 'Sit wherever you like' (any place); 'However you do it, be careful' (in any way); 'Take whichever you prefer' (any one from a limited choice).",
       "pairs": [
         {
           "left": "whatever",
@@ -7437,7 +7437,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each verb with its meaning.",
-      "explanation": "Verbs of dealing with problems: for example, \"curb\" goes with \"restrain\".",
+      "explanation": "Verbs for problems: 'curb spending' (limit it); 'alleviate pain' (ease it); 'stem the flow of losses' (stop it spreading); 'exacerbate a conflict' (make it worse).",
       "pairs": [
         {
           "left": "curb",
@@ -7448,8 +7448,8 @@
           "right": "ease"
         },
         {
-          "left": "mitigate",
-          "right": "make less severe"
+          "left": "stem",
+          "right": "stop something from spreading or flowing"
         },
         {
           "left": "combat",
@@ -7470,7 +7470,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each term with its meaning.",
-      "explanation": "Travel terms: for example, \"itinerary\" goes with \"a plan of a journey\".",
+      "explanation": "Travel terms: the 'fare' is the price of a journey; a 'terminal' is a station or airport building; a 'layover' is a stop between flights.",
       "pairs": [
         {
           "left": "itinerary",
@@ -7503,7 +7503,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Business terms: for example, \"merger\" goes with \"the joining of two companies\".",
+      "explanation": "Business terms: a 'merger' joins two companies; in a 'takeover' one company gains control of another; 'liquidation' means closing a company and selling its assets.",
       "pairs": [
         {
           "left": "takeover",
@@ -7536,7 +7536,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its synonym.",
-      "explanation": "Synonyms: for example, \"reluctant\" goes with \"unwilling\".",
+      "explanation": "Synonyms: 'ample' = plentiful (ample time); 'obscure' = unclear or little known; 'reluctant' = unwilling; 'trivial' = unimportant; 'scarce' = rare.",
       "pairs": [
         {
           "left": "scarce",
@@ -7569,7 +7569,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each term with its meaning.",
-      "explanation": "Travel terms: for example, \"stopover\" goes with \"a break in a journey\".",
+      "explanation": "Travel terms: a 'red-eye' is an overnight flight; a 'visa' is official permission to enter a country; 'baggage claim' is where you collect your bags.",
       "pairs": [
         {
           "left": "stopover",
@@ -7602,7 +7602,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each expression with the tense it takes.",
-      "explanation": "Time expressions: for example, \"by this time tomorrow\" goes with \"future perfect\".",
+      "explanation": "Time expressions signal tenses: 'By this time tomorrow I will have left' (future perfect); 'This time last week we were skiing' (past continuous); 'By the time he arrived, we had eaten' (past perfect).",
       "pairs": [
         {
           "left": "by this time tomorrow",
@@ -7635,27 +7635,27 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Confusing words: for example, \"lose\" goes with \"to fail to keep\".",
+      "explanation": "Similar spellings, different meanings: 'discreet' = careful not to embarrass; 'discrete' = separate; 'loath' (adjective) = unwilling; 'loathe' (verb) = hate; 'illicit' = illegal.",
       "pairs": [
         {
-          "left": "quiet",
-          "right": "silent"
+          "left": "discreet",
+          "right": "careful not to cause embarrassment"
         },
         {
-          "left": "loose",
-          "right": "not tight"
+          "left": "discrete",
+          "right": "separate and distinct"
         },
         {
-          "left": "quite",
-          "right": "fairly"
+          "left": "loath",
+          "right": "unwilling"
         },
         {
-          "left": "lose",
-          "right": "to fail to keep"
+          "left": "loathe",
+          "right": "hate"
         },
         {
-          "left": "later",
-          "right": "afterwards"
+          "left": "illicit",
+          "right": "illegal or forbidden"
         }
       ]
     },
@@ -7668,7 +7668,7 @@
         "everyday-life"
       ],
       "prompt": "Match each idiom with its meaning.",
-      "explanation": "Idioms: for example, \"a storm in a teacup\" goes with \"a fuss about nothing\".",
+      "explanation": "Idioms: 'This is just the tip of the iceberg' (a small visible part of a bigger problem); 'That clue was a red herring' (it misled us); 'It's a storm in a teacup' (a fuss about nothing).",
       "pairs": [
         {
           "left": "the tip of the iceberg",
@@ -7676,7 +7676,7 @@
         },
         {
           "left": "the last straw",
-          "right": "the final problem"
+          "right": "the final problem that makes it all unbearable"
         },
         {
           "left": "a storm in a teacup",
@@ -7701,7 +7701,7 @@
         "prepositions"
       ],
       "prompt": "Match each verb with its preposition.",
-      "explanation": "Verb and preposition: for example, \"rely\" goes with \"on\".",
+      "explanation": "Dependent prepositions: rely on, benefit from, object to, consist of, apologise for. For example: 'I object to being treated like this.'",
       "pairs": [
         {
           "left": "rely",
@@ -7734,11 +7734,11 @@
         "modal-verbs"
       ],
       "prompt": "Match each modal sentence with its meaning.",
-      "explanation": "Modal meanings: for example, \"You could have called.\" goes with \"a missed chance\".",
+      "explanation": "Modals change meaning by context: 'You must be exhausted' (confident deduction); 'You can't be serious' (disbelief); 'You could have called' (a missed chance); 'You shall have it by Friday' (a formal promise).",
       "pairs": [
         {
-          "left": "You must be joking.",
-          "right": "strong belief"
+          "left": "You must be exhausted.",
+          "right": "confident deduction"
         },
         {
           "left": "You can't be serious.",
@@ -7753,8 +7753,8 @@
           "right": "permission"
         },
         {
-          "left": "You shall not pass.",
-          "right": "a firm command"
+          "left": "You shall have the money by Friday.",
+          "right": "a formal promise"
         }
       ]
     },
@@ -7767,11 +7767,11 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adverb with the adjective it collocates with.",
-      "explanation": "Collocations: for example, \"bitterly\" goes with \"disappointed\".",
+      "explanation": "Adverb + adjective collocations: 'deeply grateful', 'sorely tempted', 'hopelessly lost', 'vastly improved', 'strikingly beautiful'.",
       "pairs": [
         {
-          "left": "bitterly",
-          "right": "disappointed"
+          "left": "strikingly",
+          "right": "beautiful"
         },
         {
           "left": "deeply",
@@ -7800,7 +7800,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each verb with its meaning.",
-      "explanation": "Management verbs: for example, \"delegate\" goes with \"assign to another\".",
+      "explanation": "Management verbs: 'delegate a task' (give it to someone else); 'implement a plan' (put it into effect); 'consolidate operations' (combine them).",
       "pairs": [
         {
           "left": "delegate",
@@ -7832,28 +7832,28 @@
       "topics": [
         "travel-places-leisure"
       ],
-      "prompt": "Match each word with its meaning.",
-      "explanation": "Travel words: for example, \"itinerary\" goes with \"a planned route\".",
+      "prompt": "Match each word for a traveller with its meaning.",
+      "explanation": "Words for travellers: a 'stowaway' hides on a ship or plane to travel free; a 'day-tripper' comes and goes the same day; an 'expat' lives outside their own country.",
       "pairs": [
         {
-          "left": "customs",
-          "right": "border control"
+          "left": "expat",
+          "right": "someone living outside their own country"
         },
         {
-          "left": "itinerary",
-          "right": "a planned route"
+          "left": "backpacker",
+          "right": "a budget traveller carrying a rucksack"
         },
         {
-          "left": "passport",
-          "right": "an identity document"
+          "left": "globetrotter",
+          "right": "someone who has travelled widely"
         },
         {
-          "left": "luggage",
-          "right": "bags for a journey"
+          "left": "stowaway",
+          "right": "someone hiding on a ship or plane to travel free"
         },
         {
-          "left": "souvenir",
-          "right": "a reminder of a place"
+          "left": "day-tripper",
+          "right": "a visitor who comes and goes on the same day"
         }
       ]
     },
@@ -7866,7 +7866,7 @@
         "prepositions"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Prepositional phrases: for example, \"in charge of\" goes with \"responsible for\".",
+      "explanation": "Prepositional phrases: 'She is in favour of the plan' (supports it); 'The company is on the verge of collapse' (very close to it); 'In terms of cost, it's cheaper' (as regards cost).",
       "pairs": [
         {
           "left": "in the event of",
@@ -7899,7 +7899,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its definition.",
-      "explanation": "Confusing words: for example, \"principal\" goes with \"main\".",
+      "explanation": "'Principal' = main (the principal reason); 'principle' = a basic rule; 'stationary' = not moving; 'stationery' = paper and pens; a 'complement' completes something.",
       "pairs": [
         {
           "left": "stationary",
@@ -7932,7 +7932,7 @@
         "articles-determiners"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Quantity phrases: for example, \"a great deal of\" goes with \"a lot of\".",
+      "explanation": "Quantity phrases: 'a wealth of experience' = plenty of; 'a fraction of the cost' = a small part of; 'a shortage of nurses' = not enough; 'a variety of colours' = different kinds of.",
       "pairs": [
         {
           "left": "a handful of",
@@ -7943,8 +7943,8 @@
           "right": "plenty of"
         },
         {
-          "left": "a great deal of",
-          "right": "a lot of"
+          "left": "a fraction of",
+          "right": "a small part of"
         },
         {
           "left": "a variety of",
@@ -7965,7 +7965,7 @@
         "prepositions"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Prepositional phrases: for example, \"in view of\" goes with \"considering\".",
+      "explanation": "Formal prepositional phrases: 'in lieu of payment' = instead of; 'in view of the delay' = considering; 'by means of a pulley' = using; 'in the event of fire' = if there should be a fire.",
       "pairs": [
         {
           "left": "in lieu of",
@@ -7998,7 +7998,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each sentence with its structure.",
-      "explanation": "Conditional structures: for example, \"If I were you, I'd go.\" goes with \"second conditional\".",
+      "explanation": "Formal conditionals can drop 'if' and invert: 'Had I known' = If I had known; 'Should you need help' = If you need help; 'Were it not for you' = If it were not for you.",
       "pairs": [
         {
           "left": "Had I known, I'd have gone.",
@@ -8031,7 +8031,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adjective with its meaning.",
-      "explanation": "Adjectives: for example, \"tedious\" goes with \"boring and long\".",
+      "explanation": "Adjectives: 'a tedious task' is long and boring; 'a lavish party' is very generous and expensive; 'a vivid memory' is clear and bright; 'a frail old man' is weak.",
       "pairs": [
         {
           "left": "sturdy",
@@ -8064,7 +8064,7 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its definition.",
-      "explanation": "Health words: for example, \"epidemic\" goes with \"a widespread outbreak\".",
+      "explanation": "Health words: an 'acute' illness is severe and sudden, a 'chronic' one is long-lasting; an 'epidemic' is widespread in one region, a 'pandemic' is global.",
       "pairs": [
         {
           "left": "contagious",
@@ -8096,28 +8096,28 @@
       "topics": [
         "articles-determiners"
       ],
-      "prompt": "Match each noun with the quantifier it requires.",
-      "explanation": "Quantifiers: for example, \"evidence\" goes with \"a great deal of\".",
+      "prompt": "Match each sentence with the quantifier that completes it.",
+      "explanation": "Use 'little' with uncountable nouns and 'few' with plural countables (both mean 'not much/many'); 'neither' refers to two; 'not every' takes a singular noun; 'hardly any' is used instead of 'hardly some'.",
       "pairs": [
         {
-          "left": "information",
-          "right": "little"
+          "left": "___ information was available, so we had to guess.",
+          "right": "Little"
         },
         {
-          "left": "ideas",
-          "right": "several"
+          "left": "___ applicants turned up, so we finished by noon.",
+          "right": "Few"
         },
         {
-          "left": "furniture",
-          "right": "some"
+          "left": "___ of the two candidates was suitable.",
+          "right": "Neither"
         },
         {
-          "left": "applicants",
-          "right": "a large number of"
+          "left": "Not ___ student passed; only half did.",
+          "right": "every"
         },
         {
-          "left": "evidence",
-          "right": "a great deal of"
+          "left": "There's hardly ___ milk left.",
+          "right": "any"
         }
       ]
     },
@@ -8130,7 +8130,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Writing verbs: for example, \"proofread\" goes with \"check a text for errors\".",
+      "explanation": "Writing verbs: 'draft' = write a first version; 'proofread' = check a text for small errors; 'paraphrase' = restate in different words; 'summarise' = give the main points.",
       "pairs": [
         {
           "left": "draft",
@@ -8163,7 +8163,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each technology word with its meaning.",
-      "explanation": "Technology vocabulary: for example, \"algorithm\" goes with \"a set of rules for solving a problem\".",
+      "explanation": "Technology words: an 'algorithm' is a set of rules for solving a problem; 'bandwidth' is how much data can be transferred; 'firmware' is software built into a device.",
       "pairs": [
         {
           "left": "algorithm",
@@ -8196,7 +8196,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Business words: for example, \"stakeholder\" goes with \"a person with an interest\".",
+      "explanation": "Business words: a 'subsidiary' is owned by another company; a 'consortium' is a group of companies working together; a 'franchise' is a licence to trade under another firm's name.",
       "pairs": [
         {
           "left": "franchise",
@@ -8229,7 +8229,7 @@
         "everyday-life"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Binomials: for example, \"by and large\" goes with \"generally\".",
+      "explanation": "Binomials are fixed pairs of words: 'By and large, it went well' (generally); 'It rained on and off all day' (intermittently); 'Sooner or later he'll find out' (eventually).",
       "pairs": [
         {
           "left": "to and fro",
@@ -8262,7 +8262,7 @@
         "articles-determiners"
       ],
       "prompt": "Match each expression with its meaning.",
-      "explanation": "Determiners: for example, \"the odd\" goes with \"occasional\".",
+      "explanation": "Determiner phrases: 'He ate the lot' (everything); 'the rest' (what remains); 'the odd mistake' (occasional); 'a good few people' (quite a large number).",
       "pairs": [
         {
           "left": "the lot",
@@ -8281,8 +8281,8 @@
           "right": "occasional"
         },
         {
-          "left": "the whole",
-          "right": "all of it"
+          "left": "a good few",
+          "right": "quite a large number"
         }
       ]
     },
@@ -8295,27 +8295,27 @@
         "everyday-life"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"turn down\" goes with \"refuse\".",
+      "explanation": "These phrasal verbs are typical of C1 English. For example: 'The deal fell through' (failed to happen) and 'He pored over the map' (studied it carefully).",
       "pairs": [
         {
-          "left": "carry out",
-          "right": "perform"
+          "left": "fall through",
+          "right": "fail to happen (of a plan)"
         },
         {
-          "left": "turn down",
-          "right": "refuse"
+          "left": "talk round",
+          "right": "persuade someone to change their mind"
         },
         {
-          "left": "set up",
-          "right": "establish"
+          "left": "pore over",
+          "right": "study something carefully"
         },
         {
-          "left": "put off",
-          "right": "postpone"
+          "left": "palm off",
+          "right": "get rid of something by deceiving someone"
         },
         {
-          "left": "look into",
-          "right": "investigate"
+          "left": "spring up",
+          "right": "appear suddenly"
         }
       ]
     },
@@ -8328,11 +8328,11 @@
         "passive-reported-speech"
       ],
       "prompt": "Match each reporting verb with its meaning.",
-      "explanation": "Reporting verbs: for example, \"allege\" goes with \"claim without proof\".",
+      "explanation": "Reporting verbs show the speaker's attitude: 'She conceded that she was wrong' (admitted reluctantly); 'He alleged that the manager had lied' (accused without proof); 'They urged us to leave' (strongly advised).",
       "pairs": [
         {
           "left": "speculate",
-          "right": "guess without evidence"
+          "right": "guess without full evidence"
         },
         {
           "left": "assert",
@@ -8344,7 +8344,7 @@
         },
         {
           "left": "allege",
-          "right": "claim without proof"
+          "right": "accuse someone without proof"
         },
         {
           "left": "concede",
@@ -8361,7 +8361,7 @@
         "prepositions"
       ],
       "prompt": "Match each verb with the preposition it takes.",
-      "explanation": "Dependent prepositions: for example, \"comply\" goes with \"with\".",
+      "explanation": "Some verbs need a fixed preposition before their object: 'comply with the rules', 'allude to a problem', 'dispose of waste', 'refrain from smoking', 'capitalise on a mistake'.",
       "pairs": [
         {
           "left": "comply",
@@ -8394,27 +8394,27 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Fame words: for example, \"notorious\" goes with \"famous for something bad\".",
+      "explanation": "'Notorious' is famous for something bad (a notorious fraudster); 'eminent' is respected in a profession (an eminent surgeon); 'obscure' is not well known at all.",
       "pairs": [
         {
           "left": "notorious",
           "right": "famous for something bad"
         },
         {
-          "left": "famous",
-          "right": "well known"
+          "left": "eminent",
+          "right": "highly respected within a profession"
         },
         {
           "left": "prominent",
-          "right": "conspicuous"
+          "right": "important and easily noticed"
         },
         {
-          "left": "infamous",
-          "right": "well known for evil"
+          "left": "obscure",
+          "right": "known to very few people"
         },
         {
-          "left": "eminent",
-          "right": "distinguished"
+          "left": "iconic",
+          "right": "widely seen as a symbol of something"
         }
       ]
     },
@@ -8427,27 +8427,27 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Travel phrases: for example, \"off the beaten track\" goes with \"remote\".",
+      "explanation": "Travel idioms: 'a village off the beaten track' is far from tourist routes; '20 km as the crow flies' is measured in a straight line; 'a stone's throw from the beach' is very close to it.",
       "pairs": [
         {
           "left": "off the beaten track",
-          "right": "remote"
+          "right": "far from the usual tourist routes"
         },
         {
           "left": "at a standstill",
-          "right": "not moving"
+          "right": "completely stopped"
         },
         {
           "left": "on the home stretch",
-          "right": "nearly finished"
+          "right": "in the last part of a journey"
         },
         {
           "left": "as the crow flies",
-          "right": "in a straight line"
+          "right": "measured in a straight line"
         },
         {
           "left": "a stone's throw",
-          "right": "very near"
+          "right": "a very short distance"
         }
       ]
     },
@@ -8459,28 +8459,28 @@
       "topics": [
         "pronouns-relative-clauses"
       ],
-      "prompt": "Match each sentence with its pronoun type.",
-      "explanation": "Pronoun types: for example, \"I saw myself.\" goes with \"reflexive\".",
+      "prompt": "Match each sentence with the use of the pronoun in it.",
+      "explanation": "'She taught herself Spanish' is reflexive (the object is the subject); 'She designed it herself' is emphatic (she, and nobody else). 'Whoever' means 'the person who': Whoever told you that was wrong.",
       "pairs": [
         {
-          "left": "I saw mine.",
-          "right": "possessive"
+          "left": "She taught herself Spanish.",
+          "right": "reflexive: the object is the same person as the subject"
         },
         {
-          "left": "I saw myself.",
-          "right": "reflexive"
+          "left": "She designed the house herself.",
+          "right": "emphatic: she did it, not someone else"
         },
         {
-          "left": "I saw them.",
-          "right": "object"
+          "left": "They rely on one another.",
+          "right": "reciprocal: each relies on the other"
         },
         {
-          "left": "I saw who?",
-          "right": "interrogative"
+          "left": "Whoever told you that was wrong.",
+          "right": "nominal relative: the person who"
         },
         {
-          "left": "I saw those.",
-          "right": "demonstrative"
+          "left": "Those who arrive late must wait outside.",
+          "right": "demonstrative followed by a relative clause"
         }
       ]
     },
@@ -8493,7 +8493,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Modal phrases: for example, \"may well\" goes with \"probably\".",
+      "explanation": "Modal phrases: 'We might as well leave' (there's no reason not to); 'She may well win' (she will probably win); 'It's bound to rain' (it is certain to).",
       "pairs": [
         {
           "left": "would rather",
@@ -8526,27 +8526,27 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each sentence with its meaning.",
-      "explanation": "Conditionals: for example, \"If I were rich, I would travel.\" goes with \"unreal present\".",
+      "explanation": "Mixed conditionals join different times: 'If I had studied law, I would be a lawyer now' (past cause, present result). 'Should you need help, call me' is a formal first conditional.",
       "pairs": [
         {
-          "left": "Unless you hurry, you will be late.",
-          "right": "negative condition"
+          "left": "Unless you hurry, you'll miss the train.",
+          "right": "condition meaning 'if not'"
         },
         {
-          "left": "If you mix blue and yellow, you get green.",
-          "right": "general truth"
+          "left": "If I had studied law, I would be a lawyer now.",
+          "right": "mixed: past condition, present result"
         },
         {
-          "left": "If I were rich, I would travel.",
-          "right": "unreal present"
+          "left": "If I were more patient, I would have finished it.",
+          "right": "mixed: present condition, past result"
         },
         {
-          "left": "If I am rich, I will travel.",
-          "right": "real future"
+          "left": "Should you need help, just call me.",
+          "right": "formal, less likely future"
         },
         {
-          "left": "If I had been rich, I would have travelled.",
-          "right": "unreal past"
+          "left": "If I had been told, I would have come.",
+          "right": "unreal past: condition and result both past"
         }
       ]
     },
@@ -8558,8 +8558,8 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Match each pair with its difference.",
-      "explanation": "Confusing adjectives: for example, \"economic\" goes with \"relating to the economy\".",
+      "prompt": "Match each word with its meaning.",
+      "explanation": "Look-alike adjectives: 'an economic crisis' (of the economy) but 'an economical car' (not wasteful); 'a historic victory' (important) but 'historical records' (about the past). 'Sensible' means reasonable, not 'sensitive'.",
       "pairs": [
         {
           "left": "economic",
@@ -8571,11 +8571,11 @@
         },
         {
           "left": "sensible",
-          "right": "showing good judgment"
+          "right": "practical and showing good judgement"
         },
         {
           "left": "economical",
-          "right": "not wasteful"
+          "right": "using little money or fuel"
         },
         {
           "left": "historic",
@@ -8592,7 +8592,7 @@
         "everyday-life"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"brush up\" goes with \"improve existing knowledge\".",
+      "explanation": "Phrasal verbs: 'brush up on your French' (improve skills you already have); 'own up to a mistake' (admit it); 'It boils down to money' (that is the essential point); 'iron out problems' (solve them).",
       "pairs": [
         {
           "left": "hold back",
@@ -8625,19 +8625,19 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each conditional with its use.",
-      "explanation": "Conditionals: for example, \"If I were you, I would go.\" goes with \"advice\".",
+      "explanation": "Formal conditionals can drop 'if' and invert: 'Had I known, I would have come' (unreal past), 'Were he here, he would help' (unreal present). 'If you should see him' makes a future event less likely.",
       "pairs": [
         {
-          "left": "If I had known, I would have come.",
-          "right": "past regret"
+          "left": "Had I known, I would have come.",
+          "right": "unreal past, with inversion"
         },
         {
-          "left": "If I were you, I would go.",
+          "left": "If I were you, I'd go.",
           "right": "advice"
         },
         {
-          "left": "If it rains, we will stay in.",
-          "right": "likely future"
+          "left": "If you should see him, tell him.",
+          "right": "unlikely future possibility"
         },
         {
           "left": "If you heat it, it expands.",
@@ -8645,7 +8645,7 @@
         },
         {
           "left": "Were he here, he would help.",
-          "right": "formal unreal present"
+          "right": "unreal present, with inversion"
         }
       ]
     },
@@ -8658,11 +8658,11 @@
         "society-health-environment"
       ],
       "prompt": "Match each scientific word with its meaning.",
-      "explanation": "Scientific terms: for example, \"hypothesis\" goes with \"a proposed explanation\".",
+      "explanation": "Research terms: a 'hypothesis' is an idea you test; a 'variable' is something that can change; a 'control' group stays unchanged so you can compare results; a 'correlation' links two factors.",
       "pairs": [
         {
           "left": "control",
-          "right": "a standard for comparison"
+          "right": "a group kept unchanged for comparison"
         },
         {
           "left": "variable",
@@ -8678,7 +8678,7 @@
         },
         {
           "left": "hypothesis",
-          "right": "a proposed explanation"
+          "right": "a proposed explanation to be tested"
         }
       ]
     },
@@ -8691,7 +8691,7 @@
         "everyday-life"
       ],
       "prompt": "Match each idiom with its meaning.",
-      "explanation": "Idioms: for example, \"a piece of cake\" goes with \"very easy\".",
+      "explanation": "Idioms: 'Finishing by Friday is a tall order' (very hard to do); 'Stop beating about the bush' (avoiding the main point); 'bite the bullet' (accept something unpleasant).",
       "pairs": [
         {
           "left": "spill the beans",
@@ -8702,16 +8702,16 @@
           "right": "slightly ill"
         },
         {
-          "left": "once in a blue moon",
-          "right": "very rarely"
+          "left": "a tall order",
+          "right": "a very difficult demand"
         },
         {
-          "left": "break the ice",
-          "right": "start a conversation"
+          "left": "bite the bullet",
+          "right": "accept something unpleasant and face it"
         },
         {
-          "left": "a piece of cake",
-          "right": "very easy"
+          "left": "beat about the bush",
+          "right": "avoid the main point"
         }
       ]
     },
@@ -8724,27 +8724,27 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Confusing words: for example, \"compliment\" goes with \"a kind remark\".",
+      "explanation": "Confusing pairs: 'imply' is what a speaker suggests, 'infer' is what a listener concludes; a 'compliment' is praise, a 'complement' completes something (wine that complements the meal).",
       "pairs": [
         {
           "left": "ensure",
-          "right": "to make certain"
+          "right": "make certain that something happens"
         },
         {
           "left": "compliment",
-          "right": "a kind remark"
+          "right": "a remark that praises someone"
         },
         {
           "left": "imply",
-          "right": "to suggest indirectly"
+          "right": "suggest something without saying it"
         },
         {
           "left": "infer",
-          "right": "to conclude"
+          "right": "reach a conclusion from evidence"
         },
         {
           "left": "complement",
-          "right": "something that completes"
+          "right": "something that completes or suits another thing"
         }
       ]
     },
@@ -8757,27 +8757,27 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Work verbs: for example, \"negotiate\" goes with \"discuss to reach agreement\".",
+      "explanation": "Work verbs: 'delegate tasks' (give them to others); 'outsource IT' (pay an outside company); 'liaise with suppliers' (keep in contact to work together); 'streamline a process' (make it simpler and faster).",
       "pairs": [
         {
           "left": "negotiate",
-          "right": "discuss to reach agreement"
+          "right": "discuss to reach an agreement"
         },
         {
           "left": "delegate",
-          "right": "assign a task"
+          "right": "give a task to someone else"
         },
         {
           "left": "outsource",
-          "right": "contract out"
+          "right": "pay an outside company to do work"
         },
         {
           "left": "liaise",
-          "right": "cooperate with another"
+          "right": "keep in contact to work together"
         },
         {
           "left": "streamline",
-          "right": "make more efficient"
+          "right": "make a process simpler and faster"
         }
       ]
     },
@@ -8790,7 +8790,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Types of trip: for example, \"journey\" goes with \"a trip from one place to another\".",
+      "explanation": "Types of trip: a 'commute' is your daily trip to work; a 'detour' is a longer route to avoid something; an 'excursion' is a short trip, often during a holiday.",
       "pairs": [
         {
           "left": "cruise",
@@ -8806,11 +8806,11 @@
         },
         {
           "left": "detour",
-          "right": "a longer alternative route"
+          "right": "a longer route taken to avoid something"
         },
         {
-          "left": "journey",
-          "right": "a trip from one place to another"
+          "left": "excursion",
+          "right": "a short trip, often during a holiday"
         }
       ]
     },
@@ -8823,27 +8823,27 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Wealth and poverty: for example, \"deprivation\" goes with \"lack of basic needs\".",
+      "explanation": "Wealth and poverty: 'austerity' is government cutting public spending; 'destitution' is having nothing at all; 'affluence' is wealth; 'welfare' is state help for people in need.",
       "pairs": [
         {
           "left": "austerity",
-          "right": "strict economy"
-        },
-        {
-          "left": "deprivation",
-          "right": "lack of basic needs"
+          "right": "cuts to public spending"
         },
         {
           "left": "destitution",
-          "right": "extreme poverty"
+          "right": "extreme poverty with no means of support"
         },
         {
           "left": "affluence",
-          "right": "wealth"
+          "right": "wealth and a high standard of living"
         },
         {
-          "left": "prosperity",
-          "right": "success"
+          "left": "inequality",
+          "right": "an unfair gap between rich and poor"
+        },
+        {
+          "left": "welfare",
+          "right": "state help for people in need"
         }
       ]
     },
@@ -8856,27 +8856,27 @@
         "work-education-technology"
       ],
       "prompt": "Match each term with its meaning.",
-      "explanation": "Business terms: for example, \"turnover\" goes with \"total sales\".",
+      "explanation": "Business terms: 'turnover' is the total value of sales; 'overheads' are regular running costs such as rent; a 'liability' is a debt or legal responsibility; a 'stakeholder' has an interest in a company.",
       "pairs": [
         {
           "left": "turnover",
-          "right": "total sales"
+          "right": "the total value of sales"
         },
         {
           "left": "liability",
-          "right": "a legal debt"
+          "right": "a debt or legal responsibility"
         },
         {
-          "left": "overhead",
-          "right": "running costs"
+          "left": "overheads",
+          "right": "regular running costs such as rent"
         },
         {
           "left": "merger",
-          "right": "a joining of companies"
+          "right": "the joining of two companies"
         },
         {
           "left": "stakeholder",
-          "right": "a person with an interest"
+          "right": "a person with an interest in a company"
         }
       ]
     },
@@ -8889,7 +8889,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each verb with its meaning in travel.",
-      "explanation": "Travel verbs: for example, \"embark\" goes with \"go on board\".",
+      "explanation": "Travel verbs: you 'embark' when you go on board and 'disembark' when you leave a ship or plane; you 'haggle' over prices at a market; you 'trek' through mountains.",
       "pairs": [
         {
           "left": "disembark",
@@ -8922,27 +8922,27 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Travel words: for example, \"vacancy\" goes with \"a free room\".",
+      "explanation": "Travel vocabulary: an 'itinerary' is your travel plan; a 'layover' is a wait between connecting flights; 'amenities' are facilities like a pool; a 'surcharge' is an extra charge.",
       "pairs": [
         {
-          "left": "vacancy",
-          "right": "a free room"
+          "left": "itinerary",
+          "right": "a detailed plan of a journey"
         },
         {
-          "left": "luggage",
-          "right": "bags"
+          "left": "layover",
+          "right": "a wait between connecting flights"
         },
         {
-          "left": "boarding",
-          "right": "getting on"
+          "left": "jet lag",
+          "right": "tiredness after flying across time zones"
         },
         {
-          "left": "reservation",
-          "right": "a booking"
+          "left": "amenities",
+          "right": "useful facilities in a hotel or resort"
         },
         {
-          "left": "departure",
-          "right": "leaving"
+          "left": "surcharge",
+          "right": "an extra amount added to a price"
         }
       ]
     },
@@ -8955,7 +8955,7 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Relationships: for example, \"acquaintance\" goes with \"a person you know slightly\".",
+      "explanation": "Relationships: a 'mentor' is an experienced adviser and a 'protégé' is the person they guide; a 'confidant' is someone you trust with secrets; an 'acquaintance' is someone you know only slightly.",
       "pairs": [
         {
           "left": "acquaintance",
@@ -8985,10 +8985,10 @@
       "level": "C1",
       "topic": "tenses",
       "topics": [
-        "verb-tenses"
+        "adjectives-adverbs"
       ],
       "prompt": "Match each time word with its meaning.",
-      "explanation": "Time words: for example, \"formerly\" goes with \"in the past\".",
+      "explanation": "Formal time adverbs: 'hitherto' means until now; 'formerly' means in the past; 'thereafter' means after that. 'Presently' means 'soon' in British English and 'now' in American English.",
       "pairs": [
         {
           "left": "lately",
@@ -8996,11 +8996,11 @@
         },
         {
           "left": "hitherto",
-          "right": "until now"
+          "right": "until now (formal)"
         },
         {
           "left": "formerly",
-          "right": "in the past"
+          "right": "at an earlier time, but not now"
         },
         {
           "left": "thereafter",
@@ -9008,7 +9008,7 @@
         },
         {
           "left": "presently",
-          "right": "soon or now"
+          "right": "soon, or now"
         }
       ]
     },
@@ -9021,27 +9021,27 @@
         "work-education-technology"
       ],
       "prompt": "Match each business word with its definition.",
-      "explanation": "Business vocabulary: for example, \"turnover\" goes with \"total sales in a period\".",
+      "explanation": "Workplace vocabulary: to 'headhunt' is to recruit from another firm; a 'perk' is an extra benefit; a 'whistle-blower' exposes wrongdoing; 'red tape' is excessive official rules.",
       "pairs": [
-        {
-          "left": "turnover",
-          "right": "total sales in a period"
-        },
         {
           "left": "headhunt",
           "right": "recruit someone from another firm"
         },
         {
-          "left": "outsource",
-          "right": "hire external suppliers"
+          "left": "perk",
+          "right": "an extra benefit given with a job"
         },
         {
-          "left": "appraisal",
-          "right": "a formal assessment of performance"
+          "left": "whistle-blower",
+          "right": "someone who exposes wrongdoing in an organisation"
         },
         {
-          "left": "redundancy",
-          "right": "loss of a job because it is no longer needed"
+          "left": "red tape",
+          "right": "excessive official rules and paperwork"
+        },
+        {
+          "left": "brainstorm",
+          "right": "produce lots of ideas quickly in a group"
         }
       ]
     },
@@ -9054,11 +9054,11 @@
         "everyday-life"
       ],
       "prompt": "Match each word with its opposite.",
-      "explanation": "Opposites: for example, \"transparent\" goes with \"opaque\".",
+      "explanation": "Opposites: 'mundane' (ordinary) vs 'exhilarating' (very exciting); 'frail' vs 'robust'; 'transparent' vs 'opaque'; 'genuine' vs 'counterfeit'; 'hostile' vs 'amicable'.",
       "pairs": [
         {
           "left": "mundane",
-          "right": "exciting"
+          "right": "exhilarating"
         },
         {
           "left": "frail",
@@ -9070,11 +9070,11 @@
         },
         {
           "left": "genuine",
-          "right": "fake"
+          "right": "counterfeit"
         },
         {
           "left": "hostile",
-          "right": "friendly"
+          "right": "amicable"
         }
       ]
     },
@@ -9086,28 +9086,28 @@
       "topics": [
         "work-education-technology"
       ],
-      "prompt": "Match each word with its meaning.",
-      "explanation": "Work verbs: for example, \"recruit\" goes with \"to hire\".",
+      "prompt": "Match each verb with its meaning.",
+      "explanation": "Employment verbs: 'She was demoted' (moved to a lower post); 'He stepped down as CEO' (left voluntarily); 'They laid off 200 staff' (dismissed them for lack of work); 'She was reinstated' (given her job back).",
       "pairs": [
         {
-          "left": "promote",
-          "right": "to move to a higher post"
+          "left": "demote",
+          "right": "move to a lower position"
         },
         {
-          "left": "resign",
-          "right": "to leave a job"
+          "left": "step down",
+          "right": "leave an important post voluntarily"
         },
         {
-          "left": "recruit",
-          "right": "to hire"
+          "left": "take on",
+          "right": "start to employ"
         },
         {
-          "left": "delegate",
-          "right": "to hand over a task"
+          "left": "lay off",
+          "right": "dismiss because there is not enough work"
         },
         {
-          "left": "negotiate",
-          "right": "to discuss terms"
+          "left": "reinstate",
+          "right": "give someone their old job back"
         }
       ]
     },
@@ -9119,28 +9119,28 @@
       "topics": [
         "work-education-technology"
       ],
-      "prompt": "Match each word with its meaning.",
-      "explanation": "Business words: for example, \"invoice\" goes with \"a bill for goods\".",
+      "prompt": "Match each word with its meaning: meetings.",
+      "explanation": "Meeting vocabulary: the 'agenda' lists the topics; the 'minutes' record what was said; a 'quorum' is the minimum number needed to decide; to 'adjourn' is to pause until later.",
       "pairs": [
         {
-          "left": "deadline",
-          "right": "a final date"
-        },
-        {
           "left": "agenda",
-          "right": "a list of items for a meeting"
+          "right": "a list of topics to discuss"
         },
         {
-          "left": "colleague",
-          "right": "a fellow worker"
+          "left": "minutes",
+          "right": "a written record of a meeting"
         },
         {
-          "left": "invoice",
-          "right": "a bill for goods"
+          "left": "quorum",
+          "right": "the minimum number of members needed to decide"
         },
         {
-          "left": "budget",
-          "right": "a plan for spending"
+          "left": "adjourn",
+          "right": "stop a meeting and continue it later"
+        },
+        {
+          "left": "table",
+          "right": "propose something for discussion"
         }
       ]
     },
@@ -9153,27 +9153,27 @@
         "society-health-environment"
       ],
       "prompt": "Match each art word with its meaning.",
-      "explanation": "Art words: for example, \"portrait\" goes with \"a picture of a person\".",
+      "explanation": "Art vocabulary: a 'fresco' is painted on wet plaster; a 'collage' is made by sticking pieces of material together; an 'installation' fills a space; a 'self-portrait' shows the artist.",
       "pairs": [
         {
-          "left": "portrait",
-          "right": "a picture of a person"
-        },
-        {
           "left": "still life",
-          "right": "a picture of objects"
+          "right": "a picture of arranged objects"
         },
         {
-          "left": "mural",
-          "right": "a painting on a wall"
+          "left": "fresco",
+          "right": "a painting made on wet plaster"
         },
         {
-          "left": "sculpture",
-          "right": "a three-dimensional work"
+          "left": "self-portrait",
+          "right": "a picture of the artist"
         },
         {
-          "left": "landscape",
-          "right": "a picture of scenery"
+          "left": "installation",
+          "right": "a large work arranged in a space"
+        },
+        {
+          "left": "collage",
+          "right": "a picture made from pieces stuck together"
         }
       ]
     },
@@ -9186,15 +9186,15 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its definition.",
-      "explanation": "Law words: for example, \"legislation\" goes with \"laws\".",
+      "explanation": "Law verbs: Parliament can 'amend' a law (change part of it) or 'repeal' it (cancel it); a country 'ratifies' a treaty (formally approves it); the police 'enforce' the law.",
       "pairs": [
         {
           "left": "amend",
-          "right": "change"
+          "right": "change part of a law or document"
         },
         {
           "left": "ratify",
-          "right": "formally approve"
+          "right": "formally approve a treaty"
         },
         {
           "left": "repeal",
@@ -9202,11 +9202,11 @@
         },
         {
           "left": "enforce",
-          "right": "ensure obedience"
+          "right": "make sure a law is obeyed"
         },
         {
           "left": "legislation",
-          "right": "laws"
+          "right": "laws considered as a whole"
         }
       ]
     },
@@ -9218,28 +9218,28 @@
       "topics": [
         "modal-verbs"
       ],
-      "prompt": "Match each sentence with its meaning.",
-      "explanation": "Modal meanings: for example, \"He may have left.\" goes with \"possibility\".",
+      "prompt": "Match each sentence with what it tells us.",
+      "explanation": "'He needn't have left' = he left, but it wasn't necessary; 'He didn't need to leave' = it wasn't necessary (and he probably didn't). 'He was to have left' = it was planned but didn't happen.",
       "pairs": [
         {
-          "left": "He must have left.",
-          "right": "strong certainty"
-        },
-        {
-          "left": "He may have left.",
-          "right": "possibility"
-        },
-        {
           "left": "He needn't have left.",
-          "right": "unnecessary action"
+          "right": "he left, but it wasn't necessary"
         },
         {
-          "left": "He should have left.",
-          "right": "criticism"
+          "left": "He didn't need to leave.",
+          "right": "there was no need, so he probably stayed"
         },
         {
-          "left": "He can't have left.",
-          "right": "impossibility"
+          "left": "He could have left.",
+          "right": "he had the chance but didn't take it"
+        },
+        {
+          "left": "He was to have left.",
+          "right": "it was planned but didn't happen"
+        },
+        {
+          "left": "He would have left.",
+          "right": "he would have done it in different circumstances"
         }
       ]
     },
@@ -9252,7 +9252,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Match each phrasal verb with its meaning.",
-      "explanation": "Phrasal verbs: for example, \"phase out\" goes with \"gradually stop\".",
+      "explanation": "Phrasal verbs: 'pull off a deal' (succeed despite difficulty); 'Sales picked up' (improved); 'phase out petrol cars' (stop them gradually); 'play down the risks' (make them seem less serious).",
       "pairs": [
         {
           "left": "pull off",
@@ -9285,7 +9285,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Match each pronoun with its type.",
-      "explanation": "Pronoun types: for example, \"himself\" goes with \"reflexive\".",
+      "explanation": "Pronoun types: 'himself' (reflexive), 'each other' (reciprocal), 'those' (demonstrative), 'whose' (relative showing possession), and formal generic 'one': One should never give up.",
       "pairs": [
         {
           "left": "himself",
@@ -9293,15 +9293,15 @@
         },
         {
           "left": "whose",
-          "right": "relative"
+          "right": "relative showing possession"
         },
         {
           "left": "each other",
           "right": "reciprocal"
         },
         {
-          "left": "mine",
-          "right": "possessive"
+          "left": "one",
+          "right": "generic: people in general (formal)"
         },
         {
           "left": "those",
@@ -9318,7 +9318,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each computing word with its meaning.",
-      "explanation": "Technology: for example, \"cache\" goes with \"stored data for quick access\".",
+      "explanation": "Computing terms: a 'bug' is an error; a 'patch' is an update that fixes it; a 'cache' stores data for quick access; a 'firewall' blocks unwanted network traffic.",
       "pairs": [
         {
           "left": "bug",
@@ -9350,28 +9350,28 @@
       "topics": [
         "work-education-technology"
       ],
-      "prompt": "Match each word with its meaning.",
-      "explanation": "Work words: for example, \"appraisal\" goes with \"an assessment of performance\".",
+      "prompt": "Match each recruitment term with its meaning.",
+      "explanation": "Recruitment terms: the 'shortlist' is the final group invited to interview; a 'referee' writes a reference for you; 'induction' is training for new staff; 'severance pay' is money paid when a job ends.",
       "pairs": [
         {
           "left": "shortlist",
-          "right": "selected candidates"
+          "right": "the final candidates chosen for interview"
         },
         {
-          "left": "redundancy",
-          "right": "losing a job"
+          "left": "referee",
+          "right": "a person who writes a reference for you"
         },
         {
-          "left": "deadline",
-          "right": "final date"
+          "left": "induction",
+          "right": "introductory training for new staff"
         },
         {
-          "left": "appraisal",
-          "right": "an assessment of performance"
+          "left": "notice period",
+          "right": "the time you must work after resigning"
         },
         {
-          "left": "probation",
-          "right": "a trial period"
+          "left": "severance pay",
+          "right": "money paid when your job ends"
         }
       ]
     },
@@ -9384,7 +9384,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Match each pronoun with its use.",
-      "explanation": "Relative and indefinite pronouns: for example, \"whom\" goes with \"object of a verb or preposition\".",
+      "explanation": "'-ever' words mean 'it doesn't matter which/who/what': 'Take whichever seat you like' (from a limited set). 'Whom' is the formal object form and 'whose' shows possession.",
       "pairs": [
         {
           "left": "whom",
@@ -9392,7 +9392,7 @@
         },
         {
           "left": "whatever",
-          "right": "any thing"
+          "right": "anything at all"
         },
         {
           "left": "whose",
@@ -9400,11 +9400,11 @@
         },
         {
           "left": "whichever",
-          "right": "a limited choice"
+          "right": "any one from a limited set"
         },
         {
           "left": "whoever",
-          "right": "any person"
+          "right": "any person who"
         }
       ]
     },
@@ -9417,7 +9417,7 @@
         "prepositions"
       ],
       "prompt": "Match each verb with its preposition.",
-      "explanation": "Verb-preposition pairs: for example, \"allude\" goes with \"to\".",
+      "explanation": "Dependent prepositions: 'differ from', 'specialise in', 'insist on', 'consist of', 'object to' (followed by a noun or -ing: I object to being called late).",
       "pairs": [
         {
           "left": "differ",
@@ -9436,7 +9436,7 @@
           "right": "of"
         },
         {
-          "left": "allude",
+          "left": "object",
           "right": "to"
         }
       ]
@@ -9450,7 +9450,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Work idioms: for example, \"the rat race\" goes with \"competitive working life\".",
+      "explanation": "Work idioms: a 'golden handshake' is a big payment when you leave; 'the rat race' is stressful competitive working life; 'moonlighting' is a secret second job; a 'glass ceiling' blocks promotion.",
       "pairs": [
         {
           "left": "a golden handshake",
@@ -9483,27 +9483,27 @@
         "articles-determiners"
       ],
       "prompt": "Match each quantity word with its use.",
-      "explanation": "Quantifiers: for example, \"a few\" goes with \"a small number, positive\".",
+      "explanation": "'Few' and 'little' are negative (not many / not much); 'a few' and 'a little' are positive (some, enough). Use 'few' with plural nouns and 'little' with uncountable nouns.",
       "pairs": [
         {
           "left": "plenty of",
-          "right": "a large amount"
+          "right": "more than enough"
         },
         {
           "left": "few",
-          "right": "almost none"
+          "right": "not many (negative, countable)"
         },
         {
           "left": "a little",
-          "right": "a small amount, positive"
+          "right": "some, enough (uncountable)"
         },
         {
           "left": "a few",
-          "right": "a small number, positive"
+          "right": "some, enough (countable)"
         },
         {
           "left": "little",
-          "right": "almost nothing"
+          "right": "not much (negative, uncountable)"
         }
       ]
     },
@@ -9511,12 +9511,13 @@
       "id": "c1-mp-306",
       "type": "match-pairs",
       "level": "C1",
-      "topic": "articles",
+      "topic": "prepositions",
       "topics": [
+        "prepositions",
         "articles-determiners"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Fixed phrases with at: for example, \"at all\" goes with \"in any way\".",
+      "explanation": "Fixed phrases with 'at': 'at least ten' (not fewer), 'at most ten' (not more), 'at once' (immediately), 'at times' (sometimes), 'not at all' (in no way).",
       "pairs": [
         {
           "left": "at least",
@@ -9548,24 +9549,24 @@
       "topics": [
         "verb-tenses"
       ],
-      "prompt": "Match each structure with the tense it takes.",
-      "explanation": "Tense signals: for example, \"no sooner\" goes with \"past perfect\".",
+      "prompt": "Match each structure with the verb form that usually follows it.",
+      "explanation": "Some structures fix the verb form: 'It's high time we left' (past simple); 'This is the first time I've seen it' (present perfect); 'Hardly had I sat down when...' (past perfect, inverted).",
       "pairs": [
         {
-          "left": "at this time tomorrow",
-          "right": "future continuous"
+          "left": "It's high time we...",
+          "right": "past simple"
         },
         {
-          "left": "ever since",
+          "left": "This is the first time I...",
           "right": "present perfect"
         },
         {
-          "left": "by the time",
-          "right": "future perfect"
+          "left": "Hardly had I...",
+          "right": "past perfect"
         },
         {
-          "left": "no sooner",
-          "right": "past perfect"
+          "left": "This time next week we...",
+          "right": "future continuous"
         }
       ]
     },
@@ -9578,7 +9579,7 @@
         "articles-determiners"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Quantifiers: for example, \"hardly any\" goes with \"almost none\".",
+      "explanation": "Quantity phrases: 'a good many' (quite a lot, countable), 'a great deal' (a lot, uncountable), 'a handful' (a few), 'the odd' (occasional: the odd mistake), 'hardly any' (almost none).",
       "pairs": [
         {
           "left": "a good many",
@@ -9611,7 +9612,7 @@
         "everyday-life"
       ],
       "prompt": "Match each idiom with its meaning.",
-      "explanation": "Idioms: for example, \"at a loose end\" goes with \"with nothing to do\".",
+      "explanation": "Idioms of state: 'up in arms' (angry and protesting), 'sitting on the fence' (not taking sides), 'at a loose end' (with nothing to do), 'in two minds' (undecided), 'under a cloud' (suspected).",
       "pairs": [
         {
           "left": "up in arms",
@@ -9644,7 +9645,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each structure with its function.",
-      "explanation": "Verb structures: for example, \"had better\" goes with \"advice\".",
+      "explanation": "Verb structures: 'The train is due to leave at six' (timetable); 'I'm about to leave' (very soon); 'She's bound to win' (almost certain); 'I was going to call, but...' (plan that didn't happen).",
       "pairs": [
         {
           "left": "be due to",
@@ -9655,8 +9656,8 @@
           "right": "immediate future"
         },
         {
-          "left": "used to",
-          "right": "past habit"
+          "left": "was going to",
+          "right": "a past plan that didn't happen"
         },
         {
           "left": "be bound to",
@@ -9664,7 +9665,7 @@
         },
         {
           "left": "had better",
-          "right": "advice"
+          "right": "strong advice"
         }
       ]
     },
@@ -9677,7 +9678,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place with its description.",
-      "explanation": "Geography: for example, \"peninsula\" goes with \"land almost surrounded by water\".",
+      "explanation": "Landforms: a 'peninsula' is almost surrounded by water; an 'archipelago' is a group of islands; a 'gorge' is a deep narrow valley; a 'plateau' is high flat land.",
       "pairs": [
         {
           "left": "peninsula",
@@ -9710,7 +9711,7 @@
         "work-education-technology"
       ],
       "prompt": "Match each verb with the noun it collocates with.",
-      "explanation": "Work collocations: for example, \"meet\" goes with \"a deadline\".",
+      "explanation": "Work collocations: 'meet a deadline', 'take on responsibility', 'draw up a contract', 'launch a product', 'tender your resignation' (formally offer it).",
       "pairs": [
         {
           "left": "meet",
@@ -9743,27 +9744,27 @@
         "articles-determiners"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Quantifier phrases: for example, \"the odd\" goes with \"occasional\".",
+      "explanation": "Quantity phrases: 'the lion's share' (the largest part); 'umpteen' (very many, informal); 'a modicum of common sense' (a small reasonable amount); 'a smattering of Greek' (a little knowledge).",
       "pairs": [
-        {
-          "left": "hardly any",
-          "right": "almost none"
-        },
-        {
-          "left": "a good many",
-          "right": "a large number"
-        },
-        {
-          "left": "a fair amount",
-          "right": "a reasonable quantity"
-        },
-        {
-          "left": "the odd",
-          "right": "occasional"
-        },
         {
           "left": "the lion's share",
           "right": "the largest part"
+        },
+        {
+          "left": "a fair amount",
+          "right": "quite a lot"
+        },
+        {
+          "left": "umpteen",
+          "right": "a very large number (informal)"
+        },
+        {
+          "left": "a modicum of",
+          "right": "a small but reasonable amount (formal)"
+        },
+        {
+          "left": "a smattering of",
+          "right": "a slight knowledge of, e.g. a language"
         }
       ]
     },
@@ -9776,7 +9777,7 @@
         "modal-verbs"
       ],
       "prompt": "Match each modal phrase with its meaning.",
-      "explanation": "Past modals: for example, \"needn't have\" goes with \"unnecessary but done\".",
+      "explanation": "Past modals: 'You should have told me' (criticism); 'You needn't have paid' (you did, but it wasn't necessary); 'She can't have known' (impossible); 'It must have been stolen' (I'm sure).",
       "pairs": [
         {
           "left": "should have",
@@ -9809,11 +9810,11 @@
         "verb-tenses"
       ],
       "prompt": "Match each tense with its use.",
-      "explanation": "Tense uses: for example, \"past perfect\" goes with \"an action before another past action\".",
+      "explanation": "Perfect continuous tenses show duration up to a point: now (I have been waiting), a past moment (I had been waiting), a future moment (I will have been waiting). Simple perfects show completion.",
       "pairs": [
         {
-          "left": "past continuous",
-          "right": "an action in progress in the past"
+          "left": "past perfect continuous",
+          "right": "duration up to a moment in the past"
         },
         {
           "left": "past perfect",
@@ -9824,8 +9825,8 @@
           "right": "duration up to now"
         },
         {
-          "left": "future continuous",
-          "right": "an action in progress at a future time"
+          "left": "future perfect continuous",
+          "right": "duration up to a moment in the future"
         },
         {
           "left": "future perfect",
@@ -9841,28 +9842,28 @@
       "topics": [
         "passive-reported-speech"
       ],
-      "prompt": "Match each active sentence with its passive.",
-      "explanation": "Active and passive: for example, \"They built the house.\" goes with \"The house was built.\".",
+      "prompt": "Match each active sentence with its passive equivalent.",
+      "explanation": "Reporting passives use 'is said/believed to' + infinitive, with 'to have' for past events: He is believed to have left. Modal past passive: should have been + past participle.",
       "pairs": [
         {
-          "left": "They will build the house.",
-          "right": "The house will be built."
+          "left": "People say he is rich.",
+          "right": "He is said to be rich."
         },
         {
-          "left": "They had built the house.",
-          "right": "The house had been built."
+          "left": "People believe he left.",
+          "right": "He is believed to have left."
         },
         {
-          "left": "They have built the house.",
-          "right": "The house has been built."
+          "left": "Someone should have told me.",
+          "right": "I should have been told."
         },
         {
-          "left": "They built the house.",
-          "right": "The house was built."
+          "left": "They are going to knock it down.",
+          "right": "It is going to be knocked down."
         },
         {
-          "left": "They are building the house.",
-          "right": "The house is being built."
+          "left": "Someone was following us.",
+          "right": "We were being followed."
         }
       ]
     },
@@ -9875,27 +9876,27 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each phrase with the meaning it gives.",
-      "explanation": "Conditional words: for example, \"otherwise\" goes with \"or else\".",
+      "explanation": "Conditional linkers: 'Take an umbrella in case it rains' (precaution); 'I'll go even if it rains' (the result doesn't change); 'as long as' (only on condition that); 'lest' (formal: so that ... not).",
       "pairs": [
         {
           "left": "if only",
-          "right": "expressing a wish"
-        },
-        {
-          "left": "unless",
-          "right": "except if"
-        },
-        {
-          "left": "provided",
-          "right": "on condition"
+          "right": "expressing a strong wish"
         },
         {
           "left": "in case",
           "right": "as a precaution"
         },
         {
-          "left": "otherwise",
-          "right": "or else"
+          "left": "even if",
+          "right": "whether or not"
+        },
+        {
+          "left": "as long as",
+          "right": "only on condition that"
+        },
+        {
+          "left": "lest",
+          "right": "so that ... not (formal)"
         }
       ]
     },
@@ -9907,28 +9908,28 @@
       "topics": [
         "articles-determiners"
       ],
-      "prompt": "Match each noun with its quantifier.",
-      "explanation": "Quantifiers: for example, \"rubbish\" goes with \"a great deal of\".",
+      "prompt": "Match each sentence with the word that completes it.",
+      "explanation": "Quantifiers follow countability: 'a great deal of' + uncountable (time), 'a large number of' + plural (applicants). 'A handful of' means a few; 'plenty of' means more than enough; 'not a single' stresses none.",
       "pairs": [
         {
-          "left": "rubbish",
-          "right": "a great deal of"
+          "left": "A great ___ of time was wasted on the project.",
+          "right": "deal"
         },
         {
-          "left": "applicants",
-          "right": "a large number of"
+          "left": "A large ___ of applicants were rejected.",
+          "right": "number"
         },
         {
-          "left": "residents",
-          "right": "a handful of"
+          "left": "Only a ___ of volunteers came, five at most.",
+          "right": "handful"
         },
         {
-          "left": "money",
-          "right": "a certain amount of"
+          "left": "There was ___ of food, so nobody went hungry.",
+          "right": "plenty"
         },
         {
-          "left": "luggage",
-          "right": "plenty of"
+          "left": "Not a ___ resident objected to the plan.",
+          "right": "single"
         }
       ]
     },
@@ -9941,7 +9942,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Match each place with its description.",
-      "explanation": "Places: for example, \"hamlet\" goes with \"a very small village\".",
+      "explanation": "Places: a 'hamlet' is smaller than a village; a 'backwater' is a quiet place where little changes; a 'metropolis' is a huge city; the 'outskirts' are the edges of a town.",
       "pairs": [
         {
           "left": "backwater",
@@ -9974,7 +9975,7 @@
         "prepositions"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "Prepositional phrases: for example, \"in addition to\" goes with \"as well as\".",
+      "explanation": "Prepositional phrases: 'apart from' (except), 'in addition to' (as well as), 'thanks to' (because of, usually positive), 'instead of' (in place of), 'regardless of' (without being affected by).",
       "pairs": [
         {
           "left": "apart from",
@@ -10007,11 +10008,11 @@
         "verb-tenses"
       ],
       "prompt": "Match each time expression with its meaning.",
-      "explanation": "Time linkers: for example, \"meanwhile\" goes with \"at the same time\".",
+      "explanation": "Time linkers: 'meanwhile' (at the same time, elsewhere), 'subsequently' (afterwards), 'previously' (before), 'eventually' (in the end, after a long time), 'henceforth' (formal: from now on).",
       "pairs": [
         {
-          "left": "simultaneously",
-          "right": "at the same moment"
+          "left": "henceforth",
+          "right": "from now on (formal)"
         },
         {
           "left": "subsequently",
@@ -10040,7 +10041,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adjective with its meaning.",
-      "explanation": "Advanced adjectives: for example, \"adamant\" goes with \"refusing to change\".",
+      "explanation": "Advanced adjectives: 'ambivalent' (with mixed feelings), 'adamant' (refusing to change your mind), 'apathetic' (not caring at all), 'arduous' (needing great effort), 'astute' (quick to see an advantage).",
       "pairs": [
         {
           "left": "ambivalent",
@@ -10048,19 +10049,19 @@
         },
         {
           "left": "adamant",
-          "right": "refusing to change"
+          "right": "refusing to change your mind"
         },
         {
           "left": "apathetic",
-          "right": "uninterested"
+          "right": "showing no interest or concern"
         },
         {
           "left": "arduous",
-          "right": "very difficult"
+          "right": "needing great effort"
         },
         {
           "left": "astute",
-          "right": "clever"
+          "right": "quick to see how to gain an advantage"
         }
       ]
     },
@@ -10073,7 +10074,7 @@
         "everyday-life"
       ],
       "prompt": "Match each verb with its meaning.",
-      "explanation": "Verbs of thinking: for example, \"scrutinise\" goes with \"examine closely\".",
+      "explanation": "Verbs of reading and judging: 'skim a report' (read quickly), 'scrutinise the figures' (examine closely), 'dismiss an idea' (refuse to consider it), 'ponder' (think carefully), 'endorse' (publicly support).",
       "pairs": [
         {
           "left": "skim",
@@ -10106,11 +10107,11 @@
         "society-health-environment"
       ],
       "prompt": "Match each term with its meaning.",
-      "explanation": "Science terms: for example, \"hypothesis\" goes with \"a proposed explanation\".",
+      "explanation": "Science terms: a 'catalyst' speeds up a reaction; a 'mutation' changes genes; 'erosion' is gradual wearing away by wind or water; 'photosynthesis' is how plants make food from light.",
       "pairs": [
         {
           "left": "catalyst",
-          "right": "something that speeds a reaction"
+          "right": "something that speeds up a reaction"
         },
         {
           "left": "mutation",
@@ -10118,11 +10119,11 @@
         },
         {
           "left": "fossil",
-          "right": "remains of ancient life"
+          "right": "the remains of ancient life"
         },
         {
-          "left": "hypothesis",
-          "right": "a proposed explanation"
+          "left": "photosynthesis",
+          "right": "how plants make food from sunlight"
         },
         {
           "left": "erosion",
@@ -10139,27 +10140,27 @@
         "adjectives-adverbs"
       ],
       "prompt": "Match each adjective with its meaning.",
-      "explanation": "Adjectives: for example, \"gloomy\" goes with \"depressing\".",
+      "explanation": "Character adjectives: 'meticulous' (very careful with details), 'frugal' (careful with money), 'ostentatious' (showy, meant to impress), 'candid' (honest and direct), 'lethargic' (lacking energy).",
       "pairs": [
         {
-          "left": "elaborate",
-          "right": "complicated"
+          "left": "meticulous",
+          "right": "very careful about details"
         },
         {
-          "left": "ferocious",
-          "right": "fierce"
+          "left": "lethargic",
+          "right": "lacking energy"
         },
         {
-          "left": "gloomy",
-          "right": "depressing"
+          "left": "frugal",
+          "right": "careful not to spend much"
         },
         {
-          "left": "spacious",
-          "right": "roomy"
+          "left": "ostentatious",
+          "right": "showy, meant to impress"
         },
         {
-          "left": "abrupt",
-          "right": "sudden"
+          "left": "candid",
+          "right": "honest and direct"
         }
       ]
     },
@@ -10169,10 +10170,10 @@
       "level": "C1",
       "topic": "articles",
       "topics": [
-        "articles-determiners"
+        "adjectives-adverbs"
       ],
       "prompt": "Match each expression with its meaning.",
-      "explanation": "Degree expressions: for example, \"all but\" goes with \"almost\".",
+      "explanation": "Adverbial expressions: 'all but impossible' (almost impossible), 'next to nothing' (almost nothing), 'by and large' (generally), 'for the most part' (mostly), 'none the less' (despite that).",
       "pairs": [
         {
           "left": "for the most part",
@@ -10184,7 +10185,7 @@
         },
         {
           "left": "none the less",
-          "right": "however"
+          "right": "despite that"
         },
         {
           "left": "next to nothing",
@@ -10204,20 +10205,20 @@
       "topics": [
         "confusing-words-word-formation"
       ],
-      "prompt": "Match each pair with the correct use.",
-      "explanation": "Confusing verbs: for example, \"lie\" goes with \"recline\".",
+      "prompt": "Match each verb with its meaning.",
+      "explanation": "'Lay' and 'raise' take an object (lay the table, raise your hand); 'lie' and 'rise' do not (lie on the bed, prices rise). 'Arise' means to appear: A problem arose.",
       "pairs": [
         {
           "left": "lay",
-          "right": "put down"
+          "right": "put something down"
         },
         {
           "left": "raise",
-          "right": "lift"
+          "right": "lift something"
         },
         {
-          "left": "sit",
-          "right": "be seated"
+          "left": "arise",
+          "right": "come into being, appear"
         },
         {
           "left": "rise",
@@ -10225,7 +10226,7 @@
         },
         {
           "left": "lie",
-          "right": "recline"
+          "right": "be in a flat resting position"
         }
       ]
     },
@@ -10238,7 +10239,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Match each phrase with its meaning.",
-      "explanation": "-ever words: for example, \"whoever\" goes with \"any person who\".",
+      "explanation": "'-ever' words mean 'no matter': 'Call me whenever you like' (at any time); 'Sit wherever you want' (in any place); 'However you do it, do it well' (in whatever way).",
       "pairs": [
         {
           "left": "whenever",
@@ -10270,28 +10271,28 @@
       "topics": [
         "passive-reported-speech"
       ],
-      "prompt": "Match each verb with its passive structure.",
-      "explanation": "Passive reporting: for example, \"is said\" goes with \"to be\".",
+      "prompt": "Match each passive sentence with its meaning.",
+      "explanation": "After 'is believed', the infinitive shows time: 'to live' (now), 'to be living' (now, temporary), 'to have lived' (earlier), 'to have been living' (ongoing earlier). 'Was believed to have' = people believed she had.",
       "pairs": [
         {
-          "left": "is known",
-          "right": "to have"
+          "left": "She is believed to live in Rome.",
+          "right": "People believe she lives in Rome."
         },
         {
-          "left": "is thought",
-          "right": "to have been"
+          "left": "She is believed to be living in Rome.",
+          "right": "People believe she is staying in Rome at the moment."
         },
         {
-          "left": "is expected",
-          "right": "to arrive"
+          "left": "She is believed to have lived in Rome.",
+          "right": "People believe she lived in Rome at some time."
         },
         {
-          "left": "is believed",
-          "right": "to live"
+          "left": "She is believed to have been living in Rome.",
+          "right": "People believe she was living in Rome for a period."
         },
         {
-          "left": "is said",
-          "right": "to be"
+          "left": "She was believed to have lived in Rome.",
+          "right": "People believed she had lived in Rome."
         }
       ]
     },
@@ -10304,7 +10305,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Match each pronoun with its example.",
-      "explanation": "Pronouns: for example, \"whom\" goes with \"the person to whom I wrote\".",
+      "explanation": "Relative pronouns: 'who' for people, 'which' for things, 'whose' for possession, 'whom' after a preposition (to whom I wrote); 'what' means 'the thing that': I know what you mean.",
       "pairs": [
         {
           "left": "which",
@@ -10337,23 +10338,23 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each conditional with its type.",
-      "explanation": "Conditionals: for example, \"If it rains, we stay in.\" goes with \"first\".",
+      "explanation": "Zero: present + present (general truth). First: if + present, will (real future). Third: past perfect + would have (Had I known, ...). Mixed: past condition with a present result: ... I'd be living in Paris now.",
       "pairs": [
         {
-          "left": "If it rains, we stay in.",
+          "left": "If it rains tomorrow, we'll stay in.",
           "right": "first"
         },
         {
-          "left": "If I had known, I would have gone.",
+          "left": "Had I known, I would have gone.",
           "right": "third"
+        },
+        {
+          "left": "If I'd taken the job, I'd be living in Paris now.",
+          "right": "mixed"
         },
         {
           "left": "If you heat ice, it melts.",
           "right": "zero"
-        },
-        {
-          "left": "If I had money, I would travel.",
-          "right": "second"
         }
       ]
     },
@@ -10366,7 +10367,7 @@
         "verb-tenses"
       ],
       "prompt": "Match each time adverbial with its tense.",
-      "explanation": "Time adverbials: for example, \"no sooner\" goes with \"past perfect\".",
+      "explanation": "Time expressions signal tenses: 'ever since' (present perfect), 'this time tomorrow' (future continuous), 'by this time next year' (future perfect), 'no sooner had ... than' (past perfect).",
       "pairs": [
         {
           "left": "ever since",
@@ -10399,11 +10400,11 @@
         "work-education-technology"
       ],
       "prompt": "Match each academic word with its meaning.",
-      "explanation": "Academic terms: for example, \"hypothesis\" goes with \"a proposed explanation\".",
+      "explanation": "Academic terms: an 'abstract' summarises a paper; 'peer review' is checking by other experts; a 'thesis' is a long piece of research for a degree; 'plagiarism' is copying without credit.",
       "pairs": [
         {
           "left": "abstract",
-          "right": "a short summary"
+          "right": "a short summary of a paper"
         },
         {
           "left": "peer review",
@@ -10411,11 +10412,11 @@
         },
         {
           "left": "thesis",
-          "right": "a long argument"
+          "right": "a long piece of research for a degree"
         },
         {
-          "left": "hypothesis",
-          "right": "a proposed explanation"
+          "left": "plagiarism",
+          "right": "copying someone's work without credit"
         },
         {
           "left": "bibliography",
@@ -10432,15 +10433,15 @@
         "society-health-environment"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Court words: for example, \"plaintiff\" goes with \"a person who brings a case\".",
+      "explanation": "Courtroom words: the 'plaintiff' brings the case and the 'defendant' is accused; a witness gives 'testimony'; the jury reaches a 'verdict'; you can 'appeal' against it.",
       "pairs": [
         {
           "left": "verdict",
-          "right": "a court's decision"
+          "right": "the decision of a court or jury"
         },
         {
           "left": "testimony",
-          "right": "evidence given"
+          "right": "evidence given by a witness"
         },
         {
           "left": "appeal",
@@ -10452,7 +10453,7 @@
         },
         {
           "left": "defendant",
-          "right": "a person accused"
+          "right": "a person accused in court"
         }
       ]
     },
@@ -10465,7 +10466,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Match each conditional phrase with its meaning.",
-      "explanation": "Conditional linkers: for example, \"provided that\" goes with \"on condition that\".",
+      "explanation": "Conditional linkers: 'Supposing you won, what would you do?' (imagine that); 'But for your help, I'd have failed' (without); 'provided that' (only on condition that); 'otherwise' (if not, or else).",
       "pairs": [
         {
           "left": "supposing",
@@ -10498,27 +10499,27 @@
         "work-education-technology"
       ],
       "prompt": "Match each word with its meaning.",
-      "explanation": "Work words: for example, \"commute\" goes with \"to travel to work\".",
+      "explanation": "Work conditions: 'flexitime' lets you choose your hours; 'payroll' lists staff and their pay; a 'sabbatical' is a long break for study or travel; 'remuneration' is formal for pay.",
       "pairs": [
         {
-          "left": "shift",
-          "right": "a period of work"
-        },
-        {
-          "left": "redundant",
-          "right": "no longer needed"
+          "left": "flexitime",
+          "right": "a system of choosing your working hours"
         },
         {
           "left": "payroll",
-          "right": "list of employees paid"
+          "right": "the list of employees and their pay"
         },
         {
           "left": "overtime",
-          "right": "extra hours"
+          "right": "hours worked beyond the normal ones"
         },
         {
-          "left": "commute",
-          "right": "to travel to work"
+          "left": "sabbatical",
+          "right": "a long break from work for study or travel"
+        },
+        {
+          "left": "remuneration",
+          "right": "payment for work (formal)"
         }
       ]
     },
@@ -10531,7 +10532,7 @@
         "everyday-life"
       ],
       "prompt": "Match each adjective with the noun it often describes.",
-      "explanation": "Collocations: for example, \"fleeting\" goes with \"glimpse\".",
+      "explanation": "Adjective-noun collocations: 'a fleeting glimpse' (very brief), 'a heartfelt apology' (sincere), 'a lingering doubt' (that won't go away), 'searing pain' (burning), 'a wry smile' (dryly amused).",
       "pairs": [
         {
           "left": "fleeting",
