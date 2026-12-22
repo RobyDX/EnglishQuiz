@@ -38,17 +38,23 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Ever' goes before the past participle in a present perfect question: Have you ever been?",
+      "explanation": "'Ever' follows 'hardly' to mean 'almost never', and both go before the main verb: they hardly ever appear together.",
       "word": "ever",
       "tokens": [
-        "Have",
-        "you",
-        "been",
-        "to",
-        "Japan"
+        "Outside",
+        "official",
+        "summits,",
+        "the",
+        "two",
+        "leaders",
+        "hardly",
+        "appear",
+        "together",
+        "in",
+        "public"
       ],
       "correctPositions": [
-        2
+        7
       ]
     },
     {
@@ -285,19 +291,22 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Just' (= very recently) goes between 'has' and the past participle: it has just started.",
-      "word": "just",
+      "explanation": "'Only just' means 'a very short time before': the government had only just announced the tax when... 'Only' goes directly before 'just'.",
+      "word": "only",
       "tokens": [
         "The",
         "government",
-        "has",
+        "had",
+        "just",
         "announced",
-        "a",
-        "new",
+        "the",
         "tax",
-        "on",
-        "sugary",
-        "drinks"
+        "when",
+        "the",
+        "opposition",
+        "demanded",
+        "a",
+        "vote"
       ],
       "correctPositions": [
         3
@@ -443,27 +452,27 @@
       "level": "C1",
       "topic": "adverbs",
       "topics": [
-        "adjectives-adverbs"
+        "adjectives-adverbs",
+        "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Enough' goes after an adjective: wide enough, old enough.",
+      "explanation": "'Enough' goes after an adjective, before 'to + verb': not compelling enough to justify a retrial.",
       "word": "enough",
       "tokens": [
         "The",
-        "bridge",
+        "evidence",
+        "against",
+        "him",
         "was",
         "not",
-        "wide",
-        "for",
-        "two",
-        "lorries",
+        "compelling",
         "to",
-        "pass",
-        "each",
-        "other"
+        "justify",
+        "a",
+        "retrial"
       ],
       "correctPositions": [
-        5
+        7
       ]
     },
     {
@@ -475,7 +484,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Indeed' follows 'very + adjective' to add emphasis: very kind indeed.",
+      "explanation": "'Indeed' can emphasise a statement after 'be' (was indeed very impressive) or follow 'very + adjective' at the end (very impressive indeed).",
       "word": "indeed",
       "tokens": [
         "The",
@@ -488,6 +497,7 @@
         "impressive"
       ],
       "correctPositions": [
+        6,
         8
       ]
     },
@@ -528,22 +538,25 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Ago' follows the time expression: three years ago.",
-      "word": "ago",
+      "explanation": "'Thereafter' (formal = after that) follows 'shortly' in the phrase 'shortly thereafter': shortly thereafter the family began work.",
+      "word": "thereafter",
       "tokens": [
         "The",
         "castle",
         "was",
-        "built",
-        "more",
-        "than",
-        "eight",
-        "centuries",
-        "by",
+        "completed",
+        "in",
+        "1210,",
+        "and",
+        "shortly",
+        "the",
+        "family",
+        "began",
+        "work",
+        "on",
         "a",
-        "powerful",
-        "local",
-        "family"
+        "second",
+        "tower"
       ],
       "correctPositions": [
         8
@@ -799,20 +812,25 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Too' goes before the adjective: too hot to eat.",
+      "explanation": "'All too' + adjective means 'more than is desirable' and expresses regret: it became all too clear, an all too familiar story.",
       "word": "too",
       "tokens": [
         "The",
-        "soup",
-        "was",
-        "hot",
-        "to",
-        "eat",
-        "straight",
-        "away"
+        "consequences",
+        "of",
+        "the",
+        "decision",
+        "became",
+        "all",
+        "clear",
+        "in",
+        "the",
+        "months",
+        "that",
+        "followed"
       ],
       "correctPositions": [
-        3
+        7
       ]
     },
     {
@@ -824,22 +842,25 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'So' goes before an adjective in 'so + adjective + that': so tired that I slept.",
+      "explanation": "'Without so much as' + noun stresses that someone did not do even a small thing: she left without so much as a goodbye.",
       "word": "so",
       "tokens": [
         "The",
-        "lecture",
-        "was",
-        "boring",
-        "that",
-        "half",
+        "manager",
+        "left",
         "the",
-        "students",
-        "fell",
-        "asleep"
+        "meeting",
+        "without",
+        "much",
+        "as",
+        "a",
+        "glance",
+        "at",
+        "the",
+        "proposal"
       ],
       "correctPositions": [
-        3
+        6
       ]
     },
     {
@@ -851,20 +872,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Such' goes before 'a + adjective + noun': such a long day that...",
+      "explanation": "'Such as it is' (= although it is not very good or not very much) follows the noun it comments on: the evidence, such as it is, points to...",
       "word": "such",
       "tokens": [
-        "It",
-        "was",
-        "a",
-        "beautiful",
-        "day",
-        "that",
-        "we",
-        "decided",
+        "The",
+        "evidence,",
+        "as",
+        "it",
+        "is,",
+        "points",
         "to",
-        "eat",
-        "outside"
+        "a",
+        "single",
+        "culprit"
       ],
       "correctPositions": [
         2
@@ -905,7 +925,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Hardly' goes before 'any' to mean 'almost no': hardly any money.",
+      "explanation": "'Hardly' can go in mid position before the main verb (has hardly had any effect) or directly before 'any' (has had hardly any effect); both mean 'almost no effect'.",
       "word": "hardly",
       "tokens": [
         "The",
@@ -920,6 +940,7 @@
         "rates"
       ],
       "correctPositions": [
+        4,
         5
       ]
     },
@@ -1111,7 +1132,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Entirely' goes before the adjective after 'not': not entirely sure.",
+      "explanation": "'Entirely' goes directly before the adjective it modifies: I'm not entirely sure / the figures are entirely correct. Both sentences are possible.",
       "word": "entirely",
       "tokens": [
         "I'm",
@@ -1124,7 +1145,8 @@
         "correct"
       ],
       "correctPositions": [
-        2
+        2,
+        7
       ]
     },
     {
@@ -1465,20 +1487,22 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Rather' follows 'would' in 'would rather + verb + than': I'd rather stay.",
+      "explanation": "'Would rather' + a different subject + past tense expresses a preference about someone else's action: I would rather you didn't mention it.",
       "word": "rather",
       "tokens": [
         "I",
         "would",
-        "walk",
-        "than",
-        "wait",
-        "for",
-        "the",
-        "bus",
-        "in",
+        "you",
+        "didn't",
+        "mention",
         "this",
-        "cold"
+        "to",
+        "anyone",
+        "until",
+        "the",
+        "deal",
+        "is",
+        "signed"
       ],
       "correctPositions": [
         2
@@ -1493,18 +1517,19 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Better' follows 'had' in 'had better + base verb': you had better leave.",
+      "explanation": "In questions with 'had better', 'better' comes after the subject and before the base verb: Hadn't we better check...?",
       "word": "better",
       "tokens": [
-        "You",
-        "had",
-        "apologise",
-        "before",
-        "she",
-        "finds",
-        "out",
+        "Hadn't",
+        "we",
+        "check",
         "the",
-        "truth"
+        "figures",
+        "again",
+        "before",
+        "sending",
+        "the",
+        "report"
       ],
       "correctPositions": [
         2
@@ -1752,19 +1777,25 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Longer' follows 'no' in 'no longer': she no longer works here.",
+      "explanation": "'No longer' (= not any more) goes after 'be': the name is no longer synonymous with fraud.",
       "word": "longer",
       "tokens": [
-        "The",
-        "museum",
+        "Ten",
+        "years",
+        "after",
+        "the",
+        "scandal,",
+        "the",
+        "firm's",
+        "name",
         "is",
         "no",
-        "open",
-        "on",
-        "Mondays"
+        "synonymous",
+        "with",
+        "fraud"
       ],
       "correctPositions": [
-        4
+        10
       ]
     },
     {
@@ -2352,22 +2383,24 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The linker is 'in spite of + noun': in spite of the cold.",
-      "word": "spite",
+      "explanation": "'In the face of' + noun means 'despite having to deal with': in the face of fierce opposition, they continued.",
+      "word": "face",
       "tokens": [
         "In",
+        "the",
         "of",
+        "fierce",
+        "opposition,",
         "the",
-        "heavy",
-        "rain,",
+        "council",
+        "pressed",
+        "ahead",
+        "with",
         "the",
-        "open-air",
-        "concert",
-        "went",
-        "ahead"
+        "scheme"
       ],
       "correctPositions": [
-        1
+        2
       ]
     },
     {
@@ -2379,20 +2412,17 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Even though' introduces a contrasting clause: even though it was late, we stayed.",
+      "explanation": "In the concessive pattern 'adjective + though + subject + verb', 'though' follows the adjective: Strange though it may seem, ... (= Although it may seem strange).",
       "word": "though",
       "tokens": [
-        "Even",
+        "Strange",
+        "it",
+        "may",
+        "seem,",
         "the",
-        "evidence",
-        "was",
-        "weak,",
-        "the",
-        "jury",
-        "reached",
-        "a",
-        "guilty",
-        "verdict"
+        "plan",
+        "actually",
+        "worked"
       ],
       "correctPositions": [
         1
@@ -2434,24 +2464,26 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'As long as' introduces a condition: as long as you are careful.",
+      "explanation": "'So long as' (= on condition that) introduces a condition: So long as the funding is secured, the research can continue.",
       "word": "long",
       "tokens": [
-        "You",
+        "So",
+        "as",
+        "the",
+        "funding",
+        "is",
+        "secured,",
+        "the",
+        "research",
         "can",
-        "borrow",
-        "my",
-        "camera",
-        "as",
-        "as",
-        "you",
-        "return",
-        "it",
-        "by",
-        "Friday"
+        "continue",
+        "for",
+        "another",
+        "three",
+        "years"
       ],
       "correctPositions": [
-        6
+        1
       ]
     },
     {
@@ -2754,12 +2786,12 @@
       "id": "c1-pw-105",
       "type": "place-word",
       "level": "C1",
-      "topic": "register",
+      "topic": "relative-clauses",
       "topics": [
-        "confusing-words-word-formation"
+        "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In formal English, 'whom' follows a preposition: the person to whom I wrote.",
+      "explanation": "In formal relative clauses, the preposition goes before 'whom': the official to whom the complaint was addressed.",
       "word": "whom",
       "tokens": [
         "The",
@@ -2980,27 +3012,26 @@
       "id": "c1-pw-113",
       "type": "place-word",
       "level": "C1",
-      "topic": "register",
+      "topic": "conditionals",
       "topics": [
-        "confusing-words-word-formation"
+        "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "In formal conditionals, use 'were' for all persons: If I were you...",
+      "explanation": "In formal English, 'if' can be dropped and 'were' moved before the subject: were I in your position (= if I were in your position).",
       "word": "were",
       "tokens": [
-        "If",
-        "I",
-        "in",
-        "your",
-        "position,",
         "I",
         "would",
         "accept",
         "the",
-        "offer"
+        "offer,",
+        "I",
+        "in",
+        "your",
+        "position"
       ],
       "correctPositions": [
-        2
+        5
       ]
     },
     {
@@ -3040,20 +3071,24 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Not my cup of tea' means something you do not like: jazz isn't my cup of tea.",
+      "explanation": "'Not for all the tea in China' means 'not for any reward at all': I wouldn't do it for all the tea in China.",
       "word": "tea",
       "tokens": [
-        "Opera",
-        "has",
-        "never",
-        "really",
-        "been",
-        "my",
-        "cup",
-        "of"
+        "I",
+        "wouldn't",
+        "move",
+        "back",
+        "to",
+        "the",
+        "city",
+        "for",
+        "all",
+        "the",
+        "in",
+        "China"
       ],
       "correctPositions": [
-        8
+        10
       ]
     },
     {
@@ -3093,24 +3128,27 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Over the moon' means extremely happy: he was over the moon with the result.",
+      "explanation": "'Once in a blue moon' means 'very rarely': we see each other once in a blue moon.",
       "word": "moon",
       "tokens": [
-        "She",
-        "was",
-        "over",
-        "the",
-        "when",
-        "she",
-        "heard",
-        "she",
-        "had",
-        "won",
-        "the",
-        "scholarship"
+        "Now",
+        "that",
+        "my",
+        "brother",
+        "lives",
+        "abroad,",
+        "we",
+        "only",
+        "see",
+        "each",
+        "other",
+        "once",
+        "in",
+        "a",
+        "blue"
       ],
       "correctPositions": [
-        4
+        15
       ]
     },
     {
@@ -3148,22 +3186,27 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'A piece of cake' means something very easy: the exam was a piece of cake.",
+      "explanation": "'Give someone a piece of your mind' means to tell them angrily what you think of them: she gave him a piece of her mind.",
       "word": "piece",
       "tokens": [
-        "For",
-        "an",
-        "experienced",
-        "climber,",
+        "After",
+        "waiting",
+        "two",
+        "hours",
+        "for",
+        "a",
+        "table,",
+        "she",
+        "gave",
         "the",
-        "ascent",
-        "was",
+        "manager",
         "a",
         "of",
-        "cake"
+        "her",
+        "mind"
       ],
       "correctPositions": [
-        8
+        12
       ]
     },
     {
@@ -3175,19 +3218,25 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Under the weather' means slightly ill: she's under the weather.",
+      "explanation": "'Keep something under wraps' means to keep it secret: the details are being kept under wraps.",
       "word": "under",
       "tokens": [
-        "I'm",
-        "feeling",
-        "a",
-        "bit",
+        "The",
+        "details",
+        "of",
         "the",
-        "weather",
-        "today"
+        "merger",
+        "are",
+        "being",
+        "kept",
+        "wraps",
+        "until",
+        "the",
+        "official",
+        "announcement"
       ],
       "correctPositions": [
-        4
+        8
       ]
     },
     {
@@ -3225,20 +3274,26 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "'Break the ice' means to make people feel relaxed at the start of a meeting.",
+      "explanation": "'Be skating on thin ice' means to be in a risky situation that could easily go wrong: after three missed deadlines he is on thin ice.",
       "word": "ice",
       "tokens": [
-        "The",
-        "host",
-        "told",
+        "After",
+        "missing",
+        "three",
+        "deadlines",
+        "in",
         "a",
-        "joke",
-        "to",
-        "break",
-        "the"
+        "row,",
+        "he",
+        "knows",
+        "he",
+        "is",
+        "skating",
+        "on",
+        "thin"
       ],
       "correctPositions": [
-        8
+        14
       ]
     },
     {
@@ -3590,7 +3645,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Bring about\" means to cause.",
+      "explanation": "'Bring about' (= cause something to happen) keeps 'about' after the verb: the reforms brought about a radical change.",
       "word": "brought",
       "tokens": [
         "The",
@@ -3600,7 +3655,7 @@
         "radical",
         "change",
         "in",
-        "attitudes."
+        "attitudes"
       ],
       "correctPositions": [
         2
@@ -3615,7 +3670,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Which\" refers to the whole clause.",
+      "explanation": "'Which' after a comma can refer to the whole previous clause: The firm lost its biggest client, which (= and this) came as a severe blow.",
       "word": "which",
       "tokens": [
         "The",
@@ -3628,7 +3683,7 @@
         "as",
         "a",
         "severe",
-        "blow."
+        "blow"
       ],
       "correctPositions": [
         6
@@ -3643,7 +3698,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Strikingly\" intensifies an adjective.",
+      "explanation": "'Strikingly' (= very noticeably) goes before the adjective it intensifies: strikingly similar.",
       "word": "strikingly",
       "tokens": [
         "The",
@@ -3653,7 +3708,7 @@
         "similar",
         "in",
         "their",
-        "conclusions."
+        "conclusions"
       ],
       "correctPositions": [
         4
@@ -3668,7 +3723,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"With a view to\" is followed by -ing.",
+      "explanation": "'With a view to' (= with the aim of) is followed by -ing: with a view to reducing costs.",
       "word": "view",
       "tokens": [
         "With",
@@ -3680,7 +3735,7 @@
         "firm",
         "has",
         "frozen",
-        "recruitment."
+        "recruitment"
       ],
       "correctPositions": [
         2
@@ -3695,7 +3750,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Far from\" means not at all.",
+      "explanation": "'Far from' + adjective means 'not at all': the results were far from satisfactory.",
       "word": "far",
       "tokens": [
         "The",
@@ -3706,7 +3761,7 @@
         "as",
         "the",
         "report",
-        "admitted."
+        "admitted"
       ],
       "correctPositions": [
         3
@@ -3721,7 +3776,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The present perfect passive of a phrasal verb.",
+      "explanation": "The present perfect passive is 'has been' + past participle, and the particle stays with the verb: the matter has been looked into.",
       "word": "been",
       "tokens": [
         "The",
@@ -3733,7 +3788,7 @@
         "by",
         "an",
         "independent",
-        "panel."
+        "panel"
       ],
       "correctPositions": [
         3
@@ -3748,9 +3803,12 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Few if any\" means very few or none.",
+      "explanation": "'Few, if any' means 'very few or none at all' and goes before the noun phrase: few if any of the delegates had read it.",
       "word": "few",
       "tokens": [
+        "In",
+        "the",
+        "end,",
         "if",
         "any",
         "of",
@@ -3761,10 +3819,10 @@
         "the",
         "report",
         "in",
-        "advance."
+        "advance"
       ],
       "correctPositions": [
-        0
+        3
       ]
     },
     {
@@ -3776,7 +3834,7 @@
         "society-health-environment"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An \"outbreak\" is a sudden occurrence.",
+      "explanation": "An 'outbreak' is the sudden start of a disease or of violence; it is followed by 'of': an outbreak of the disease.",
       "word": "outbreak",
       "tokens": [
         "An",
@@ -3787,7 +3845,7 @@
         "reported",
         "in",
         "several",
-        "villages."
+        "villages"
       ],
       "correctPositions": [
         1
@@ -3802,21 +3860,24 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Call off\" means to cancel.",
+      "explanation": "'Lay off' (= dismiss workers because there is no work) is separable: laid off two hundred workers / laid two hundred workers off.",
       "word": "off",
       "tokens": [
         "The",
-        "project",
-        "fell",
-        "through,",
-        "and",
+        "manufacturer",
+        "has",
+        "laid",
+        "nearly",
+        "two",
+        "hundred",
+        "workers",
+        "since",
         "the",
-        "deal",
-        "was",
-        "called"
+        "merger"
       ],
       "correctPositions": [
-        9
+        4,
+        8
       ]
     },
     {
@@ -3828,7 +3889,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"No point in\" is followed by -ing.",
+      "explanation": "The phrase 'there is no point in' is followed by -ing: there is no point in worrying.",
       "word": "point",
       "tokens": [
         "There",
@@ -3840,7 +3901,7 @@
         "things",
         "you",
         "cannot",
-        "change."
+        "change"
       ],
       "correctPositions": [
         3
@@ -3855,7 +3916,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In lieu of\" means instead of.",
+      "explanation": "'In lieu of' (formal) means 'instead of': days off in lieu of overtime payment.",
       "word": "lieu",
       "tokens": [
         "Staff",
@@ -3867,7 +3928,7 @@
         "in",
         "of",
         "overtime",
-        "payment."
+        "payment"
       ],
       "correctPositions": [
         7
@@ -3882,7 +3943,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Break down\" means to fail.",
+      "explanation": "'Break down' means 'fail because of disagreement' and the particle follows the verb directly: the talks broke down.",
       "word": "down",
       "tokens": [
         "The",
@@ -3893,7 +3954,7 @@
         "sides",
         "refused",
         "to",
-        "compromise."
+        "compromise"
       ],
       "correctPositions": [
         3
@@ -3908,7 +3969,7 @@
         "society-health-environment"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A \"drought\" is a long period without rain.",
+      "explanation": "A 'drought' is a long period without rain; the noun follows the adjective: a prolonged drought.",
       "word": "drought",
       "tokens": [
         "The",
@@ -3919,7 +3980,7 @@
         "prolonged",
         "for",
         "three",
-        "years."
+        "years"
       ],
       "correctPositions": [
         6
@@ -3929,26 +3990,32 @@
       "id": "c1-pw-149",
       "type": "place-word",
       "level": "C1",
-      "topic": "pronouns",
+      "topic": "relative-clauses",
       "topics": [
-        "pronouns-relative-clauses"
+        "pronouns-relative-clauses",
+        "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Each other\" is a reciprocal pronoun.",
+      "explanation": "'Each of whom' introduces a relative clause about every member of a group: five experts, each of whom had published widely.",
       "word": "each",
       "tokens": [
         "The",
-        "two",
-        "leaders",
-        "greeted",
-        "other",
-        "warily",
-        "at",
+        "panel",
+        "consisted",
+        "of",
+        "five",
+        "experts,",
+        "of",
+        "whom",
+        "had",
+        "published",
+        "widely",
+        "on",
         "the",
-        "summit."
+        "subject"
       ],
       "correctPositions": [
-        4
+        6
       ]
     },
     {
@@ -3960,7 +4027,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Otherwise\" means if you do not.",
+      "explanation": "'Otherwise' (= if not) introduces the result of not doing something: keep us informed; otherwise we cannot plan ahead.",
       "word": "otherwise",
       "tokens": [
         "Please",
@@ -3970,7 +4037,7 @@
         "we",
         "cannot",
         "plan",
-        "ahead."
+        "ahead"
       ],
       "correctPositions": [
         4
@@ -3985,7 +4052,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Continuous\" means without interruption.",
+      "explanation": "'Continuous' (= without any pause) is an adjective and goes before the noun: continuous monitoring.",
       "word": "continuous",
       "tokens": [
         "The",
@@ -3994,7 +4061,7 @@
         "monitoring",
         "by",
         "an",
-        "operator."
+        "operator"
       ],
       "correctPositions": [
         3
@@ -4009,7 +4076,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Come into\" means to inherit.",
+      "explanation": "'Come into' (= inherit) is inseparable: she came into a fortune.",
       "word": "into",
       "tokens": [
         "She",
@@ -4020,7 +4087,7 @@
         "when",
         "her",
         "uncle",
-        "died."
+        "died"
       ],
       "correctPositions": [
         2
@@ -4030,12 +4097,12 @@
       "id": "c1-pw-153",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Spill the beans\" means to reveal a secret.",
+      "explanation": "'Spill the beans' means to reveal a secret: she spilled the beans about the party.",
       "word": "beans",
       "tokens": [
         "She",
@@ -4045,7 +4112,7 @@
         "about",
         "the",
         "surprise",
-        "party."
+        "party"
       ],
       "correctPositions": [
         4
@@ -4060,7 +4127,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"May well have\" expresses a strong probability.",
+      "explanation": "'May well have' + past participle means it is quite likely that something happened: she may well have misjudged it.",
       "word": "may",
       "tokens": [
         "She",
@@ -4071,7 +4138,7 @@
         "mood",
         "of",
         "the",
-        "audience."
+        "audience"
       ],
       "correctPositions": [
         1
@@ -4086,7 +4153,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A passive gerund follows \"prospect of\".",
+      "explanation": "'Prospect' is followed by 'of', and here by a passive -ing form: no prospect of the dispute being resolved.",
       "word": "of",
       "tokens": [
         "There",
@@ -4097,7 +4164,7 @@
         "dispute",
         "being",
         "resolved",
-        "soon."
+        "soon"
       ],
       "correctPositions": [
         4
@@ -4112,7 +4179,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Come to terms\" means to reach an agreement.",
+      "explanation": "'Come to terms' can mean to reach an agreement: the two sides came to terms after months of talks.",
       "word": "terms",
       "tokens": [
         "The",
@@ -4124,7 +4191,7 @@
         "after",
         "months",
         "of",
-        "negotiation."
+        "negotiation"
       ],
       "correctPositions": [
         6
@@ -4136,10 +4203,10 @@
       "level": "C1",
       "topic": "modals",
       "topics": [
-        "modal-verbs"
+        "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"High time\" + past simple states that action is overdue.",
+      "explanation": "'It is high time' + past simple says that an action is overdue: it is high time they took action.",
       "word": "high",
       "tokens": [
         "It",
@@ -4151,7 +4218,7 @@
         "decisive",
         "action",
         "against",
-        "corruption."
+        "corruption"
       ],
       "correctPositions": [
         2
@@ -4166,7 +4233,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The future perfect continuous shows duration.",
+      "explanation": "The future perfect continuous is 'will have been' + -ing: he will have been working here for forty years.",
       "word": "been",
       "tokens": [
         "By",
@@ -4181,7 +4248,7 @@
         "here",
         "for",
         "forty",
-        "years."
+        "years"
       ],
       "correctPositions": [
         8
@@ -4196,15 +4263,15 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Utterly\" intensifies an extreme adjective.",
-      "word": "utterly",
+      "explanation": "'Well-nigh' (formal = almost) goes before the adjective it modifies: well-nigh impossible.",
+      "word": "well-nigh",
       "tokens": [
         "The",
         "task",
         "seemed",
         "impossible",
         "at",
-        "first."
+        "first"
       ],
       "correctPositions": [
         3
@@ -4219,7 +4286,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Complement\" means something that completes.",
+      "explanation": "A 'complement' (with e) is something that goes well with something else: a perfect complement to the meal.",
       "word": "complement",
       "tokens": [
         "The",
@@ -4229,7 +4296,7 @@
         "perfect",
         "to",
         "the",
-        "meal."
+        "meal"
       ],
       "correctPositions": [
         5
@@ -4239,40 +4306,43 @@
       "id": "c1-pw-161",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Beat about the bush\" means to avoid the point.",
+      "explanation": "'A bird in the hand is worth two in the bush' means something you already have is better than something better you might not get.",
       "word": "bush",
       "tokens": [
-        "Stop",
-        "beating",
-        "about",
+        "Accept",
+        "their",
+        "offer",
+        "now:",
+        "a",
+        "bird",
+        "in",
         "the",
-        "and",
-        "tell",
-        "me",
-        "what",
-        "you",
-        "really",
-        "think."
+        "hand",
+        "is",
+        "worth",
+        "two",
+        "in",
+        "the"
       ],
       "correctPositions": [
-        4
+        14
       ]
     },
     {
       "id": "c1-pw-162",
       "type": "place-word",
       "level": "C1",
-      "topic": "articles",
+      "topic": "adjectives",
       "topics": [
-        "articles-determiners"
+        "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Considerable\" means large in amount.",
+      "explanation": "'Considerable' (= large in amount) is an adjective and goes before the noun: considerable embarrassment.",
       "word": "considerable",
       "tokens": [
         "The",
@@ -4281,7 +4351,7 @@
         "embarrassment",
         "to",
         "the",
-        "government."
+        "government"
       ],
       "correctPositions": [
         3
@@ -4296,7 +4366,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Have something done\" means to arrange for it.",
+      "explanation": "The causative 'have + object + past participle' means to arrange for someone to do it: have the document checked.",
       "word": "have",
       "tokens": [
         "You",
@@ -4309,7 +4379,7 @@
         "lawyer",
         "before",
         "you",
-        "sign."
+        "sign"
       ],
       "correctPositions": [
         2
@@ -4324,7 +4394,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Sensitive\" means easily affected.",
+      "explanation": "'Sensitive to' means easily upset by: extremely sensitive to criticism.",
       "word": "sensitive",
       "tokens": [
         "He",
@@ -4334,7 +4404,7 @@
         "criticism",
         "of",
         "any",
-        "kind."
+        "kind"
       ],
       "correctPositions": [
         3
@@ -4349,7 +4419,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "'Whose' + noun shows possession in a relative clause: the firm, whose profits had fallen, announced cuts.",
       "word": "whose",
       "tokens": [
         "The",
@@ -4360,7 +4430,7 @@
         "sharply,",
         "announced",
         "job",
-        "cuts."
+        "cuts"
       ],
       "correctPositions": [
         2
@@ -4375,20 +4445,21 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Contrary to\" means in opposition to.",
+      "explanation": "'Contrary to' means 'opposite to what was expected': contrary to all expectations, it proved popular.",
       "word": "contrary",
       "tokens": [
-        "to",
-        "expectations,",
-        "the",
+        "The",
         "new",
-        "system",
+        "system,",
+        "to",
+        "all",
+        "expectations,",
         "proved",
         "extremely",
-        "popular."
+        "popular"
       ],
       "correctPositions": [
-        0
+        3
       ]
     },
     {
@@ -4400,7 +4471,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Never before had\" is an inverted structure.",
+      "explanation": "After 'Never before' at the start, put the auxiliary before the subject: Never before had the city experienced...",
       "word": "had",
       "tokens": [
         "Never",
@@ -4410,7 +4481,7 @@
         "experienced",
         "such",
         "severe",
-        "flooding."
+        "flooding"
       ],
       "correctPositions": [
         2
@@ -4425,7 +4496,7 @@
         "society-health-environment"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Gap\" means a difference between groups.",
+      "explanation": "'The gap between A and B' is the difference between two groups: the gap between rich and poor.",
       "word": "gap",
       "tokens": [
         "The",
@@ -4438,7 +4509,7 @@
         "over",
         "the",
         "past",
-        "decade."
+        "decade"
       ],
       "correctPositions": [
         1
@@ -4453,7 +4524,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Resent\" is followed by -ing.",
+      "explanation": "'Resent' (= feel angry about) is followed by -ing, here a passive -ing form: I resent being treated like a child.",
       "word": "resent",
       "tokens": [
         "I",
@@ -4464,7 +4535,7 @@
         "I",
         "were",
         "a",
-        "child."
+        "child"
       ],
       "correctPositions": [
         1
@@ -4474,12 +4545,13 @@
       "id": "c1-pw-170",
       "type": "place-word",
       "level": "C1",
-      "topic": "articles",
+      "topic": "adverbs",
       "topics": [
+        "adjectives-adverbs",
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Virtually\" means almost.",
+      "explanation": "\"Virtually\" means almost and goes before a determiner like \"every\" or \"all\": virtually every household.",
       "word": "virtually",
       "tokens": [
         "every",
@@ -4487,6 +4559,7 @@
         "in",
         "the",
         "village",
+        "now",
         "has",
         "access",
         "to",
@@ -4505,7 +4578,7 @@
         "work-education-technology"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Made redundant\" means dismissed because the job is no longer needed.",
+      "explanation": "\"Be made redundant\" means to lose your job because it is no longer needed: workers were made redundant.",
       "word": "redundant",
       "tokens": [
         "Hundreds",
@@ -4531,22 +4604,24 @@
         "travel-places-leisure"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Scenery\" is uncountable.",
-      "word": "scenery",
+      "explanation": "An adjective goes before the noun it describes: panoramic views (views over a very wide area).",
+      "word": "panoramic",
       "tokens": [
         "The",
-        "along",
-        "the",
         "coastal",
         "road",
-        "is",
-        "nothing",
-        "short",
+        "offers",
+        "views",
         "of",
-        "spectacular."
+        "the",
+        "bay",
+        "and",
+        "the",
+        "mountains",
+        "beyond."
       ],
       "correctPositions": [
-        1
+        4
       ]
     },
     {
@@ -4558,7 +4633,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Be used to\" is followed by a passive gerund.",
+      "explanation": "\"Be used to\" means be accustomed to; \"to\" is a preposition, so a gerund follows (here a passive one): not used to being contradicted.",
       "word": "used",
       "tokens": [
         "He",
@@ -4584,13 +4659,16 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Whose\" shows possession.",
+      "explanation": "\"Whose\" shows possession and can follow a preposition in a formal relative clause: the latest of whose novels (= the latest of her novels).",
       "word": "whose",
       "tokens": [
         "The",
         "author,",
+        "the",
         "latest",
-        "novel",
+        "of",
+        "novels",
+        "has",
         "won",
         "a",
         "major",
@@ -4598,10 +4676,11 @@
         "is",
         "giving",
         "a",
-        "reading."
+        "reading",
+        "tonight."
       ],
       "correctPositions": [
-        2
+        5
       ]
     },
     {
@@ -4613,7 +4692,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Few if any\" means very few or none.",
+      "explanation": "\"Few\" (without \"a\") means almost no; \"few, if any\" stresses that the number is very small or zero: Few people, if any, ...",
       "word": "few",
       "tokens": [
         "people,",
@@ -4639,7 +4718,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"One\" is a formal impersonal pronoun.",
+      "explanation": "\"One\" is a formal pronoun meaning people in general; it takes the subject position: One should always read ...",
       "word": "one",
       "tokens": [
         "should",
@@ -4666,7 +4745,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"But for\" means without.",
+      "explanation": "\"But for\" + noun means \"if it had not been for\": But for your donation, the project would have collapsed.",
       "word": "but",
       "tokens": [
         "for",
@@ -4692,7 +4771,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Ought to have\" expresses criticism of a past omission.",
+      "explanation": "\"Ought to have\" + past participle criticises something that was not done in the past: ought to have acted.",
       "word": "ought",
       "tokens": [
         "The",
@@ -4720,7 +4799,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Highly\" intensifies an adjective.",
+      "explanation": "\"Highly\" is the usual intensifier before \"likely/unlikely\" and comes before the adjective: highly unlikely.",
       "word": "highly",
       "tokens": [
         "It",
@@ -4745,14 +4824,14 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"As long as\" introduces a condition.",
-      "word": "long",
+      "explanation": "\"On condition that\" is a formal way of saying \"only if\": You may stay on condition that you keep the noise down.",
+      "word": "condition",
       "tokens": [
         "You",
         "may",
         "stay",
-        "as",
-        "as",
+        "on",
+        "that",
         "you",
         "keep",
         "the",
@@ -4772,7 +4851,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Could hardly have\" says it would have been difficult to do worse.",
+      "explanation": "\"Could hardly have\" + past participle means it would have been almost impossible to do worse: could hardly have chosen.",
       "word": "could",
       "tokens": [
         "He",
@@ -4800,7 +4879,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Only after\" requires inversion.",
+      "explanation": "\"Only after\" at the start of a sentence is followed by inversion in the main clause: Only after the inspection did the factory reopen.",
       "word": "only",
       "tokens": [
         "after",
@@ -4824,7 +4903,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"At odds with\" means in conflict with.",
+      "explanation": "\"Be at odds with\" means to disagree with or contradict: at odds with the evidence.",
       "word": "with",
       "tokens": [
         "Her",
@@ -4851,7 +4930,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Scarcely\" means hardly.",
+      "explanation": "\"Scarcely\" means hardly; it normally goes after a modal (could scarcely believe), although \"scarcely could\" is also possible.",
       "word": "scarcely",
       "tokens": [
         "She",
@@ -4863,6 +4942,7 @@
         "hearing."
       ],
       "correctPositions": [
+        1,
         2
       ]
     },
@@ -4875,16 +4955,22 @@
         "travel-places-leisure"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An \"itinerary\" is a planned route.",
+      "explanation": "An \"itinerary\" is the planned route or schedule of a journey: Our itinerary included ...",
       "word": "itinerary",
       "tokens": [
         "Our",
         "included",
+        "guided",
         "visits",
         "to",
         "three",
         "ancient",
-        "cities."
+        "cities",
+        "and",
+        "a",
+        "day",
+        "at",
+        "leisure."
       ],
       "correctPositions": [
         1
@@ -4896,21 +4982,28 @@
       "level": "C1",
       "topic": "vocabulary",
       "topics": [
-        "society-health-environment"
+        "society-health-environment",
+        "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Vaccination\" protects against disease.",
-      "word": "vaccination",
+      "explanation": "\"All but\" + verb means almost completely: has all but eradicated (= has almost eradicated).",
+      "word": "all",
       "tokens": [
-        "Mass",
+        "A",
+        "mass",
+        "vaccination",
+        "campaign",
         "has",
-        "almost",
+        "but",
         "eradicated",
         "the",
-        "disease."
+        "disease",
+        "in",
+        "the",
+        "region."
       ],
       "correctPositions": [
-        1
+        5
       ]
     },
     {
@@ -4922,7 +5015,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Not until\" requires inversion in the main clause.",
+      "explanation": "\"Not until\" at the start of a sentence is followed by inversion in the main clause: Not until ... did the scale emerge.",
       "word": "not",
       "tokens": [
         "until",
@@ -4951,7 +5044,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The future perfect continuous shows duration.",
+      "explanation": "The future perfect continuous (will have been + -ing) shows how long an activity will have lasted by a future point: will have been trading.",
       "word": "been",
       "tokens": [
         "By",
@@ -4982,7 +5075,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A \"stopover\" is a break in a long journey.",
+      "explanation": "A \"stopover\" is a short stay in a place during a long journey, especially between flights: a short stopover in Dubai.",
       "word": "stopover",
       "tokens": [
         "We",
@@ -5010,7 +5103,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Might at least have\" voices a mild reproach.",
+      "explanation": "\"You might at least have\" + past participle is a reproach: you should have done this small thing but did not.",
       "word": "at",
       "tokens": [
         "You",
@@ -5039,19 +5132,19 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Unless\" means \"if not\".",
-      "word": "unless",
+      "explanation": "\"Barring\" + noun is a formal way of saying \"unless there is\": Barring a last-minute change (= unless there is a change).",
+      "word": "barring",
       "tokens": [
-        "there",
-        "is",
         "a",
-        "significant",
+        "last-minute",
         "change,",
         "the",
         "plan",
         "will",
         "go",
-        "ahead."
+        "ahead",
+        "as",
+        "scheduled."
       ],
       "correctPositions": [
         0
@@ -5066,7 +5159,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The present perfect continuous shows duration.",
+      "explanation": "The present perfect continuous (have been + -ing) stresses an activity that started in the past and is still going on: have been continuing for weeks.",
       "word": "continuing",
       "tokens": [
         "The",
@@ -5094,7 +5187,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Phase out\" means to stop gradually.",
+      "explanation": "\"Phase out\" means to stop using something gradually; in the passive: is being phased out.",
       "word": "phased",
       "tokens": [
         "The",
@@ -5122,7 +5215,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On behalf of\" means representing.",
+      "explanation": "\"On behalf of\" means as the representative of: spoke on behalf of the workers.",
       "word": "behalf",
       "tokens": [
         "He",
@@ -5150,7 +5243,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Be alleged to\" is a reporting passive.",
+      "explanation": "\"Be alleged to have\" + past participle reports an unproven claim about the past: is alleged to have falsified.",
       "word": "alleged",
       "tokens": [
         "The",
@@ -5175,7 +5268,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Cut back on\" means to reduce.",
+      "explanation": "\"Cut back on\" means to reduce the amount of something: cut back on staff.",
       "word": "back",
       "tokens": [
         "The",
@@ -5204,7 +5297,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Be bound to\" expresses near-certainty.",
+      "explanation": "\"Be bound to\" + infinitive means something is almost certain to happen: are bound to run into difficulties.",
       "word": "bound",
       "tokens": [
         "The",
@@ -5231,7 +5324,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In spite of\" means despite.",
+      "explanation": "\"In spite of\" + noun means despite; all three words go together: In spite of repeated warnings.",
       "word": "spite",
       "tokens": [
         "In",
@@ -5257,20 +5350,24 @@
         "travel-places-leisure"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Dock\" means to moor.",
-      "word": "docked",
+      "explanation": "\"Weigh anchor\" means to raise the anchor and leave port: The ship weighed anchor at dawn.",
+      "word": "anchor",
       "tokens": [
         "The",
         "cruise",
         "ship",
+        "weighed",
         "at",
+        "dawn",
+        "and",
+        "set",
+        "sail",
+        "for",
         "the",
-        "port",
-        "at",
-        "dawn."
+        "islands."
       ],
       "correctPositions": [
-        3
+        4
       ]
     },
     {
@@ -5282,7 +5379,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Historic\" means important in history.",
+      "explanation": "\"Historic\" means very important in history (a historic moment); \"historical\" means connected with the past.",
       "word": "historic",
       "tokens": [
         "It",
@@ -5307,24 +5404,24 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The whole point\" means the entire purpose.",
+      "explanation": "\"The whole point\" means the entire purpose; \"whole\" goes between \"the\" and the noun: the whole point.",
       "word": "whole",
       "tokens": [
-        "The",
-        "point",
-        "of",
-        "the",
-        "exercise",
+        "That",
         "was",
+        "the",
+        "point:",
         "to",
-        "test",
-        "our",
-        "reaction",
+        "see",
+        "how",
+        "we",
+        "would",
+        "react",
         "under",
         "pressure."
       ],
       "correctPositions": [
-        1
+        3
       ]
     },
     {
@@ -5336,7 +5433,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A possessive can precede a gerund in formal usage.",
+      "explanation": "\"Have no objection to\" is followed by a gerund, and in formal English a possessive can come before it: no objection to your borrowing.",
       "word": "objection",
       "tokens": [
         "I",
@@ -5364,16 +5461,20 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Whatever\" means no matter what.",
-      "word": "whatever",
+      "explanation": "\"However\" + adjective/adverb means no matter how: However hard she tried (= no matter how hard she tried).",
+      "word": "however",
       "tokens": [
-        "you",
-        "decide,",
-        "we",
-        "shall",
-        "support",
-        "you",
-        "wholeheartedly."
+        "hard",
+        "she",
+        "tried,",
+        "she",
+        "could",
+        "not",
+        "get",
+        "the",
+        "engine",
+        "to",
+        "start."
       ],
       "correctPositions": [
         0
@@ -5383,17 +5484,18 @@
       "id": "c1-pw-204",
       "type": "place-word",
       "level": "C1",
-      "topic": "modals",
+      "topic": "conditionals",
       "topics": [
-        "modal-verbs"
+        "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"If I were you\" is a fixed advice structure.",
+      "explanation": "In formal English, \"Were I ...\" replaces \"If I were ...\" in a conditional: Were I in your position, I would ...",
       "word": "were",
       "tokens": [
-        "If",
         "I",
-        "you,",
+        "in",
+        "your",
+        "position,",
         "I",
         "would",
         "think",
@@ -5405,7 +5507,7 @@
         "offer."
       ],
       "correctPositions": [
-        2
+        0
       ]
     },
     {
@@ -5417,19 +5519,21 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hold up\" means to delay.",
-      "word": "held",
+      "explanation": "\"Bring something to a standstill\" means to stop it completely: brought traffic to a standstill.",
+      "word": "standstill",
       "tokens": [
         "The",
         "accident",
-        "up",
+        "brought",
         "traffic",
+        "to",
+        "a",
         "for",
         "several",
         "hours."
       ],
       "correctPositions": [
-        2
+        6
       ]
     },
     {
@@ -5441,7 +5545,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"No sooner\" requires inversion.",
+      "explanation": "\"No sooner ... than\" means immediately after; with \"No sooner\" at the start, use inversion: No sooner had the speech begun than ...",
       "word": "sooner",
       "tokens": [
         "No",
@@ -5469,7 +5573,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"As long as\" introduces a condition.",
+      "explanation": "\"As long as\" means on condition that, and needs both \"as\": as long as you return it.",
       "word": "as",
       "tokens": [
         "You",
@@ -5498,7 +5602,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "After a preposition, \"whom\" is used.",
+      "explanation": "Directly after a preposition, use \"whom\" for people (not \"who\" or \"that\"): the colleague with whom I share an office.",
       "word": "whom",
       "tokens": [
         "The",
@@ -5521,12 +5625,12 @@
       "id": "c1-pw-209",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Get cold feet\" means to become nervous.",
+      "explanation": "\"Get cold feet\" means to become too nervous to do something you had planned: got cold feet and withdrew.",
       "word": "cold",
       "tokens": [
         "He",
@@ -5552,10 +5656,11 @@
       "level": "C1",
       "topic": "vocabulary",
       "topics": [
-        "work-education-technology"
+        "work-education-technology",
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Climb the ladder\" means to advance in a career.",
+      "explanation": "\"Climb the corporate ladder\" means to move up through the levels of a company: climbed the corporate ladder.",
       "word": "ladder",
       "tokens": [
         "She",
@@ -5578,12 +5683,12 @@
       "id": "c1-pw-211",
       "type": "place-word",
       "level": "C1",
-      "topic": "prepositions",
+      "topic": "idioms",
       "topics": [
-        "prepositions"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Take a dim view of\" means to disapprove.",
+      "explanation": "\"Take a dim view of\" means to disapprove of: took a dim view of the safety record.",
       "word": "view",
       "tokens": [
         "The",
@@ -5610,7 +5715,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Little did\" is an inverted structure.",
+      "explanation": "\"Little\" at the start of a sentence means not at all and is followed by inversion: Little did they realise ...",
       "word": "little",
       "tokens": [
         "did",
@@ -5636,7 +5741,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Principal\" means main.",
+      "explanation": "\"Principal\" (adjective) means main: the principal reason; \"principle\" is a noun meaning a basic rule or belief.",
       "word": "principal",
       "tokens": [
         "The",
@@ -5663,7 +5768,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On course\" means likely to succeed.",
+      "explanation": "\"Be on course to\" + infinitive means to be likely to achieve something: on course to be completed.",
       "word": "course",
       "tokens": [
         "The",
@@ -5691,7 +5796,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Stamp out\" means to eradicate.",
+      "explanation": "\"Stamp out\" means to get rid of something completely; with a noun object the particle can go before or after it: stamp out corruption / stamp corruption out.",
       "word": "out",
       "tokens": [
         "The",
@@ -5706,7 +5811,8 @@
         "level."
       ],
       "correctPositions": [
-        6
+        6,
+        7
       ]
     },
     {
@@ -5718,12 +5824,13 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Would rather not\" expresses a polite preference.",
-      "word": "rather",
+      "explanation": "\"Would prefer not to\" + infinitive is a polite way to refuse: would prefer not to discuss.",
+      "word": "prefer",
       "tokens": [
         "She",
         "would",
         "not",
+        "to",
         "discuss",
         "the",
         "matter",
@@ -5747,20 +5854,23 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Even if\" introduces a concession.",
-      "word": "even",
+      "explanation": "\"Even if\" introduces a condition that would not change the result: Even if the offer were doubled, she would still refuse.",
+      "word": "if",
       "tokens": [
-        "if",
-        "he",
-        "apologised,",
-        "I",
+        "Even",
+        "the",
+        "offer",
+        "were",
+        "doubled,",
+        "she",
         "would",
-        "not",
-        "forgive",
-        "him."
+        "still",
+        "turn",
+        "it",
+        "down."
       ],
       "correctPositions": [
-        0
+        1
       ]
     },
     {
@@ -5772,7 +5882,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Notably\" draws attention to an example.",
+      "explanation": "\"Notably\" means especially and introduces an important example, usually right before it: notably Germany.",
       "word": "notably",
       "tokens": [
         "Several",
@@ -5797,7 +5907,7 @@
         "work-education-technology"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "An \"overhaul\" is a thorough revision.",
+      "explanation": "An \"overhaul\" is a thorough revision and improvement of a system: a complete overhaul of the tax system.",
       "word": "overhaul",
       "tokens": [
         "The",
@@ -5819,15 +5929,15 @@
       "id": "c1-pw-220",
       "type": "place-word",
       "level": "C1",
-      "topic": "prepositions",
+      "topic": "linking",
       "topics": [
-        "prepositions"
+        "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Instead of\" is followed by -ing.",
-      "word": "instead",
+      "explanation": "\"Rather than\" + -ing means instead of doing something: Rather than complaining, she decided to act.",
+      "word": "rather",
       "tokens": [
-        "of",
+        "than",
         "complaining,",
         "she",
         "decided",
@@ -5849,7 +5959,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Those who\" refers to people in general.",
+      "explanation": "\"Those who\" means the people who and is followed by a relative clause: Those who have already registered ...",
       "word": "those",
       "tokens": [
         "who",
@@ -5877,7 +5987,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Be rumoured to\" is a reporting passive.",
+      "explanation": "\"Be rumoured to have\" + past participle reports an unconfirmed story about the past: is rumoured to have resigned.",
       "word": "to",
       "tokens": [
         "The",
@@ -5902,7 +6012,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Be reported to\" is a reporting passive.",
+      "explanation": "\"Be reported to be\" + -ing reports something said to be happening now: is reported to be considering.",
       "word": "reported",
       "tokens": [
         "The",
@@ -5927,7 +6037,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Blow up\" can mean to erupt suddenly.",
+      "explanation": "\"Blow up\" (intransitive) can mean that a scandal or argument suddenly starts and becomes serious: the scandal blew up.",
       "word": "up",
       "tokens": [
         "The",
@@ -5951,7 +6061,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On the grounds that\" introduces a reason.",
+      "explanation": "\"On the grounds that\" + clause gives the official reason for a decision: dropped on the grounds that ...",
       "word": "on",
       "tokens": [
         "The",
@@ -5974,30 +6084,26 @@
       "id": "c1-pw-226",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The tip of the iceberg\" is an idiom.",
+      "explanation": "\"The tip of the iceberg\" is the small visible part of a much larger problem: only the tip of the iceberg.",
       "word": "tip",
       "tokens": [
         "The",
-        "of",
-        "the",
-        "iceberg",
-        "is",
+        "reported",
+        "cases",
+        "are",
         "only",
-        "a",
-        "small",
-        "part",
+        "the",
         "of",
         "the",
-        "real",
-        "problem."
+        "iceberg."
       ],
       "correctPositions": [
-        1
+        6
       ]
     },
     {
@@ -6009,7 +6115,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Effect\" is the noun meaning result.",
+      "explanation": "\"Effect\" is the noun (have an effect on); \"affect\" is the verb: a powerful effect on the nervous system.",
       "word": "effect",
       "tokens": [
         "The",
@@ -6035,7 +6141,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Would rather\" + subject + past form.",
+      "explanation": "\"Would rather\" + another subject + past tense expresses what you want someone else to do now: I would rather you did not mention it.",
       "word": "rather",
       "tokens": [
         "I",
@@ -6063,7 +6169,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In the face of\" means despite.",
+      "explanation": "\"In the face of\" means despite having to deal with: persevered in the face of opposition.",
       "word": "face",
       "tokens": [
         "They",
@@ -6082,12 +6188,12 @@
       "id": "c1-pw-230",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"At loggerheads\" means in disagreement.",
+      "explanation": "\"Be at loggerheads (with someone)\" means to be in strong, lasting disagreement: at loggerheads over the fence.",
       "word": "loggerheads",
       "tokens": [
         "The",
@@ -6116,7 +6222,7 @@
         "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Put up with\" means to tolerate.",
+      "explanation": "\"Put up with\" means to tolerate and needs both particles before the object: put up with this interference.",
       "word": "with",
       "tokens": [
         "I",
@@ -6142,7 +6248,7 @@
         "society-health-environment"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Tackle\" means to deal with.",
+      "explanation": "\"Tackle\" means to make a determined effort to deal with a problem; it follows \"to\" as an infinitive: pledged to tackle the root causes.",
       "word": "tackle",
       "tokens": [
         "The",
@@ -6169,7 +6275,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Wish\" + would expresses annoyance.",
+      "explanation": "\"Wish\" + someone + would expresses annoyance at someone's behaviour and a desire for change: I wish he would stop interrupting.",
       "word": "wish",
       "tokens": [
         "I",
@@ -6196,7 +6302,7 @@
         "work-education-technology"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Headhunt\" means to recruit from another firm.",
+      "explanation": "To \"headhunt\" someone is to persuade them to leave another company and join yours: headhunted her from a rival firm.",
       "word": "headhunted",
       "tokens": [
         "The",
@@ -6220,7 +6326,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Far from\" means not at all.",
+      "explanation": "\"Far from\" + adjective means not at all: far from satisfactory (= very unsatisfactory).",
       "word": "far",
       "tokens": [
         "The",
@@ -6242,7 +6348,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Off the beaten track\" means remote.",
+      "explanation": "\"Off the beaten track\" means in a remote place that few people visit: well off the beaten track.",
       "word": "beaten",
       "tokens": [
         "The",
@@ -6270,21 +6376,19 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In spite of\" means despite.",
-      "word": "spite",
+      "explanation": "\"Notwithstanding\" is a formal preposition meaning despite: went ahead notwithstanding the weather.",
+      "word": "notwithstanding",
       "tokens": [
         "The",
         "match",
         "went",
         "ahead",
-        "in",
-        "of",
         "the",
         "appalling",
         "weather."
       ],
       "correctPositions": [
-        5
+        4
       ]
     },
     {
@@ -6293,37 +6397,37 @@
       "level": "C1",
       "topic": "confusing-words",
       "topics": [
-        "confusing-words-word-formation"
+        "confusing-words-word-formation",
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Effect\" is the noun.",
-      "word": "effect",
+      "explanation": "\"Come into effect\" (or take effect) means to start to apply officially: will come into effect on 1 January.",
+      "word": "into",
       "tokens": [
         "The",
         "new",
-        "law",
-        "has",
-        "had",
-        "a",
-        "dramatic",
+        "regulations",
+        "will",
+        "come",
+        "effect",
         "on",
-        "small",
-        "businesses."
+        "1",
+        "January."
       ],
       "correctPositions": [
-        7
+        5
       ]
     },
     {
       "id": "c1-pw-239",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "tenses",
       "topics": [
-        "everyday-life"
+        "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hardly\" comes after the auxiliary in this structure.",
+      "explanation": "\"Had hardly\" + past participle + \"when\" means one thing happened just after another; \"hardly\" goes after \"had\": had hardly entered.",
       "word": "hardly",
       "tokens": [
         "He",
@@ -6345,12 +6449,12 @@
       "id": "c1-pw-240",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Through thick and thin\" means in good times and bad.",
+      "explanation": "\"Through thick and thin\" means through good times and bad: been through thick and thin together.",
       "word": "thick",
       "tokens": [
         "They",
@@ -6372,17 +6476,17 @@
       "id": "c1-pw-241",
       "type": "place-word",
       "level": "C1",
-      "topic": "articles",
+      "topic": "inversion",
       "topics": [
-        "articles-determiners"
+        "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Such + noun + that\" shows a result.",
-      "word": "such",
+      "explanation": "\"So\" + adjective at the start of a sentence is followed by inversion and a \"that\" clause of result: So determined was she that ...",
+      "word": "so",
       "tokens": [
-        "She",
-        "showed",
-        "determination",
+        "determined",
+        "was",
+        "she",
         "that",
         "nobody",
         "dared",
@@ -6391,7 +6495,7 @@
         "her."
       ],
       "correctPositions": [
-        2
+        0
       ]
     },
     {
@@ -6403,12 +6507,11 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "After a preposition, \"whom\" is used.",
-      "word": "whom",
+      "explanation": "In an informal relative clause without a pronoun, the preposition goes after the verb or at the end of the clause: the colleagues she worked with (most closely).",
+      "word": "with",
       "tokens": [
         "The",
         "colleagues",
-        "with",
         "she",
         "worked",
         "most",
@@ -6418,7 +6521,8 @@
         "promoted."
       ],
       "correctPositions": [
-        3
+        4,
+        6
       ]
     },
     {
@@ -6430,19 +6534,18 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Be supposed to\" expresses obligation or expectation.",
+      "explanation": "\"Was/were supposed to have\" + past participle says something was expected but did not happen: were supposed to have submitted.",
       "word": "supposed",
       "tokens": [
         "You",
-        "are",
+        "were",
         "to",
-        "report",
-        "any",
-        "accident",
-        "to",
+        "have",
+        "submitted",
         "the",
-        "manager",
-        "immediately."
+        "report",
+        "by",
+        "Monday."
       ],
       "correctPositions": [
         2
@@ -6457,16 +6560,21 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Look forward to\" is followed by -ing.",
-      "word": "forward",
+      "explanation": "\"Grow accustomed to\" means to get used to; \"to\" is a preposition, so -ing follows: grown accustomed to working.",
+      "word": "accustomed",
       "tokens": [
-        "We",
-        "are",
-        "looking",
+        "He",
+        "has",
+        "grown",
         "to",
-        "receiving",
-        "your",
-        "reply."
+        "working",
+        "long",
+        "hours",
+        "since",
+        "he",
+        "moved",
+        "into",
+        "finance."
       ],
       "correctPositions": [
         3
@@ -6481,18 +6589,20 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On behalf of\" means representing.",
-      "word": "behalf",
+      "explanation": "\"In recognition of\" means as a way of showing official thanks for: in recognition of her services.",
+      "word": "recognition",
       "tokens": [
-        "She",
-        "accepted",
-        "the",
+        "The",
         "award",
-        "on",
+        "was",
+        "given",
+        "in",
         "of",
-        "the",
-        "whole",
-        "team."
+        "her",
+        "outstanding",
+        "services",
+        "to",
+        "science."
       ],
       "correctPositions": [
         5
@@ -6507,7 +6617,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The past continuous makes a request more tentative.",
+      "explanation": "\"I was hoping\" (past continuous) makes a request sound more tentative and polite than \"I hope\".",
       "word": "was",
       "tokens": [
         "I",
@@ -6537,7 +6647,7 @@
         "everyday-life"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Out of touch\" means unfamiliar.",
+      "explanation": "\"Out of touch with\" means not knowing about recent ideas or changes: out of touch with what young people like.",
       "word": "touch",
       "tokens": [
         "She",
@@ -6566,15 +6676,17 @@
         "society-health-environment"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Widespread\" means common.",
+      "explanation": "\"Widespread\" means felt or found among many people; it goes before the noun: widespread concern.",
       "word": "widespread",
       "tokens": [
         "There",
         "is",
         "concern",
+        "among",
+        "scientists",
         "about",
         "the",
-        "effects",
+        "pace",
         "of",
         "climate",
         "change."
@@ -6592,7 +6704,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Principle\" means a basic belief.",
+      "explanation": "\"Principle\" is a noun meaning a moral rule or belief: on a matter of principle; \"principal\" means main.",
       "word": "principle",
       "tokens": [
         "She",
@@ -6600,7 +6712,12 @@
         "on",
         "a",
         "matter",
-        "of"
+        "of",
+        "rather",
+        "than",
+        "for",
+        "personal",
+        "reasons."
       ],
       "correctPositions": [
         6
@@ -6615,7 +6732,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Were ... to\" is a formal inverted conditional.",
+      "explanation": "\"Were\" + subject + \"to\" + infinitive is a formal inverted conditional: Were the proposal to be rejected (= If the proposal were rejected).",
       "word": "were",
       "tokens": [
         "the",
@@ -6644,15 +6761,20 @@
         "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Be rumoured to\" is a reporting passive.",
-      "word": "rumoured",
+      "explanation": "\"Be thought to be\" + -ing reports what people believe is happening: is thought to be planning.",
+      "word": "thought",
       "tokens": [
         "The",
         "singer",
         "is",
         "to",
-        "have",
-        "retired."
+        "be",
+        "planning",
+        "a",
+        "comeback",
+        "tour",
+        "next",
+        "year."
       ],
       "correctPositions": [
         3
@@ -6667,7 +6789,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Compliment\" means a polite remark of praise.",
+      "explanation": "\"Pay someone a compliment on\" means to praise them; \"complement\" (with e) means something that goes well with something else.",
       "word": "compliment",
       "tokens": [
         "He",
@@ -6691,7 +6813,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In need of\" is the fixed phrase.",
+      "explanation": "\"In need of\" + noun means needing something: in need of urgent review.",
       "word": "of",
       "tokens": [
         "The",
@@ -6716,7 +6838,7 @@
         "work-education-technology"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Get to the bottom of\" means to find the cause.",
+      "explanation": "\"Get to the bottom of\" means to discover the real cause of something: get to the bottom of the problem.",
       "word": "bottom",
       "tokens": [
         "The",
@@ -6744,7 +6866,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"No question of\" means it is out of the question.",
+      "explanation": "\"There is no question of\" + -ing means something will definitely not happen: no question of our accepting.",
       "word": "no",
       "tokens": [
         "There",
@@ -6770,7 +6892,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Cannot stress enough\" is an emphatic idiom.",
+      "explanation": "\"I cannot stress enough how ...\" is an emphatic way of saying something is extremely important.",
       "word": "stress",
       "tokens": [
         "I",
@@ -6799,7 +6921,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Get something done\" means to arrange for it.",
+      "explanation": "\"Get\" + object + past participle means to arrange for someone else to do something: is getting her house redecorated.",
       "word": "getting",
       "tokens": [
         "She",
@@ -6819,12 +6941,12 @@
       "id": "c1-pw-258",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Break the ice\" means to ease tension.",
+      "explanation": "\"Break the ice\" means to make people feel more relaxed at the start of a social event: told a joke to break the ice.",
       "word": "ice",
       "tokens": [
         "The",
@@ -6855,7 +6977,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Whatever\" means no matter what.",
+      "explanation": "\"Whatever\" + noun phrase (often without a verb) means no matter what: Whatever the outcome, ...",
       "word": "whatever",
       "tokens": [
         "the",
@@ -6883,7 +7005,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The future perfect shows completion.",
+      "explanation": "The future perfect (will have + past participle) shows that something will be finished before a future time: will have completed.",
       "word": "have",
       "tokens": [
         "By",
@@ -6909,7 +7031,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In accordance with\" is a fixed phrase.",
+      "explanation": "\"In accordance with\" is a formal phrase meaning following a rule or law: in accordance with the regulations.",
       "word": "accordance",
       "tokens": [
         "The",
@@ -6932,28 +7054,31 @@
       "id": "c1-pw-262",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Cold feet\" means sudden nervousness.",
-      "word": "cold",
+      "explanation": "\"Have second thoughts\" means to start doubting a decision: having second thoughts about the wedding.",
+      "word": "second",
       "tokens": [
         "He",
-        "got",
-        "feet",
-        "at",
+        "started",
+        "having",
+        "thoughts",
+        "about",
         "the",
-        "last",
-        "minute",
-        "and",
-        "cancelled",
+        "wedding",
+        "only",
+        "a",
+        "week",
+        "before",
         "the",
-        "wedding."
+        "big",
+        "day."
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -6965,19 +7090,20 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"The whole affair\" means all of it.",
-      "word": "whole",
+      "explanation": "\"Whatsoever\" goes directly after a noun in a negative phrase to make it stronger: no evidence whatsoever (= no evidence at all).",
+      "word": "whatsoever",
       "tokens": [
-        "The",
-        "affair",
-        "was",
-        "handled",
-        "with",
-        "extraordinary",
-        "incompetence."
+        "There",
+        "is",
+        "no",
+        "evidence",
+        "to",
+        "support",
+        "the",
+        "claim."
       ],
       "correctPositions": [
-        1
+        4
       ]
     },
     {
@@ -6989,7 +7115,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A handful of\" means a very small number.",
+      "explanation": "\"A handful of\" + plural noun means a very small number: only a handful of applicants.",
       "word": "handful",
       "tokens": [
         "Only",
@@ -7017,7 +7143,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Supposing\" introduces a hypothetical situation.",
+      "explanation": "\"Supposing\" means \"imagine if\" and introduces a hypothetical situation: Supposing the talks failed, what would ...?",
       "word": "supposing",
       "tokens": [
         "the",
@@ -7042,7 +7168,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Regret\" is followed by a perfect gerund.",
+      "explanation": "To make a perfect gerund negative, put \"not\" before it (regrets not having taken); \"having not taken\" is also used.",
       "word": "not",
       "tokens": [
         "He",
@@ -7055,19 +7181,20 @@
         "earlier."
       ],
       "correctPositions": [
-        2
+        2,
+        3
       ]
     },
     {
       "id": "c1-pw-267",
       "type": "place-word",
       "level": "C1",
-      "topic": "modals",
+      "topic": "pronouns",
       "topics": [
-        "modal-verbs"
+        "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Nothing else but\" excludes alternatives.",
+      "explanation": "\"Else\" goes straight after words like nothing, nobody or anything: nothing else we can do.",
       "word": "else",
       "tokens": [
         "There",
@@ -7095,21 +7222,23 @@
         "society-health-environment"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Tackle\" means to deal with a problem.",
-      "word": "tackle",
+      "explanation": "\"Alleviate\" means to make a problem or suffering less severe: aims to alleviate poverty.",
+      "word": "alleviate",
       "tokens": [
         "The",
-        "government",
-        "has",
-        "pledged",
+        "scheme",
+        "aims",
         "to",
         "poverty",
         "and",
         "social",
-        "exclusion."
+        "exclusion",
+        "in",
+        "rural",
+        "areas."
       ],
       "correctPositions": [
-        5
+        4
       ]
     },
     {
@@ -7118,20 +7247,22 @@
       "level": "C1",
       "topic": "pronouns",
       "topics": [
-        "pronouns-relative-clauses"
+        "pronouns-relative-clauses",
+        "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Each other\" is a reciprocal pronoun.",
-      "word": "each",
+      "explanation": "\"One another\" is a reciprocal pronoun like \"each other\": the delegates eyed one another (each looked at the others).",
+      "word": "another",
       "tokens": [
         "The",
-        "two",
-        "rivals",
-        "regarded",
-        "other",
-        "with",
-        "deep",
-        "suspicion."
+        "delegates",
+        "eyed",
+        "one",
+        "warily",
+        "across",
+        "the",
+        "negotiating",
+        "table."
       ],
       "correctPositions": [
         4
@@ -7146,7 +7277,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A perfect gerund refers to an earlier event.",
+      "explanation": "\"Deny\" is followed by a gerund; \"having\" + past participle refers to an earlier time: denied having been present.",
       "word": "having",
       "tokens": [
         "He",
@@ -7170,7 +7301,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Affect\" is the verb.",
+      "explanation": "\"Affect\" is the verb meaning to influence; it follows the modal and the adverb: may adversely affect the harvest.",
       "word": "affect",
       "tokens": [
         "The",
@@ -7195,11 +7326,10 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Those who\" refers to people in general.",
-      "word": "those",
+      "explanation": "An -ing participle can replace a relative clause after a pronoun: Anyone wishing to attend (= anyone who wishes to attend).",
+      "word": "wishing",
       "tokens": [
-        "who",
-        "wish",
+        "Anyone",
         "to",
         "attend",
         "must",
@@ -7212,7 +7342,7 @@
         "week."
       ],
       "correctPositions": [
-        0
+        1
       ]
     },
     {
@@ -7224,21 +7354,26 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The past perfect shows an earlier action.",
-      "word": "already",
+      "explanation": "\"Long since\" means a long time before; it goes between \"had\" and the past participle: had long since spread.",
+      "word": "since",
       "tokens": [
         "By",
         "the",
         "time",
-        "we",
+        "the",
+        "firefighters",
         "arrived,",
         "the",
-        "ceremony",
+        "blaze",
         "had",
-        "begun."
+        "long",
+        "spread",
+        "to",
+        "the",
+        "roof."
       ],
       "correctPositions": [
-        8
+        10
       ]
     },
     {
@@ -7250,7 +7385,7 @@
         "travel-places-leisure"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A \"detour\" is a longer route.",
+      "explanation": "\"Make a detour\" means to take a longer route to avoid something: made a detour to avoid the roadworks.",
       "word": "detour",
       "tokens": [
         "We",
@@ -7277,7 +7412,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Whoever\" means any person who.",
+      "explanation": "\"Whoever\" means the person who (no matter who) and is the subject of its own clause: Whoever wins the election ...",
       "word": "whoever",
       "tokens": [
         "wins",
@@ -7301,7 +7436,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Strikingly\" intensifies an adjective.",
+      "explanation": "\"Strikingly\" means in a very noticeable way and goes before the adjective: strikingly similar.",
       "word": "strikingly",
       "tokens": [
         "The",
@@ -7323,20 +7458,24 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Historic\" means important in history.",
-      "word": "historic",
+      "explanation": "\"Historical\" means connected with the past or the study of history: historical documents; \"historic\" means very important in history.",
+      "word": "historical",
       "tokens": [
         "The",
-        "signing",
+        "archive",
+        "holds",
+        "thousands",
         "of",
+        "documents",
+        "dating",
+        "back",
+        "to",
         "the",
-        "treaty",
-        "was",
-        "a",
-        "occasion."
+        "seventeenth",
+        "century."
       ],
       "correctPositions": [
-        7
+        5
       ]
     },
     {
@@ -7348,7 +7487,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A passive gerund follows \"resent\".",
+      "explanation": "\"Resent\" is followed by a gerund; use the passive gerund (being + past participle) when the subject receives the action: resented being treated.",
       "word": "being",
       "tokens": [
         "He",
@@ -7374,7 +7513,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Otherwise\" means \"or else\".",
+      "explanation": "\"Otherwise\" means if not; it usually starts the second clause (otherwise it will be too late) but can also go after the auxiliary (it will otherwise be).",
       "word": "otherwise",
       "tokens": [
         "We",
@@ -7388,7 +7527,8 @@
         "late."
       ],
       "correctPositions": [
-        4
+        4,
+        6
       ]
     },
     {
@@ -7400,7 +7540,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In the course of\" means during.",
+      "explanation": "\"In the course of\" means during: In the course of the investigation.",
       "word": "course",
       "tokens": [
         "In",
@@ -7427,7 +7567,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"I dare say\" means I suppose.",
+      "explanation": "\"I dare say\" is a fixed phrase meaning I suppose / I think it likely: I dare say the proposal will meet opposition.",
       "word": "dare",
       "tokens": [
         "I",
@@ -7453,16 +7593,17 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The future passive.",
-      "word": "be",
+      "explanation": "\"Be due to\" + infinitive says something is scheduled or expected to happen: is due to be completed next summer.",
+      "word": "due",
       "tokens": [
-        "By",
+        "The",
+        "building",
+        "is",
+        "to",
+        "be",
+        "completed",
         "next",
         "summer",
-        "the",
-        "building",
-        "will",
-        "completed",
         "after",
         "four",
         "years",
@@ -7470,7 +7611,7 @@
         "work."
       ],
       "correctPositions": [
-        6
+        3
       ]
     },
     {
@@ -7482,7 +7623,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Such\" + noun + that shows a result.",
+      "explanation": "\"Such\" + (adjective) + noun + \"that\" introduces a result: such courage ... that she was awarded a medal.",
       "word": "such",
       "tokens": [
         "She",
@@ -7513,7 +7654,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Provided that\" introduces a condition.",
+      "explanation": "\"Provided (that)\" means only if: provided that you return it by noon.",
       "word": "provided",
       "tokens": [
         "You",
@@ -7541,7 +7682,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Would\" describes a repeated past action.",
+      "explanation": "\"Would\" + infinitive describes a typical, repeated action in the past: my grandmother would insist on making tea.",
       "word": "would",
       "tokens": [
         "Whenever",
@@ -7567,7 +7708,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"May well have\" expresses a strong probability.",
+      "explanation": "\"May well have\" + past participle means it is quite likely that something happened: may well have underestimated.",
       "word": "well",
       "tokens": [
         "The",
@@ -7589,13 +7730,13 @@
       "id": "c1-pw-287",
       "type": "place-word",
       "level": "C1",
-      "topic": "confusing-words",
+      "topic": "prepositions",
       "topics": [
-        "confusing-words-word-formation"
+        "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Principle\" means a belief.",
-      "word": "principle",
+      "explanation": "\"On grounds of\" + noun gives the reason for a decision: refused on grounds of conscience.",
+      "word": "grounds",
       "tokens": [
         "She",
         "refused",
@@ -7603,11 +7744,11 @@
         "take",
         "part",
         "on",
-        "grounds",
-        "of"
+        "of",
+        "conscience."
       ],
       "correctPositions": [
-        8
+        6
       ]
     },
     {
@@ -7619,7 +7760,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hardly had ... when\" is a correlative pair.",
+      "explanation": "\"Hardly\" at the start of a sentence is followed by inversion and then \"when\": Hardly had the meeting started when ...",
       "word": "hardly",
       "tokens": [
         "had",
@@ -7646,7 +7787,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Rarely\" at the start requires inversion.",
+      "explanation": "\"Rarely\" at the start of a sentence is followed by inversion (auxiliary before subject): Rarely have I seen ...",
       "word": "rarely",
       "tokens": [
         "have",
@@ -7672,18 +7813,21 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Highly\" intensifies an adjective.",
-      "word": "highly",
+      "explanation": "\"Inconceivable\" means impossible to imagine and is often used in \"It is inconceivable that ...\".",
+      "word": "inconceivable",
       "tokens": [
         "It",
         "is",
-        "unlikely",
         "that",
         "the",
         "plan",
         "will",
         "be",
-        "approved."
+        "approved",
+        "in",
+        "its",
+        "current",
+        "form."
       ],
       "correctPositions": [
         2
@@ -7698,7 +7842,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Had\" + subject + participle is the inverted third conditional.",
+      "explanation": "\"Had\" + subject + past participle is a formal third conditional without \"if\": Had we been informed (= If we had been informed).",
       "word": "had",
       "tokens": [
         "we",
@@ -7724,7 +7868,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Economical\" means not wasteful.",
+      "explanation": "\"Economical\" means using little fuel or money: economical to run; \"economic\" means connected with the economy.",
       "word": "economical",
       "tokens": [
         "This",
@@ -7747,7 +7891,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Scarcely any\" means almost none.",
+      "explanation": "\"Scarcely any\" means almost no: There was scarcely any evidence; \"There scarcely was any\" is also possible.",
       "word": "scarcely",
       "tokens": [
         "There",
@@ -7760,6 +7904,7 @@
         "claim."
       ],
       "correctPositions": [
+        1,
         2
       ]
     },
@@ -7772,7 +7917,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Worth\" is followed by -ing.",
+      "explanation": "\"Be worth\" + -ing means something deserves to be done: is worth considering.",
       "word": "worth",
       "tokens": [
         "The",
@@ -7792,26 +7937,28 @@
       "id": "c1-pw-295",
       "type": "place-word",
       "level": "C1",
-      "topic": "tenses",
+      "topic": "passive",
       "topics": [
-        "verb-tenses"
+        "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The present continuous passive.",
+      "explanation": "To report something happening now in the passive, use \"be believed to be being\" + past participle: is believed to be being held.",
       "word": "being",
       "tokens": [
         "The",
-        "house",
+        "suspect",
         "is",
-        "currently",
-        "renovated",
-        "by",
+        "believed",
+        "to",
+        "be",
+        "held",
+        "at",
         "a",
-        "local",
-        "firm."
+        "secret",
+        "location."
       ],
       "correctPositions": [
-        4
+        6
       ]
     },
     {
@@ -7823,12 +7970,11 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Plenty of\" goes with uncountable nouns.",
-      "word": "plenty",
+      "explanation": "\"Ample\" means more than enough and goes before the noun: ample time.",
+      "word": "ample",
       "tokens": [
         "There",
         "is",
-        "of",
         "time",
         "to",
         "discuss",
@@ -7851,7 +7997,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Needn't have\" says it was unnecessary but done.",
+      "explanation": "\"Needn't have\" + past participle means you did something that was not necessary: needn't have gone to so much trouble.",
       "word": "needn't",
       "tokens": [
         "You",
@@ -7881,7 +8027,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Would sooner ... than\" expresses strong preference.",
+      "explanation": "\"Would sooner ... than\" expresses a strong preference: I would sooner resign than take part.",
       "word": "sooner",
       "tokens": [
         "I",
@@ -7908,7 +8054,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Prospect of\" is followed by -ing.",
+      "explanation": "\"Little prospect of\" + noun/-ing means there is not much chance of something: little prospect of the strike ending.",
       "word": "prospect",
       "tokens": [
         "There",
@@ -7928,12 +8074,12 @@
       "id": "c1-pw-300",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Out of the blue\" means unexpectedly.",
+      "explanation": "\"Out of the blue\" means suddenly and unexpectedly: came out of the blue.",
       "word": "blue",
       "tokens": [
         "The",
@@ -7961,7 +8107,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Considerably\" intensifies a comparative.",
+      "explanation": "\"Considerably\" means much and goes before a comparative: considerably more efficient.",
       "word": "considerably",
       "tokens": [
         "The",
@@ -7987,7 +8133,7 @@
         "work-education-technology"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Red tape\" means excessive bureaucracy.",
+      "explanation": "\"Red tape\" means too many official rules and procedures: an enormous amount of red tape.",
       "word": "red",
       "tokens": [
         "The",
@@ -8015,24 +8161,24 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"No sooner had\" is the standard inversion.",
-      "word": "had",
+      "explanation": "After \"Under no circumstances\" at the start, put the auxiliary before the subject: Under no circumstances should passengers open ...",
+      "word": "should",
       "tokens": [
-        "No",
-        "sooner",
+        "Under",
+        "no",
+        "circumstances",
+        "passengers",
+        "open",
         "the",
-        "speech",
-        "ended",
-        "than",
+        "doors",
+        "while",
         "the",
-        "audience",
-        "rose",
-        "to",
-        "its",
-        "feet."
+        "train",
+        "is",
+        "moving."
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -8044,21 +8190,24 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"A handful\" means a very small number.",
-      "word": "handful",
+      "explanation": "\"A (tiny) fraction of\" means a very small part of: only a tiny fraction of the funds.",
+      "word": "fraction",
       "tokens": [
         "Only",
         "a",
+        "tiny",
         "of",
-        "people",
-        "attended",
         "the",
-        "early",
-        "morning",
-        "lecture."
+        "funds",
+        "actually",
+        "reached",
+        "the",
+        "people",
+        "in",
+        "need."
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -8070,7 +8219,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hardly any\" means almost none.",
+      "explanation": "\"Hardly any\" means almost none: Hardly any of the delegates had read it.",
       "word": "hardly",
       "tokens": [
         "any",
@@ -8097,7 +8246,7 @@
         "passive-reported-speech"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Get something done\" means to arrange for it to be done.",
+      "explanation": "\"Get\" + object + past participle means to complete or arrange something: managed to get the report finished.",
       "word": "get",
       "tokens": [
         "She",
@@ -8123,7 +8272,7 @@
         "work-education-technology"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Glass ceiling\" is an invisible barrier to promotion.",
+      "explanation": "A \"glass ceiling\" is an invisible barrier that stops some people being promoted: a glass ceiling in their industry.",
       "word": "glass",
       "tokens": [
         "Many",
@@ -8152,23 +8301,22 @@
         "travel-places-leisure"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Off the beaten track\" means remote.",
-      "word": "beaten",
+      "explanation": "\"A hidden gem\" is an excellent place or thing that few people know about: a hidden gem.",
+      "word": "gem",
       "tokens": [
         "The",
         "village",
-        "lies",
-        "well",
-        "off",
-        "the",
-        "track,",
-        "so",
-        "it",
-        "remains",
-        "unspoilt."
+        "is",
+        "a",
+        "hidden",
+        "that",
+        "few",
+        "tourists",
+        "ever",
+        "discover."
       ],
       "correctPositions": [
-        6
+        5
       ]
     },
     {
@@ -8180,7 +8328,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"In terms of\" means regarding.",
+      "explanation": "\"In terms of\" means when considering a particular aspect: In terms of cost, ...",
       "word": "terms",
       "tokens": [
         "In",
@@ -8206,7 +8354,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Utterly\" intensifies an extreme adjective.",
+      "explanation": "\"Utterly\" means completely and is used with strong adjectives: utterly implausible.",
       "word": "utterly",
       "tokens": [
         "The",
@@ -8230,15 +8378,16 @@
         "travel-places-leisure"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Otherwise\" links a condition to a consequence.",
-      "word": "otherwise",
+      "explanation": "\"Failing which\" is a formal phrase meaning if this does not happen: confirm by Friday, failing which it will be cancelled.",
+      "word": "failing",
       "tokens": [
         "Please",
         "confirm",
         "your",
         "booking",
         "by",
-        "Friday;",
+        "Friday,",
+        "which",
         "it",
         "will",
         "be",
@@ -8258,7 +8407,7 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Should\" + subject is a formal conditional.",
+      "explanation": "\"Should\" + subject + infinitive is a formal conditional without \"if\": Should you require (= If you require) ...",
       "word": "should",
       "tokens": [
         "you",
@@ -8287,21 +8436,23 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Hardly had\" is the standard inversion.",
-      "word": "had",
+      "explanation": "After \"Only then\" at the start of a sentence, use inversion with an auxiliary: Only then did we realise ...",
+      "word": "did",
       "tokens": [
-        "Hardly",
-        "the",
-        "plane",
-        "taken",
-        "off",
-        "when",
-        "the",
-        "storm",
-        "began."
+        "Only",
+        "then",
+        "we",
+        "realise",
+        "how",
+        "close",
+        "we",
+        "had",
+        "come",
+        "to",
+        "disaster."
       ],
       "correctPositions": [
-        1
+        2
       ]
     },
     {
@@ -8313,7 +8464,7 @@
         "work-education-technology"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Pass over\" means to ignore for promotion.",
+      "explanation": "\"Be passed over for promotion\" means not to be promoted when you expected to be: passed over for promotion.",
       "word": "promotion",
       "tokens": [
         "He",
@@ -8341,22 +8492,24 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The future continuous shows an action in progress.",
-      "word": "will",
+      "explanation": "The future continuous (will you be + -ing) is a polite way to ask about someone's plans: Will you be needing the car?",
+      "word": "be",
       "tokens": [
-        "At",
-        "this",
-        "time",
-        "tomorrow",
-        "I",
-        "be",
-        "flying",
-        "over",
+        "Will",
+        "you",
+        "needing",
         "the",
-        "Atlantic."
+        "car",
+        "this",
+        "evening,",
+        "or",
+        "can",
+        "I",
+        "borrow",
+        "it?"
       ],
       "correctPositions": [
-        5
+        2
       ]
     },
     {
@@ -8368,7 +8521,7 @@
         "verb-tenses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Seldom\" at the start requires inversion.",
+      "explanation": "\"Seldom\" at the start of a sentence is followed by inversion: Seldom has a film provoked ...",
       "word": "seldom",
       "tokens": [
         "has",
@@ -8393,7 +8546,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"On the basis of\" means because of.",
+      "explanation": "\"On the basis of\" means using something as the reason or foundation: on the basis of the latest evidence.",
       "word": "basis",
       "tokens": [
         "The",
@@ -8421,7 +8574,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Little point in\" is followed by -ing.",
+      "explanation": "\"There is little point in\" + -ing means it is not useful to do something: little point in complaining.",
       "word": "point",
       "tokens": [
         "There",
@@ -8447,10 +8600,11 @@
       "level": "C1",
       "topic": "vocabulary",
       "topics": [
-        "society-health-environment"
+        "society-health-environment",
+        "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Inequality\" means unfair difference.",
+      "explanation": "\"Inequality\" is the uncountable noun for an unfair difference between groups: Inequality between rich and poor has widened.",
       "word": "inequality",
       "tokens": [
         "between",
@@ -8477,7 +8631,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Ought to have\" criticises a past omission.",
+      "explanation": "\"Ought to have\" + past participle criticises a past omission; \"really\" can go before or after \"ought\": You really ought to have / You ought really to have.",
       "word": "ought",
       "tokens": [
         "You",
@@ -8493,6 +8647,7 @@
         "contract."
       ],
       "correctPositions": [
+        1,
         2
       ]
     },
@@ -8502,22 +8657,23 @@
       "level": "C1",
       "topic": "vocabulary",
       "topics": [
-        "work-education-technology"
+        "work-education-technology",
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "A \"deadline\" is a time limit.",
-      "word": "deadline",
+      "explanation": "\"Come what may\" is a fixed phrase meaning whatever happens: Come what may, we must meet the deadline.",
+      "word": "come",
       "tokens": [
-        "We",
+        "what",
+        "may,",
+        "we",
         "must",
         "meet",
         "the",
-        "whatever",
-        "the",
-        "obstacles."
+        "deadline."
       ],
       "correctPositions": [
-        4
+        0
       ]
     },
     {
@@ -8529,15 +8685,16 @@
         "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Provided that\" introduces a condition.",
-      "word": "provided",
+      "explanation": "\"So long as\" means the same as \"as long as\" (on condition that): so long as you leave it tidy.",
+      "word": "so",
       "tokens": [
         "You",
         "may",
         "use",
         "the",
         "room",
-        "that",
+        "long",
+        "as",
         "you",
         "leave",
         "it",
@@ -8556,7 +8713,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Be to\" expresses an official arrangement.",
+      "explanation": "\"Be to\" + infinitive expresses an official instruction or arrangement: are to be applied.",
       "word": "to",
       "tokens": [
         "The",
@@ -8582,7 +8739,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Which\" refers to the whole clause.",
+      "explanation": "After a comma, \"which\" can refer to the whole previous clause: The negotiations broke down, which came as no surprise.",
       "word": "which",
       "tokens": [
         "The",
@@ -8609,31 +8766,34 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Affect\" is the verb meaning to influence.",
-      "word": "affect",
+      "explanation": "\"Detrimental\" (from detriment) means harmful and collocates with \"effect\": a detrimental effect on small businesses.",
+      "word": "detrimental",
       "tokens": [
         "The",
         "new",
         "tax",
         "will",
-        "adversely",
+        "have",
+        "a",
+        "effect",
+        "on",
         "small",
         "businesses."
       ],
       "correctPositions": [
-        5
+        6
       ]
     },
     {
       "id": "c1-pw-326",
       "type": "place-word",
       "level": "C1",
-      "topic": "vocabulary",
+      "topic": "idioms",
       "topics": [
-        "everyday-life"
+        "phrasal-collocations-idioms"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Cross that bridge when we come to it\" means deal with it later.",
+      "explanation": "\"Cross that bridge when we come to it\" means to deal with a problem only when it actually happens.",
       "word": "bridge",
       "tokens": [
         "Let",
@@ -8659,7 +8819,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Neither\" refers to two items.",
+      "explanation": "\"Neither of\" + plural noun means not one and not the other of two, and takes a singular verb in formal English: Neither of the two options is ...",
       "word": "neither",
       "tokens": [
         "of",
@@ -8683,7 +8843,7 @@
         "confusing-words-word-formation"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Economic\" relates to the economy.",
+      "explanation": "\"Economic\" means connected with the economy: an economic crisis; \"economical\" means not wasting money.",
       "word": "economic",
       "tokens": [
         "The",
@@ -8707,7 +8867,7 @@
         "articles-determiners"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Considerable\" means large.",
+      "explanation": "\"Considerable\" means large in amount and goes before the noun: considerable interest.",
       "word": "considerable",
       "tokens": [
         "The",
@@ -8732,7 +8892,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Could never have\" says it was impossible to foresee.",
+      "explanation": "\"Could never have\" + past participle means it was impossible; \"never could have\" is also possible: could never have foreseen.",
       "word": "never",
       "tokens": [
         "They",
@@ -8747,6 +8907,7 @@
         "circumstances."
       ],
       "correctPositions": [
+        1,
         2
       ]
     },
@@ -8759,7 +8920,7 @@
         "prepositions"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Regardless of\" means without considering.",
+      "explanation": "\"Regardless of\" means without being affected by: Regardless of the cost, ...",
       "word": "regardless",
       "tokens": [
         "of",
@@ -8786,7 +8947,7 @@
         "adjectives-adverbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Fairly\" means moderately.",
+      "explanation": "\"Fairly\" means moderately, not very, and goes before the adjective: fairly successful.",
       "word": "fairly",
       "tokens": [
         "The",
@@ -8813,21 +8974,23 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Look forward to\" is followed by -ing.",
-      "word": "forward",
+      "explanation": "\"Be committed to\" + -ing means to be dedicated to something; \"to\" is a preposition: committed to improving.",
+      "word": "committed",
       "tokens": [
-        "We",
-        "look",
+        "The",
+        "company",
+        "is",
         "to",
-        "welcoming",
-        "you",
-        "to",
-        "our",
-        "annual",
-        "conference."
+        "improving",
+        "working",
+        "conditions",
+        "for",
+        "all",
+        "its",
+        "staff."
       ],
       "correctPositions": [
-        2
+        3
       ]
     },
     {
@@ -8839,7 +9002,7 @@
         "work-education-technology"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Track record\" means history of achievements.",
+      "explanation": "A \"track record\" is the record of someone's past achievements: an impressive track record.",
       "word": "track",
       "tokens": [
         "She",
@@ -8860,12 +9023,12 @@
       "id": "c1-pw-335",
       "type": "place-word",
       "level": "C1",
-      "topic": "modals",
+      "topic": "wishes",
       "topics": [
-        "modal-verbs"
+        "conditionals-wishes"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Wish\" + past perfect expresses regret.",
+      "explanation": "\"Wish\" + past perfect expresses regret about the past: I wish I had paid more attention.",
       "word": "wish",
       "tokens": [
         "I",
@@ -8895,7 +9058,7 @@
         "modal-verbs"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "The mandative subjunctive uses the base form.",
+      "explanation": "After \"It is essential that\", formal English uses the subjunctive (base form, no -s): that every candidate be informed.",
       "word": "be",
       "tokens": [
         "It",
@@ -8924,7 +9087,7 @@
         "pronouns-relative-clauses"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Themselves\" emphasises that they did it.",
+      "explanation": "An emphatic reflexive pronoun can go after the subject (the villagers themselves) or at the end of the clause (build the bridge themselves).",
       "word": "themselves",
       "tokens": [
         "The",
@@ -8933,9 +9096,16 @@
         "to",
         "build",
         "the",
-        "bridge"
+        "bridge",
+        "rather",
+        "than",
+        "wait",
+        "for",
+        "the",
+        "council."
       ],
       "correctPositions": [
+        2,
         7
       ]
     },
@@ -8948,7 +9118,7 @@
         "gerunds-infinitives-linking"
       ],
       "prompt": "Where does the word go in the sentence?",
-      "explanation": "\"Admit to\" is followed by -ing.",
+      "explanation": "\"Admit to\" + -ing means to confess something: admitted to having made an error.",
       "word": "to",
       "tokens": [
         "She",
