@@ -131,13 +131,13 @@ In `submitted` gli input sono bloccati (read-only). Le risposte corrette si most
 - Ogni domanda vale **1 punto**, tutto-o-niente (anche se ha più spazi: tutti giusti = 1).
 - `percent = round(correct / total * 100)` (intero, 0–100).
 - Feedback testuale per fascia: ≥ 90 "Excellent", 70–89 "Good", 50–69 "Pass", < 50 "Needs review".
-- Normalizzazione del testo digitato: trim, spazi multipli → uno, confronto **case-insensitive**, apostrofi tipografici (’) → `'`, punteggiatura finale ignorata. Sono ammesse **risposte alternative** (per i gap `answers[i]` è un elenco di risposte accettate; per le frasi `solutions[]`).
+- Normalizzazione del testo digitato: trim, spazi multipli → uno, confronto **case-insensitive**, apostrofi tipografici (’) → `'`, punteggiatura finale ignorata. Sono ammesse **risposte alternative** (per i gap `answers[i]` è un elenco di risposte accettate; per le frasi `solutions[]`). Confronto tollerante (decisione 48): se la risposta non coincide, si accetta anche ignorando le **virgole** e scrivendo per esteso le **forme contratte non ambigue** (*don't* = *do not*, *can't* = *cannot*, *I'm*, *'re*, *'ve*, *'ll*, *won't*, *let's*); *'s* e *'d* dopo un pronome valgono per entrambe le forme solo se le scrive l'utente (*it's* va bene per *it is* e *it has*, ma *he is* non va bene se la soluzione è *he's* = *he has*). Il confronto tollerante è spento quando una risposta sbagliata nota della domanda (la frase da correggere di `error-correct`, le chiavi di `wrongReasons`) risulterebbe giusta allo stesso modo, e sulle domande con `exactMatch: true` (dove virgole o contrazioni sono proprio ciò che si verifica). Logica in `src/engine/normalize.ts` (`matchesAnswer`).
 
 ## 7. Generazione del quiz
 1. Carica (lazy) i JSON del livello. Dà priorità alle domande non viste di recente (`eq.seen.<livello>`).
 2. Filtra le domande valide e mescola (Fisher-Yates).
 3. Seleziona N domande cercando di **variare le tipologie** (round-robin sulle tipologie disponibili, poi riempimento casuale).
-4. Mescola le opzioni delle scelte (e le parole di `word-order`, le colonne di `match-pairs`), mantenendo coerenti l'indice corretto **e le chiavi di `wrongReasons`**.
+4. Mescola le opzioni delle scelte (e le parole di `word-order` e del riquadro di `word-bank`, le colonne di `match-pairs`), mantenendo coerenti l'indice corretto **e le chiavi di `wrongReasons`**.
 5. Se il livello ha meno di N domande, usa quelle disponibili (al momento senza messaggio all'utente: da aggiungere quando i livelli saranno completi).
 
 ## 8. Contenuti

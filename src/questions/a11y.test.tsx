@@ -3,7 +3,8 @@ import { useState } from 'react';
 import { cleanup, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
-import type { TrueFalseQuestion, WordBankQuestion, WordOrderQuestion } from '../types';
+import type { PlaceWordQuestion, TrueFalseQuestion, WordBankQuestion, WordOrderQuestion } from '../types';
+import PlaceWord from './PlaceWord';
 import GapQuestion from './GapQuestion';
 import TrueFalse from './TrueFalse';
 import WordOrder from './WordOrder';
@@ -119,5 +120,19 @@ describe('pages', () => {
     render(<HistorySection />);
     await user.click(screen.getByRole('button', { name: 'Clear history' }));
     expect(screen.getByRole('heading', { name: 'History' })).toHaveFocus();
+  });
+});
+
+describe('place-word capital letters', () => {
+  const q: PlaceWordQuestion = { ...base, id: 'pw', type: 'place-word', word: 'Nobody', tokens: ['knows', 'the', 'answer'], correctPositions: [0] };
+
+  it('shows the word in lower case and moves the capital to the new first word', async () => {
+    const { container } = render(<Controlled<number> render={(a, set) => <PlaceWord question={q} answer={a} onChange={set} disabled={false} />} />);
+    const sentence = () => within(container.querySelector('.place-word') as HTMLElement).getAllByText(/./).map((e) => e.textContent).filter((t) => t !== '▾').join(' ');
+    expect(screen.getAllByText('nobody').length).toBeGreaterThan(0);
+    expect(sentence()).toContain('Knows the answer');
+    await userEvent.click(screen.getByRole('button', { name: 'Insert "nobody" at the start' }));
+    expect(sentence()).toContain('Nobody');
+    expect(sentence()).toContain('knows the answer');
   });
 });

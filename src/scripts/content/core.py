@@ -1,5 +1,5 @@
 """Shared helpers to add questions to src/data/<level>/<type>.json without duplicates."""
-import json, glob, os, re, random, collections
+import json, glob, os, re, random, collections, sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data') + os.sep
 SIGLA = {
@@ -65,7 +65,27 @@ def load_level(level):
     return files
 
 
+LEVEL_TARGET = 5000  # questions per level (specs/07-contenuti.md)
+FORCE_FLAG = '--force-complete-level'
+
+
+def level_size_on_disk(level_dir):
+    return sum(len(json.load(open(p, encoding='utf-8'))['questions']) for p in glob.glob(os.path.join(level_dir, '*.json')))
+
+
 def save_level(files):
+    """Writes the level files. Refuses when the level on disk is already complete (LEVEL_TARGET questions):
+    the questions there were reviewed by hand after generation (Dec 2026), and the generators and the
+    ai_<level>_*.txt sources would bring back the old versions. Pass --force-complete-level to override."""
+    dirs = {os.path.dirname(os.path.abspath(f['path'])) for f in files.values()}
+    if FORCE_FLAG not in sys.argv:
+        for d in dirs:
+            n = level_size_on_disk(d)
+            if n >= LEVEL_TARGET:
+                raise SystemExit(
+                    f'refused: {os.path.basename(d)} is complete ({n} questions) and was reviewed by hand; '
+                    f'writing would replace reviewed questions with old ones. Nothing written. '
+                    f'Use {FORCE_FLAG} only if you really mean it.')
     for t, f in files.items():
         open(f['path'], 'w', encoding='utf-8').write(
             json.dumps({'level': f['level'], 'type': t, 'questions': f['questions']}, indent=2, ensure_ascii=False) + '\n')

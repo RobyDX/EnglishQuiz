@@ -42,6 +42,8 @@ export function prepareQuestion(q: Question, rng: Rng = Math.random): Question {
           rng,
         ),
       };
+    case 'word-bank':
+      return { ...q, bank: shuffle(q.bank, rng) };
     case 'word-order': {
       const solved = q.solutions.map((s) => s.join(' '));
       let words = shuffle(q.words, rng);

@@ -20,7 +20,11 @@ export interface QuestionBase {
   prompt: string;
   explanation: string;                    // regola, in inglese (obbligatoria)
   wrongReasons?: Record<string, string>;  // perché una risposta sbagliata specifica è errata, in inglese
+  exactMatch?: boolean;                   // solo risposte digitate: niente confronto tollerante su virgole/contrazioni (02, 01 §6)
 }
+
+// place-word: `firstIsName?: boolean` = il primo token è un nome proprio e tiene la maiuscola (02 §6)
+// error-spot: `fix: ""` = la parola va tolta (02 §8)
 
 // Question = unione discriminata su `type`; i payload sono definiti in 02-tipologie-domande.md
 
